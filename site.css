@@ -414,8 +414,8 @@ html.cur-text .cur-arrow{opacity:0!important}
 /* SSAT page, expanded */
 .about .crumb{margin:0 0 26px;font-size:14px}.about .crumb a{color:var(--muted);text-decoration:none}.about .crumb a:hover{color:var(--ink)}
 .toc{display:flex;flex-wrap:wrap;gap:6px;margin-top:26px}
-.toc button{font:inherit;font-size:13.5px;background:var(--card);border:1px solid var(--line);padding:7px 12px;cursor:pointer;color:var(--ink);transition:background .2s,border-color .2s}
-.toc button:hover{background:var(--yellow-soft);border-color:var(--yellow-d)}
+.toc button,.toc a{text-decoration:none;display:inline-block;font:inherit;font-size:13.5px;background:var(--card);border:1px solid var(--line);padding:7px 12px;cursor:pointer;color:var(--ink);transition:background .2s,border-color .2s}
+.toc button:hover,.toc a:hover{background:var(--yellow-soft);border-color:var(--yellow-d)}
 .levels.four{grid-template-columns:repeat(4,1fr)}
 .about .note.top{margin:-12px 0 14px}
 .about details.more{margin:10px 0 0}.about details.more summary{cursor:pointer;font-size:14px;color:var(--muted);padding:6px 0}
@@ -539,3 +539,18 @@ html.vx-open{overflow:hidden}
 @keyframes fall{to{transform:translate(var(--dx),105vh) rotate(540deg);opacity:.2}}
 @media (max-width:640px){.q-opts{grid-template-columns:1fr}.q-prompt{font-size:38px}.vx-top{padding:12px 14px}.vx-sheet-in{flex-direction:column;align-items:stretch}}
 @media (prefers-reduced-motion:reduce){.vx,.fc-in,.vx-bar i,.vx-sheet{transition:none;animation:none;transform:none}}
+
+/* static answer pages (SEO) */
+.seo .answer{background:var(--yellow-soft);border-left:4px solid var(--yellow-d);padding:18px 22px;margin:8px 0 34px;font-size:17px;line-height:1.6;max-width:760px}
+.seo section{margin:0 0 40px}
+.seo h2{font-weight:400;letter-spacing:-.01em}
+.seo .ticks{padding-left:20px;max-width:760px;line-height:1.6}.seo .ticks li{margin:0 0 10px}
+.seo blockquote{margin:0 0 14px;padding:18px 22px;background:var(--card);border:1px solid var(--line);font-size:17px;line-height:1.6;max-width:760px}
+.seo blockquote cite{display:block;margin-top:8px;font-style:normal;color:var(--muted);font-size:14px}
+.seo .qa{border-bottom:1px solid var(--line);max-width:760px}
+.seo .qa summary{cursor:pointer;padding:14px 0;font-weight:500;list-style:none}
+.seo .qa summary::-webkit-details-marker{display:none}
+.seo .qa summary::after{content:"+";float:right;color:var(--muted)}
+.seo .qa[open] summary::after{content:"−"}
+.seo .qa p{margin:0 0 16px;line-height:1.6;color:#3a3f47}
+.seo table.day{max-width:760px}

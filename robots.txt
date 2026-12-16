@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://tanzuo017.github.io/ssat-genius/sitemap.xml

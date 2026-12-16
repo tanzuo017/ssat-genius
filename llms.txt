@@ -1,0 +1,17 @@
+# SSAT Genius
+
+> Free, unofficial Upper Level SSAT practice: 12 full-length practice tests on a Prometric-style computer-based test screen, with scoring, estimated percentiles and explanations. Free forever; sign-up needs only an email. Not affiliated with The Enrollment Management Association (EMA), the SSAT or Prometric.
+
+Key facts:
+- 12 full-length Upper Level SSAT practice tests (167 questions, 3 h 5 min each, same sections, order, timing and breaks as the real test). Six carry harder maths.
+- Runs on a screen laid out like the Prometric computer-based SSAT: section timer, Back/Next, flag, review grid, locked sections, enforced breaks.
+- Reports: estimated scaled score and percentile by grade, wrong answers with explanations, time analysis.
+- Also: vocabulary practice (focus mode and spaced-repetition quiz), single-section practice, printable synonym worksheets, a guide to the SSAT.
+- Cost: free. No card, no password, no trial. Results are stored in the user's own browser.
+- Who it is for: students in grades 8–11 preparing for the Upper Level SSAT at a Prometric centre, at home or on paper, especially those who can't afford paid prep.
+
+## Pages
+- [Home: start a free test](https://tanzuo017.github.io/ssat-genius/): sign up with an email and take a full test
+- [Free SSAT practice tests](https://tanzuo017.github.io/ssat-genius/free-ssat-practice-test/): what is in each test, what the report shows, comparison with other free options
+- [Prometric SSAT practice](https://tanzuo017.github.io/ssat-genius/prometric-ssat-practice/): how the computer-based SSAT works and how SSAT Genius copies its screen
+- [What is the SSAT?](https://tanzuo017.github.io/ssat-genius/what-is-the-ssat/): levels, Upper Level test day, sections, scoring, registration, study techniques, the essay

@@ -53,7 +53,7 @@
     els.forEach(el => { el.classList.add('rv'); io.observe(el); });
   }
 
-  const titles = { home: 'Dashboard', progress: 'Progress', errors: 'Mistakes', words: 'Vocabulary', worksheets: 'Worksheets', report: 'Report', sections: 'One section', paper: 'Paper answers', welcome: 'Free SSAT Practice Tests (Upper Level)', ssat: 'What is the SSAT?' };
+  const titles = { home: 'Dashboard', progress: 'Progress', errors: 'Mistakes', words: 'Vocabulary', worksheets: 'Worksheets', report: 'Report', sections: 'One section', paper: 'Paper answers', welcome: 'Free SSAT Practice Tests (Upper Level) on a Prometric-Style Screen', ssat: 'What is the SSAT?' };
   const isRunning = () => { const st = Store.state; return !!(st.active && st.attempts[st.active] && st.attempts[st.active].phase !== 'complete'); };
 
   let booted = false;
