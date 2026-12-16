@@ -15,9 +15,45 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Host+Grotesk:wght@300;400;500;600&display=swap">
 <link rel="stylesheet" href="figures.css?v=40">
 <link rel="stylesheet" href="app.css?v=40">
-<link rel="stylesheet" href="site.css?v=44">
+<link rel="stylesheet" href="site.css?v=45">
+<style id="ld-css">
+#ld{position:fixed;inset:0;z-index:10000;display:flex;align-items:center;justify-content:center;flex-direction:column;background:#fbfaf6;background-image:linear-gradient(rgba(30,33,39,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(30,33,39,.05) 1px,transparent 1px);background-size:28px 28px;font-family:"Host Grotesk",system-ui,sans-serif;color:#1e2127;transition:opacity .45s cubic-bezier(.2,.7,.2,1),transform .55s cubic-bezier(.6,0,.3,1)}
+#ld.out{opacity:0;transform:translateY(-24px);pointer-events:none}
+#ld svg{width:min(460px,84vw);height:auto;overflow:visible}
+#ld .line{fill:none;stroke:#d4432c;stroke-width:3.6;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:420;stroke-dashoffset:420;animation:ldDraw 1.6s cubic-bezier(.5,0,.3,1) infinite}
+#ld .pen{offset-path:path("M20 70 C60 30 90 100 130 62 S200 40 230 70 S280 90 300 58");offset-rotate:0deg;animation:ldMove 1.6s cubic-bezier(.5,0,.3,1) infinite}
+#ld .bulb{animation:ldBulb 1.6s infinite}
+#ld .halo{animation:ldHalo 1.6s infinite;transform-origin:center;transform-box:fill-box}
+#ld .cap{margin-top:22px;font-size:16px;letter-spacing:.01em;color:#6b6f76;height:20px;overflow:hidden;text-align:center}
+#ld .cap span{display:block;animation:ldCap 6.4s steps(1) infinite}
+#ld .cap i{display:block;font-style:normal;height:20px;line-height:20px}
+#ld .dots{display:flex;gap:7px;margin-top:14px}
+#ld .dots b{width:9px;height:9px;border-radius:50%;border:1.6px solid #1e2127;animation:ldBub 1.6s infinite}
+#ld .dots b:nth-child(2){animation-delay:.2s}#ld .dots b:nth-child(3){animation-delay:.4s}#ld .dots b:nth-child(4){animation-delay:.6s}
+@keyframes ldDraw{0%{stroke-dashoffset:420}70%{stroke-dashoffset:0}100%{stroke-dashoffset:0;opacity:0}}
+@keyframes ldMove{0%{offset-distance:0%}70%,100%{offset-distance:100%}}
+@keyframes ldBulb{0%,55%{fill:#f3e7bf}62%{fill:#fff3b0}66%{fill:#f3e7bf}72%,92%{fill:#ffe27a}100%{fill:#f3e7bf}}
+@keyframes ldHalo{0%,60%{opacity:0;transform:scale(.6)}72%,90%{opacity:.8;transform:scale(1)}100%{opacity:0;transform:scale(1.2)}}
+@keyframes ldBub{0%,100%{background:transparent;transform:scale(1)}30%{background:#1e2127;transform:scale(1.15)}60%{background:#1e2127;transform:scale(1)}}
+@keyframes ldCap{0%{transform:translateY(0)}25%{transform:translateY(-20px)}50%{transform:translateY(-40px)}75%{transform:translateY(-60px)}}
+@media (prefers-reduced-motion:reduce){#ld *{animation:none!important}#ld .line{stroke-dashoffset:0}}
+</style>
 </head>
 <body>
+<div id="ld" role="status" aria-label="Loading SSAT Genius">
+  <svg viewBox="0 0 320 120" aria-hidden="true">
+    <path class="line" d="M20 70 C60 30 90 100 130 62 S200 40 230 70 S280 90 300 58"/>
+    <g class="pen"><g transform="rotate(-38) scale(1.45) translate(-4 -4)">
+      <circle class="halo" cx="-66" cy="4" r="20" fill="#f5c330" opacity="0"/>
+      <polygon points="0,4 14,0 14,8" fill="#e8c48c"/><polygon points="0,4 5,2.6 5,5.4" fill="#2a2d33"/>
+      <rect x="14" y="-.5" width="44" height="9" rx="1" fill="#f5c330" stroke="#1e2127" stroke-width="1.4"/>
+      <rect x="58" y="-1" width="8" height="10" fill="#c9ced6" stroke="#1e2127" stroke-width="1.4"/>
+      <circle class="bulb" cx="73" cy="4" r="8" fill="#f3e7bf" stroke="#1e2127" stroke-width="1.4"/>
+    </g></g>
+  </svg>
+  <div class="dots"><b></b><b></b><b></b><b></b></div>
+  <div class="cap"><span><i>Sharpening pencils</i><i>Shuffling flashcards</i><i>Bubbling in answers</i><i>Starting the clock</i></span></div>
+</div>
 <div id="root"></div>
 <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
 <script src="theme.js?v=40"></script>
@@ -32,8 +68,8 @@
 <script src="js/exam.js?v=40"></script>
 <script src="js/report.js?v=40"></script>
 <script src="js/pages.js?v=44"></script>
-<script src="js/fx.js?v=43"></script>
+<script src="js/fx.js?v=47"></script>
 <script src="js/vocab.js?v=44"></script>
-<script src="js/main.js?v=40"></script>
+<script src="js/main.js?v=45"></script>
 </body>
 </html>

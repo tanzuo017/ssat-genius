@@ -132,4 +132,24 @@
   window.addEventListener('hashchange', () => { const pg = (location.hash.slice(1) || 'home').split('/')[0]; if (window.Fx && !Store.currentProfile() && pg !== lastPage && (pg === 'ssat' || lastPage === 'ssat')) Fx.Sound.play('swoosh'); lastPage = pg; });
   window.addEventListener('hashchange', route);
   route();
+
+  // Loading screen: stays at least a moment (no flash), waits for the font and, on the homepage,
+  // for the 3D pencil, but never longer than 3 seconds.
+  (function () {
+    const ld = document.getElementById('ld'); if (!ld) return;
+    const started = performance.now();
+    let gone = false;
+    const hide = () => {
+      if (gone) return; gone = true;
+      const wait = Math.max(0, 900 - (performance.now() - started));
+      setTimeout(() => { ld.classList.add('out'); setTimeout(() => ld.remove(), 600); }, wait);
+    };
+    const fonts = document.fonts && document.fonts.ready ? document.fonts.ready : Promise.resolve();
+    const onHome = !!document.querySelector('[data-pencil3d]');
+    const pencil = onHome && !matchMedia('(prefers-reduced-motion: reduce)').matches
+      ? new Promise(r => { document.addEventListener('pencilready', r, { once: true }); setTimeout(r, 2500); })
+      : Promise.resolve();
+    Promise.all([fonts, pencil]).then(hide);
+    setTimeout(hide, 3000);
+  })();
 })();
