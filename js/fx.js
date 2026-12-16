@@ -6,22 +6,53 @@
   const finePointer = () => window.matchMedia('(pointer: fine)').matches;
 
   // ------------------------------------------------------------ Sounds
-  const SFX = { click: .32, pop: .45, scribble: .35, flip: .5, swoosh: .3 };
-  const bank = {};
+  const SFX = { click: .32, pop: .5, scribble: .35, flip: .5, swoosh: .3 };
   const MUTE = 'examroom.muted';
+  // Web Audio plays a decoded buffer with no start-up delay; leading silence is trimmed so the
+  // sound lands on the click. <audio> is only a fallback (e.g. when opened from file://).
+  let ctx = null;
+  const buf = {}, offset = {}, el = {};
+  function audioCtx() {
+    if (!ctx) { const AC = window.AudioContext || window.webkitAudioContext; if (AC) ctx = new AC(); }
+    return ctx;
+  }
+  function load(name) {
+    if (buf[name] || buf[name] === null) return;
+    buf[name] = null;
+    const c = audioCtx();
+    const fallback = () => { buf[name] = undefined; el[name] = new Audio('assets/sfx/' + name + '.m4a'); el[name].preload = 'auto'; };
+    if (!c || location.protocol === 'file:') return fallback();
+    fetch('assets/sfx/' + name + '.m4a').then(r => r.arrayBuffer()).then(d => new Promise((res, rej) => c.decodeAudioData(d, res, rej))).then(b => {
+      const ch = b.getChannelData(0); let i = 0;
+      while (i < ch.length && Math.abs(ch[i]) < 0.02) i++;
+      offset[name] = Math.max(0, i / b.sampleRate - 0.004);
+      buf[name] = b;
+    }).catch(fallback);
+  }
   const Sound = {
     get muted() { try { return localStorage.getItem(MUTE) === '1'; } catch (e) { return false; } },
     set muted(v) { try { localStorage.setItem(MUTE, v ? '1' : '0'); } catch (e) { /* ignore */ } },
     play(name) {
       if (this.muted || !SFX[name]) return;
       try {
-        if (!bank[name]) { bank[name] = new Audio('assets/sfx/' + name + '.m4a'); bank[name].preload = 'auto'; }
-        const a = bank[name].cloneNode();
-        a.volume = SFX[name];
-        a.play().catch(() => {});
+        if (buf[name] && ctx) {
+          if (ctx.state === 'suspended') ctx.resume();
+          const src = ctx.createBufferSource(), g = ctx.createGain();
+          src.buffer = buf[name]; g.gain.value = SFX[name];
+          src.connect(g).connect(ctx.destination);
+          src.start(0, offset[name] || 0);
+          return;
+        }
+        if (el[name]) { const a = el[name].cloneNode(); a.volume = SFX[name]; a.play().catch(() => {}); return; }
+        load(name);
       } catch (e) { /* no audio */ }
     },
-    preload() { Object.keys(SFX).forEach(n => { if (!bank[n]) { bank[n] = new Audio('assets/sfx/' + n + '.m4a'); bank[n].preload = 'auto'; } }); }
+    preload() {
+      Object.keys(SFX).forEach(load);
+      // browsers start audio suspended until the first touch; wake it on the first press
+      const wake = () => { if (ctx && ctx.state === 'suspended') ctx.resume(); window.removeEventListener('pointerdown', wake, true); };
+      window.addEventListener('pointerdown', wake, true);
+    }
   };
 
   // ------------------------------------------------------------ three.js loader (once)
@@ -59,7 +90,7 @@
 
     const scene = new THREE.Scene();
     const camera = new THREE.PerspectiveCamera(28, W / H, .1, 100);
-    camera.position.set(0, 0, 15);
+    camera.position.set(0, 0, 26);
 
     scene.add(new THREE.HemisphereLight(0xfffaf0, 0x8a7a55, .7));
     const key = new THREE.DirectionalLight(0xffffff, .9); key.position.set(-5, 7, 6); scene.add(key);
@@ -85,10 +116,10 @@
     const tip = new THREE.Mesh(along(new THREE.ConeGeometry(.13, .36, 16)), std(0x2a2d33, { roughness: .35, metalness: .35 }));
     tip.position.x = L / 2 + 1.15 + .18; spin.add(tip);
     // metal ferrule with grooves
-    const fer = new THREE.Mesh(along(new THREE.CylinderGeometry(R + .04, R + .04, .8, 32)), std(0xc9ced6, { metalness: .85, roughness: .28 }));
+    const fer = new THREE.Mesh(along(new THREE.CylinderGeometry(R + .04, R + .04, .8, 32)), std(0xd9dde3, { metalness: .35, roughness: .32 }));
     fer.position.x = -L / 2 - .4; spin.add(fer);
     [-.2, .05, .3].forEach(dx => {
-      const ring = new THREE.Mesh(new THREE.TorusGeometry(R + .05, .025, 8, 40), std(0x8f959d, { metalness: .9, roughness: .3 }));
+      const ring = new THREE.Mesh(new THREE.TorusGeometry(R + .05, .025, 8, 40), std(0x9aa0a8, { metalness: .3, roughness: .4 }));
       ring.rotation.y = Math.PI / 2; ring.position.x = -L / 2 - .4 + dx; spin.add(ring);
     });
     // the lightbulb
@@ -108,7 +139,7 @@
 
     // interaction state
     const ray = new THREE.Raycaster(), ndc = new THREE.Vector2(-9, -9);
-    let tx = 0, ty = 0, hover = false, punch = 0, flash = 0, spinV = .35, t0 = performance.now(), raf = 0, alive = true;
+    let tx = 0, ty = 0, hover = false, pressed = false, flash = 0, glowT = 0, sc = 1, scV = 0, spinV = .35, t0 = performance.now(), raf = 0, alive = true;
     const still = reduce();
 
     function onMove(e) {
@@ -124,12 +155,20 @@
     function onDown(e) {
       onMove(e);
       if (!hit()) return;
-      punch = 1; flash = 1; spinV += 9;
-      Sound.play('pop');
+      Sound.play('pop');          // on touch, not on release
+      pressed = true; flash = 1;
       host.dispatchEvent(new CustomEvent('pencilpop', { bubbles: true }));
+    }
+    function onUp() {
+      if (!pressed) return;
+      pressed = false;
+      scV += .05;                 // spring back with a little overshoot
     }
     window.addEventListener('pointermove', onMove, { passive: true });
     window.addEventListener('pointerdown', onDown);
+    window.addEventListener('pointerup', onUp);
+    window.addEventListener('pointercancel', onUp);
+    window.addEventListener('blur', onUp);
 
     function frame(now) {
       if (!alive) return;
@@ -137,8 +176,8 @@
       const h = hit();
       if (h !== hover) { hover = h; document.documentElement.classList.toggle('cur-pencil', h); }
       // turning around its own axis: slow when idle, quicker on hover, a burst after a click
-      const target = still ? 0 : hover ? 1.6 : .35;
-      spinV += (target - spinV) * .04;
+      const target = still ? 0 : pressed ? 3.2 : hover ? 1.6 : .35;
+      spinV += (target - spinV) * (pressed ? .06 : .03);
       spin.rotation.x += spinV * .016;
       // follow the cursor a little (more when it is close)
       const k = hover ? .55 : .3;
@@ -147,13 +186,17 @@
       tilt.rotation.z = BASE_Z + (still ? 0 : Math.sin(t * .6) * .04);
       tilt.position.y = still ? 0 : Math.sin(t * .9) * .18;
       // click: squash-and-pop, bulb flash
-      punch *= .9; flash *= .94;
-      const s = 1 + (hover ? .05 : 0) + Math.sin(punch * Math.PI) * .16;
-      tilt.scale.setScalar(s);
-      bulbMat.emissiveIntensity = .25 + (hover ? .3 : 0) + flash * 1.4;
-      glow.intensity = .6 + (hover ? .5 : 0) + flash * 3;
-      halo.material.opacity = .3 + (hover ? .25 : 0) + flash * .55;
-      const hs = 3 + flash * 2.6 + (hover ? .6 : 0); halo.scale.set(hs, hs, 1);
+      // press: squash a little and glow while held; release: spring back. All eased, no jumps.
+      const scT = still ? 1 : pressed ? .93 : hover ? 1.05 : 1;
+      scV += (scT - sc) * .16; scV *= .74; sc += scV;
+      tilt.scale.setScalar(sc);
+      flash *= .93;
+      glowT += ((pressed ? 1 : hover ? .45 : 0) - glowT) * .12;
+      const g = Math.max(glowT, flash);
+      bulbMat.emissiveIntensity = .25 + g * 1.1;
+      glow.intensity = .6 + g * 2.4;
+      halo.material.opacity = .3 + g * .5;
+      const hs = 2.8 + g * 1.6; halo.scale.set(hs, hs, 1);
       renderer.render(scene, camera);
       raf = requestAnimationFrame(frame);
     }
@@ -164,6 +207,9 @@
       alive = false; cancelAnimationFrame(raf);
       window.removeEventListener('pointermove', onMove);
       window.removeEventListener('pointerdown', onDown);
+      window.removeEventListener('pointerup', onUp);
+      window.removeEventListener('pointercancel', onUp);
+      window.removeEventListener('blur', onUp);
       document.documentElement.classList.remove('cur-pencil');
       renderer.dispose(); renderer.domElement.remove();
     };
