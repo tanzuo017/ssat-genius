@@ -1,0 +1,267 @@
+// Homepage effects: sounds, the 3D pencil, the custom cursor and the click pop.
+// Everything here runs on the public pages only; the exam never loads any of it.
+(function () {
+  'use strict';
+  const reduce = () => window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const finePointer = () => window.matchMedia('(pointer: fine)').matches;
+
+  // ------------------------------------------------------------ Sounds
+  const SFX = { click: .32, pop: .45, scribble: .35, flip: .5, swoosh: .3 };
+  const bank = {};
+  const MUTE = 'examroom.muted';
+  const Sound = {
+    get muted() { try { return localStorage.getItem(MUTE) === '1'; } catch (e) { return false; } },
+    set muted(v) { try { localStorage.setItem(MUTE, v ? '1' : '0'); } catch (e) { /* ignore */ } },
+    play(name) {
+      if (this.muted || !SFX[name]) return;
+      try {
+        if (!bank[name]) { bank[name] = new Audio('assets/sfx/' + name + '.m4a'); bank[name].preload = 'auto'; }
+        const a = bank[name].cloneNode();
+        a.volume = SFX[name];
+        a.play().catch(() => {});
+      } catch (e) { /* no audio */ }
+    },
+    preload() { Object.keys(SFX).forEach(n => { if (!bank[n]) { bank[n] = new Audio('assets/sfx/' + n + '.m4a'); bank[n].preload = 'auto'; } }); }
+  };
+
+  // ------------------------------------------------------------ three.js loader (once)
+  let threeP = null;
+  function loadThree() {
+    if (window.THREE) return Promise.resolve(window.THREE);
+    if (threeP) return threeP;
+    threeP = new Promise((res, rej) => {
+      const s = document.createElement('script');
+      s.src = 'https://unpkg.com/three@0.149.0/build/three.min.js';
+      s.onload = () => window.THREE ? res(window.THREE) : rej();
+      s.onerror = rej;
+      document.head.appendChild(s);
+    });
+    return threeP;
+  }
+
+  // ------------------------------------------------------------ 3D pencil
+  function glowTexture(THREE) {
+    const c = document.createElement('canvas'); c.width = c.height = 128;
+    const g = c.getContext('2d');
+    const r = g.createRadialGradient(64, 64, 0, 64, 64, 64);
+    r.addColorStop(0, 'rgba(255,236,160,1)'); r.addColorStop(.35, 'rgba(245,195,48,.55)'); r.addColorStop(1, 'rgba(245,195,48,0)');
+    g.fillStyle = r; g.fillRect(0, 0, 128, 128);
+    return new THREE.CanvasTexture(c);
+  }
+
+  function pencil3D(host) {
+    const THREE = window.THREE;
+    const W = host.clientWidth, H = host.clientHeight;
+    const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true });
+    renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+    renderer.setSize(W, H);
+    host.appendChild(renderer.domElement);
+
+    const scene = new THREE.Scene();
+    const camera = new THREE.PerspectiveCamera(28, W / H, .1, 100);
+    camera.position.set(0, 0, 15);
+
+    scene.add(new THREE.HemisphereLight(0xfffaf0, 0x8a7a55, .7));
+    const key = new THREE.DirectionalLight(0xffffff, .9); key.position.set(-5, 7, 6); scene.add(key);
+    const rim = new THREE.DirectionalLight(0xfff1c9, .55); rim.position.set(6, -3, -4); scene.add(rim);
+
+    const std = (color, o) => new THREE.MeshStandardMaterial(Object.assign({ color, roughness: .5, metalness: 0 }, o || {}));
+    const tilt = new THREE.Group();   // follows the cursor
+    const spin = new THREE.Group();   // turns around the pencil's own axis
+    tilt.add(spin); scene.add(tilt);
+
+    // Everything is built along +X: bulb at -X, tip at +X.
+    const along = g => { g.rotateZ(-Math.PI / 2); return g; };
+    const L = 5.2, R = .52;
+    // hexagonal yellow body, with flat facets so it reads as a real pencil
+    const body = new THREE.Mesh(along(new THREE.CylinderGeometry(R, R, L, 6)), std(0xf2b81c, { flatShading: true, roughness: .38 }));
+    spin.add(body);
+    // thin darker stripes on alternate facet edges
+    const edge = new THREE.Mesh(along(new THREE.CylinderGeometry(R * 1.003, R * 1.003, L, 6, 1, true)), new THREE.MeshBasicMaterial({ color: 0xe2a90f, wireframe: true, transparent: true, opacity: .5 }));
+    spin.add(edge);
+    // sharpened wood cone, still hexagonal where it meets the paint
+    const wood = new THREE.Mesh(along(new THREE.CylinderGeometry(.13, R, 1.15, 6)), std(0xe8c48c, { flatShading: true, roughness: .8 }));
+    wood.position.x = L / 2 + .575; spin.add(wood);
+    const tip = new THREE.Mesh(along(new THREE.ConeGeometry(.13, .36, 16)), std(0x2a2d33, { roughness: .35, metalness: .35 }));
+    tip.position.x = L / 2 + 1.15 + .18; spin.add(tip);
+    // metal ferrule with grooves
+    const fer = new THREE.Mesh(along(new THREE.CylinderGeometry(R + .04, R + .04, .8, 32)), std(0xc9ced6, { metalness: .85, roughness: .28 }));
+    fer.position.x = -L / 2 - .4; spin.add(fer);
+    [-.2, .05, .3].forEach(dx => {
+      const ring = new THREE.Mesh(new THREE.TorusGeometry(R + .05, .025, 8, 40), std(0x8f959d, { metalness: .9, roughness: .3 }));
+      ring.rotation.y = Math.PI / 2; ring.position.x = -L / 2 - .4 + dx; spin.add(ring);
+    });
+    // the lightbulb
+    const bulbMat = new THREE.MeshStandardMaterial({ color: 0xffe9a0, emissive: 0xf5b400, emissiveIntensity: .25, roughness: .2, metalness: .05 });
+    const bulb = new THREE.Mesh(new THREE.SphereGeometry(.78, 40, 28), bulbMat);
+    bulb.position.x = -L / 2 - .8 - .62; spin.add(bulb);
+    const fil = new THREE.Mesh(new THREE.TorusKnotGeometry(.2, .035, 60, 6, 2, 3), new THREE.MeshBasicMaterial({ color: 0xd4432c }));
+    fil.position.copy(bulb.position); spin.add(fil);
+    const halo = new THREE.Sprite(new THREE.SpriteMaterial({ map: glowTexture(THREE), transparent: true, depthWrite: false, opacity: .35 }));
+    halo.scale.set(3, 3, 1); halo.position.copy(bulb.position); tilt.add(halo);
+    const glow = new THREE.PointLight(0xffd25a, .6, 6); glow.position.copy(bulb.position); spin.add(glow);
+
+    // centre the pencil and lay it on a diagonal, tip up to the right
+    spin.position.x = .55;
+    const BASE_Z = .32;
+    tilt.rotation.z = BASE_Z;
+
+    // interaction state
+    const ray = new THREE.Raycaster(), ndc = new THREE.Vector2(-9, -9);
+    let tx = 0, ty = 0, hover = false, punch = 0, flash = 0, spinV = .35, t0 = performance.now(), raf = 0, alive = true;
+    const still = reduce();
+
+    function onMove(e) {
+      tx = (e.clientX / window.innerWidth - .5) * 2;
+      ty = (e.clientY / window.innerHeight - .5) * 2;
+      const r = renderer.domElement.getBoundingClientRect();
+      ndc.set(((e.clientX - r.left) / r.width) * 2 - 1, -((e.clientY - r.top) / r.height) * 2 + 1);
+    }
+    function hit() {
+      ray.setFromCamera(ndc, camera);
+      return ray.intersectObjects([body, wood, tip, fer, bulb], false).length > 0;
+    }
+    function onDown(e) {
+      onMove(e);
+      if (!hit()) return;
+      punch = 1; flash = 1; spinV += 9;
+      Sound.play('pop');
+      host.dispatchEvent(new CustomEvent('pencilpop', { bubbles: true }));
+    }
+    window.addEventListener('pointermove', onMove, { passive: true });
+    window.addEventListener('pointerdown', onDown);
+
+    function frame(now) {
+      if (!alive) return;
+      const t = (now - t0) / 1000;
+      const h = hit();
+      if (h !== hover) { hover = h; document.documentElement.classList.toggle('cur-pencil', h); }
+      // turning around its own axis: slow when idle, quicker on hover, a burst after a click
+      const target = still ? 0 : hover ? 1.6 : .35;
+      spinV += (target - spinV) * .04;
+      spin.rotation.x += spinV * .016;
+      // follow the cursor a little (more when it is close)
+      const k = hover ? .55 : .3;
+      tilt.rotation.y += ((still ? 0 : tx * k) - tilt.rotation.y) * .06;
+      tilt.rotation.x += ((still ? 0 : ty * k * .7) - tilt.rotation.x) * .06;
+      tilt.rotation.z = BASE_Z + (still ? 0 : Math.sin(t * .6) * .04);
+      tilt.position.y = still ? 0 : Math.sin(t * .9) * .18;
+      // click: squash-and-pop, bulb flash
+      punch *= .9; flash *= .94;
+      const s = 1 + (hover ? .05 : 0) + Math.sin(punch * Math.PI) * .16;
+      tilt.scale.setScalar(s);
+      bulbMat.emissiveIntensity = .25 + (hover ? .3 : 0) + flash * 1.4;
+      glow.intensity = .6 + (hover ? .5 : 0) + flash * 3;
+      halo.material.opacity = .3 + (hover ? .25 : 0) + flash * .55;
+      const hs = 3 + flash * 2.6 + (hover ? .6 : 0); halo.scale.set(hs, hs, 1);
+      renderer.render(scene, camera);
+      raf = requestAnimationFrame(frame);
+    }
+    raf = requestAnimationFrame(frame);
+    host.classList.add('is-3d');
+
+    return function destroy() {
+      alive = false; cancelAnimationFrame(raf);
+      window.removeEventListener('pointermove', onMove);
+      window.removeEventListener('pointerdown', onDown);
+      document.documentElement.classList.remove('cur-pencil');
+      renderer.dispose(); renderer.domElement.remove();
+    };
+  }
+
+  // ------------------------------------------------------------ Custom cursor + click pop
+  const POP_COLORS = ['#f5c330', '#d4432c', '#1e2127', '#f9d45c', '#e2a90f'];
+  const CLICKABLE = 'a,button,[data-as],.pbtn,.faq summary,.ill.card,[data-jump],label';
+  function cursor() {
+    if (!finePointer()) return () => {};
+    const c = document.createElement('div'); c.className = 'cur-arrow';
+    c.innerHTML = '<svg viewBox="0 0 24 30" width="24" height="30" aria-hidden="true"><path class="sh" d="M3.5 3.5v20.5l5.6-5.4 3.6 8.4 3.6-1.6-3.5-8.2h7.7z"/><path class="fill" d="M2 2v20.5l5.6-5.4 3.6 8.4 3.6-1.6-3.5-8.2h7.7z"/></svg>';
+    document.body.appendChild(c);
+    document.documentElement.classList.add('has-cur');
+    const move = e => {
+      c.style.transform = `translate(${e.clientX}px,${e.clientY}px)`;
+      const t = e.target;
+      c.classList.toggle('is-link', !!(t.closest && t.closest(CLICKABLE)));
+      document.documentElement.classList.toggle('cur-text', !!(t.closest && t.closest('input,textarea')));
+    };
+    const down = e => {
+      c.classList.add('is-down');
+      const onPencil = document.documentElement.classList.contains('cur-pencil');
+      const onThing = e.target.closest && e.target.closest(CLICKABLE);
+      if ((onPencil || onThing) && !reduce()) burst(e.clientX, e.clientY, onPencil ? 16 : 10);
+    };
+    const up = () => c.classList.remove('is-down');
+    const leave = () => { c.style.opacity = 0; };
+    const enter = () => { c.style.opacity = ''; };
+    window.addEventListener('pointermove', move, { passive: true });
+    window.addEventListener('pointerdown', down);
+    window.addEventListener('pointerup', up);
+    document.addEventListener('mouseleave', leave);
+    document.addEventListener('mouseenter', enter);
+    return () => {
+      window.removeEventListener('pointermove', move);
+      window.removeEventListener('pointerdown', down);
+      window.removeEventListener('pointerup', up);
+      document.removeEventListener('mouseleave', leave);
+      document.removeEventListener('mouseenter', enter);
+      c.remove();
+      document.documentElement.classList.remove('has-cur', 'cur-text', 'cur-pencil');
+    };
+  }
+  function burst(x, y, n) {
+    const wrap = document.createElement('div'); wrap.className = 'pop-burst';
+    wrap.style.left = x + 'px'; wrap.style.top = y + 'px';
+    for (let i = 0; i < n; i++) {
+      const p = document.createElement('i');
+      const a = (i / n) * Math.PI * 2 + Math.random() * .5, d = 22 + Math.random() * 26;
+      p.style.setProperty('--x', Math.cos(a) * d + 'px');
+      p.style.setProperty('--y', Math.sin(a) * d + 'px');
+      p.style.setProperty('--r', (Math.random() * 180 - 90) + 'deg');
+      p.style.background = POP_COLORS[i % POP_COLORS.length];
+      if (i % 3 === 0) p.className = 'sq'; else if (i % 3 === 1) p.className = 'bar';
+      wrap.appendChild(p);
+    }
+    document.body.appendChild(wrap);
+    setTimeout(() => wrap.remove(), 700);
+  }
+
+  // ------------------------------------------------------------ Mount on the public pages
+  let cleanups = [];
+  function unmount() { cleanups.forEach(f => { try { f(); } catch (e) { /* ignore */ } }); cleanups = []; }
+
+  function wireSounds(root) {
+    const on = (sel, ev, name) => root.querySelectorAll(sel).forEach(el => el.addEventListener(ev, () => Sound.play(name)));
+    on('.pbtn:not([type=submit]), .linkbtn, .toplink', 'click', 'click');
+    on('.faq summary', 'click', 'flip');
+    on('.ill.card', 'click', 'flip');
+    root.querySelectorAll('[data-join]').forEach(f => f.addEventListener('submit', () => { if (f.checkValidity()) Sound.play('scribble'); }));
+    // the mute switch
+    const b = root.querySelector('[data-sound]');
+    if (b) {
+      const paint = () => { b.classList.toggle('off', Sound.muted); b.setAttribute('aria-pressed', String(!Sound.muted)); b.title = Sound.muted ? 'Sound off' : 'Sound on'; };
+      paint();
+      b.addEventListener('click', () => { Sound.muted = !Sound.muted; paint(); Sound.play('click'); });
+    }
+  }
+
+  function mountPublic(root, page) {
+    unmount();
+    Sound.preload();
+    wireSounds(root);
+    if (page === 'welcome') {
+      cleanups.push(cursor());
+      // the flashcard flips when clicked
+      const card = root.querySelector('.ill.card');
+      if (card) card.addEventListener('click', () => card.classList.toggle('flipped'));
+      const host = root.querySelector('[data-pencil3d]');
+      if (host && !reduce()) {
+        loadThree().then(() => {
+          if (!host.isConnected) return;
+          try { cleanups.push(pencil3D(host)); } catch (e) { /* keep the flat pencil */ }
+        }).catch(() => { /* offline: keep the flat pencil */ });
+      }
+    }
+  }
+
+  window.Fx = { mountPublic, unmount, Sound };
+})();

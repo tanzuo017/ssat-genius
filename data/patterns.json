@@ -1,0 +1,274 @@
+{
+ "A1": {
+  "name": "Consecutive numbers",
+  "method": "in any evenly spaced list, average = middle number = (first + last) ÷ 2, and sum = average × how many. Consecutive odd or even numbers go up in steps of 2."
+ },
+ "A2": {
+  "name": "Averages",
+  "method": "turn every average into a total: total = average × count. Work with totals, then divide at the end."
+ },
+ "A3": {
+  "name": "Remainders and repeating patterns",
+  "method": "for a cycle of length k, divide the position by k and use the remainder (a remainder of 0 means the last item in the cycle). For remainder questions, plug in the smallest number that works (here n = 3)."
+ },
+ "A4": {
+  "name": "Factors, multiples, LCM and HCF word problems",
+  "method": "\"together again / at the same time\" → LCM. \"Split into the largest equal groups\" → HCF. To count multiples of k from 1 to N, divide N by k and drop the remainder."
+ },
+ "A5": {
+  "name": "Odd, even, positive, negative: \"which must be true\"",
+  "method": "odd + odd = even; odd + even = odd; anything × even = even; odd × odd = odd. For signs and sizes, test real numbers: −2, −1, 0, ½, 1, 2. One counter-example kills a choice."
+ },
+ "A6": {
+  "name": "Made-up symbols (very SSAT)",
+  "method": "it's just a rule to follow. Substitute carefully, inside brackets first. Don't look for a meaning."
+ },
+ "A7": {
+  "name": "Exponents and roots",
+  "method": "rewrite everything with the same base, then compare the powers. Rules: aᵐ × aⁿ = aᵐ⁺ⁿ; (aᵐ)ⁿ = aᵐⁿ; a⁰ = 1; a⁻ⁿ = 1/aⁿ. For roots, find the nearest perfect squares."
+ },
+ "A8": {
+  "name": "\"Closest to\": estimation",
+  "method": "round each number to something friendly (0.49 ≈ ½, 401 ≈ 400), then calculate. The answer choices are usually far enough apart."
+ },
+ "A9": {
+  "name": "Counting integers and digits",
+  "method": "from a to b including both = b − a + 1. Strictly between = b − a − 1. For digit counts, split into 1-digit, 2-digit and 3-digit numbers."
+ },
+ "B1": {
+  "name": "Percent change and successive changes",
+  "method": "change by a percent = multiply: up 20% = ×1.2, down 20% = ×0.8, 25% off = ×0.75. Chain the multipliers. Percent change = (new − original) ÷ original × 100."
+ },
+ "B2": {
+  "name": "Percent of, and \"what percent\"",
+  "method": "\"of\" = ×. \"What percent\" = part ÷ whole × 100. Fractions are faster than decimals: 25% = ¼, 12.5% = ⅛, 33⅓% = ⅓."
+ },
+ "B3": {
+  "name": "Ratios",
+  "method": "add the parts to get the total parts, then one part = total ÷ parts. To combine a : b and b : c, make the b's equal."
+ },
+ "B4": {
+  "name": "Direct and inverse proportion",
+  "method": "more of the same thing → direct (scale up). More workers → fewer days (inverse): find the total worker-days first."
+ },
+ "B5": {
+  "name": "Speed, and the average-speed trap",
+  "method": "distance = speed × time. Average speed = total distance ÷ total time, never the average of the two speeds."
+ },
+ "B6": {
+  "name": "Working together",
+  "method": "turn each into a rate per hour (1 ÷ time), add the rates, then flip the total."
+ },
+ "B7": {
+  "name": "Simple interest",
+  "method": "interest = principal × rate × years. Check whether the question asks for the interest or the total (principal + interest)."
+ },
+ "C1": {
+  "name": "Find the expression, not x",
+  "method": "look for a multiple. 6x + 4 is exactly 2 × (3x + 2), so you don't need x at all."
+ },
+ "C2": {
+  "name": "Equations and inequalities",
+  "method": "solve like an equation, but flip the inequality sign when you multiply or divide by a negative."
+ },
+ "C3": {
+  "name": "Two unknowns: tickets, coins, sums and differences",
+  "method": "one equation for the count, one for the value. Substitute one into the other. Backsolving from the answer choices is often faster."
+ },
+ "C4": {
+  "name": "Age problems",
+  "method": "write a now row, then add (or subtract) the same years to both people."
+ },
+ "C5": {
+  "name": "Turning words into algebra",
+  "method": "\"is\" = equals; \"of\" = multiply; \"per\" = divide; \"less than flips the order\": 5 less than 2n is 2n − 5, not 5 − 2n."
+ },
+ "C6": {
+  "name": "Special products",
+  "method": "a² − b² = (a − b)(a + b); (a + b)² = a² + 2ab + b². Spot the pattern before expanding anything."
+ },
+ "C7": {
+  "name": "Functions and tables",
+  "method": "find how much y changes for each +1 in x (that's the multiplier), then fix the constant using one row. Test the equation on two rows."
+ },
+ "C8": {
+  "name": "Working backwards",
+  "method": "undo each step in reverse order, or track the fraction that remains."
+ },
+ "C9": {
+  "name": "Absolute value",
+  "method": "two cases: the inside equals +7 or −7."
+ },
+ "D1": {
+  "name": "Angles",
+  "method": "straight line = 180°; around a point = 360°; triangle = 180°; quadrilateral = 360°. Polygon interior angles add to (n − 2) × 180°; exterior angles always add to 360°. Parallel lines: alternate angles are equal, co-interior angles add to 180°. An angle ratio a : b : c means 180 ÷ (a + b + c) per part."
+ },
+ "D2": {
+  "name": "Right triangles and Pythagorean triples",
+  "method": "a² + b² = c². Learn the triples so you never need to calculate: 3-4-5, 5-12-13, 8-15- 17, 7-24-25, and their multiples (6-8-10, 9-12-15). A square's diagonal = side × √2."
+ },
+ "D3": {
+  "name": "Triangle inequality",
+  "method": "the third side is more than the difference and less than the sum of the other two."
+ },
+ "D4": {
+  "name": "Area, perimeter and shaded regions",
+  "method": "shaded area = big shape − the part cut out. Rectangle = lw; triangle = ½ × base × height (height is perpendicular); trapezium = ½(a + b)h. For perimeter puzzles, write P = 2(l + w)."
+ },
+ "D5": {
+  "name": "Circles",
+  "method": "circumference = 2πr = πd; area = πr². Go between them through r. One full turn of a wheel moves it one circumference."
+ },
+ "D6": {
+  "name": "Scaling: the most-missed geometry idea",
+  "method": "multiply every length by k and the area is multiplied by k², the volume by k³."
+ },
+ "D7": {
+  "name": "Volume, surface area and \"how many fit\"",
+  "method": "box = lwh; cube = s³, surface area 6s²; cylinder = πr²h. For \"how many small cubes fit\", divide each dimension separately, then multiply."
+ },
+ "D8": {
+  "name": "Coordinates",
+  "method": "slope = rise ÷ run = (y₂ − y₁) ÷ (x₂ − x₁). Midpoint = the average of the x's and the average of the y's. Distance = Pythagoras on the horizontal and vertical gaps."
+ },
+ "E1": {
+  "name": "Mean, median, mode, range",
+  "method": "sort the numbers first. Median = middle (or the average of the two middle values). Adding the same amount to every value shifts the mean and median by that amount but leaves the range unchanged. One extreme value moves the mean a lot and the median hardly at all."
+ },
+ "E2": {
+  "name": "Charts and graphs",
+  "method": "read the axis title, scale and units before the question. In a pie chart, a percentage × 3.6 gives the angle in degrees. \"How many more\" and \"what percent more\" are different questions."
+ },
+ "E3": {
+  "name": "Counting",
+  "method": "independent choices → multiply (shirts × trousers × shoes). Everyone shakes hands with everyone once → n(n − 1) ÷ 2. Arranging n different things in a line → n × (n − 1) × … × 1."
+ },
+ "E4": {
+  "name": "Overlapping groups (Venn)",
+  "method": "total = A + B − both + neither. Draw two circles and fill in the overlap first."
+ },
+ "E5": {
+  "name": "Probability",
+  "method": "probability = favourable ÷ total. P(not A) = 1 − P(A). Two independent events both happening → multiply. \"At least one\" → 1 − P(none). Without replacement, the total drops by one for the second pick."
+ },
+ "F1": {
+  "name": "US units",
+  "method": "12 in = 1 ft; 3 ft = 1 yd; 5,280 ft = 1 mile; 16 oz = 1 lb; 2 cups = 1 pint; 2 pints = 1 quart; 4 quarts = 1 gallon. Square or cube the factor for area or volume."
+ },
+ "F2": {
+  "name": "US coins",
+  "method": "work in cents, then convert to dollars at the end."
+ },
+ "F3": {
+  "name": "Time",
+  "method": "for elapsed time across noon, go to the next whole hour, then count hours, then minutes. AM is before noon, PM after."
+ },
+ "F4": {
+  "name": "Units inside area questions",
+  "method": "Convert lengths to the asked unit before multiplying: 1 square yard = 9 square feet."
+ },
+ "G1": {
+  "name": "Reverse percentages and profit",
+  "method": "final = original × multiplier, so original = final ÷ multiplier. Never take 20% of the sale price and add it back. Profit percent is always on the cost price."
+ },
+ "G2": {
+  "name": "Fractions",
+  "method": "to compare, convert to decimals (use the memorised list) or cross-multiply. To add, use a common denominator. \"⅓ of the remainder\" means take the fraction of what's left, not of the original."
+ },
+ "G3": {
+  "name": "Primes, factors and digit puzzles",
+  "method": "write the prime factorisation. Number of factors = add 1 to each power, then multiply. For digit puzzles, call the digits t (tens) and u (units); the number is 10t + u."
+ },
+ "G4": {
+  "name": "Scientific notation and order of operations",
+  "method": "multiply the front numbers and add the powers of 10. Brackets, then powers, then × and ÷ left to right, then + and − left to right."
+ },
+ "G5": {
+  "name": "Sequences and calendar questions",
+  "method": "arithmetic sequence: nth term = first + (n − 1) × difference. Doubling or halving: count how many times. Day of the week: divide the number of days ahead by 7 and use the remainder."
+ },
+ "G6": {
+  "name": "Quadratics and factoring",
+  "method": "x² = 49 has two answers, 7 and −7. To factor x² + bx + c, find two numbers that multiply to c and add to b. Factor top and bottom of a fraction before cancelling."
+ },
+ "G7": {
+  "name": "Square roots",
+  "method": "pull out the largest square factor: √50 = √25 × √2 = 5√2. √a × √b = √(ab). For an equation with a root, square both sides."
+ },
+ "G8": {
+  "name": "Lines and functions",
+  "method": "in y = mx + b, m is the slope and b is where the line crosses the y-axis. Get y alone first. To find where it crosses the x-axis, set y = 0. Parallel lines have equal slopes; perpendicular slopes multiply to −1. For f(g(x)), work out the inside first."
+ },
+ "G9": {
+  "name": "Transformations and symmetry",
+  "method": "Reflect in x-axis: (x, −y). In y-axis: (−x, y). In y = x: (y, x). Rotate 90° anticlockwise: (−y, x). Rotate 180°: (−x, −y)."
+ },
+ "G10": {
+  "name": "Similar triangles, shadows and maps",
+  "method": "matching sides of similar shapes are in the same ratio. Shadows at the same time of day make similar triangles. On a map, multiply by the scale."
+ },
+ "G11": {
+  "name": "Arcs and sectors",
+  "method": "fraction of the circle = angle ÷ 360. Arc length = that fraction × 2πr; sector area = that fraction × πr²."
+ },
+ "G12": {
+  "name": "Special right triangles (less common)",
+  "method": "45–45–90 sides are x, x, x√2. 30–60–90 sides are x, x√3, 2x (shortest side opposite 30°)."
+ },
+ "G13": {
+  "name": "Mixtures",
+  "method": "add up the amount of the pure ingredient (or the total cost), then divide by the total quantity."
+ },
+ "G14": {
+  "name": "Visual-spatial: cubes, nets and solids",
+  "method": "a cube has 6 faces, 12 edges and 8 vertices; for any solid with flat faces, faces + vertices − edges = 2. In a cube net, faces that are opposite never touch, and in a straight row of three, the 1st and 3rd are opposite. A painted n × n × n cube cut into little cubes: 8 have three painted faces, 12(n − 2) have two, 6(n − 2)² have one, and (n − 2)³ have none."
+ },
+ "G15": {
+  "name": "Logic and ordering puzzles",
+  "method": "for ordering, draw a line and place each person as you read the clues. \"If P then Q\" does not mean \"if Q then P\". What is guaranteed is \"if not Q, then not P\"."
+ },
+ "G16": {
+  "name": "Sets",
+  "method": "∩ (intersection) = in both sets; ∪ (union) = in either, counting shared items once."
+ },
+ "G17": {
+  "name": "Best buy (unit rate)",
+  "method": "divide price by quantity for each option and compare the price per unit."
+ },
+ "H1": {
+  "name": "Place value and rounding",
+  "method": "Name the places out loud from the decimal point: tenths, hundredths, thousandths. Round once, from the original number."
+ },
+ "H2": {
+  "name": "Signed numbers",
+  "method": "Minus a negative is plus. −4² is −16, but (−4)² is 16."
+ },
+ "H3": {
+  "name": "Missing-digit puzzles",
+  "method": "Start with the units column, then follow the carry. For \"divisible by 9\" or \"by 3\", add the digits."
+ },
+ "H4": {
+  "name": "Least or greatest possible, \"to be certain\"",
+  "method": "Round up for containers. For \"guarantee\", picture the worst luck, then add one."
+ },
+ "H5": {
+  "name": "\"It cannot be determined\"",
+  "method": "Try to build two different cases that both fit. If you can, that is the answer. If one case is forced, it is not."
+ },
+ "H6": {
+  "name": "\"Equal to\" and \"all EXCEPT\"",
+  "method": "Turn every choice into the same form. Cross out the matches."
+ },
+ "H7": {
+  "name": "Number lines and segments",
+  "method": "Step size = gap ÷ number of steps, not number of marks."
+ },
+ "H8": {
+  "name": "Paths, tracing and stacks of cubes",
+  "method": "One-stroke figures have 0 or 2 corners where an odd number of lines meet. For paths, write the number of ways to reach each corner."
+ },
+ "H9": {
+  "name": "Algebraic fractions",
+  "method": "Factor the top and the bottom first, then cancel. To add, use one common denominator."
+ }
+}

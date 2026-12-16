@@ -1,0 +1,4146 @@
+{
+ "id": "T3",
+ "title": "Test 3",
+ "date": "Fri 18 Dec",
+ "full_sitting": false,
+ "maths_level": "top",
+ "sections": [
+  {
+   "id": "T3-W",
+   "order": 1,
+   "kind": "writing",
+   "title": "Writing Sample",
+   "minutes": 25,
+   "scored": false,
+   "option_a": "If you could spend one day working beside any person, living or dead, who would it be and why?",
+   "option_b": "Which teaches more, success or failure? Support your view with examples."
+  },
+  {
+   "id": "T3-B1",
+   "order": null,
+   "kind": "break",
+   "title": "Scheduled break",
+   "minutes": 10
+  },
+  {
+   "id": "T3-Q1",
+   "order": 2,
+   "kind": "quantitative",
+   "title": "Quantitative 1",
+   "minutes": 30,
+   "scored": true,
+   "questions": [
+    {
+     "id": "T3-Q1-1",
+     "number": 1,
+     "type": "maths",
+     "stem_html": "<span class=\"nw\">√<span class=\"o\">98</span></span> =",
+     "figure_html": null,
+     "figure_note": null,
+     "choices_html": [
+      "<span class=\"nw\">49√<span class=\"o\">2</span></span>",
+      "<span class=\"nw\">7√<span class=\"o\">2</span></span>",
+      "<span class=\"nw\">2√<span class=\"o\">7</span></span>",
+      "<span class=\"nw\">7√<span class=\"o\">3</span></span>",
+      "<span class=\"nw\">14√<span class=\"o\">2</span></span>"
+     ],
+     "answer": "B",
+     "solution_html": "98 = 49 × 2, so <span class=\"nw\">√<span class=\"o\">98</span></span> = <span class=\"nw\">7√<span class=\"o\">2</span></span>.",
+     "skill": "Radicals",
+     "area": "Algebra",
+     "pattern": "G7",
+     "difficulty": 1
+    },
+    {
+     "id": "T3-Q1-2",
+     "number": 2,
+     "type": "maths",
+     "stem_html": "In a race, Finn finished ahead of Gus. Hana finished behind Gus but ahead of Ivy. Who finished third of the four?",
+     "figure_html": null,
+     "figure_note": null,
+     "choices_html": [
+      "Hana",
+      "Gus",
+      "Finn",
+      "Ivy",
+      "It cannot be determined from the information given."
+     ],
+     "answer": "A",
+     "solution_html": "Place them on a line as you read: Finn, Gus, Hana, Ivy.",
+     "skill": "Logic puzzles",
+     "area": "Reasoning",
+     "pattern": "G15",
+     "difficulty": 1
+    },
+    {
+     "id": "T3-Q1-3",
+     "number": 3,
+     "type": "maths",
+     "stem_html": "If 5<i>a</i> + 5<i>b</i> = 60, what is the average of a and <i>b</i>?",
+     "figure_html": null,
+     "figure_note": null,
+     "choices_html": [
+      "6",
+      "8",
+      "12",
+      "17",
+      "30"
+     ],
+     "answer": "A",
+     "solution_html": "Divide by 5: <i>a</i> + <i>b</i> = 12. The average is half of that: 6.",
+     "skill": "Linear equations and systems",
+     "area": "Algebra",
+     "pattern": "C1",
+     "difficulty": 2
+    },
+    {
+     "id": "T3-Q1-4",
+     "number": 4,
+     "type": "maths",
+     "stem_html": "In an isosceles triangle, the angle between the two equal sides measures 40°. What is the measure of each of the other two angles?",
+     "figure_html": null,
+     "figure_note": null,
+     "choices_html": [
+      "40°",
+      "50°",
+      "58°",
+      "70°",
+      "140°"
+     ],
+     "answer": "D",
+     "solution_html": "The other two are equal: (180 − 40) ÷ 2 = 70°.",
+     "skill": "Angles",
+     "area": "Geometry and measurement",
+     "pattern": "D1",
+     "difficulty": 1
+    },
+    {
+     "id": "T3-Q1-5",
+     "number": 5,
+     "type": "maths",
+     "stem_html": "The price of a $150 bicycle is raised by 40% and then the new price is lowered by 20%. What is the final price?",
+     "figure_html": null,
+     "figure_note": null,
+     "choices_html": [
+      "$150",
+      "$168",
+      "$180",
+      "$195",
+      "$210"
+     ],
+     "answer": "B",
+     "solution_html": "$150 × 1.4 × 0.8 = $168.",
+     "skill": "Rates, ratios and percentages",
+     "area": "Algebra",
+     "pattern": "B1",
+     "difficulty": 2
+    },
+    {
+     "id": "T3-Q1-6",
+     "number": 6,
+     "type": "maths",
+     "stem_html": "What is the product of the two solutions of |2<i>x</i> − 5| = 11?",
+     "figure_html": null,
+     "figure_note": null,
+     "choices_html": [
+      "−24",
+      "−3",
+      "5",
+      "8",
+      "24"
+     ],
+     "answer": "A",
+     "solution_html": "2<i>x</i> − 5 = 11 gives <i>x</i> = 8; 2<i>x</i> − 5 = −11 gives <i>x</i> = −3. The product is −24.",
+     "skill": "Linear equations and systems",
+     "area": "Algebra",
+     "pattern": "C9",
+     "difficulty": 3
+    },
+    {
+     "id": "T3-Q1-7",
+     "number": 7,
+     "type": "maths",
+     "stem_html": "The circle graph shows a small shop’s monthly costs of $3,600. How much more is spent on supplies than on ads?",
+     "figure_html": "<svg class=\"fig \" viewBox=\"0 0 280 158\" width=\"280\" height=\"158\" role=\"img\"><path class=\"s\" d=\"M140 78L160.4 140.8A66 66 0 0 0 140 12Z\"/><text class=\"tt\" x=\"180.4\" y=\"75.6\" text-anchor=\"middle\">45%</text><text class=\"tt\" x=\"212.1\" y=\"70.6\" text-anchor=\"start\">Salaries</text><path class=\"s\" d=\"M140 78L86.6 116.8A66 66 0 0 0 160.4 140.8Z\"/><text class=\"tt\" x=\"127.4\" y=\"120.9\" text-anchor=\"middle\">20%</text><text class=\"tt\" x=\"117.4\" y=\"151.4\" text-anchor=\"end\">Supplies</text><path class=\"s\" d=\"M140 78L77.2 57.6A66 66 0 0 0 86.6 116.8Z\"/><text class=\"tt\" x=\"99.6\" y=\"88.4\" text-anchor=\"middle\">15%</text><text class=\"tt\" x=\"67.9\" y=\"93.4\" text-anchor=\"end\">Rent</text><path class=\"s\" d=\"M140 78L101.2 24.6A66 66 0 0 0 77.2 57.6Z\"/><text class=\"tt\" x=\"106.9\" y=\"57.9\" text-anchor=\"middle\">10%</text><text class=\"tt\" x=\"80.9\" y=\"39.1\" text-anchor=\"end\">Ads</text><path class=\"s\" d=\"M140 78L140 12A66 66 0 0 0 101.2 24.6Z\"/><text class=\"tt\" x=\"127.4\" y=\"43.1\" text-anchor=\"middle\">10%</text><text class=\"tt\" x=\"117.4\" y=\"12.6\" text-anchor=\"end\">Other</text></svg>",
+     "figure_note": null,
+     "choices_html": [
+      "$1,080",
+      "$720",
+      "$480",
+      "$360",
+      "$100"
+     ],
+     "answer": "D",
+     "solution_html": "The difference is 20% − 10% = 10%. 10% of $3,600 = $360.",
+     "skill": "Graphs and tables",
+     "area": "Data analysis",
+     "pattern": "E2",
+     "difficulty": 2
+    },
+    {
+     "id": "T3-Q1-8",
+     "number": 8,
+     "type": "maths",
+     "stem_html": "Driver A makes <i>d</i> deliveries and Driver B makes 6 more than Driver A. What is the average number of deliveries made by the two drivers, in terms of <i>d</i>?",
+     "figure_html": null,
+     "figure_note": null,
+     "choices_html": [
+      "<i>d</i> + 6",
+      "2<i>d</i> + 6",
+      "2<i>d</i> + 3",
+      "<span class=\"f\"><span><i>d</i></span><span>2</span></span> + 6",
+      "<i>d</i> + 3"
+     ],
+     "answer": "E",
+     "solution_html": "Total <i>d</i> + (<i>d</i> + 6) = 2<i>d</i> + 6. Half of that is <i>d</i> + 3.",
+     "skill": "Word problems into equations",
+     "area": "Algebra",
+     "pattern": "C5",
+     "difficulty": 2
+    },
+    {
+     "id": "T3-Q1-9",
+     "number": 9,
+     "type": "maths",
+     "stem_html": "At 6:00 A.M. the temperature was −12°F. It rose 3° each hour until 1 P.M., then fell 5° by evening. What was the evening temperature?",
+     "figure_html": null,
+     "figure_note": null,
+     "choices_html": [
+      "−28°F",
+      "4°F",
+      "9°F",
+      "14°F",
+      "28°F"
+     ],
+     "answer": "B",
+     "solution_html": "−12 + 7 × 3 − 5 = 4.",
+     "skill": "Arithmetic",
+     "area": "Numbers and operations",
+     "pattern": "H2",
+     "difficulty": 2
+    },
+    {
+     "id": "T3-Q1-10",
+     "number": 10,
+     "type": "maths",
+     "stem_html": "In a group of 40 students, 19 play chess, 23 play tennis, and 7 play neither. How many students play both?",
+     "figure_html": null,
+     "figure_note": null,
+     "choices_html": [
+      "2",
+      "4",
+      "5",
+      "9",
+      "33"
+     ],
+     "answer": "D",
+     "solution_html": "40 − 7 = 33 play at least one. 19 + 23 = 42 counts the students who play both twice, so 42 − 33 = 9.",
+     "skill": "Set theory",
+     "area": "Data analysis",
+     "pattern": "E4",
+     "difficulty": 2
+    },
+    {
+     "id": "T3-Q1-11",
+     "number": 11,
+     "type": "maths",
+     "stem_html": "If <i>x</i> and <i>y</i> are not 0, then <span class=\"f\"><span>12<i>x</i><sup>8</sup><i>y</i><sup>5</sup></span><span>4<i>x</i><sup>2</sup><i>y</i><sup>3</sup></span></span> =",
+     "figure_html": null,
+     "figure_note": null,
+     "choices_html": [
+      "3<i>x</i><sup>10</sup><i>y</i><sup>8</sup>",
+      "3<i>x</i><sup>4</sup><i>y</i>",
+      "8<i>x</i><sup>6</sup><i>y</i><sup>2</sup>",
+      "8<i>x</i><sup>4</sup><i>y</i><sup>2</sup>",
+      "3<i>x</i><sup>6</sup><i>y</i><sup>2</sup>"
+     ],
+     "answer": "E",
+     "solution_html": "Divide the numbers and subtract the powers: 3<i>x</i><sup>6</sup><i>y</i><sup>2</sup>.",
+     "skill": "Exponents",
+     "area": "Algebra",
+     "pattern": "A7",
+     "difficulty": 2
+    },
+    {
+     "id": "T3-Q1-12",
+     "number": 12,
+     "type": "maths",
+     "stem_html": "A drawer holds 10 black socks, 8 blue socks, and 6 gray socks. Without looking, what is the least number of socks you must take to be certain of getting a matching pair?",
+     "figure_html": null,
+     "figure_note": null,
+     "choices_html": [
+      "2",
+      "3",
+      "4",
+      "11",
+      "19"
+     ],
+     "answer": "C",
+     "solution_html": "The first three could all be different colors. The 4th must match one of them.",
+     "skill": "Arithmetic",
+     "area": "Numbers and operations",
+     "pattern": "H4",
+     "difficulty": 3
+    },
+    {
+     "id": "T3-Q1-13",
+     "number": 13,
+     "type": "maths",
+     "stem_html": "If <i>x</i>² − <i>y</i>² = 48 and <i>x</i> − <i>y</i> = 4, what is the value of <i>x</i>?",
+     "figure_html": null,
+     "figure_note": null,
+     "choices_html": [
+      "16",
+      "12",
+      "10",
+      "8",
+      "4"
+     ],
+     "answer": "D",
+     "solution_html": "<i>x</i> + <i>y</i> = 48 ÷ 4 = 12. Add: 2<i>x</i> = 16, so <i>x</i> = 8.",
+     "skill": "Polynomial and quadratic",
+     "area": "Algebra",
+     "pattern": "C6",
+     "difficulty": 3
+    },
+    {
+     "id": "T3-Q1-14",
+     "number": 14,
+     "type": "maths",
+     "stem_html": "A spinner is divided into 8 equal sections numbered 1 to 8. What is the probability that it lands on a prime number?",
+     "figure_html": null,
+     "figure_note": null,
+     "choices_html": [
+      "<span class=\"f\"><span>1</span><span>4</span></span>",
+      "<span class=\"f\"><span>3</span><span>8</span></span>",
+      "<span class=\"f\"><span>1</span><span>2</span></span>",
+      "<span class=\"f\"><span>5</span><span>8</span></span>",
+      "<span class=\"f\"><span>3</span><span>4</span></span>"
+     ],
+     "answer": "C",
+     "solution_html": "The primes are 2, 3, 5, 7: 4 out of 8. Remember that 1 is not prime.",
+     "skill": "Probability",
+     "area": "Data analysis",
+     "pattern": "E5",
+     "difficulty": 2
+    },
+    {
+     "id": "T3-Q1-15",
+     "number": 15,
+     "type": "maths",
+     "stem_html": "If the length of a rectangle is increased by 20% and its width is decreased by 20%, what happens to its area?",
+     "figure_html": null,
+     "figure_note": null,
+     "choices_html": [
+      "It decreases by 4%.",
+      "It does not change.",
+      "It decreases by 20%.",
+      "It increases by 4%.",
+      "It decreases by 5%."
+     ],
+     "answer": "A",
+     "solution_html": "1.2 × 0.8 = 0.96, so the area is 96% of the original.",
+     "skill": "Area",
+     "area": "Geometry and measurement",
+     "pattern": "D4",
+     "difficulty": 3
+    },
+    {
+     "id": "T3-Q1-16",
+     "number": 16,
+     "type": "maths",
+     "stem_html": "What is the slope of the line whose equation is 3<i>x</i> + 4<i>y</i> = 12?",
+     "figure_html": null,
+     "figure_note": null,
+     "choices_html": [
+      "−<span class=\"f\"><span>4</span><span>3</span></span>",
+      "−<span class=\"f\"><span>3</span><span>4</span></span>",
+      "<span class=\"f\"><span>3</span><span>4</span></span>",
+      "<span class=\"f\"><span>4</span><span>3</span></span>",
+      "3"
+     ],
+     "answer": "B",
+     "solution_html": "Solve for <i>y</i>: <i>y</i> = −<span class=\"f\"><span>3</span><span>4</span></span><i>x</i> + 3.",
+     "skill": "Slope and lines",
+     "area": "Algebra",
+     "pattern": "G8",
+     "difficulty": 2
+    },
+    {
+     "id": "T3-Q1-17",
+     "number": 17,
+     "type": "maths",
+     "stem_html": "What is the length of the longest straight rod that can fit inside a rectangular box measuring 2 by 3 by 6 feet?",
+     "figure_html": null,
+     "figure_note": null,
+     "choices_html": [
+      "5",
+      "6",
+      "7",
+      "8",
+      "11"
+     ],
+     "answer": "C",
+     "solution_html": "Use Pythagoras twice: 2² + 3² + 6² = 49, so the diagonal is 7 feet.",
+     "skill": "Pythagorean theorem",
+     "area": "Geometry and measurement",
+     "pattern": "D2",
+     "difficulty": 4
+    },
+    {
+     "id": "T3-Q1-18",
+     "number": 18,
+     "type": "maths",
+     "stem_html": "If <i>x</i> is 25% greater than <i>y</i>, then <i>y</i> is what percent of <i>x</i>?",
+     "figure_html": null,
+     "figure_note": null,
+     "choices_html": [
+      "20%",
+      "75%",
+      "120%",
+      "125%",
+      "80%"
+     ],
+     "answer": "E",
+     "solution_html": "Let <i>y</i> = 100, so <i>x</i> = 125. 100/125 = 80%.",
+     "skill": "Rates, ratios and percentages",
+     "area": "Algebra",
+     "pattern": "G1",
+     "difficulty": 3
+    },
+    {
+     "id": "T3-Q1-19",
+     "number": 19,
+     "type": "maths",
+     "stem_html": "The figure is a rectangle with a semicircle on top. What is the perimeter of the whole figure?",
+     "figure_html": "<svg class=\"fig \" viewBox=\"0 0 150 210\" width=\"150\" height=\"210\" role=\"img\"><path class=\"s\" d=\"M30 64V184H130V64A50 50 0 0 0 30 64\"/><line class=\"d\" x1=\"30\" y1=\"64\" x2=\"130\" y2=\"64\"/><text class=\"t\" x=\"16\" y=\"128\" text-anchor=\"middle\">12</text><text class=\"t\" x=\"80\" y=\"200\" text-anchor=\"middle\">10</text></svg>",
+     "figure_note": null,
+     "choices_html": [
+      "34 + 5π",
+      "44 + 5π",
+      "34 + 10π",
+      "120 + 5π",
+      "22 + 5π"
+     ],
+     "answer": "A",
+     "solution_html": "Three straight sides, 12 + 10 + 12 = 34, plus half a circumference, ½ × 10π = 5π. The line between the shapes is not part of the edge.",
+     "skill": "Area",
+     "area": "Geometry and measurement",
+     "pattern": "D5",
+     "difficulty": 3
+    },
+    {
+     "id": "T3-Q1-20",
+     "number": 20,
+     "type": "maths",
+     "stem_html": "The probability of rain is 0.4 on Saturday and 0.3 on Sunday, and the two days are independent. What is the probability that it rains on neither day?",
+     "figure_html": null,
+     "figure_note": null,
+     "choices_html": [
+      "0.12",
+      "0.3",
+      "0.42",
+      "0.58",
+      "0.7"
+     ],
+     "answer": "C",
+     "solution_html": "0.6 × 0.7 = 0.42.",
+     "skill": "Probability",
+     "area": "Data analysis",
+     "pattern": "E5",
+     "difficulty": 3
+    },
+    {
+     "id": "T3-Q1-21",
+     "number": 21,
+     "type": "maths",
+     "stem_html": "A jar contains only red, blue, and green marbles. There are twice as many red marbles as blue marbles, and there are 12 green marbles. How many marbles are in the jar?",
+     "figure_html": null,
+     "figure_note": null,
+     "choices_html": [
+      "36",
+      "24",
+      "48",
+      "30",
+      "It cannot be determined from the information given."
+     ],
+     "answer": "E",
+     "solution_html": "The total is 3<i>b</i> + 12, and <i>b</i> can be any whole number.",
+     "skill": "Logic puzzles",
+     "area": "Reasoning",
+     "pattern": "H5",
+     "difficulty": 3
+    },
+    {
+     "id": "T3-Q1-22",
+     "number": 22,
+     "type": "maths",
+     "stem_html": "The symbol [<i>x</i>] means the greatest integer less than or equal to <i>x</i>. What is the value of [7.9] + [−2.3]?",
+     "figure_html": null,
+     "figure_note": null,
+     "choices_html": [
+      "10",
+      "9",
+      "6",
+      "5",
+      "4"
+     ],
+     "answer": "E",
+     "solution_html": "[7.9] = 7. For −2.3 go down to −3, not up to −2. 7 − 3 = 4.",
+     "skill": "Functions",
+     "area": "Algebra",
+     "pattern": "A6",
+     "difficulty": 3
+    },
+    {
+     "id": "T3-Q1-23",
+     "number": 23,
+     "type": "maths",
+     "stem_html": "The price of a share rose 25% in January, fell 20% in February, and rose 10% in March. By the end of March, the price was what percent of its price at the start of January?",
+     "figure_html": null,
+     "figure_note": null,
+     "choices_html": [
+      "95%",
+      "105%",
+      "110%",
+      "112%",
+      "115%"
+     ],
+     "answer": "C",
+     "solution_html": "1.25 × 0.8 = 1, so the first two cancel. Then × 1.1 = 110%.",
+     "skill": "Rates, ratios and percentages",
+     "area": "Algebra",
+     "pattern": "B1",
+     "difficulty": 4
+    },
+    {
+     "id": "T3-Q1-24",
+     "number": 24,
+     "type": "maths",
+     "stem_html": "The figure is made of five squares of the same size. If the total area of the figure is 245, what is its perimeter?",
+     "figure_html": "<svg class=\"fig \" viewBox=\"0 0 104 104\" width=\"104\" height=\"104\" role=\"img\"><rect class=\"s\" x=\"38\" y=\"10\" width=\"28\" height=\"28\"/><rect class=\"s\" x=\"10\" y=\"38\" width=\"28\" height=\"28\"/><rect class=\"s\" x=\"38\" y=\"38\" width=\"28\" height=\"28\"/><rect class=\"s\" x=\"66\" y=\"38\" width=\"28\" height=\"28\"/><rect class=\"s\" x=\"38\" y=\"66\" width=\"28\" height=\"28\"/></svg>",
+     "figure_note": null,
+     "choices_html": [
+      "28",
+      "84",
+      "112",
+      "140",
+      "196"
+     ],
+     "answer": "B",
+     "solution_html": "Each square has area 49 and side 7. The outline has 12 sides: 12 × 7 = 84.",
+     "skill": "Area",
+     "area": "Geometry and measurement",
+     "pattern": "D4",
+     "difficulty": 3
+    },
+    {
+     "id": "T3-Q1-25",
+     "number": 25,
+     "type": "maths",
+     "stem_html": "Pump A can empty a tank in 12 hours, and pump B can empty it in 6 hours. Pump A works alone for 4 hours, and then both pumps work together until the tank is empty. How many hours do they work together?",
+     "figure_html": null,
+     "figure_note": null,
+     "choices_html": [
+      "6<span class=\"f\"><span>2</span><span>3</span></span>",
+      "4",
+      "3<span class=\"f\"><span>2</span><span>3</span></span>",
+      "2<span class=\"f\"><span>2</span><span>3</span></span>",
+      "1<span class=\"f\"><span>1</span><span>3</span></span>"
+     ],
+     "answer": "D",
+     "solution_html": "A alone does <span class=\"f\"><span>1</span><span>3</span></span>, leaving <span class=\"f\"><span>2</span><span>3</span></span>. Together they do <span class=\"f\"><span>1</span><span>4</span></span> per hour. <span class=\"f\"><span>2</span><span>3</span></span> ÷ <span class=\"f\"><span>1</span><span>4</span></span> = 2<span class=\"f\"><span>2</span><span>3</span></span>.",
+     "skill": "Rates, ratios and percentages",
+     "area": "Algebra",
+     "pattern": "B6",
+     "difficulty": 4
+    }
+   ]
+  },
+  {
+   "id": "T3-R",
+   "order": 3,
+   "kind": "reading",
+   "title": "Reading",
+   "minutes": 40,
+   "scored": true,
+   "passages": [
+    {
+     "id": "T3-R-P1",
+     "genre": "Literary fiction",
+     "credit": "From Black Beauty by Anna Sewell, 1877",
+     "is_poem": false,
+     "lines": [
+      {
+       "number": 1,
+       "text": "The first place that I can well remember was a large pleasant",
+       "indent": true
+      },
+      {
+       "number": 2,
+       "text": "meadow with a pond of clear water in it. Some shady trees leaned",
+       "indent": false
+      },
+      {
+       "number": 3,
+       "text": "over it, and rushes and water-lilies grew at the deep end. Over",
+       "indent": false
+      },
+      {
+       "number": 4,
+       "text": "the hedge on one side we looked into a plowed field, and on the",
+       "indent": false
+      },
+      {
+       "number": 5,
+       "text": "other we looked over a gate at our master’s house, which stood",
+       "indent": false
+      },
+      {
+       "number": 6,
+       "text": "by the roadside; at the top of the meadow was a grove of fir",
+       "indent": false
+      },
+      {
+       "number": 7,
+       "text": "trees, and at the bottom a running brook overhung by a steep",
+       "indent": false
+      },
+      {
+       "number": 8,
+       "text": "bank.",
+       "indent": false
+      },
+      {
+       "number": 9,
+       "text": "While I was young I lived upon my mother’s milk, as I could not",
+       "indent": true
+      },
+      {
+       "number": 10,
+       "text": "eat grass. In the daytime I ran by her side, and at night I lay",
+       "indent": false
+      },
+      {
+       "number": 11,
+       "text": "down close by her. When it was hot we used to stand by the pond",
+       "indent": false
+      },
+      {
+       "number": 12,
+       "text": "in the shade of the trees, and when it was cold we had a nice",
+       "indent": false
+      },
+      {
+       "number": 13,
+       "text": "warm shed near the grove.",
+       "indent": false
+      },
+      {
+       "number": 14,
+       "text": "As soon as I was old enough to eat grass my mother used to go",
+       "indent": true
+      },
+      {
+       "number": 15,
+       "text": "out to work in the daytime, and come back in the evening.",
+       "indent": false
+      },
+      {
+       "number": 16,
+       "text": "There were six young colts in the meadow besides me; they were",
+       "indent": true
+      },
+      {
+       "number": 17,
+       "text": "older than I was; some were nearly as large as grown-up horses.",
+       "indent": false
+      },
+      {
+       "number": 18,
+       "text": "I used to run with them, and had great fun; we used to gallop",
+       "indent": false
+      },
+      {
+       "number": 19,
+       "text": "all together round and round the field as hard as we could go.",
+       "indent": false
+      },
+      {
+       "number": 20,
+       "text": "Sometimes we had rather rough play, for they would frequently",
+       "indent": false
+      },
+      {
+       "number": 21,
+       "text": "bite and kick as well as gallop.",
+       "indent": false
+      },
+      {
+       "number": 22,
+       "text": "One day, when there was a good deal of kicking, my mother",
+       "indent": true
+      },
+      {
+       "number": 23,
+       "text": "whinnied to me to come to her, and then she said:",
+       "indent": false
+      }
+     ],
+     "questions": [
+      {
+       "id": "T3-R-1",
+       "number": 1,
+       "type": "reading",
+       "stem_html": "The narrator of the passage is",
+       "choices_html": [
+        "a servant",
+        "a dog",
+        "a shepherd",
+        "a horse",
+        "a farmer’s son"
+       ],
+       "answer": "D",
+       "solution_html": "It ate grass, ran with “six young colts” and had a mother who “whinnied.”",
+       "skill": "Details"
+      },
+      {
+       "id": "T3-R-2",
+       "number": 2,
+       "type": "reading",
+       "stem_html": "The meadow is described as",
+       "choices_html": [
+        "dry and bare",
+        "crowded with people",
+        "peaceful and pleasant",
+        "dark and dangerous",
+        "far from any house"
+       ],
+       "answer": "C",
+       "solution_html": "It has clear water, shade, lilies and a running brook.",
+       "skill": "Details"
+      },
+      {
+       "id": "T3-R-3",
+       "number": 3,
+       "type": "reading",
+       "stem_html": "The mother went out to work in the daytime when",
+       "choices_html": [
+        "the colts arrived",
+        "the weather grew cold",
+        "the master was away",
+        "the pond dried up",
+        "the narrator was old enough to eat grass"
+       ],
+       "answer": "E",
+       "solution_html": "“As soon as I was old enough to eat grass my mother used to go out to work.”",
+       "skill": "Details"
+      },
+      {
+       "id": "T3-R-4",
+       "number": 4,
+       "type": "reading",
+       "stem_html": "What can be inferred from the last paragraph?",
+       "choices_html": [
+        "The mother is about to give advice.",
+        "The master has been hurt.",
+        "The mother wants to play.",
+        "The colts have run away.",
+        "The mother is leaving forever."
+       ],
+       "answer": "A",
+       "solution_html": "She calls the narrator to her “when there was a good deal of kicking.”",
+       "skill": "Inference"
+      },
+      {
+       "id": "T3-R-5",
+       "number": 5,
+       "type": "reading",
+       "stem_html": "In the context of the passage, “overhung” (line 7) means that the bank",
+       "choices_html": [
+        "was covered with snow",
+        "was full of fish",
+        "was lower than the field",
+        "leaned out above the brook",
+        "had fallen into the water"
+       ],
+       "answer": "D",
+       "solution_html": "The steep bank stands over the running brook.",
+       "skill": "Language use"
+      }
+     ]
+    },
+    {
+     "id": "T3-R-P2",
+     "genre": "Natural science",
+     "credit": "From The Voyage of the Beagle by Charles Darwin, 1839",
+     "is_poem": false,
+     "lines": [
+      {
+       "number": 1,
+       "text": "I will now give an account of the habits of some of the more",
+       "indent": true
+      },
+      {
+       "number": 2,
+       "text": "interesting birds which are common on the wild plains of",
+       "indent": false
+      },
+      {
+       "number": 3,
+       "text": "Northern Patagonia: and first for the largest, or South American",
+       "indent": false
+      },
+      {
+       "number": 4,
+       "text": "ostrich. The ordinary habits of the ostrich are familiar to",
+       "indent": false
+      },
+      {
+       "number": 5,
+       "text": "every one. They live on vegetable matter, such as roots and",
+       "indent": false
+      },
+      {
+       "number": 6,
+       "text": "grass; but at Bahia Blanca I have repeatedly seen three or four",
+       "indent": false
+      },
+      {
+       "number": 7,
+       "text": "come down at low water to the extensive mud-banks which are then",
+       "indent": false
+      },
+      {
+       "number": 8,
+       "text": "dry, for the sake, as the Gauchos say, of feeding on small fish.",
+       "indent": false
+      },
+      {
+       "number": 9,
+       "text": "Although the ostrich in its habits is so shy, wary, and",
+       "indent": false
+      },
+      {
+       "number": 10,
+       "text": "solitary, and although so fleet in its pace, it is caught",
+       "indent": false
+      },
+      {
+       "number": 11,
+       "text": "without much difficulty by the Indian or Gaucho armed with the",
+       "indent": false
+      },
+      {
+       "number": 12,
+       "text": "bolas. When several horsemen appear in a semicircle, it becomes",
+       "indent": false
+      },
+      {
+       "number": 13,
+       "text": "confounded, and does not know which way to escape. They",
+       "indent": false
+      },
+      {
+       "number": 14,
+       "text": "generally prefer running against the wind; yet at the first",
+       "indent": false
+      },
+      {
+       "number": 15,
+       "text": "start they expand their wings, and like a vessel make all sail.",
+       "indent": false
+      },
+      {
+       "number": 16,
+       "text": "On one fine hot day I saw several ostriches enter a bed of tall",
+       "indent": false
+      },
+      {
+       "number": 17,
+       "text": "rushes, where they squatted concealed, till quite closely",
+       "indent": false
+      },
+      {
+       "number": 18,
+       "text": "approached. It is not generally known that ostriches readily",
+       "indent": false
+      },
+      {
+       "number": 19,
+       "text": "take to the water. Mr. King informs me that at the Bay of San",
+       "indent": false
+      },
+      {
+       "number": 20,
+       "text": "Blas, and at Port Valdes in Patagonia, he saw these birds",
+       "indent": false
+      },
+      {
+       "number": 21,
+       "text": "swimming several times from island to island. They ran into the",
+       "indent": false
+      },
+      {
+       "number": 22,
+       "text": "water both when driven down to a point, and likewise of their",
+       "indent": false
+      },
+      {
+       "number": 23,
+       "text": "own accord when not frightened: the distance crossed was about",
+       "indent": false
+      },
+      {
+       "number": 24,
+       "text": "two hundred yards.",
+       "indent": false
+      }
+     ],
+     "questions": [
+      {
+       "id": "T3-R-6",
+       "number": 6,
+       "type": "reading",
+       "stem_html": "The passage is mainly about",
+       "choices_html": [
+        "the author’s fear of large birds",
+        "the plants of Patagonia",
+        "fishing on the mud-banks",
+        "how to cook an ostrich",
+        "the behavior of the South American ostrich"
+       ],
+       "answer": "E",
+       "solution_html": "The author reports how the birds feed, flee, hide and swim.",
+       "skill": "Main idea"
+      },
+      {
+       "id": "T3-R-7",
+       "number": 7,
+       "type": "reading",
+       "stem_html": "According to the passage, what is surprising about the ostrich’s diet at Bahia Blanca?",
+       "choices_html": [
+        "It may include small fish.",
+        "It is stolen from the Gauchos.",
+        "It includes other birds.",
+        "It changes every day.",
+        "It is made up only of grass."
+       ],
+       "answer": "A",
+       "solution_html": "The birds usually eat plants but come to the mud-banks “for the sake... of feeding on small fish.”",
+       "skill": "Details"
+      },
+      {
+       "id": "T3-R-8",
+       "number": 8,
+       "type": "reading",
+       "stem_html": "Ostriches can be caught by horsemen because the birds",
+       "choices_html": [
+        "cannot hear",
+        "run slowly",
+        "are not afraid of people",
+        "become confused when they are surrounded",
+        "always run to the water"
+       ],
+       "answer": "D",
+       "solution_html": "In a semicircle of riders the ostrich “becomes confounded.”",
+       "skill": "Details"
+      },
+      {
+       "id": "T3-R-9",
+       "number": 9,
+       "type": "reading",
+       "stem_html": "In the context of the passage, “fleet” (line 10) most nearly means",
+       "choices_html": [
+        "heavy",
+        "a group of ships",
+        "quiet",
+        "nervous",
+        "fast"
+       ],
+       "answer": "E",
+       "solution_html": "The author is surprised that so quick a bird can be caught.",
+       "skill": "Language use"
+      },
+      {
+       "id": "T3-R-10",
+       "number": 10,
+       "type": "reading",
+       "stem_html": "The author most likely mentions Mr. King (line 19) in order to",
+       "choices_html": [
+        "show that the birds are dangerous",
+        "support the claim that ostriches can swim",
+        "describe the bay",
+        "disagree with the Gauchos",
+        "thank a friend for his company"
+       ],
+       "answer": "B",
+       "solution_html": "He reports seeing the birds swim “several times from island to island.”",
+       "skill": "Author's purpose and tone"
+      }
+     ]
+    },
+    {
+     "id": "T3-R-P3",
+     "genre": "Social studies",
+     "credit": "From The Promised Land by Mary Antin, 1912",
+     "is_poem": false,
+     "lines": [
+      {
+       "number": 1,
+       "text": "Our initiation into American ways began with the first step on",
+       "indent": true
+      },
+      {
+       "number": 2,
+       "text": "the new soil. My father found occasion to instruct or correct us",
+       "indent": false
+      },
+      {
+       "number": 3,
+       "text": "even on the way from the pier to Wall Street, which journey we",
+       "indent": false
+      },
+      {
+       "number": 4,
+       "text": "made crowded together in a rickety cab. He told us not to lean",
+       "indent": false
+      },
+      {
+       "number": 5,
+       "text": "out of the windows, not to point, and explained the word",
+       "indent": false
+      },
+      {
+       "number": 6,
+       "text": "“greenhorn.” We did not want to be “greenhorns,” and gave the",
+       "indent": false
+      },
+      {
+       "number": 7,
+       "text": "strictest attention to my father’s instructions. I do not know",
+       "indent": false
+      },
+      {
+       "number": 8,
+       "text": "when my parents found opportunity to review together the history",
+       "indent": false
+      },
+      {
+       "number": 9,
+       "text": "of Polotzk in the three years past, for we children had no",
+       "indent": false
+      },
+      {
+       "number": 10,
+       "text": "patience with the subject; my mother’s narrative was constantly",
+       "indent": false
+      },
+      {
+       "number": 11,
+       "text": "interrupted by irrelevant questions, interjections, and",
+       "indent": false
+      },
+      {
+       "number": 12,
+       "text": "explanations.",
+       "indent": false
+      },
+      {
+       "number": 13,
+       "text": "The first meal was an object lesson of much variety. My father",
+       "indent": true
+      },
+      {
+       "number": 14,
+       "text": "produced several kinds of food, ready to eat, without any",
+       "indent": false
+      },
+      {
+       "number": 15,
+       "text": "cooking, from little tin cans that had printing all over them.",
+       "indent": false
+      },
+      {
+       "number": 16,
+       "text": "He attempted to introduce us to a queer, slippery kind of fruit,",
+       "indent": false
+      },
+      {
+       "number": 17,
+       "text": "which he called “banana,” but had to give it up for the time",
+       "indent": false
+      },
+      {
+       "number": 18,
+       "text": "being. After the meal, he had better luck with a curious piece",
+       "indent": false
+      },
+      {
+       "number": 19,
+       "text": "of furniture on runners, which he called “rocking-chair.” There",
+       "indent": false
+      },
+      {
+       "number": 20,
+       "text": "were five of us newcomers, and we found five different ways of",
+       "indent": false
+      },
+      {
+       "number": 21,
+       "text": "getting into the American machine of perpetual motion, and as",
+       "indent": false
+      },
+      {
+       "number": 22,
+       "text": "many ways of getting out of it. One born and bred to the use of",
+       "indent": false
+      },
+      {
+       "number": 23,
+       "text": "a rocking-chair cannot imagine how ludicrous people can make",
+       "indent": false
+      },
+      {
+       "number": 24,
+       "text": "themselves when attempting to use it for the first time. We",
+       "indent": false
+      },
+      {
+       "number": 25,
+       "text": "laughed immoderately over our various experiments with the",
+       "indent": false
+      },
+      {
+       "number": 26,
+       "text": "novelty, which was a wholesome way of letting off steam after",
+       "indent": false
+      },
+      {
+       "number": 27,
+       "text": "the unusual excitement of the day.",
+       "indent": false
+      }
+     ],
+     "questions": [
+      {
+       "id": "T3-R-11",
+       "number": 11,
+       "type": "reading",
+       "stem_html": "The passage is mainly about",
+       "choices_html": [
+        "life in the town of Polotzk",
+        "a family’s first experiences in a new country",
+        "how to prepare American food",
+        "a voyage across the ocean",
+        "a father’s work in New York"
+       ],
+       "answer": "B",
+       "solution_html": "It moves from the cab to the first meal and the rocking-chair.",
+       "skill": "Main idea"
+      },
+      {
+       "id": "T3-R-12",
+       "number": 12,
+       "type": "reading",
+       "stem_html": "The children did not want to be “greenhorns” (line 6). In this context, a greenhorn is",
+       "choices_html": [
+        "a rich traveler",
+        "a police officer",
+        "a kind of fruit",
+        "an inexperienced newcomer",
+        "a careless driver"
+       ],
+       "answer": "D",
+       "solution_html": "Their father explains the word while teaching them how to behave.",
+       "skill": "Language use"
+      },
+      {
+       "id": "T3-R-13",
+       "number": 13,
+       "type": "reading",
+       "stem_html": "The father most likely tells the children not to point because it would",
+       "choices_html": [
+        "make them fall out of the cab",
+        "show that they were strangers to the city",
+        "break the window",
+        "frighten the horse",
+        "anger their mother"
+       ],
+       "answer": "B",
+       "solution_html": "All his rules are meant to keep them from looking new.",
+       "skill": "Author's purpose and tone"
+      },
+      {
+       "id": "T3-R-14",
+       "number": 14,
+       "type": "reading",
+       "stem_html": "The author calls the rocking-chair “the American machine of perpetual motion” (line 21) to",
+       "choices_html": [
+        "praise her father’s invention",
+        "make a joke about how strange it seemed",
+        "show that it was driven by steam",
+        "complain that it was dangerous",
+        "explain how it was built"
+       ],
+       "answer": "B",
+       "solution_html": "To five newcomers, an ordinary chair was a puzzling machine.",
+       "skill": "Author's purpose and tone"
+      },
+      {
+       "id": "T3-R-15",
+       "number": 15,
+       "type": "reading",
+       "stem_html": "The laughter at the end of the passage shows that the family",
+       "choices_html": [
+        "wished to go home",
+        "was unkind to the father",
+        "was laughing at the neighbors",
+        "found relief after a tiring day",
+        "disliked the new country"
+       ],
+       "answer": "D",
+       "solution_html": "It was “a wholesome way of letting off steam.”",
+       "skill": "Inference"
+      }
+     ]
+    },
+    {
+     "id": "T3-R-P4",
+     "genre": "Poetry",
+     "credit": "“Travel” by Edna St. Vincent Millay, 1921",
+     "is_poem": true,
+     "lines": [
+      {
+       "number": 1,
+       "text": "The railroad track is miles away,",
+       "indent": false
+      },
+      {
+       "number": 2,
+       "text": "And the day is loud with voices speaking,",
+       "indent": false
+      },
+      {
+       "number": 3,
+       "text": "Yet there isn’t a train goes by all day",
+       "indent": false
+      },
+      {
+       "number": 4,
+       "text": "But I hear its whistle shrieking.",
+       "indent": false
+      },
+      {
+       "number": null,
+       "text": "",
+       "indent": false
+      },
+      {
+       "number": 5,
+       "text": "All night there isn’t a train goes by,",
+       "indent": false
+      },
+      {
+       "number": 6,
+       "text": "Though the night is still for sleep and dreaming",
+       "indent": false
+      },
+      {
+       "number": 7,
+       "text": "But I see its cinders red on the sky,",
+       "indent": false
+      },
+      {
+       "number": 8,
+       "text": "And hear its engine steaming.",
+       "indent": false
+      },
+      {
+       "number": null,
+       "text": "",
+       "indent": false
+      },
+      {
+       "number": 9,
+       "text": "My heart is warm with the friends I make,",
+       "indent": false
+      },
+      {
+       "number": 10,
+       "text": "And better friends I’ll not be knowing,",
+       "indent": false
+      },
+      {
+       "number": 11,
+       "text": "Yet there isn’t a train I wouldn’t take,",
+       "indent": false
+      },
+      {
+       "number": 12,
+       "text": "No matter where it’s going.",
+       "indent": false
+      }
+     ],
+     "questions": [
+      {
+       "id": "T3-R-16",
+       "number": 16,
+       "type": "reading",
+       "stem_html": "The poem is mainly about",
+       "choices_html": [
+        "a sleepless night",
+        "a quarrel with friends",
+        "the noise of trains",
+        "a longing to go somewhere else",
+        "the history of railroads"
+       ],
+       "answer": "D",
+       "solution_html": "“There isn’t a train I wouldn’t take.”",
+       "skill": "Main idea"
+      },
+      {
+       "id": "T3-R-17",
+       "number": 17,
+       "type": "reading",
+       "stem_html": "The speaker hears and sees the trains even though they are",
+       "choices_html": [
+        "hidden by trees",
+        "very quiet",
+        "far away",
+        "no longer running",
+        "broken"
+       ],
+       "answer": "C",
+       "solution_html": "“The railroad track is miles away,” so she hears them partly in her imagination.",
+       "skill": "Details"
+      },
+      {
+       "id": "T3-R-18",
+       "number": 18,
+       "type": "reading",
+       "stem_html": "The speaker’s feeling toward her friends is",
+       "choices_html": [
+        "fearful",
+        "jealous",
+        "bitter",
+        "uninterested",
+        "warm"
+       ],
+       "answer": "E",
+       "solution_html": "“My heart is warm with the friends I make.”",
+       "skill": "Inference"
+      },
+      {
+       "id": "T3-R-19",
+       "number": 19,
+       "type": "reading",
+       "stem_html": "The last stanza shows that the speaker",
+       "choices_html": [
+        "has no friends",
+        "has bought a ticket",
+        "would leave even though she is happy where she is",
+        "is afraid of trains",
+        "will stay at home forever"
+       ],
+       "answer": "C",
+       "solution_html": "She expects no better friends, yet would take any train.",
+       "skill": "Inference"
+      },
+      {
+       "id": "T3-R-20",
+       "number": 20,
+       "type": "reading",
+       "stem_html": "The word “shrieking” (line 4) describes",
+       "choices_html": [
+        "a bird",
+        "the speaker’s voice",
+        "a train’s whistle",
+        "the wind",
+        "a child"
+       ],
+       "answer": "C",
+       "solution_html": "“I hear its whistle shrieking.”",
+       "skill": "Language use"
+      }
+     ]
+    },
+    {
+     "id": "T3-R-P5",
+     "genre": "Biography",
+     "credit": "From The Age of Invention by Holland Thompson, 1921",
+     "is_poem": false,
+     "lines": [
+      {
+       "number": 1,
+       "text": "The romance of cotton begins on a New England farm. It was on a",
+       "indent": true
+      },
+      {
+       "number": 2,
+       "text": "farm in the town (township) of Westboro, in Worcester County,",
+       "indent": false
+      },
+      {
+       "number": 3,
+       "text": "Massachusetts, in the year 1765, that Eli Whitney, inventor of",
+       "indent": false
+      },
+      {
+       "number": 4,
+       "text": "the cotton gin, was born. Eli’s father was a man of substance",
+       "indent": false
+      },
+      {
+       "number": 5,
+       "text": "and standing in the community, a mechanic as well as a farmer,",
+       "indent": false
+      },
+      {
+       "number": 6,
+       "text": "who occupied his leisure in making articles for his neighbors.",
+       "indent": false
+      },
+      {
+       "number": 7,
+       "text": "We are told that young Eli displayed a passion for tools almost",
+       "indent": false
+      },
+      {
+       "number": 8,
+       "text": "as soon as he could walk, that he made a violin at the age of",
+       "indent": false
+      },
+      {
+       "number": 9,
+       "text": "twelve and about the same time took his father’s watch to pieces",
+       "indent": false
+      },
+      {
+       "number": 10,
+       "text": "surreptitiously and succeeded in putting it together again so",
+       "indent": false
+      },
+      {
+       "number": 11,
+       "text": "successfully as to escape detection. He was able to make a table",
+       "indent": false
+      },
+      {
+       "number": 12,
+       "text": "knife to match the others of a broken set. As a boy of fifteen",
+       "indent": false
+      },
+      {
+       "number": 13,
+       "text": "or sixteen, during the War of Independence, he was supplying the",
+       "indent": false
+      },
+      {
+       "number": 14,
+       "text": "neighborhood with hand-made nails and various other articles.",
+       "indent": false
+      },
+      {
+       "number": 15,
+       "text": "Though he had not been a particularly apt pupil in the schools,",
+       "indent": false
+      },
+      {
+       "number": 16,
+       "text": "he conceived the ambition of attending college; and so, after",
+       "indent": false
+      },
+      {
+       "number": 17,
+       "text": "teaching several winters in rural schools, he went to Yale. He",
+       "indent": false
+      },
+      {
+       "number": 18,
+       "text": "appears to have paid his own way through college by the exercise",
+       "indent": false
+      },
+      {
+       "number": 19,
+       "text": "of his mechanical talents. He is said to have mended for the",
+       "indent": false
+      },
+      {
+       "number": 20,
+       "text": "college some imported apparatus which otherwise would have had",
+       "indent": false
+      },
+      {
+       "number": 21,
+       "text": "to go to the old country for repairs. “There was a good mechanic",
+       "indent": false
+      },
+      {
+       "number": 22,
+       "text": "spoiled when you came to college,” he was told by a carpenter in",
+       "indent": false
+      },
+      {
+       "number": 23,
+       "text": "the town.",
+       "indent": false
+      }
+     ],
+     "questions": [
+      {
+       "id": "T3-R-21",
+       "number": 21,
+       "type": "reading",
+       "stem_html": "The passage is mainly about",
+       "choices_html": [
+        "Whitney’s early skill with tools",
+        "how to repair a watch",
+        "the War of Independence",
+        "the history of Yale",
+        "how cotton is grown"
+       ],
+       "answer": "A",
+       "solution_html": "Each story shows him making or mending something.",
+       "skill": "Main idea"
+      },
+      {
+       "id": "T3-R-22",
+       "number": 22,
+       "type": "reading",
+       "stem_html": "In the context of the passage, “surreptitiously” (line 10) most nearly means",
+       "choices_html": [
+        "secretly",
+        "angrily",
+        "proudly",
+        "slowly",
+        "often"
+       ],
+       "answer": "A",
+       "solution_html": "He put the watch together so well “as to escape detection.”",
+       "skill": "Language use"
+      },
+      {
+       "id": "T3-R-23",
+       "number": 23,
+       "type": "reading",
+       "stem_html": "The author most likely mentions the nails that Whitney made during the war to",
+       "choices_html": [
+        "describe the cost of iron",
+        "prove that he was a soldier",
+        "suggest that he was greedy",
+        "explain why he left school",
+        "show that his skill was useful to others"
+       ],
+       "answer": "E",
+       "solution_html": "He was “supplying the neighborhood” while still a boy.",
+       "skill": "Author's purpose and tone"
+      },
+      {
+       "id": "T3-R-24",
+       "number": 24,
+       "type": "reading",
+       "stem_html": "According to the passage, Whitney paid for college by",
+       "choices_html": [
+        "borrowing from his father",
+        "using his skill as a mechanic",
+        "growing cotton",
+        "teaching at Yale",
+        "selling his violin"
+       ],
+       "answer": "B",
+       "solution_html": "He paid his way “by the exercise of his mechanical talents.”",
+       "skill": "Details"
+      },
+      {
+       "id": "T3-R-25",
+       "number": 25,
+       "type": "reading",
+       "stem_html": "The carpenter’s remark at the end of the passage is",
+       "choices_html": [
+        "an offer of work",
+        "advice to study harder",
+        "a compliment to Whitney’s ability",
+        "a complaint about the college",
+        "a joke about his violin"
+       ],
+       "answer": "C",
+       "solution_html": "He means Whitney would have made an excellent mechanic.",
+       "skill": "Details"
+      }
+     ]
+    },
+    {
+     "id": "T3-R-P6",
+     "genre": "Personal essay",
+     "credit": "Written for these tests",
+     "is_poem": false,
+     "lines": [
+      {
+       "number": 1,
+       "text": "I come from a family of good cooks, and I am not one of them. At",
+       "indent": true
+      },
+      {
+       "number": 2,
+       "text": "our table this is treated as a kind of illness, sad but not",
+       "indent": false
+      },
+      {
+       "number": 3,
+       "text": "shameful. My cousins are asked to taste the stew. I am asked to",
+       "indent": false
+      },
+      {
+       "number": 4,
+       "text": "set out the forks. I set them out very well.",
+       "indent": false
+      },
+      {
+       "number": 5,
+       "text": "Last winter, when everyone else was away, my grandfather",
+       "indent": true
+      },
+      {
+       "number": 6,
+       "text": "announced that he was hungry and that I would be making soup. I",
+       "indent": false
+      },
+      {
+       "number": 7,
+       "text": "explained my condition. He said that he had been eating for",
+       "indent": false
+      },
+      {
+       "number": 8,
+       "text": "eighty-one years and would take his chances. There are few",
+       "indent": false
+      },
+      {
+       "number": 9,
+       "text": "arguments against a man of eighty-one who has already put on his",
+       "indent": false
+      },
+      {
+       "number": 10,
+       "text": "napkin.",
+       "indent": false
+      },
+      {
+       "number": 11,
+       "text": "I followed no recipe, because there was none; every instruction",
+       "indent": true
+      },
+      {
+       "number": 12,
+       "text": "he gave was a riddle. Add salt until it stops complaining. Cook",
+       "indent": false
+      },
+      {
+       "number": 13,
+       "text": "the onions until they give up. Put in the carrots when you have",
+       "indent": false
+      },
+      {
+       "number": 14,
+       "text": "stopped thinking about them. I guessed, tasted, winced, and",
+       "indent": false
+      },
+      {
+       "number": 15,
+       "text": "guessed again. After an hour I had produced something brown. It",
+       "indent": false
+      },
+      {
+       "number": 16,
+       "text": "was hot, and I could truthfully say nothing else in its favor.",
+       "indent": false
+      },
+      {
+       "number": 17,
+       "text": "He ate two bowls, slowly, and I waited for the verdict.",
+       "indent": false
+      },
+      {
+       "number": 18,
+       "text": "“Terrible,” he said, with great warmth. “Tomorrow you will make",
+       "indent": true
+      },
+      {
+       "number": 19,
+       "text": "it less terrible.”",
+       "indent": false
+      },
+      {
+       "number": 20,
+       "text": "I did. By the end of the week it was merely bad, and by the end",
+       "indent": true
+      },
+      {
+       "number": 21,
+       "text": "of the month he asked for it. I am still not a good cook. But I",
+       "indent": false
+      },
+      {
+       "number": 22,
+       "text": "no longer believe in being a good or a bad one. I believe in",
+       "indent": false
+      },
+      {
+       "number": 23,
+       "text": "Tuesday’s soup, and then in Wednesday’s.",
+       "indent": false
+      }
+     ],
+     "questions": [
+      {
+       "id": "T3-R-26",
+       "number": 26,
+       "type": "reading",
+       "stem_html": "The narrator’s family treats the lack of cooking skill with",
+       "choices_html": [
+        "surprise",
+        "good-humored acceptance",
+        "anger",
+        "silence",
+        "envy"
+       ],
+       "answer": "B",
+       "solution_html": "It is “a kind of illness, sad but not shameful.”",
+       "skill": "Details"
+      },
+      {
+       "id": "T3-R-27",
+       "number": 27,
+       "type": "reading",
+       "stem_html": "The grandfather’s instructions are described as riddles because they",
+       "choices_html": [
+        "are meant to trick the narrator",
+        "rhyme",
+        "are not exact",
+        "are in another language",
+        "are written down"
+       ],
+       "answer": "C",
+       "solution_html": "“Until it stops complaining” gives no measurement.",
+       "skill": "Language use"
+      },
+      {
+       "id": "T3-R-28",
+       "number": 28,
+       "type": "reading",
+       "stem_html": "The word “Terrible,” said “with great warmth,” shows that the grandfather is",
+       "choices_html": [
+        "encouraging though honest",
+        "angry about the food",
+        "too polite to tell the truth",
+        "confused",
+        "cruel"
+       ],
+       "answer": "A",
+       "solution_html": "He criticizes the soup but invites another try.",
+       "skill": "Language use"
+      },
+      {
+       "id": "T3-R-29",
+       "number": 29,
+       "type": "reading",
+       "stem_html": "The final sentence means that the narrator now values",
+       "choices_html": [
+        "a strict timetable",
+        "cooking only in winter",
+        "being the best cook",
+        "eating soup every day",
+        "steady improvement"
+       ],
+       "answer": "E",
+       "solution_html": "Each day’s soup is a little better than the last.",
+       "skill": "Details"
+      },
+      {
+       "id": "T3-R-30",
+       "number": 30,
+       "type": "reading",
+       "stem_html": "Which of the following best describes the structure of the passage?",
+       "choices_html": [
+        "A story that leads to a change of view",
+        "A description of a family tree",
+        "A set of instructions",
+        "An argument with two opposing sides",
+        "A list of recipes"
+       ],
+       "answer": "A",
+       "solution_html": "The events change how the narrator thinks about skill.",
+       "skill": "Language use"
+      }
+     ]
+    },
+    {
+     "id": "T3-R-P7",
+     "genre": "Natural science",
+     "credit": "Written for these tests",
+     "is_poem": false,
+     "lines": [
+      {
+       "number": 1,
+       "text": "Ask someone to name the driest place on Earth and the answer",
+       "indent": true
+      },
+      {
+       "number": 2,
+       "text": "will probably be a desert of sand. In fact, parts of Antarctica",
+       "indent": false
+      },
+      {
+       "number": 3,
+       "text": "receive less moisture than the Sahara. In the McMurdo Dry",
+       "indent": false
+      },
+      {
+       "number": 4,
+       "text": "Valleys, fierce winds rush down from the high ice and evaporate",
+       "indent": false
+      },
+      {
+       "number": 5,
+       "text": "nearly every trace of snow before it can settle. Some areas may",
+       "indent": false
+      },
+      {
+       "number": 6,
+       "text": "have seen no rain for close to two million years. The ground is",
+       "indent": false
+      },
+      {
+       "number": 7,
+       "text": "a wide floor of gravel and boulders, with here and there the",
+       "indent": false
+      },
+      {
+       "number": 8,
+       "text": "body of a seal that wandered inland and was dried by the wind",
+       "indent": false
+      },
+      {
+       "number": 9,
+       "text": "centuries ago.",
+       "indent": false
+      },
+      {
+       "number": 10,
+       "text": "It would be reasonable to suppose that nothing lives there, and",
+       "indent": true
+      },
+      {
+       "number": 11,
+       "text": "for a long time explorers did suppose it. Robert Falcon Scott,",
+       "indent": false
+      },
+      {
+       "number": 12,
+       "text": "who walked through one of the valleys in 1903, called it a",
+       "indent": false
+      },
+      {
+       "number": 13,
+       "text": "valley of the dead. He was mistaken. There are no trees, no",
+       "indent": false
+      },
+      {
+       "number": 14,
+       "text": "grass, and no nests, but there is life. Tiny worms called",
+       "indent": false
+      },
+      {
+       "number": 15,
+       "text": "nematodes live in the gravel. When conditions become unbearable",
+       "indent": false
+      },
+      {
+       "number": 16,
+       "text": "they dry themselves out almost completely, curl into coils, and",
+       "indent": false
+      },
+      {
+       "number": 17,
+       "text": "wait. Nothing about them then would suggest to an observer that",
+       "indent": false
+      },
+      {
+       "number": 18,
+       "text": "they were alive. In this state they can survive for years and",
+       "indent": false
+      },
+      {
+       "number": 19,
+       "text": "perhaps for decades. A little meltwater revives them within",
+       "indent": false
+      },
+      {
+       "number": 20,
+       "text": "hours.",
+       "indent": false
+      },
+      {
+       "number": 21,
+       "text": "Scientists study the valleys partly because they resemble the",
+       "indent": true
+      },
+      {
+       "number": 22,
+       "text": "surface of Mars. Both are cold, both are dry, and in both what",
+       "indent": false
+      },
+      {
+       "number": 23,
+       "text": "little water exists is mostly frozen. Instruments meant for",
+       "indent": false
+      },
+      {
+       "number": 24,
+       "text": "space have been tested there. If life can wait patiently in one",
+       "indent": false
+      },
+      {
+       "number": 25,
+       "text": "such place, they reason, it may be worth looking for in another.",
+       "indent": false
+      }
+     ],
+     "questions": [
+      {
+       "id": "T3-R-31",
+       "number": 31,
+       "type": "reading",
+       "stem_html": "The main idea of the passage is that",
+       "choices_html": [
+        "Mars is covered with worms",
+        "Antarctica is larger than the Sahara",
+        "explorers should avoid the Dry Valleys",
+        "a place that seems lifeless can support life in surprising ways",
+        "deserts are always hot"
+       ],
+       "answer": "D",
+       "solution_html": "The passage corrects the belief that the valleys are dead.",
+       "skill": "Main idea"
+      },
+      {
+       "id": "T3-R-32",
+       "number": 32,
+       "type": "reading",
+       "stem_html": "According to the passage, there is little snow in the Dry Valleys because",
+       "choices_html": [
+        "the ground is too warm",
+        "winds evaporate it",
+        "the sun melts it",
+        "it falls only on Mars",
+        "worms consume it"
+       ],
+       "answer": "B",
+       "solution_html": "“Fierce winds” remove nearly every trace.",
+       "skill": "Details"
+      },
+      {
+       "id": "T3-R-33",
+       "number": 33,
+       "type": "reading",
+       "stem_html": "Scott’s phrase is included mainly to show",
+       "choices_html": [
+        "that the valley was once a battlefield",
+        "that he was a careless explorer",
+        "how easily the life there can be missed",
+        "that many people had died there",
+        "how beautiful the valley was"
+       ],
+       "answer": "C",
+       "solution_html": "The next sentence is “He was mistaken.”",
+       "skill": "Main idea"
+      },
+      {
+       "id": "T3-R-34",
+       "number": 34,
+       "type": "reading",
+       "stem_html": "According to the passage, nematodes survive by<br>I. drying out<br>II. curling into coils<br>III. digging down to the ice",
+       "choices_html": [
+        "I only",
+        "III only",
+        "I and II only",
+        "II and III only",
+        "I, II, and III"
+       ],
+       "answer": "C",
+       "solution_html": "Drying and curling are described. Digging is not mentioned.",
+       "skill": "Details"
+      },
+      {
+       "id": "T3-R-35",
+       "number": 35,
+       "type": "reading",
+       "stem_html": "As used in line 19, “revives” most nearly means",
+       "choices_html": [
+        "brings back to activity",
+        "feeds too much",
+        "measures",
+        "remembers",
+        "washes away"
+       ],
+       "answer": "A",
+       "solution_html": "The worms wake from their dried state when water comes.",
+       "skill": "Language use"
+      }
+     ]
+    },
+    {
+     "id": "T3-R-P8",
+     "genre": "Argument",
+     "credit": "From the first inaugural address of Thomas Jefferson, 1801",
+     "is_poem": false,
+     "lines": [
+      {
+       "number": 1,
+       "text": "All, too, will bear in mind this sacred principle, that though",
+       "indent": true
+      },
+      {
+       "number": 2,
+       "text": "the will of the majority is in all cases to prevail, that will",
+       "indent": false
+      },
+      {
+       "number": 3,
+       "text": "to be rightful must be reasonable; that the minority possess",
+       "indent": false
+      },
+      {
+       "number": 4,
+       "text": "their equal rights, which equal law must protect, and to violate",
+       "indent": false
+      },
+      {
+       "number": 5,
+       "text": "would be oppression. Let us, then, fellow citizens, unite with",
+       "indent": false
+      },
+      {
+       "number": 6,
+       "text": "one heart and one mind. Let us restore to social intercourse",
+       "indent": false
+      },
+      {
+       "number": 7,
+       "text": "that harmony and affection without which liberty and even life",
+       "indent": false
+      },
+      {
+       "number": 8,
+       "text": "itself are but dreary things. And let us reflect that, having",
+       "indent": false
+      },
+      {
+       "number": 9,
+       "text": "banished from our land that religious intolerance under which",
+       "indent": false
+      },
+      {
+       "number": 10,
+       "text": "mankind so long bled and suffered, we have yet gained little if",
+       "indent": false
+      },
+      {
+       "number": 11,
+       "text": "we countenance a political intolerance as despotic, as wicked,",
+       "indent": false
+      },
+      {
+       "number": 12,
+       "text": "and capable of as bitter and bloody persecutions. During the",
+       "indent": false
+      },
+      {
+       "number": 13,
+       "text": "throes and convulsions of the ancient world, during the",
+       "indent": false
+      },
+      {
+       "number": 14,
+       "text": "agonizing spasms of infuriated man, seeking through blood and",
+       "indent": false
+      },
+      {
+       "number": 15,
+       "text": "slaughter his long-lost liberty, it was not wonderful that the",
+       "indent": false
+      },
+      {
+       "number": 16,
+       "text": "agitation of the billows should reach even this distant and",
+       "indent": false
+      },
+      {
+       "number": 17,
+       "text": "peaceful shore; that this should be more felt and feared by some",
+       "indent": false
+      },
+      {
+       "number": 18,
+       "text": "and less by others, and should divide opinions as to measures of",
+       "indent": false
+      },
+      {
+       "number": 19,
+       "text": "safety. But every difference of opinion is not a difference of",
+       "indent": false
+      },
+      {
+       "number": 20,
+       "text": "principle. We have called by different names brethren of the",
+       "indent": false
+      },
+      {
+       "number": 21,
+       "text": "same principle. We are all Republicans, we are all Federalists.",
+       "indent": false
+      },
+      {
+       "number": 22,
+       "text": "If there be any among us who would wish to dissolve this Union",
+       "indent": false
+      },
+      {
+       "number": 23,
+       "text": "or to change its republican form, let them stand undisturbed as",
+       "indent": false
+      },
+      {
+       "number": 24,
+       "text": "monuments of the safety with which error of opinion may be",
+       "indent": false
+      },
+      {
+       "number": 25,
+       "text": "tolerated where reason is left free to combat it.",
+       "indent": false
+      }
+     ],
+     "questions": [
+      {
+       "id": "T3-R-36",
+       "number": 36,
+       "type": "reading",
+       "stem_html": "The main purpose of the passage is to",
+       "choices_html": [
+        "describe the wars of the ancient world",
+        "explain how votes are counted",
+        "defend a particular religion",
+        "demand a new form of government",
+        "urge people who disagree about politics to live in harmony"
+       ],
+       "answer": "E",
+       "solution_html": "“Let us, then, fellow citizens, unite with one heart and one mind.”",
+       "skill": "Author's purpose and tone"
+      },
+      {
+       "id": "T3-R-37",
+       "number": 37,
+       "type": "reading",
+       "stem_html": "According to the passage, the will of the majority is rightful only when it is",
+       "choices_html": [
+        "approved by a king",
+        "reasonable",
+        "written down",
+        "unanimous",
+        "popular abroad"
+       ],
+       "answer": "B",
+       "solution_html": "“That will to be rightful must be reasonable,” and the minority keep their equal rights.",
+       "skill": "Details"
+      },
+      {
+       "id": "T3-R-38",
+       "number": 38,
+       "type": "reading",
+       "stem_html": "In the context of the passage, “countenance” (line 11) most nearly means",
+       "choices_html": [
+        "face",
+        "oppose",
+        "permit",
+        "imagine",
+        "count"
+       ],
+       "answer": "C",
+       "solution_html": "Little is gained if people end religious intolerance but allow political intolerance.",
+       "skill": "Language use"
+      },
+      {
+       "id": "T3-R-39",
+       "number": 39,
+       "type": "reading",
+       "stem_html": "The author most likely uses the phrase “the agitation of the billows” in line 16 to",
+       "choices_html": [
+        "compare distant troubles to waves that reach a far shore",
+        "show that the nation is an island",
+        "describe the beauty of the coast",
+        "warn sailors about storms",
+        "criticize travel by sea"
+       ],
+       "answer": "A",
+       "solution_html": "The waves of struggles elsewhere “should reach even this distant and peaceful shore.”",
+       "skill": "Language use"
+      },
+      {
+       "id": "T3-R-40",
+       "number": 40,
+       "type": "reading",
+       "stem_html": "What can be inferred about the author’s view of people who wish to break up the Union?",
+       "choices_html": [
+        "They are probably right.",
+        "They should be put in prison.",
+        "They should move to another country.",
+        "They can be left alone, because free debate will answer them.",
+        "They do not really exist."
+       ],
+       "answer": "D",
+       "solution_html": "Let them “stand undisturbed”: error can be tolerated “where reason is left free to combat it.”",
+       "skill": "Inference"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "T3-B2",
+   "order": null,
+   "kind": "break",
+   "title": "Scheduled break",
+   "minutes": 10
+  },
+  {
+   "id": "T3-V",
+   "order": 4,
+   "kind": "verbal",
+   "title": "Verbal",
+   "minutes": 30,
+   "scored": true,
+   "questions": [
+    {
+     "id": "T3-V-1",
+     "number": 1,
+     "type": "synonym",
+     "stem_html": "KEEN",
+     "choices_html": [
+      "brief",
+      "likable",
+      "slick",
+      "high-class",
+      "eager"
+     ],
+     "answer": "E",
+     "solution_html": "keen means eager",
+     "skill": "Synonyms"
+    },
+    {
+     "id": "T3-V-2",
+     "number": 2,
+     "type": "synonym",
+     "stem_html": "ADJACENT",
+     "choices_html": [
+      "next to",
+      "insightful",
+      "destructive",
+      "adaptable",
+      "weird"
+     ],
+     "answer": "A",
+     "solution_html": "adjacent means next to",
+     "skill": "Synonyms"
+    },
+    {
+     "id": "T3-V-3",
+     "number": 3,
+     "type": "synonym",
+     "stem_html": "MOTIVE",
+     "choices_html": [
+      "beginner",
+      "reason",
+      "bottomless pit",
+      "honor",
+      "shortage"
+     ],
+     "answer": "B",
+     "solution_html": "motive means reason",
+     "skill": "Synonyms"
+    },
+    {
+     "id": "T3-V-4",
+     "number": 4,
+     "type": "synonym",
+     "stem_html": "SUBMISSIVE",
+     "choices_html": [
+      "underwater",
+      "toxic",
+      "miniature",
+      "meek",
+      "merciless"
+     ],
+     "answer": "D",
+     "solution_html": "submissive: giving in to others",
+     "skill": "Synonyms"
+    },
+    {
+     "id": "T3-V-5",
+     "number": 5,
+     "type": "synonym",
+     "stem_html": "VERSATILE",
+     "choices_html": [
+      "poetic",
+      "persistent",
+      "noticeable",
+      "shrewd",
+      "adaptable"
+     ],
+     "answer": "E",
+     "solution_html": "versatile: able to do many things",
+     "skill": "Synonyms"
+    },
+    {
+     "id": "T3-V-6",
+     "number": 6,
+     "type": "synonym",
+     "stem_html": "SKEPTIC",
+     "choices_html": [
+      "uproar",
+      "believer",
+      "reviewer",
+      "doubter",
+      "building"
+     ],
+     "answer": "D",
+     "solution_html": "skeptic: person who doubts",
+     "skill": "Synonyms"
+    },
+    {
+     "id": "T3-V-7",
+     "number": 7,
+     "type": "synonym",
+     "stem_html": "JEOPARDIZE",
+     "choices_html": [
+      "accuse",
+      "ramble",
+      "introduce",
+      "endanger",
+      "isolate"
+     ],
+     "answer": "D",
+     "solution_html": "jeopardize means endanger",
+     "skill": "Synonyms"
+    },
+    {
+     "id": "T3-V-8",
+     "number": 8,
+     "type": "synonym",
+     "stem_html": "FEIGN",
+     "choices_html": [
+      "display",
+      "soften",
+      "fake",
+      "back",
+      "faint"
+     ],
+     "answer": "C",
+     "solution_html": "feign: pretend",
+     "skill": "Synonyms"
+    },
+    {
+     "id": "T3-V-9",
+     "number": 9,
+     "type": "synonym",
+     "stem_html": "NOMAD",
+     "choices_html": [
+      "guide",
+      "wanderer",
+      "landscape",
+      "farmer",
+      "honor"
+     ],
+     "answer": "B",
+     "solution_html": "nomad: person with no fixed home",
+     "skill": "Synonyms"
+    },
+    {
+     "id": "T3-V-10",
+     "number": 10,
+     "type": "synonym",
+     "stem_html": "OBTUSE",
+     "choices_html": [
+      "wide",
+      "nasty",
+      "sensible",
+      "jumpy",
+      "dim-witted"
+     ],
+     "answer": "E",
+     "solution_html": "obtuse: slow to understand",
+     "skill": "Synonyms"
+    },
+    {
+     "id": "T3-V-11",
+     "number": 11,
+     "type": "synonym",
+     "stem_html": "ASSIDUOUS",
+     "choices_html": [
+      "self-conscious",
+      "hardworking",
+      "sour",
+      "idle",
+      "poverty-stricken"
+     ],
+     "answer": "B",
+     "solution_html": "assiduous: constant in effort",
+     "skill": "Synonyms"
+    },
+    {
+     "id": "T3-V-12",
+     "number": 12,
+     "type": "synonym",
+     "stem_html": "NAIVE",
+     "choices_html": [
+      "local",
+      "unworldly",
+      "agreeable",
+      "wise",
+      "charmingly odd"
+     ],
+     "answer": "B",
+     "solution_html": "naive: lacking experience of the world",
+     "skill": "Synonyms"
+    },
+    {
+     "id": "T3-V-13",
+     "number": 13,
+     "type": "synonym",
+     "stem_html": "LISTLESS",
+     "choices_html": [
+      "spiritless",
+      "measly",
+      "self-denying",
+      "bookish",
+      "without order"
+     ],
+     "answer": "A",
+     "solution_html": "listless: without interest or energy",
+     "skill": "Synonyms"
+    },
+    {
+     "id": "T3-V-14",
+     "number": 14,
+     "type": "synonym",
+     "stem_html": "CANDID",
+     "choices_html": [
+      "slick",
+      "frank",
+      "persistent",
+      "sweet",
+      "so-so"
+     ],
+     "answer": "B",
+     "solution_html": "candid: open and honest",
+     "skill": "Synonyms"
+    },
+    {
+     "id": "T3-V-15",
+     "number": 15,
+     "type": "synonym",
+     "stem_html": "DILIGENT",
+     "choices_html": [
+      "unhurried",
+      "gentle",
+      "industrious",
+      "skeletal",
+      "snobbish"
+     ],
+     "answer": "C",
+     "solution_html": "diligent: working carefully and steadily",
+     "skill": "Synonyms"
+    },
+    {
+     "id": "T3-V-16",
+     "number": 16,
+     "type": "synonym",
+     "stem_html": "CUNNING",
+     "choices_html": [
+      "disadvantaged",
+      "charming",
+      "self-conscious",
+      "crafty",
+      "unworldly"
+     ],
+     "answer": "D",
+     "solution_html": "cunning: clever in a sly way",
+     "skill": "Synonyms"
+    },
+    {
+     "id": "T3-V-17",
+     "number": 17,
+     "type": "synonym",
+     "stem_html": "AMENABLE",
+     "choices_html": [
+      "amused",
+      "cowardly",
+      "agreeable",
+      "determined",
+      "wordy"
+     ],
+     "answer": "C",
+     "solution_html": "amenable: willing to agree or be led",
+     "skill": "Synonyms"
+    },
+    {
+     "id": "T3-V-18",
+     "number": 18,
+     "type": "synonym",
+     "stem_html": "ACCRUE",
+     "choices_html": [
+      "counterfeit",
+      "veil",
+      "accuse",
+      "accumulate",
+      "shorten"
+     ],
+     "answer": "D",
+     "solution_html": "accrue: build up over time",
+     "skill": "Synonyms"
+    },
+    {
+     "id": "T3-V-19",
+     "number": 19,
+     "type": "synonym",
+     "stem_html": "SENTINEL",
+     "choices_html": [
+      "messenger",
+      "building",
+      "guard",
+      "vocabulary",
+      "general"
+     ],
+     "answer": "C",
+     "solution_html": "sentinel: person who keeps watch",
+     "skill": "Synonyms"
+    },
+    {
+     "id": "T3-V-20",
+     "number": 20,
+     "type": "synonym",
+     "stem_html": "SUPPLE",
+     "choices_html": [
+      "plentiful",
+      "limber",
+      "forward",
+      "persistent",
+      "lifeless"
+     ],
+     "answer": "B",
+     "solution_html": "supple: bending easily",
+     "skill": "Synonyms"
+    },
+    {
+     "id": "T3-V-21",
+     "number": 21,
+     "type": "synonym",
+     "stem_html": "EPITHET",
+     "choices_html": [
+      "initial",
+      "uproar",
+      "descriptive name",
+      "paragraph",
+      "hermit"
+     ],
+     "answer": "C",
+     "solution_html": "epithet: word or phrase that describes a person",
+     "skill": "Synonyms"
+    },
+    {
+     "id": "T3-V-22",
+     "number": 22,
+     "type": "synonym",
+     "stem_html": "FABRICATE",
+     "choices_html": [
+      "give in",
+      "ramble",
+      "stop",
+      "weave",
+      "concoct"
+     ],
+     "answer": "E",
+     "solution_html": "fabricate: invent, make up",
+     "skill": "Synonyms"
+    },
+    {
+     "id": "T3-V-23",
+     "number": 23,
+     "type": "synonym",
+     "stem_html": "DISTORT",
+     "choices_html": [
+      "veil",
+      "allow",
+      "return",
+      "misrepresent",
+      "guess"
+     ],
+     "answer": "D",
+     "solution_html": "distort: twist out of true shape",
+     "skill": "Synonyms"
+    },
+    {
+     "id": "T3-V-24",
+     "number": 24,
+     "type": "synonym",
+     "stem_html": "ALLAY",
+     "choices_html": [
+      "put to rest",
+      "vary",
+      "yell at",
+      "stash",
+      "infer"
+     ],
+     "answer": "A",
+     "solution_html": "allay means put to rest",
+     "skill": "Synonyms"
+    },
+    {
+     "id": "T3-V-25",
+     "number": 25,
+     "type": "synonym",
+     "stem_html": "ERUDITE",
+     "choices_html": [
+      "learned",
+      "furious",
+      "rude",
+      "double-edged",
+      "unworldly"
+     ],
+     "answer": "A",
+     "solution_html": "erudite: having great knowledge from study",
+     "skill": "Synonyms"
+    },
+    {
+     "id": "T3-V-26",
+     "number": 26,
+     "type": "synonym",
+     "stem_html": "STUDIOUS",
+     "choices_html": [
+      "spiritless",
+      "stubborn",
+      "commonplace",
+      "bookish",
+      "high-spirited"
+     ],
+     "answer": "D",
+     "solution_html": "studious: spending time on study",
+     "skill": "Synonyms"
+    },
+    {
+     "id": "T3-V-27",
+     "number": 27,
+     "type": "synonym",
+     "stem_html": "CONNOISSEUR",
+     "choices_html": [
+      "apprentice",
+      "guess",
+      "expert",
+      "devastation",
+      "diner"
+     ],
+     "answer": "C",
+     "solution_html": "connoisseur: expert judge of art, food or taste",
+     "skill": "Synonyms"
+    },
+    {
+     "id": "T3-V-28",
+     "number": 28,
+     "type": "synonym",
+     "stem_html": "GUILELESS",
+     "choices_html": [
+      "innocent",
+      "guilty",
+      "pungent",
+      "dreary",
+      "odd"
+     ],
+     "answer": "A",
+     "solution_html": "guileless: without trickery",
+     "skill": "Synonyms"
+    },
+    {
+     "id": "T3-V-29",
+     "number": 29,
+     "type": "synonym",
+     "stem_html": "ARTISAN",
+     "choices_html": [
+      "tourist",
+      "calmness",
+      "contradiction",
+      "collector",
+      "craftsman"
+     ],
+     "answer": "E",
+     "solution_html": "artisan: skilled worker with the hands",
+     "skill": "Synonyms"
+    },
+    {
+     "id": "T3-V-30",
+     "number": 30,
+     "type": "synonym",
+     "stem_html": "STRINGENT",
+     "choices_html": [
+      "complicated",
+      "run-down",
+      "compact",
+      "strict",
+      "domineering"
+     ],
+     "answer": "D",
+     "solution_html": "stringent means strict",
+     "skill": "Synonyms"
+    },
+    {
+     "id": "T3-V-31",
+     "number": 31,
+     "type": "analogy",
+     "stem_html": "Shell is to egg as",
+     "choices_html": [
+      "broom is to sweep",
+      "paint is to wall",
+      "dove is to peace",
+      "rocket is to space",
+      "odometer is to distance"
+     ],
+     "answer": "B",
+     "solution_html": "Link: an outer covering to what it covers. Shell : egg = paint : wall.",
+     "skill": "Analogies"
+    },
+    {
+     "id": "T3-V-32",
+     "number": 32,
+     "type": "analogy",
+     "stem_html": "Chain is to bondage as",
+     "choices_html": [
+      "waltz is to dance",
+      "victory is to laurel",
+      "armor is to wound",
+      "crust is to pie",
+      "dove is to peace"
+     ],
+     "answer": "E",
+     "solution_html": "Link: a symbol to what it stands for. Chain : bondage = dove : peace.",
+     "skill": "Analogies"
+    },
+    {
+     "id": "T3-V-33",
+     "number": 33,
+     "type": "analogy",
+     "stem_html": "Meticulous is to careful as",
+     "choices_html": [
+      "sleepy is to bed",
+      "wet is to rain",
+      "quiet is to loud",
+      "famished is to hungry",
+      "lazy is to active"
+     ],
+     "answer": "D",
+     "solution_html": "Link: extreme form to ordinary form. Meticulous : careful = famished : hungry.",
+     "skill": "Analogies"
+    },
+    {
+     "id": "T3-V-34",
+     "number": 34,
+     "type": "analogy",
+     "stem_html": "Lantern is to illuminate as",
+     "choices_html": [
+      "pen is to paper",
+      "knife is to cut",
+      "candle is to wax",
+      "chair is to wood",
+      "bell is to tower"
+     ],
+     "answer": "B",
+     "solution_html": "Link: object to its use. Lantern : illuminate = knife : cut.",
+     "skill": "Analogies"
+    },
+    {
+     "id": "T3-V-35",
+     "number": 35,
+     "type": "analogy",
+     "stem_html": "Novice is to experience as",
+     "choices_html": [
+      "pauper is to wealth",
+      "judge is to fairness",
+      "dancer is to grace",
+      "leader is to followers",
+      "soldier is to uniform"
+     ],
+     "answer": "A",
+     "solution_html": "Link: person to what they lack. Novice : experience = pauper : wealth.",
+     "skill": "Analogies"
+    },
+    {
+     "id": "T3-V-36",
+     "number": 36,
+     "type": "analogy",
+     "stem_html": "Critic is to evaluate as",
+     "choices_html": [
+      "spy is to observe",
+      "decide is to arbitrator",
+      "foreman is to workers",
+      "scientist is to laboratory",
+      "liar is to honesty"
+     ],
+     "answer": "A",
+     "solution_html": "Link: a person to what that person does. Critic : evaluate = spy : observe.",
+     "skill": "Analogies"
+    },
+    {
+     "id": "T3-V-37",
+     "number": 37,
+     "type": "analogy",
+     "stem_html": "Sheep is to flock as",
+     "choices_html": [
+      "compass is to navigator",
+      "lion is to strength",
+      "shovel is to dig",
+      "cub is to bear",
+      "singer is to choir"
+     ],
+     "answer": "E",
+     "solution_html": "Link: one member to its group. Sheep : flock = singer : choir.",
+     "skill": "Analogies"
+    },
+    {
+     "id": "T3-V-38",
+     "number": 38,
+     "type": "analogy",
+     "stem_html": "Rabbit is to burrow as",
+     "choices_html": [
+      "trowel is to mason",
+      "grape is to wine",
+      "tadpole is to frog",
+      "hygrometer is to humidity",
+      "spider is to web"
+     ],
+     "answer": "E",
+     "solution_html": "Link: a creature or person to its dwelling. Rabbit : burrow = spider : web.",
+     "skill": "Analogies"
+    },
+    {
+     "id": "T3-V-39",
+     "number": 39,
+     "type": "analogy",
+     "stem_html": "Skeptic is to doubt as",
+     "choices_html": [
+      "optimist is to hope",
+      "traveler is to luggage",
+      "king is to throne",
+      "clown is to circus",
+      "student is to school"
+     ],
+     "answer": "A",
+     "solution_html": "Link: person to the feeling they are known for. Skeptic : doubt = optimist : hope.",
+     "skill": "Analogies"
+    },
+    {
+     "id": "T3-V-40",
+     "number": 40,
+     "type": "analogy",
+     "stem_html": "Poison is to death as",
+     "choices_html": [
+      "stillness is to motion",
+      "illness is to virus",
+      "hinder is to impede",
+      "lethargic is to energetic",
+      "exertion is to fatigue"
+     ],
+     "answer": "E",
+     "solution_html": "Link: a cause to its usual effect. Poison : death = exertion : fatigue.",
+     "skill": "Analogies"
+    },
+    {
+     "id": "T3-V-41",
+     "number": 41,
+     "type": "analogy",
+     "stem_html": "Hexagon is to shape as",
+     "choices_html": [
+      "stethoscope is to physician",
+      "insurance is to loss",
+      "hurricane is to storm",
+      "saying is to proverb",
+      "seismograph is to earthquake"
+     ],
+     "answer": "C",
+     "solution_html": "Link: a specific kind to its general class. Hexagon : shape = hurricane : storm.",
+     "skill": "Analogies"
+    },
+    {
+     "id": "T3-V-42",
+     "number": 42,
+     "type": "analogy",
+     "stem_html": "Deceitful is to trust as",
+     "choices_html": [
+      "friendly is to visit",
+      "hungry is to cook",
+      "intimidating is to approach",
+      "rich is to spend",
+      "funny is to joke"
+     ],
+     "answer": "C",
+     "solution_html": "Link: quality that makes people not do this. Deceitful : trust = intimidating : approach.",
+     "skill": "Analogies"
+    },
+    {
+     "id": "T3-V-43",
+     "number": 43,
+     "type": "analogy",
+     "stem_html": "Lengthen is to long as",
+     "choices_html": [
+      "soften is to pillow",
+      "weaken is to strong",
+      "hasten is to slow",
+      "brighten is to lamp",
+      "purify is to clean"
+     ],
+     "answer": "E",
+     "solution_html": "Link: action to the quality it produces. Lengthen : long = purify : clean.",
+     "skill": "Analogies"
+    },
+    {
+     "id": "T3-V-44",
+     "number": 44,
+     "type": "analogy",
+     "stem_html": "Sterilize is to pure as",
+     "choices_html": [
+      "strong is to fortify",
+      "tangible is to touch",
+      "dehydrate is to dry",
+      "immortal is to die",
+      "transparent is to opaque"
+     ],
+     "answer": "C",
+     "solution_html": "Link: an action to the quality it produces. Sterilize : pure = dehydrate : dry.",
+     "skill": "Analogies"
+    },
+    {
+     "id": "T3-V-45",
+     "number": 45,
+     "type": "analogy",
+     "stem_html": "Car is to road as",
+     "choices_html": [
+      "steel is to girder",
+      "scales is to justice",
+      "brake is to stop",
+      "elevator is to shaft",
+      "fur is to bear"
+     ],
+     "answer": "D",
+     "solution_html": "Link: a vehicle to what it travels on or through. Car : road = elevator : shaft.",
+     "skill": "Analogies"
+    },
+    {
+     "id": "T3-V-46",
+     "number": 46,
+     "type": "analogy",
+     "stem_html": "Tremble is to fear as",
+     "choices_html": [
+      "timid is to bold",
+      "motionless is to move",
+      "permit is to forbid",
+      "navigable is to sail",
+      "pout is to annoyance"
+     ],
+     "answer": "E",
+     "solution_html": "Link: an action to the feeling it shows. Tremble : fear = pout : annoyance.",
+     "skill": "Analogies"
+    },
+    {
+     "id": "T3-V-47",
+     "number": 47,
+     "type": "analogy",
+     "stem_html": "Stillness is to motion as",
+     "choices_html": [
+      "enlarge is to big",
+      "virus is to illness",
+      "ignorance is to knowledge",
+      "bow is to respect",
+      "stroll is to walk"
+     ],
+     "answer": "C",
+     "solution_html": "Link: a condition to what is missing from it. Stillness : motion = ignorance : knowledge.",
+     "skill": "Analogies"
+    },
+    {
+     "id": "T3-V-48",
+     "number": 48,
+     "type": "analogy",
+     "stem_html": "Rake is to gardener as",
+     "choices_html": [
+      "baton is to conductor",
+      "owl is to wisdom",
+      "flour is to bread",
+      "shell is to egg",
+      "judge is to gavel"
+     ],
+     "answer": "A",
+     "solution_html": "Link: a tool to the person who uses it. Rake : gardener = baton : conductor.",
+     "skill": "Analogies"
+    },
+    {
+     "id": "T3-V-49",
+     "number": 49,
+     "type": "analogy",
+     "stem_html": "Antidote is to poison as",
+     "choices_html": [
+      "hangar is to airplanes",
+      "umbrella is to rain",
+      "altimeter is to height",
+      "thread is to cloth",
+      "measles is to disease"
+     ],
+     "answer": "B",
+     "solution_html": "Link: a thing to what it protects against. Antidote : poison = umbrella : rain.",
+     "skill": "Analogies"
+    },
+    {
+     "id": "T3-V-50",
+     "number": 50,
+     "type": "analogy",
+     "stem_html": "Like is to adore as",
+     "choices_html": [
+      "ascend is to descend",
+      "damp is to drenched",
+      "curable is to heal",
+      "barren is to fertile",
+      "blind is to see"
+     ],
+     "answer": "B",
+     "solution_html": "Link: a mild form to a much stronger form. Like : adore = damp : drenched.",
+     "skill": "Analogies"
+    },
+    {
+     "id": "T3-V-51",
+     "number": 51,
+     "type": "analogy",
+     "stem_html": "Protractor is to angle as",
+     "choices_html": [
+      "hygrometer is to humidity",
+      "vase is to flowers",
+      "train is to track",
+      "hexagon is to shape",
+      "insurance is to loss"
+     ],
+     "answer": "A",
+     "solution_html": "Link: an instrument to what it measures. Protractor : angle = hygrometer : humidity.",
+     "skill": "Analogies"
+    },
+    {
+     "id": "T3-V-52",
+     "number": 52,
+     "type": "analogy",
+     "stem_html": "Portable is to carry as",
+     "choices_html": [
+      "sail is to navigable",
+      "yawn is to boredom",
+      "soluble is to dissolve",
+      "stubborn is to yield",
+      "vanquish is to defeat"
+     ],
+     "answer": "C",
+     "solution_html": "Link: a quality to what can be done to the thing. Portable : carry = soluble : dissolve.",
+     "skill": "Analogies"
+    },
+    {
+     "id": "T3-V-53",
+     "number": 53,
+     "type": "analogy",
+     "stem_html": "Applaud is to approval as",
+     "choices_html": [
+      "walk is to distance",
+      "clap is to hands",
+      "run is to race",
+      "frown is to displeasure",
+      "write is to letter"
+     ],
+     "answer": "D",
+     "solution_html": "Link: action to the feeling it shows. Applaud : approval = frown : displeasure.",
+     "skill": "Analogies"
+    },
+    {
+     "id": "T3-V-54",
+     "number": 54,
+     "type": "analogy",
+     "stem_html": "Album is to photographs as",
+     "choices_html": [
+      "laurel is to victory",
+      "crane is to lift",
+      "ruler is to length",
+      "anvil is to blacksmith",
+      "sheath is to sword"
+     ],
+     "answer": "E",
+     "solution_html": "Link: a container to what it holds. Album : photographs = sheath : sword.",
+     "skill": "Analogies"
+    },
+    {
+     "id": "T3-V-55",
+     "number": 55,
+     "type": "analogy",
+     "stem_html": "Erosion is to soil as depreciation is to",
+     "choices_html": [
+      "metal",
+      "value",
+      "time",
+      "interest",
+      "bank"
+     ],
+     "answer": "B",
+     "solution_html": "Link: gradual loss of. Erosion : soil = depreciation : value.",
+     "skill": "Analogies"
+    },
+    {
+     "id": "T3-V-56",
+     "number": 56,
+     "type": "analogy",
+     "stem_html": "Astronomer is to observatory as",
+     "choices_html": [
+      "historian is to past",
+      "amnesiac is to memory",
+      "theater is to actor",
+      "miner is to quarry",
+      "potter is to vase"
+     ],
+     "answer": "D",
+     "solution_html": "Link: a person to the place where that person works. Astronomer : observatory = miner : quarry.",
+     "skill": "Analogies"
+    },
+    {
+     "id": "T3-V-57",
+     "number": 57,
+     "type": "analogy",
+     "stem_html": "Pioneer is to follow as",
+     "choices_html": [
+      "leader is to obey",
+      "soldier is to march",
+      "teacher is to explain",
+      "swimmer is to float",
+      "judge is to decide"
+     ],
+     "answer": "A",
+     "solution_html": "Link: person to what they do not do. Pioneer : follow = leader : obey.",
+     "skill": "Analogies"
+    },
+    {
+     "id": "T3-V-58",
+     "number": 58,
+     "type": "analogy",
+     "stem_html": "Shovel is to dig as",
+     "choices_html": [
+      "silo is to grain",
+      "crane is to lift",
+      "coat is to cold",
+      "rind is to melon",
+      "fox is to cunning"
+     ],
+     "answer": "B",
+     "solution_html": "Link: a tool to what it is used to do. Shovel : dig = crane : lift.",
+     "skill": "Analogies"
+    },
+    {
+     "id": "T3-V-59",
+     "number": 59,
+     "type": "analogy",
+     "stem_html": "Bigot is to tolerance as",
+     "choices_html": [
+      "liar is to honesty",
+      "chef is to meal",
+      "nomad is to wander",
+      "hero is to courage",
+      "principal is to school"
+     ],
+     "answer": "A",
+     "solution_html": "Link: a person to the quality that person lacks. Bigot : tolerance = liar : honesty.",
+     "skill": "Analogies"
+    },
+    {
+     "id": "T3-V-60",
+     "number": 60,
+     "type": "analogy",
+     "stem_html": "Compliment is to insult as",
+     "choices_html": [
+      "laugh is to smile",
+      "give is to present",
+      "reward is to punish",
+      "praise is to commend",
+      "gift is to wrap"
+     ],
+     "answer": "C",
+     "solution_html": "Link: opposites. Compliment : insult = reward : punish.",
+     "skill": "Analogies"
+    }
+   ]
+  },
+  {
+   "id": "T3-Q2",
+   "order": 5,
+   "kind": "quantitative",
+   "title": "Quantitative 2",
+   "minutes": 30,
+   "scored": true,
+   "questions": [
+    {
+     "id": "T3-Q2-1",
+     "number": 1,
+     "type": "maths",
+     "stem_html": "What is the slope of the line that passes through (−1, 5) and (3, −3)?",
+     "figure_html": null,
+     "figure_note": null,
+     "choices_html": [
+      "−2",
+      "−1",
+      "−<span class=\"f\"><span>1</span><span>2</span></span>",
+      "<span class=\"f\"><span>1</span><span>2</span></span>",
+      "2"
+     ],
+     "answer": "A",
+     "solution_html": "Rise over run: −8 ÷ 4 = −2.",
+     "skill": "Slope and lines",
+     "area": "Algebra",
+     "pattern": "D8",
+     "difficulty": 1
+    },
+    {
+     "id": "T3-Q2-2",
+     "number": 2,
+     "type": "maths",
+     "stem_html": "In the figure, the two angles form a straight line. What is the value of <i>x</i>?",
+     "figure_html": "<svg class=\"fig \" viewBox=\"0 0 230 96\" width=\"230\" height=\"96\" role=\"img\"><line class=\"s\" x1=\"10\" y1=\"80\" x2=\"220\" y2=\"80\"/><line class=\"s\" x1=\"115\" y1=\"80\" x2=\"154\" y2=\"12.5\"/><text class=\"t\" x=\"80\" y=\"70\" text-anchor=\"middle\">4<tspan font-style=\"italic\">x</tspan>°</text><text class=\"t\" x=\"178\" y=\"68\" text-anchor=\"middle\">(<tspan font-style=\"italic\">x</tspan> + 30)°</text></svg>",
+     "figure_note": null,
+     "choices_html": [
+      "12",
+      "30",
+      "36",
+      "38",
+      "120"
+     ],
+     "answer": "B",
+     "solution_html": "4<i>x</i> + <i>x</i> + 30 = 180, so 5<i>x</i> = 150 and <i>x</i> = 30.",
+     "skill": "Angles",
+     "area": "Geometry and measurement",
+     "pattern": "D1",
+     "difficulty": 1
+    },
+    {
+     "id": "T3-Q2-3",
+     "number": 3,
+     "type": "maths",
+     "stem_html": "If 5<sup><i>x</i></sup> × 5<sup>4</sup> = 5<sup>11</sup>, what is the value of <i>x</i>?",
+     "figure_html": null,
+     "figure_note": null,
+     "choices_html": [
+      "44",
+      "15",
+      "8",
+      "7",
+      "<span class=\"f\"><span>11</span><span>4</span></span>"
+     ],
+     "answer": "D",
+     "solution_html": "Powers of the same base add: <i>x</i> + 4 = 11, so <i>x</i> = 7.",
+     "skill": "Exponents",
+     "area": "Algebra",
+     "pattern": "A7",
+     "difficulty": 1
+    },
+    {
+     "id": "T3-Q2-4",
+     "number": 4,
+     "type": "maths",
+     "stem_html": "18 − 3(2² + 1) ÷ 5 =",
+     "figure_html": null,
+     "figure_note": null,
+     "choices_html": [
+      "0",
+      "3",
+      "15",
+      "17.4",
+      "75"
+     ],
+     "answer": "C",
+     "solution_html": "Bracket = 5. Then 3 × 5 ÷ 5 = 3, and 18 − 3 = 15. Don't start with 18 − 3.",
+     "skill": "Order of operations",
+     "area": "Numbers and operations",
+     "pattern": "G4",
+     "difficulty": 1
+    },
+    {
+     "id": "T3-Q2-5",
+     "number": 5,
+     "type": "maths",
+     "stem_html": "0.4 is what percent of 8?",
+     "figure_html": null,
+     "figure_note": null,
+     "choices_html": [
+      "5%",
+      "20%",
+      "50%",
+      "0.5%",
+      "0.05%"
+     ],
+     "answer": "A",
+     "solution_html": "0.4 ÷ 8 = 0.05 = 5%.",
+     "skill": "Rates, ratios and percentages",
+     "area": "Algebra",
+     "pattern": "B2",
+     "difficulty": 2
+    },
+    {
+     "id": "T3-Q2-6",
+     "number": 6,
+     "type": "maths",
+     "stem_html": "The circle shown has center O and radius 9. What is the area of the shaded sector?",
+     "figure_html": "<svg class=\"fig \" viewBox=\"0 0 150 150\" width=\"150\" height=\"150\" role=\"img\"><circle class=\"s\" cx=\"75\" cy=\"75\" r=\"64\"/><path class=\"sh\" d=\"M75 75L138 63.9A64 64 0 0 0 75 11Z\"/><text class=\"t\" x=\"66\" y=\"88\" text-anchor=\"middle\">O</text><text class=\"t\" x=\"91.7\" y=\"59.1\" text-anchor=\"middle\">80°</text></svg>",
+     "figure_note": null,
+     "choices_html": [
+      "27π",
+      "18π",
+      "4π",
+      "81π",
+      "9π"
+     ],
+     "answer": "B",
+     "solution_html": "80/360 = <span class=\"f\"><span>2</span><span>9</span></span> of the circle. <span class=\"f\"><span>2</span><span>9</span></span> × 81π = 18π.",
+     "skill": "Area",
+     "area": "Geometry and measurement",
+     "pattern": "G11",
+     "difficulty": 2
+    },
+    {
+     "id": "T3-Q2-7",
+     "number": 7,
+     "type": "maths",
+     "stem_html": "(3<i>x</i><sup>2</sup> + 2<i>x</i> − 7) − (4<i>x</i><sup>2</sup> − 5<i>x</i> + 2) =",
+     "figure_html": null,
+     "figure_note": null,
+     "choices_html": [
+      "−<i>x</i><sup>2</sup> + 7<i>x</i> − 5",
+      "7<i>x</i><sup>2</sup> − 3<i>x</i> − 5",
+      "−<i>x</i><sup>2</sup> − 3<i>x</i> − 5",
+      "−<i>x</i><sup>2</sup> − 3<i>x</i> − 9",
+      "−<i>x</i><sup>2</sup> + 7<i>x</i> − 9"
+     ],
+     "answer": "E",
+     "solution_html": "Change every sign in the second bracket, then collect like terms.",
+     "skill": "Polynomial and quadratic",
+     "area": "Algebra",
+     "pattern": "G6",
+     "difficulty": 2
+    },
+    {
+     "id": "T3-Q2-8",
+     "number": 8,
+     "type": "maths",
+     "stem_html": "What is the least positive integer by which 84 can be multiplied to give a perfect square?",
+     "figure_html": null,
+     "figure_note": null,
+     "choices_html": [
+      "21",
+      "12",
+      "7",
+      "4",
+      "3"
+     ],
+     "answer": "A",
+     "solution_html": "84 = 2² × 3 × 7. The 3 and the 7 each need a partner: 21.",
+     "skill": "Number sense and number theory",
+     "area": "Numbers and operations",
+     "pattern": "G3",
+     "difficulty": 3
+    },
+    {
+     "id": "T3-Q2-9",
+     "number": 9,
+     "type": "maths",
+     "stem_html": "What is the sum of the two solutions of <i>x</i><sup>2</sup> − 11<i>x</i> + 24 = 0?",
+     "figure_html": null,
+     "figure_note": null,
+     "choices_html": [
+      "−24",
+      "−11",
+      "5",
+      "11",
+      "24"
+     ],
+     "answer": "D",
+     "solution_html": "Factor: the solutions are 3 and 8. Their sum is 11.",
+     "skill": "Polynomial and quadratic",
+     "area": "Algebra",
+     "pattern": "G6",
+     "difficulty": 3
+    },
+    {
+     "id": "T3-Q2-10",
+     "number": 10,
+     "type": "maths",
+     "stem_html": "A cylinder has a diameter of 10 inches and a height of 8 inches. What is its volume, in cubic inches?",
+     "figure_html": null,
+     "figure_note": null,
+     "choices_html": [
+      "1600π",
+      "200π",
+      "800π",
+      "80π",
+      "40π"
+     ],
+     "answer": "B",
+     "solution_html": "Radius 5. π<i>r</i>²<i>h</i> = π × 25 × 8 = 200π.",
+     "skill": "Volume and surface area",
+     "area": "Geometry and measurement",
+     "pattern": "D7",
+     "difficulty": 2
+    },
+    {
+     "id": "T3-Q2-11",
+     "number": 11,
+     "type": "maths",
+     "stem_html": "<span class='bx'>5 more than half the square of <i>x</i> is 37.</span><br>Which of the following represents the statement in the box above?",
+     "figure_html": null,
+     "figure_note": null,
+     "choices_html": [
+      "5<i>x</i><sup>2</sup> + <span class=\"f\"><span>1</span><span>2</span></span> = 37",
+      "<span class=\"f\"><span>1</span><span>2</span></span>(<i>x</i> + 5)<sup>2</sup> = 37",
+      "<span class=\"f\"><span>1</span><span>2</span></span>(<i>x</i><sup>2</sup> + 5) = 37",
+      "(<span class=\"f\"><span>1</span><span>2</span></span><i>x</i>)<sup>2</sup> + 5 = 37",
+      "<span class=\"f\"><span>1</span><span>2</span></span><i>x</i><sup>2</sup> + 5 = 37"
+     ],
+     "answer": "E",
+     "solution_html": "Square <i>x</i> first, halve it, then add 5.",
+     "skill": "Word problems into equations",
+     "area": "Algebra",
+     "pattern": "C5",
+     "difficulty": 2
+    },
+    {
+     "id": "T3-Q2-12",
+     "number": 12,
+     "type": "maths",
+     "stem_html": "A class of 8 students has an average score of 90 on a test. A class of 16 students takes the same test, and the average score of all 24 students is 84. What is the average score of the class of 16?",
+     "figure_html": null,
+     "figure_note": null,
+     "choices_html": [
+      "87",
+      "84",
+      "83",
+      "81",
+      "78"
+     ],
+     "answer": "D",
+     "solution_html": "Total 24 × 84 = 2,016. Subtract 8 × 90 = 720, leaving 1,296. Divide by 16: 81.",
+     "skill": "Mean, median, mode, range",
+     "area": "Data analysis",
+     "pattern": "A2",
+     "difficulty": 3
+    },
+    {
+     "id": "T3-Q2-13",
+     "number": 13,
+     "type": "maths",
+     "stem_html": "If <i>x</i> ≠ −3, then <span class=\"f\"><span><i>x</i><sup>2</sup> − 9</span><span><i>x</i> + 3</span></span> =",
+     "figure_html": null,
+     "figure_note": null,
+     "choices_html": [
+      "<i>x</i>",
+      "<i>x</i> + 3",
+      "<i>x</i> − 9",
+      "<i>x</i><sup>2</sup> − 3",
+      "<i>x</i> − 3"
+     ],
+     "answer": "E",
+     "solution_html": "Factor the top: (<i>x</i> + 3)(<i>x</i> − 3). The <i>x</i> + 3 cancels.",
+     "skill": "Rational expressions",
+     "area": "Algebra",
+     "pattern": "H9",
+     "difficulty": 2
+    },
+    {
+     "id": "T3-Q2-14",
+     "number": 14,
+     "type": "maths",
+     "stem_html": "The midpoint of segment AB is (1, −1). If point A is at (−4, 5), what are the coordinates of point B?",
+     "figure_html": null,
+     "figure_note": null,
+     "choices_html": [
+      "(6, −7)",
+      "(−7, 6)",
+      "(5, −6)",
+      "(−3, 4)",
+      "(6, −9)"
+     ],
+     "answer": "A",
+     "solution_html": "Take the same step again from the midpoint: 5 in <i>x</i> and −6 in <i>y</i>, giving (6, −7).",
+     "skill": "Coordinate plane",
+     "area": "Geometry and measurement",
+     "pattern": "D8",
+     "difficulty": 2
+    },
+    {
+     "id": "T3-Q2-15",
+     "number": 15,
+     "type": "maths",
+     "stem_html": "How many integers <i>x</i> satisfy −7 &lt; 3<i>x</i> + 2 ≤ 14?",
+     "figure_html": null,
+     "figure_note": null,
+     "choices_html": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "21"
+     ],
+     "answer": "B",
+     "solution_html": "Subtract 2 and divide by 3: −3 &lt; <i>x</i> ≤ 4. The integers are −2 to 4: 7 of them.",
+     "skill": "Linear equations and systems",
+     "area": "Algebra",
+     "pattern": "C2",
+     "difficulty": 3
+    },
+    {
+     "id": "T3-Q2-16",
+     "number": 16,
+     "type": "maths",
+     "stem_html": "The average of <i>p</i>, <i>q</i>, and <i>r</i> is 20. The average of <i>p</i> and <i>q</i> is 17. What is the value of <i>r</i>?",
+     "figure_html": null,
+     "figure_note": null,
+     "choices_html": [
+      "3",
+      "20",
+      "23",
+      "26",
+      "37"
+     ],
+     "answer": "D",
+     "solution_html": "<i>p</i> + <i>q</i> + <i>r</i> = 60 and <i>p</i> + <i>q</i> = 34, so <i>r</i> = 26.",
+     "skill": "Mean, median, mode, range",
+     "area": "Data analysis",
+     "pattern": "A2",
+     "difficulty": 2
+    },
+    {
+     "id": "T3-Q2-17",
+     "number": 17,
+     "type": "maths",
+     "stem_html": "Two sides of a triangle have lengths 6 and 11. Which of the following could be the perimeter of the triangle?",
+     "figure_html": null,
+     "figure_note": null,
+     "choices_html": [
+      "17",
+      "22",
+      "25",
+      "34",
+      "36"
+     ],
+     "answer": "C",
+     "solution_html": "The third side is between 5 and 17, so the perimeter is between 22 and 34. Only 25 fits.",
+     "skill": "Length and perimeter",
+     "area": "Geometry and measurement",
+     "pattern": "D3",
+     "difficulty": 3
+    },
+    {
+     "id": "T3-Q2-18",
+     "number": 18,
+     "type": "maths",
+     "stem_html": "The sum of all the consecutive integers from −20 to <i>x</i>, inclusive, is 66. What is the value of <i>x</i>?",
+     "figure_html": null,
+     "figure_note": null,
+     "choices_html": [
+      "21",
+      "22",
+      "23",
+      "24",
+      "66"
+     ],
+     "answer": "C",
+     "solution_html": "−20 to 20 cancel to 0. Then 21 + 22 + 23 = 66, so <i>x</i> = 23.",
+     "skill": "Number sense and number theory",
+     "area": "Numbers and operations",
+     "pattern": "A1",
+     "difficulty": 3
+    },
+    {
+     "id": "T3-Q2-19",
+     "number": 19,
+     "type": "maths",
+     "stem_html": "What is the least integer greater than 10 that leaves a remainder of 2 when divided by 3, by 5, and by 7?",
+     "figure_html": null,
+     "figure_note": null,
+     "choices_html": [
+      "108",
+      "107",
+      "105",
+      "37",
+      "23"
+     ],
+     "answer": "B",
+     "solution_html": "The LCM of 3, 5 and 7 is 105. Add the remainder: 105 + 2 = 107.",
+     "skill": "Sequences and patterns",
+     "area": "Reasoning",
+     "pattern": "A3",
+     "difficulty": 4
+    },
+    {
+     "id": "T3-Q2-20",
+     "number": 20,
+     "type": "maths",
+     "stem_html": "Which of the following is equivalent to <i>x</i><sup>2</sup> + 5<i>x</i> − 24?",
+     "figure_html": null,
+     "figure_note": null,
+     "choices_html": [
+      "(<i>x</i> − 2)(<i>x</i> + 12)",
+      "(<i>x</i> − 4)(<i>x</i> + 6)",
+      "(<i>x</i> − 1)(<i>x</i> + 24)",
+      "(<i>x</i> − 8)(<i>x</i> + 3)",
+      "(<i>x</i> + 8)(<i>x</i> − 3)"
+     ],
+     "answer": "E",
+     "solution_html": "Find two numbers that multiply to −24 and add to 5: 8 and −3.",
+     "skill": "Factoring",
+     "area": "Algebra",
+     "pattern": "G6",
+     "difficulty": 2
+    },
+    {
+     "id": "T3-Q2-21",
+     "number": 21,
+     "type": "maths",
+     "stem_html": "What is the area of the triangle formed by the <i>x</i>-axis, the <i>y</i>-axis, and the line 2<i>x</i> + 5<i>y</i> = 20?",
+     "figure_html": null,
+     "figure_note": null,
+     "choices_html": [
+      "10",
+      "14",
+      "20",
+      "28",
+      "40"
+     ],
+     "answer": "C",
+     "solution_html": "The line meets the axes at (10, 0) and (0, 4). ½ × 10 × 4 = 20.",
+     "skill": "Slope and lines",
+     "area": "Algebra",
+     "pattern": "G8",
+     "difficulty": 4
+    },
+    {
+     "id": "T3-Q2-22",
+     "number": 22,
+     "type": "maths",
+     "stem_html": "The point (3, 5) is rotated 90° counterclockwise about the origin. What are the coordinates of its image?",
+     "figure_html": null,
+     "figure_note": null,
+     "choices_html": [
+      "(−5, 3)",
+      "(−3, 5)",
+      "(−3, −5)",
+      "(5, 3)",
+      "(5, −3)"
+     ],
+     "answer": "A",
+     "solution_html": "A 90° counterclockwise turn sends (<i>x</i>, <i>y</i>) to (−<i>y</i>, <i>x</i>).",
+     "skill": "Transformations",
+     "area": "Geometry and measurement",
+     "pattern": "G9",
+     "difficulty": 3
+    },
+    {
+     "id": "T3-Q2-23",
+     "number": 23,
+     "type": "maths",
+     "stem_html": "If <i>x</i> + <span class=\"f\"><span>1</span><span><i>x</i></span></span> = 5, what is the value of <i>x</i>² + <span class=\"f\"><span>1</span><span><i>x</i>²</span></span>?",
+     "figure_html": null,
+     "figure_note": null,
+     "choices_html": [
+      "10",
+      "21",
+      "23",
+      "25",
+      "27"
+     ],
+     "answer": "C",
+     "solution_html": "Square both sides: <i>x</i>² + 2 + 1/<i>x</i>² = 25. Subtract 2: 23.",
+     "skill": "Polynomial and quadratic",
+     "area": "Algebra",
+     "pattern": "C6",
+     "difficulty": 4
+    },
+    {
+     "id": "T3-Q2-24",
+     "number": 24,
+     "type": "maths",
+     "stem_html": "A set of numbers has a mean of 12 and a range of 8. Each number is multiplied by 3, and then 5 is added to each result. What is the range of the new set?",
+     "figure_html": null,
+     "figure_note": null,
+     "choices_html": [
+      "41",
+      "29",
+      "28",
+      "24",
+      "8"
+     ],
+     "answer": "D",
+     "solution_html": "Multiplying by 3 stretches the range to 24. Adding or subtracting the same amount shifts every number and leaves the range alone.",
+     "skill": "Mean, median, mode, range",
+     "area": "Data analysis",
+     "pattern": "E1",
+     "difficulty": 3
+    },
+    {
+     "id": "T3-Q2-25",
+     "number": 25,
+     "type": "maths",
+     "stem_html": "Three pears and four melons cost $19.30. Four pears and three melons cost $18.50. What is the total cost of one pear and one melon?",
+     "figure_html": null,
+     "figure_note": null,
+     "choices_html": [
+      "$37.80",
+      "$6.43",
+      "$6.30",
+      "$5.90",
+      "$5.40"
+     ],
+     "answer": "E",
+     "solution_html": "Add the two purchases: 7 of each cost $37.80. Divide by 7: $5.40.",
+     "skill": "Word problems into equations",
+     "area": "Algebra",
+     "pattern": "C3",
+     "difficulty": 4
+    }
+   ]
+  },
+  {
+   "id": "T3-X",
+   "order": 6,
+   "kind": "experimental",
+   "title": "Experimental",
+   "minutes": 15,
+   "scored": false,
+   "questions": [
+    {
+     "id": "T3-X-1",
+     "number": 1,
+     "type": "synonym",
+     "stem_html": "ZEALOUS",
+     "choices_html": [
+      "trembling",
+      "roomy",
+      "neglectful",
+      "fervent",
+      "jealous"
+     ],
+     "answer": "D",
+     "solution_html": "zealous: full of eager energy",
+     "skill": "Synonyms"
+    },
+    {
+     "id": "T3-X-2",
+     "number": 2,
+     "type": "synonym",
+     "stem_html": "RECLUSE",
+     "choices_html": [
+      "refuge",
+      "racket",
+      "guess",
+      "criminal",
+      "hermit"
+     ],
+     "answer": "E",
+     "solution_html": "recluse: person who lives alone",
+     "skill": "Synonyms"
+    },
+    {
+     "id": "T3-X-3",
+     "number": 3,
+     "type": "synonym",
+     "stem_html": "OBSEQUIOUS",
+     "choices_html": [
+      "clear-spoken",
+      "destructive",
+      "fawning",
+      "snobbish",
+      "following in order"
+     ],
+     "answer": "C",
+     "solution_html": "obsequious: too eager to please",
+     "skill": "Synonyms"
+    },
+    {
+     "id": "T3-X-4",
+     "number": 4,
+     "type": "analogy",
+     "stem_html": "Yawn is to boredom as",
+     "choices_html": [
+      "cheer is to enthusiasm",
+      "mute is to speak",
+      "indifference is to shrug",
+      "malleable is to shape",
+      "genuine is to fake"
+     ],
+     "answer": "A",
+     "solution_html": "Link: an action to the feeling it shows. Yawn : boredom = cheer : enthusiasm.",
+     "skill": "Analogies"
+    },
+    {
+     "id": "T3-X-5",
+     "number": 5,
+     "type": "analogy",
+     "stem_html": "Train is to track as",
+     "choices_html": [
+      "sky is to airplane",
+      "sled is to snow",
+      "clock is to time",
+      "plow is to farmer",
+      "scissors is to cut"
+     ],
+     "answer": "B",
+     "solution_html": "Link: a vehicle to what it travels on or through. Train : track = sled : snow.",
+     "skill": "Analogies"
+    },
+    {
+     "id": "T3-X-6",
+     "number": 6,
+     "type": "analogy",
+     "stem_html": "Flammable is to burn as",
+     "choices_html": [
+      "break is to fragile",
+      "deflate is to flat",
+      "malleable is to shape",
+      "insomniac is to sleep",
+      "skim is to read"
+     ],
+     "answer": "C",
+     "solution_html": "Link: a quality to what can be done to the thing. Flammable : burn = malleable : shape.",
+     "skill": "Analogies"
+    },
+    {
+     "id": "T3-X-7",
+     "number": 7,
+     "type": "maths",
+     "stem_html": "A train leaves at 9:30 P.M. and travels for 7 hours 25 minutes. At what time does it arrive?",
+     "figure_html": null,
+     "figure_note": null,
+     "choices_html": [
+      "4:55 P.M.",
+      "3:55 A.M.",
+      "5:55 A.M.",
+      "4:35 A.M.",
+      "4:55 A.M."
+     ],
+     "answer": "E",
+     "solution_html": "Add the hours, then the minutes: 4:55 A.M.",
+     "skill": "Arithmetic",
+     "area": "Numbers and operations",
+     "pattern": "F3",
+     "difficulty": 1
+    },
+    {
+     "id": "T3-X-8",
+     "number": 8,
+     "type": "maths",
+     "stem_html": "On a 30-question quiz, 5 points are given for each correct answer and 2 points are subtracted for each wrong answer. Rosa answers every question and scores 94. How many questions does she answer correctly?",
+     "figure_html": null,
+     "figure_note": null,
+     "choices_html": [
+      "24",
+      "22",
+      "21",
+      "18",
+      "8"
+     ],
+     "answer": "B",
+     "solution_html": "5<i>c</i> − 2(30 − <i>c</i>) = 94, so 7<i>c</i> = 154 and <i>c</i> = 22.",
+     "skill": "Word problems into equations",
+     "area": "Algebra",
+     "pattern": "C3",
+     "difficulty": 3
+    },
+    {
+     "id": "T3-X-9",
+     "number": 9,
+     "type": "maths",
+     "stem_html": "How many integers are greater than <span class=\"nw\">√<span class=\"o\">10</span></span> and less than <span class=\"nw\">√<span class=\"o\">90</span></span>?",
+     "figure_html": null,
+     "figure_note": null,
+     "choices_html": [
+      "4",
+      "6",
+      "7",
+      "8",
+      "79"
+     ],
+     "answer": "B",
+     "solution_html": "√10 is just over 3 and √90 is between 9 and 10, so count 4 through 9: 6 integers.",
+     "skill": "Number sense and number theory",
+     "area": "Numbers and operations",
+     "pattern": "A9",
+     "difficulty": 2
+    },
+    {
+     "id": "T3-X-10",
+     "number": 10,
+     "type": "maths",
+     "stem_html": "If <i>x</i> &lt; 0 &lt; <i>y</i>, which of the following must be negative?",
+     "figure_html": null,
+     "figure_note": null,
+     "choices_html": [
+      "<i>y</i> − <i>x</i>",
+      "<i>x</i> + <i>y</i>",
+      "<i>x</i>²<i>y</i>",
+      "<i>x</i>² − <i>y</i>",
+      "<i>xy</i>²"
+     ],
+     "answer": "E",
+     "solution_html": "<i>y</i>² is positive, so <i>xy</i>² is negative times positive. The others can be positive: try <i>x</i> = −2, <i>y</i> = 3.",
+     "skill": "Number sense and number theory",
+     "area": "Numbers and operations",
+     "pattern": "A5",
+     "difficulty": 3
+    },
+    {
+     "id": "T3-X-11",
+     "number": 11,
+     "type": "maths",
+     "stem_html": "If <i>x</i> − <i>y</i> = 5, what is the value of 3(<i>y</i> − <i>x</i>) + 4?",
+     "figure_html": null,
+     "figure_note": null,
+     "choices_html": [
+      "−15",
+      "−11",
+      "9",
+      "11",
+      "19"
+     ],
+     "answer": "B",
+     "solution_html": "<i>y</i> − <i>x</i> = −5. Then 3(−5) + 4 = −11.",
+     "skill": "Linear equations and systems",
+     "area": "Algebra",
+     "pattern": "C1",
+     "difficulty": 2
+    }
+   ],
+   "passages": [
+    {
+     "id": "T3-X-P1",
+     "genre": "Literary fiction",
+     "credit": "From O Pioneers! by Willa Cather, 1913",
+     "is_poem": false,
+     "lines": [
+      {
+       "number": 1,
+       "text": "One January day, thirty years ago, the little town of Hanover,",
+       "indent": true
+      },
+      {
+       "number": 2,
+       "text": "anchored on a windy Nebraska tableland, was trying not to be",
+       "indent": false
+      },
+      {
+       "number": 3,
+       "text": "blown away. A mist of fine snowflakes was curling and eddying",
+       "indent": false
+      },
+      {
+       "number": 4,
+       "text": "about the cluster of low drab buildings huddled on the gray",
+       "indent": false
+      },
+      {
+       "number": 5,
+       "text": "prairie, under a gray sky. The dwelling-houses were set about",
+       "indent": false
+      },
+      {
+       "number": 6,
+       "text": "haphazard on the tough prairie sod; some of them looked as if",
+       "indent": false
+      },
+      {
+       "number": 7,
+       "text": "they had been moved in overnight, and others as if they were",
+       "indent": false
+      },
+      {
+       "number": 8,
+       "text": "straying off by themselves, headed straight for the open plain.",
+       "indent": false
+      },
+      {
+       "number": 9,
+       "text": "None of them had any appearance of permanence, and the howling",
+       "indent": false
+      },
+      {
+       "number": 10,
+       "text": "wind blew under them as well as over them. The main street was a",
+       "indent": false
+      },
+      {
+       "number": 11,
+       "text": "deeply rutted road, now frozen hard, which ran from the squat",
+       "indent": false
+      },
+      {
+       "number": 12,
+       "text": "red railway station and the grain “elevator” at the north end of",
+       "indent": false
+      },
+      {
+       "number": 13,
+       "text": "the town to the lumber yard and the horse pond at the south end.",
+       "indent": false
+      },
+      {
+       "number": 14,
+       "text": "On either side of this road straggled two uneven rows of wooden",
+       "indent": false
+      },
+      {
+       "number": 15,
+       "text": "buildings; the general merchandise stores, the two banks, the",
+       "indent": false
+      },
+      {
+       "number": 16,
+       "text": "drug store, the feed store, the saloon, the post-office. The",
+       "indent": false
+      },
+      {
+       "number": 17,
+       "text": "board sidewalks were gray with trampled snow, but at two o’clock",
+       "indent": false
+      },
+      {
+       "number": 18,
+       "text": "in the afternoon the shopkeepers, having come back from dinner,",
+       "indent": false
+      },
+      {
+       "number": 19,
+       "text": "were keeping well behind their frosty windows. The children were",
+       "indent": false
+      },
+      {
+       "number": 20,
+       "text": "all in school, and there was nobody abroad in the streets but a",
+       "indent": false
+      },
+      {
+       "number": 21,
+       "text": "few rough-looking countrymen in coarse overcoats, with their",
+       "indent": false
+      },
+      {
+       "number": 22,
+       "text": "long caps pulled down to their noses. Some of them had brought",
+       "indent": false
+      },
+      {
+       "number": 23,
+       "text": "their wives to town, and now and then a red or a plaid shawl",
+       "indent": false
+      },
+      {
+       "number": 24,
+       "text": "flashed out of one store into the shelter of another.",
+       "indent": false
+      }
+     ],
+     "questions": [
+      {
+       "id": "T3-X-12",
+       "number": 12,
+       "type": "reading",
+       "stem_html": "The passage mainly describes",
+       "choices_html": [
+        "a school day in January",
+        "the founding of a city",
+        "a small town in harsh winter weather",
+        "how houses are built on the plains",
+        "a family moving west"
+       ],
+       "answer": "C",
+       "solution_html": "Every sentence adds a detail of the wind, the snow and the buildings.",
+       "skill": "Main idea"
+      },
+      {
+       "id": "T3-X-13",
+       "number": 13,
+       "type": "reading",
+       "stem_html": "The author says the town “was trying not to be blown away” (lines 2–3) to",
+       "choices_html": [
+        "explain why it was empty",
+        "show that the people were foolish",
+        "compare it to a ship at war",
+        "report that a house had been destroyed",
+        "suggest how small and exposed it seemed"
+       ],
+       "answer": "E",
+       "solution_html": "It is “anchored on a windy Nebraska tableland” in a vast prairie.",
+       "skill": "Author's purpose and tone"
+      },
+      {
+       "id": "T3-X-14",
+       "number": 14,
+       "type": "reading",
+       "stem_html": "In the context of the passage, “haphazard” (line 6) most nearly means",
+       "choices_html": [
+        "in straight rows",
+        "without a plan",
+        "with great care",
+        "close together",
+        "underground"
+       ],
+       "answer": "B",
+       "solution_html": "Some houses looked as if they “were straying off by themselves.”",
+       "skill": "Language use"
+      },
+      {
+       "id": "T3-X-15",
+       "number": 15,
+       "type": "reading",
+       "stem_html": "What can be inferred from the statement that none of the houses “had any appearance of permanence”?",
+       "choices_html": [
+        "The houses were painted each year.",
+        "The town was famous for its buildings.",
+        "The houses were very old.",
+        "The town looked as if it might not last.",
+        "The owners had gone away."
+       ],
+       "answer": "D",
+       "solution_html": "The wind blows under them, and they look as if they could leave.",
+       "skill": "Inference"
+      },
+      {
+       "id": "T3-X-16",
+       "number": 16,
+       "type": "reading",
+       "stem_html": "The red or plaid shawls are mentioned as a contrast to",
+       "choices_html": [
+        "the gray scene around them",
+        "the darkness of the school",
+        "the green of the prairie",
+        "the men’s hats",
+        "the rich clothes of the shopkeepers"
+       ],
+       "answer": "A",
+       "solution_html": "The sky, prairie and sidewalks are all gray, and color only “flashed” by.",
+       "skill": "Details"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

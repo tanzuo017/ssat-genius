@@ -1,0 +1,2580 @@
+[
+ {
+  "group": "People: how they talk",
+  "idea": "Talks a lot",
+  "shades": [
+   {
+    "label": "talks too much",
+    "words": [
+     "loquacious",
+     "garrulous",
+     "verbose",
+     "voluble",
+     "long-winded",
+     "effusive",
+     "gushing",
+     "prattle",
+     "babble"
+    ]
+   },
+   {
+    "label": "loud about it",
+    "words": [
+     "vociferous",
+     "strident",
+     "outspoken",
+     "boisterous",
+     "clamorous"
+    ]
+   },
+   {
+    "label": "talks well",
+    "words": [
+     "eloquent",
+     "articulate",
+     "fluent",
+     "silver-tongued"
+    ]
+   },
+   {
+    "label": "smooth but not sincere",
+    "words": [
+     "glib",
+     "slick",
+     "facile"
+    ]
+   }
+  ]
+ },
+ {
+  "group": "People: how they talk",
+  "idea": "Says little",
+  "shades": [
+   {
+    "label": "quiet by nature",
+    "words": [
+     "taciturn",
+     "reticent",
+     "reserved",
+     "mute",
+     "tacit",
+     "uncommunicative"
+    ]
+   },
+   {
+    "label": "shy",
+    "words": [
+     "diffident",
+     "bashful",
+     "demure",
+     "timorous",
+     "introverted",
+     "withdrawn",
+     "abashed"
+    ]
+   },
+   {
+    "label": "few words, well chosen",
+    "words": [
+     "laconic",
+     "terse",
+     "succinct",
+     "concise",
+     "pithy",
+     "curt",
+     "brusque",
+     "brevity"
+    ]
+   }
+  ]
+ },
+ {
+  "group": "People: how they talk",
+  "idea": "Kinds of talk and writing",
+  "shades": [
+   {
+    "label": "ordinary or special language",
+    "words": [
+     "jargon",
+     "lingo",
+     "dialect",
+     "vernacular",
+     "idiom",
+     "slang",
+     "discourse",
+     "colloquial"
+    ]
+   },
+   {
+    "label": "wise saying",
+    "words": [
+     "adage",
+     "maxim",
+     "proverb",
+     "aphorism",
+     "axiom"
+    ]
+   },
+   {
+    "label": "story",
+    "words": [
+     "anecdote",
+     "fable",
+     "parable",
+     "chronicle",
+     "narrative",
+     "saga",
+     "raconteur"
+    ]
+   },
+   {
+    "label": "angry speech",
+    "words": [
+     "tirade",
+     "harangue",
+     "diatribe",
+     "rant"
+    ]
+   },
+   {
+    "label": "playful talk",
+    "words": [
+     "banter",
+     "jest",
+     "quip",
+     "repartee"
+    ]
+   },
+   {
+    "label": "name",
+    "words": [
+     "epithet",
+     "pseudonym",
+     "alias",
+     "moniker"
+    ]
+   },
+   {
+    "label": "persuasive speech",
+    "words": [
+     "rhetoric",
+     "oratory",
+     "sermon",
+     "eulogy"
+    ]
+   }
+  ]
+ },
+ {
+  "group": "People: good and bad qualities",
+  "idea": "Brave",
+  "shades": [
+   {
+    "label": null,
+    "words": [
+     "valiant",
+     "intrepid",
+     "audacious",
+     "undaunted",
+     "stalwart",
+     "plucky",
+     "gallant",
+     "dauntless",
+     "heroic",
+     "bold",
+     "courageous",
+     "daring",
+     "mettle",
+     "fortitude"
+    ]
+   },
+   {
+    "label": "too bold",
+    "words": [
+     "brazen",
+     "brash",
+     "foolhardy",
+     "reckless",
+     "audacity",
+     "impudent",
+     "insolent"
+    ]
+   }
+  ]
+ },
+ {
+  "group": "People: good and bad qualities",
+  "idea": "Afraid",
+  "shades": [
+   {
+    "label": null,
+    "words": [
+     "timid",
+     "craven",
+     "skittish",
+     "apprehensive",
+     "daunted",
+     "aghast",
+     "cowardly",
+     "fainthearted",
+     "wary",
+     "trepidation",
+     "dread",
+     "anxiety",
+     "qualm",
+     "cower",
+     "quail",
+     "recoil"
+    ]
+   }
+  ]
+ },
+ {
+  "group": "People: good and bad qualities",
+  "idea": "Kind and generous",
+  "shades": [
+   {
+    "label": null,
+    "words": [
+     "benevolent",
+     "compassionate",
+     "altruistic",
+     "humane",
+     "magnanimous",
+     "philanthropic",
+     "charitable",
+     "benign",
+     "empathy",
+     "clemency",
+     "mercy",
+     "lenient",
+     "benefactor",
+     "hospitable"
+    ]
+   },
+   {
+    "label": "friendly",
+    "words": [
+     "amiable",
+     "cordial",
+     "congenial",
+     "affable",
+     "genial",
+     "amicable",
+     "convivial",
+     "gregarious",
+     "sociable"
+    ]
+   },
+   {
+    "label": "friend",
+    "words": [
+     "confidant",
+     "ally",
+     "companion",
+     "comrade"
+    ]
+   }
+  ]
+ },
+ {
+  "group": "People: good and bad qualities",
+  "idea": "Cruel or wishing harm",
+  "shades": [
+   {
+    "label": null,
+    "words": [
+     "malevolent",
+     "malicious",
+     "callous",
+     "ruthless",
+     "vindictive",
+     "spiteful",
+     "brutal",
+     "hostile",
+     "sinister",
+     "merciless",
+     "malice",
+     "inhumane",
+     "savage",
+     "vicious",
+     "heartless"
+    ]
+   },
+   {
+    "label": "enemy",
+    "words": [
+     "adversary",
+     "antagonist",
+     "rival",
+     "foe",
+     "nemesis"
+    ]
+   },
+   {
+    "label": "cruel ruler",
+    "words": [
+     "tyrant",
+     "despot",
+     "tyranny",
+     "oppress"
+    ]
+   }
+  ]
+ },
+ {
+  "group": "People: good and bad qualities",
+  "idea": "Honest",
+  "shades": [
+   {
+    "label": null,
+    "words": [
+     "candid",
+     "sincere",
+     "forthright",
+     "frank",
+     "veracious",
+     "upright",
+     "scrupulous",
+     "guileless",
+     "earnest",
+     "candor",
+     "integrity",
+     "probity",
+     "ingenuous",
+     "reputable",
+     "honorable"
+    ]
+   },
+   {
+    "label": "fair",
+    "words": [
+     "impartial",
+     "unbiased",
+     "objective",
+     "equitable",
+     "just"
+    ]
+   }
+  ]
+ },
+ {
+  "group": "People: good and bad qualities",
+  "idea": "Dishonest and deceiving",
+  "shades": [
+   {
+    "label": "trick or cheat",
+    "words": [
+     "deceive",
+     "beguile",
+     "dupe",
+     "swindle",
+     "delude",
+     "hoodwink",
+     "defraud",
+     "bamboozle",
+     "ruse",
+     "hoax"
+    ]
+   },
+   {
+    "label": "make false",
+    "words": [
+     "feign",
+     "fabricate",
+     "forge",
+     "distort",
+     "counterfeit",
+     "sham",
+     "bogus",
+     "spurious",
+     "facade"
+    ]
+   },
+   {
+    "label": "cheat (person)",
+    "words": [
+     "charlatan",
+     "impostor",
+     "renegade",
+     "hypocrite",
+     "duplicity",
+     "perfidy"
+    ]
+   }
+  ]
+ },
+ {
+  "group": "People: good and bad qualities",
+  "idea": "Clever and wise",
+  "shades": [
+   {
+    "label": null,
+    "words": [
+     "astute",
+     "ingenious",
+     "sagacious",
+     "perceptive",
+     "judicious",
+     "shrewd",
+     "adroit",
+     "cunning",
+     "sage",
+     "savvy",
+     "discerning",
+     "prudent",
+     "sapient",
+     "acumen",
+     "cerebral",
+     "wily",
+     "resourceful"
+    ]
+   },
+   {
+    "label": "learned",
+    "words": [
+     "erudite",
+     "scholarly",
+     "literate",
+     "pundit"
+    ]
+   }
+  ]
+ },
+ {
+  "group": "People: good and bad qualities",
+  "idea": "Foolish",
+  "shades": [
+   {
+    "label": null,
+    "words": [
+     "inane",
+     "absurd",
+     "ludicrous",
+     "fatuous",
+     "obtuse",
+     "frivolous",
+     "asinine",
+     "vacuous",
+     "preposterous",
+     "folly",
+     "imprudent"
+    ]
+   },
+   {
+    "label": "easily fooled",
+    "words": [
+     "gullible",
+     "naive",
+     "credulous",
+     "unsuspecting"
+    ]
+   }
+  ]
+ },
+ {
+  "group": "People: good and bad qualities",
+  "idea": "Skilled person or beginner",
+  "shades": [
+   {
+    "label": "expert",
+    "words": [
+     "connoisseur",
+     "virtuoso",
+     "prodigy",
+     "artisan",
+     "maestro",
+     "veteran",
+     "adept",
+     "proficient",
+     "deft",
+     "dexterous",
+     "talented"
+    ]
+   },
+   {
+    "label": "beginner",
+    "words": [
+     "novice",
+     "neophyte",
+     "apprentice",
+     "amateur",
+     "tyro",
+     "fledgling"
+    ]
+   },
+   {
+    "label": "teacher or follower",
+    "words": [
+     "mentor",
+     "disciple",
+     "protégé",
+     "zealot",
+     "fanatic"
+    ]
+   }
+  ]
+ },
+ {
+  "group": "People: good and bad qualities",
+  "idea": "Hardworking and careful",
+  "shades": [
+   {
+    "label": "works hard",
+    "words": [
+     "diligent",
+     "assiduous",
+     "industrious",
+     "indefatigable",
+     "conscientious",
+     "studious",
+     "zealous",
+     "tireless",
+     "sedulous",
+     "industry"
+    ]
+   },
+   {
+    "label": "careful with detail",
+    "words": [
+     "meticulous",
+     "fastidious",
+     "methodical",
+     "thorough",
+     "rigorous",
+     "exacting",
+     "painstaking"
+    ]
+   },
+   {
+    "label": "watchful",
+    "words": [
+     "vigilant",
+     "circumspect",
+     "discreet",
+     "attentive",
+     "alert",
+     "deliberate",
+     "heed"
+    ]
+   },
+   {
+    "label": "careful with people’s feelings",
+    "words": [
+     "tact",
+     "diplomatic"
+    ]
+   }
+  ]
+ },
+ {
+  "group": "People: good and bad qualities",
+  "idea": "Lazy or careless",
+  "shades": [
+   {
+    "label": "will not work",
+    "words": [
+     "indolent",
+     "lethargic",
+     "listless",
+     "languid",
+     "slothful",
+     "idle",
+     "sluggish",
+     "lax",
+     "apathetic",
+     "dormant",
+     "inert",
+     "torpid",
+     "lackadaisical"
+    ]
+   },
+   {
+    "label": "takes no care",
+    "words": [
+     "negligent",
+     "remiss",
+     "heedless",
+     "haphazard",
+     "slipshod",
+     "slovenly",
+     "cursory",
+     "perfunctory",
+     "impetuous",
+     "rash",
+     "hasty",
+     "impulsive",
+     "derelict",
+     "indiscreet"
+    ]
+   },
+   {
+    "label": "mistake",
+    "words": [
+     "blunder",
+     "gaffe",
+     "oversight",
+     "lapse"
+    ]
+   }
+  ]
+ },
+ {
+  "group": "People: good and bad qualities",
+  "idea": "Stubborn",
+  "shades": [
+   {
+    "label": null,
+    "words": [
+     "obstinate",
+     "adamant",
+     "dogged",
+     "tenacious",
+     "resolute",
+     "intractable",
+     "recalcitrant",
+     "implacable",
+     "headstrong",
+     "inflexible",
+     "unyielding",
+     "steadfast",
+     "persevere",
+     "rigid"
+    ]
+   },
+   {
+    "label": "strict",
+    "words": [
+     "stringent",
+     "stern",
+     "austere",
+     "severe"
+    ]
+   }
+  ]
+ },
+ {
+  "group": "People: good and bad qualities",
+  "idea": "Gives in or bends",
+  "shades": [
+   {
+    "label": "obeys",
+    "words": [
+     "docile",
+     "compliant",
+     "submissive",
+     "amenable",
+     "meek",
+     "obedient",
+     "yield",
+     "capitulate",
+     "acquiesce",
+     "defer"
+    ]
+   },
+   {
+    "label": "bends",
+    "words": [
+     "pliable",
+     "malleable",
+     "supple",
+     "lithe",
+     "limber",
+     "flexible"
+    ]
+   },
+   {
+    "label": "can do many things",
+    "words": [
+     "versatile",
+     "adapt",
+     "accommodating"
+    ]
+   }
+  ]
+ },
+ {
+  "group": "People: good and bad qualities",
+  "idea": "Proud",
+  "shades": [
+   {
+    "label": null,
+    "words": [
+     "arrogant",
+     "haughty",
+     "pompous",
+     "vain",
+     "supercilious",
+     "imperious",
+     "presumptuous",
+     "conceited",
+     "condescending",
+     "egotistical",
+     "smug",
+     "disdainful",
+     "patronizing",
+     "dominant"
+    ]
+   },
+   {
+    "label": "showing off",
+    "words": [
+     "ostentatious",
+     "flamboyant",
+     "pretentious",
+     "gaudy",
+     "tawdry",
+     "garish"
+    ]
+   }
+  ]
+ },
+ {
+  "group": "People: good and bad qualities",
+  "idea": "Humble",
+  "shades": [
+   {
+    "label": null,
+    "words": [
+     "unassuming",
+     "unpretentious",
+     "modest",
+     "deferential",
+     "lowly",
+     "humility"
+    ]
+   },
+   {
+    "label": "too eager to please",
+    "words": [
+     "servile",
+     "obsequious",
+     "fawning",
+     "sycophant",
+     "toady",
+     "grovel"
+    ]
+   }
+  ]
+ },
+ {
+  "group": "People: good and bad qualities",
+  "idea": "Greedy",
+  "shades": [
+   {
+    "label": null,
+    "words": [
+     "avaricious",
+     "covetous",
+     "rapacious",
+     "insatiable",
+     "mercenary",
+     "acquisitive",
+     "avarice"
+    ]
+   },
+   {
+    "label": "for food",
+    "words": [
+     "voracious",
+     "gluttonous",
+     "ravenous"
+    ]
+   },
+   {
+    "label": "will not spend",
+    "words": [
+     "miserly",
+     "parsimonious",
+     "stingy",
+     "penurious"
+    ]
+   }
+  ]
+ },
+ {
+  "group": "People: good and bad qualities",
+  "idea": "Careful with money, simple living",
+  "shades": [
+   {
+    "label": null,
+    "words": [
+     "frugal",
+     "thrifty",
+     "provident",
+     "economical",
+     "sparing"
+    ]
+   },
+   {
+    "label": "lives plainly",
+    "words": [
+     "ascetic",
+     "abstemious",
+     "temperate",
+     "abstain",
+     "spartan",
+     "self-denial"
+    ]
+   }
+  ]
+ },
+ {
+  "group": "Feelings",
+  "idea": "Happy",
+  "shades": [
+   {
+    "label": null,
+    "words": [
+     "jubilant",
+     "exuberant",
+     "ecstatic",
+     "elated",
+     "jovial",
+     "blithe",
+     "buoyant",
+     "euphoria",
+     "mirth",
+     "glee",
+     "rapture",
+     "exultant",
+     "jocund",
+     "merry",
+     "revel",
+     "bliss",
+     "sanguine",
+     "content"
+    ]
+   }
+  ]
+ },
+ {
+  "group": "Feelings",
+  "idea": "Sad",
+  "shades": [
+   {
+    "label": null,
+    "words": [
+     "melancholy",
+     "despondent",
+     "morose",
+     "somber",
+     "forlorn",
+     "dismal",
+     "woeful",
+     "bereft",
+     "dejected",
+     "disconsolate",
+     "doleful",
+     "glum",
+     "lugubrious",
+     "lament",
+     "grieve",
+     "anguish"
+    ]
+   },
+   {
+    "label": "missing the past",
+    "words": [
+     "nostalgia",
+     "wistful",
+     "yearning"
+    ]
+   },
+   {
+    "label": "sorry",
+    "words": [
+     "remorse",
+     "rue",
+     "regret",
+     "contrite",
+     "penitent",
+     "repent"
+    ]
+   }
+  ]
+ },
+ {
+  "group": "Feelings",
+  "idea": "Angry",
+  "shades": [
+   {
+    "label": null,
+    "words": [
+     "irate",
+     "livid",
+     "indignant",
+     "incensed",
+     "infuriated",
+     "wrath",
+     "rancor",
+     "enraged",
+     "outrage",
+     "animosity"
+    ]
+   },
+   {
+    "label": "easily made angry",
+    "words": [
+     "irascible",
+     "petulant",
+     "surly",
+     "cantankerous",
+     "testy",
+     "irritable"
+    ]
+   },
+   {
+    "label": "make angry",
+    "words": [
+     "vex",
+     "irk",
+     "exasperate",
+     "antagonize",
+     "nettle"
+    ]
+   },
+   {
+    "label": "ready to fight",
+    "words": [
+     "belligerent",
+     "truculent",
+     "pugnacious",
+     "bellicose",
+     "combative"
+    ]
+   }
+  ]
+ },
+ {
+  "group": "Feelings",
+  "idea": "Calm",
+  "shades": [
+   {
+    "label": null,
+    "words": [
+     "placid",
+     "serene",
+     "composed",
+     "stoic",
+     "nonchalant",
+     "imperturbable",
+     "sedate",
+     "equable",
+     "tranquil",
+     "composure",
+     "unruffled",
+     "equanimity",
+     "halcyon",
+     "tranquility"
+    ]
+   },
+   {
+    "label": "against war",
+    "words": [
+     "pacifist"
+    ]
+   },
+   {
+    "label": "make calm",
+    "words": [
+     "placate",
+     "soothe",
+     "pacify",
+     "appease",
+     "mollify",
+     "console",
+     "allay",
+     "lull"
+    ]
+   }
+  ]
+ },
+ {
+  "group": "Feelings",
+  "idea": "Strong feeling or no feeling",
+  "shades": [
+   {
+    "label": "strong",
+    "words": [
+     "ardent",
+     "fervent",
+     "passionate",
+     "zeal",
+     "fervor",
+     "vehement",
+     "avid",
+     "keen",
+     "enthusiasm",
+     "ardor"
+    ]
+   },
+   {
+    "label": "none",
+    "words": [
+     "apathy",
+     "indifferent",
+     "aloof",
+     "detached",
+     "impassive",
+     "phlegmatic",
+     "tedium",
+     "ennui"
+    ]
+   }
+  ]
+ },
+ {
+  "group": "Feelings",
+  "idea": "Hate and scorn",
+  "shades": [
+   {
+    "label": null,
+    "words": [
+     "abhor",
+     "loathe",
+     "detest",
+     "abominate",
+     "despise",
+     "resent",
+     "contempt",
+     "disdain",
+     "scorn",
+     "repugnance",
+     "aversion",
+     "odious",
+     "revile"
+    ]
+   },
+   {
+    "label": "push away",
+    "words": [
+     "spurn",
+     "shun",
+     "ostracize",
+     "rebuff",
+     "expel",
+     "banish",
+     "exile",
+     "jilt"
+    ]
+   }
+  ]
+ },
+ {
+  "group": "Feelings",
+  "idea": "Hard work, tiredness, pain",
+  "shades": [
+   {
+    "label": null,
+    "words": [
+     "arduous",
+     "strenuous",
+     "grueling",
+     "onerous",
+     "laborious",
+     "burdensome",
+     "taxing",
+     "ordeal",
+     "hazard",
+     "plight"
+    ]
+   },
+   {
+    "label": "tired",
+    "words": [
+     "weary",
+     "fatigued",
+     "exhausted",
+     "perspire"
+    ]
+   }
+  ]
+ },
+ {
+  "group": "Feelings",
+  "idea": "Ask or call",
+  "shades": [
+   {
+    "label": null,
+    "words": [
+     "plead",
+     "beseech",
+     "implore",
+     "entreat",
+     "summon",
+     "solicit"
+    ]
+   }
+  ]
+ },
+ {
+  "group": "Good or bad, more or less",
+  "idea": "Praise and respect",
+  "shades": [
+   {
+    "label": null,
+    "words": [
+     "laud",
+     "extol",
+     "acclaim",
+     "commend",
+     "endorse",
+     "exalt",
+     "eulogize",
+     "applaud",
+     "accolade",
+     "tribute",
+     "homage",
+     "kudos"
+    ]
+   },
+   {
+    "label": "respect",
+    "words": [
+     "revere",
+     "esteem",
+     "venerate",
+     "admire",
+     "marvel",
+     "idolize",
+     "illustrious",
+     "eminent"
+    ]
+   }
+  ]
+ },
+ {
+  "group": "Good or bad, more or less",
+  "idea": "Criticize",
+  "shades": [
+   {
+    "label": null,
+    "words": [
+     "rebuke",
+     "chastise",
+     "reproach",
+     "censure",
+     "berate",
+     "reprimand",
+     "admonish",
+     "condemn",
+     "denounce",
+     "scold",
+     "reprove",
+     "upbraid",
+     "castigate"
+    ]
+   },
+   {
+    "label": "insult or make small",
+    "words": [
+     "disparage",
+     "malign",
+     "deride",
+     "belittle",
+     "slander",
+     "mock",
+     "ridicule",
+     "defame",
+     "vilify",
+     "jeer"
+    ]
+   }
+  ]
+ },
+ {
+  "group": "Good or bad, more or less",
+  "idea": "Help or improve",
+  "shades": [
+   {
+    "label": null,
+    "words": [
+     "facilitate",
+     "expedite",
+     "foster",
+     "abet",
+     "subsidize",
+     "nourish",
+     "nurture",
+     "bolster",
+     "support",
+     "sustain",
+     "aid"
+    ]
+   },
+   {
+    "label": "cure",
+    "words": [
+     "antidote",
+     "remedy",
+     "panacea"
+    ]
+   },
+   {
+    "label": "make better",
+    "words": [
+     "ameliorate",
+     "rectify",
+     "enhance",
+     "enrich",
+     "refurbish",
+     "renovate",
+     "salvage",
+     "hone",
+     "embellish"
+    ]
+   },
+   {
+    "label": "speak for",
+    "words": [
+     "advocate",
+     "champion"
+    ]
+   }
+  ]
+ },
+ {
+  "group": "Good or bad, more or less",
+  "idea": "Harm or make worse",
+  "shades": [
+   {
+    "label": null,
+    "words": [
+     "impair",
+     "mar",
+     "sabotage",
+     "ravage",
+     "afflict",
+     "plunder",
+     "contaminate",
+     "desecrate",
+     "raze",
+     "demolish",
+     "devastate",
+     "jeopardize",
+     "havoc",
+     "taint",
+     "blemish"
+    ]
+   },
+   {
+    "label": "make worse",
+    "words": [
+     "exacerbate",
+     "aggravate",
+     "debase",
+     "vitiate",
+     "degrade",
+     "corrupt",
+     "deteriorate"
+    ]
+   },
+   {
+    "label": "dangerous",
+    "words": [
+     "detrimental",
+     "pernicious",
+     "noxious",
+     "lethal",
+     "caustic",
+     "insidious",
+     "ominous",
+     "virulent",
+     "toxic",
+     "hazardous",
+     "fatal",
+     "perilous"
+    ]
+   }
+  ]
+ },
+ {
+  "group": "Good or bad, more or less",
+  "idea": "Stop or get in the way",
+  "shades": [
+   {
+    "label": null,
+    "words": [
+     "impede",
+     "thwart",
+     "hamper",
+     "hinder",
+     "inhibit",
+     "deter",
+     "foil",
+     "stymie",
+     "obstruct",
+     "retard",
+     "encumber",
+     "curb",
+     "prevent",
+     "frustrate"
+    ]
+   },
+   {
+    "label": "wait",
+    "words": [
+     "hesitate",
+     "pause",
+     "delay",
+     "postpone",
+     "procrastinate"
+    ]
+   },
+   {
+    "label": "put down",
+    "words": [
+     "quell",
+     "stifle",
+     "suppress",
+     "subdue",
+     "quash"
+    ]
+   }
+  ]
+ },
+ {
+  "group": "Good or bad, more or less",
+  "idea": "Begin",
+  "shades": [
+   {
+    "label": null,
+    "words": [
+     "commence",
+     "initiate",
+     "embark",
+     "inaugurate",
+     "originate",
+     "launch",
+     "institute",
+     "inception",
+     "debut"
+    ]
+   },
+   {
+    "label": "cause",
+    "words": [
+     "instigate",
+     "kindle",
+     "induce",
+     "provoke",
+     "incite",
+     "spur",
+     "trigger",
+     "elicit",
+     "coerce",
+     "coax",
+     "goad"
+    ]
+   }
+  ]
+ },
+ {
+  "group": "Good or bad, more or less",
+  "idea": "End or give up",
+  "shades": [
+   {
+    "label": null,
+    "words": [
+     "cease",
+     "terminate",
+     "culminate",
+     "extinguish",
+     "abolish",
+     "annul",
+     "conclude",
+     "revoke",
+     "rescind",
+     "halt",
+     "desist",
+     "eradicate"
+    ]
+   },
+   {
+    "label": "give up",
+    "words": [
+     "relinquish",
+     "forsake",
+     "abandon",
+     "waive",
+     "jettison",
+     "renounce",
+     "surrender",
+     "discard",
+     "bequeath"
+    ]
+   }
+  ]
+ },
+ {
+  "group": "Good or bad, more or less",
+  "idea": "Make bigger or grow",
+  "shades": [
+   {
+    "label": null,
+    "words": [
+     "augment",
+     "amplify",
+     "escalate",
+     "proliferate",
+     "accrue",
+     "expand",
+     "burgeon",
+     "accumulate",
+     "magnify",
+     "swell",
+     "flourish",
+     "thrive",
+     "intensify",
+     "increment",
+     "amass"
+    ]
+   }
+  ]
+ },
+ {
+  "group": "Good or bad, more or less",
+  "idea": "Make smaller or weaker",
+  "shades": [
+   {
+    "label": null,
+    "words": [
+     "abate",
+     "diminish",
+     "wane",
+     "dwindle",
+     "curtail",
+     "deplete",
+     "subside",
+     "ebb",
+     "decrease",
+     "erode",
+     "shrink",
+     "abridge",
+     "dilute"
+    ]
+   },
+   {
+    "label": "make less painful",
+    "words": [
+     "alleviate",
+     "mitigate",
+     "relieve",
+     "temper",
+     "assuage"
+    ]
+   }
+  ]
+ },
+ {
+  "group": "Size, amount, money, strength",
+  "idea": "Large or plenty",
+  "shades": [
+   {
+    "label": "huge",
+    "words": [
+     "colossal",
+     "immense",
+     "prodigious",
+     "gargantuan",
+     "vast",
+     "mammoth",
+     "gigantic"
+    ]
+   },
+   {
+    "label": "more than enough",
+    "words": [
+     "copious",
+     "ample",
+     "profuse",
+     "abundant",
+     "plethora",
+     "surplus",
+     "myriad",
+     "multitude",
+     "bountiful",
+     "replete",
+     "glut"
+    ]
+   },
+   {
+    "label": "roomy or bulky",
+    "words": [
+     "capacious",
+     "voluminous",
+     "spacious"
+    ]
+   }
+  ]
+ },
+ {
+  "group": "Size, amount, money, strength",
+  "idea": "Small or too little",
+  "shades": [
+   {
+    "label": "tiny",
+    "words": [
+     "minute",
+     "diminutive",
+     "minuscule",
+     "microscopic",
+     "iota",
+     "infinitesimal",
+     "petite"
+    ]
+   },
+   {
+    "label": "not enough",
+    "words": [
+     "scant",
+     "meager",
+     "sparse",
+     "paltry",
+     "dearth",
+     "paucity",
+     "scarce",
+     "deficit"
+    ]
+   },
+   {
+    "label": "not important",
+    "words": [
+     "negligible",
+     "trivial",
+     "petty",
+     "trifling",
+     "puny",
+     "insignificant"
+    ]
+   }
+  ]
+ },
+ {
+  "group": "Size, amount, money, strength",
+  "idea": "Rich",
+  "shades": [
+   {
+    "label": null,
+    "words": [
+     "affluent",
+     "opulent",
+     "prosperous",
+     "wealthy",
+     "solvent",
+     "posh",
+     "well-to-do",
+     "privileged"
+    ]
+   },
+   {
+    "label": "costly",
+    "words": [
+     "sumptuous",
+     "lavish",
+     "extravagant",
+     "luxurious",
+     "palatial"
+    ]
+   },
+   {
+    "label": "makes money",
+    "words": [
+     "lucrative",
+     "profitable"
+    ]
+   }
+  ]
+ },
+ {
+  "group": "Size, amount, money, strength",
+  "idea": "Poor or run-down",
+  "shades": [
+   {
+    "label": null,
+    "words": [
+     "destitute",
+     "indigent",
+     "impoverished",
+     "insolvent",
+     "deprived",
+     "penniless",
+     "pauper",
+     "needy",
+     "bankrupt",
+     "poverty"
+    ]
+   },
+   {
+    "label": "in bad condition",
+    "words": [
+     "squalid",
+     "dilapidated",
+     "threadbare",
+     "shabby",
+     "decrepit",
+     "derelict",
+     "ramshackle",
+     "barren"
+    ]
+   }
+  ]
+ },
+ {
+  "group": "Size, amount, money, strength",
+  "idea": "Strong",
+  "shades": [
+   {
+    "label": null,
+    "words": [
+     "robust",
+     "formidable",
+     "potent",
+     "sturdy",
+     "burly",
+     "stalwart",
+     "vigor",
+     "brawny",
+     "hardy",
+     "mighty",
+     "herculean"
+    ]
+   },
+   {
+    "label": "cannot be broken or beaten",
+    "words": [
+     "impregnable",
+     "durable",
+     "invincible",
+     "indomitable"
+    ]
+   },
+   {
+    "label": "make stronger",
+    "words": [
+     "fortify",
+     "reinforce",
+     "brace"
+    ]
+   },
+   {
+    "label": "convincing",
+    "words": [
+     "compelling",
+     "cogent"
+    ]
+   }
+  ]
+ },
+ {
+  "group": "Size, amount, money, strength",
+  "idea": "Weak",
+  "shades": [
+   {
+    "label": null,
+    "words": [
+     "frail",
+     "brittle",
+     "flimsy",
+     "feeble",
+     "infirm",
+     "vulnerable",
+     "tenuous",
+     "emaciated",
+     "gaunt",
+     "fragile",
+     "delicate",
+     "debilitated",
+     "ailing",
+     "enervated",
+     "gossamer"
+    ]
+   }
+  ]
+ },
+ {
+  "group": "Size, amount, money, strength",
+  "idea": "High or low rank",
+  "shades": [
+   {
+    "label": "high",
+    "words": [
+     "patrician",
+     "aristocratic",
+     "genteel",
+     "noble",
+     "urbane",
+     "regal",
+     "preeminent",
+     "pinnacle",
+     "zenith",
+     "summit",
+     "apex",
+     "acme"
+    ]
+   },
+   {
+    "label": "low or rough",
+    "words": [
+     "plebeian",
+     "common",
+     "ignoble",
+     "boorish",
+     "provincial",
+     "uncouth",
+     "crass",
+     "coarse",
+     "vulgar",
+     "menial"
+    ]
+   },
+   {
+    "label": "order of rank",
+    "words": [
+     "hierarchy",
+     "echelon"
+    ]
+   }
+  ]
+ },
+ {
+  "group": "Time, order, change",
+  "idea": "Lasts a long time",
+  "shades": [
+   {
+    "label": null,
+    "words": [
+     "perennial",
+     "perpetual",
+     "enduring",
+     "incessant",
+     "chronic",
+     "inveterate",
+     "immutable",
+     "indelible",
+     "eternal",
+     "ceaseless",
+     "constant",
+     "interminable",
+     "persistent",
+     "permanent"
+    ]
+   },
+   {
+    "label": "very old",
+    "words": [
+     "ancient",
+     "archaic",
+     "antiquated",
+     "obsolete",
+     "venerable"
+    ]
+   }
+  ]
+ },
+ {
+  "group": "Time, order, change",
+  "idea": "Lasts a short time",
+  "shades": [
+   {
+    "label": null,
+    "words": [
+     "transient",
+     "ephemeral",
+     "fleeting",
+     "transitory",
+     "momentary",
+     "provisional",
+     "temporary",
+     "evanescent"
+    ]
+   },
+   {
+    "label": "now and then",
+    "words": [
+     "sporadic",
+     "intermittent",
+     "periodic",
+     "occasional"
+    ]
+   }
+  ]
+ },
+ {
+  "group": "Time, order, change",
+  "idea": "Changes often, or makes a change",
+  "shades": [
+   {
+    "label": "likely to change",
+    "words": [
+     "erratic",
+     "volatile",
+     "capricious",
+     "fickle",
+     "mercurial",
+     "unstable",
+     "whimsical"
+    ]
+   },
+   {
+    "label": "change",
+    "words": [
+     "alter",
+     "transform",
+     "modify",
+     "fluctuate",
+     "vacillate",
+     "evolve",
+     "vary",
+     "convert",
+     "waver",
+     "metamorphosis"
+    ]
+   }
+  ]
+ },
+ {
+  "group": "Time, order, change",
+  "idea": "Order, agreement, plan",
+  "shades": [
+   {
+    "label": null,
+    "words": [
+     "harmony",
+     "accord",
+     "consensus",
+     "unanimity",
+     "concord",
+     "systematic",
+     "coherent",
+     "orderly",
+     "truce",
+     "treaty"
+    ]
+   },
+   {
+    "label": "agree",
+    "words": [
+     "concur",
+     "concede",
+     "consent",
+     "comply",
+     "ratify",
+     "reconcile",
+     "assent",
+     "accede",
+     "condone",
+     "sanction"
+    ]
+   },
+   {
+    "label": "prove or support",
+    "words": [
+     "corroborate",
+     "verify",
+     "substantiate",
+     "confirm"
+    ]
+   }
+  ]
+ },
+ {
+  "group": "Time, order, change",
+  "idea": "Disorder and fighting",
+  "shades": [
+   {
+    "label": null,
+    "words": [
+     "chaos",
+     "turmoil",
+     "tumult",
+     "discord",
+     "clamor",
+     "pandemonium",
+     "bedlam",
+     "commotion",
+     "upheaval",
+     "strewn",
+     "anarchy"
+    ]
+   },
+   {
+    "label": "fight",
+    "words": [
+     "brawl",
+     "feud",
+     "altercation",
+     "skirmish",
+     "siege",
+     "insurrection",
+     "strife",
+     "melee",
+     "fray",
+     "revolt",
+     "lunge",
+     "buffet",
+     "collide"
+    ]
+   },
+   {
+    "label": "disagree",
+    "words": [
+     "contradict",
+     "refute",
+     "repudiate",
+     "dispute",
+     "protest",
+     "rebut",
+     "dissent",
+     "quibble",
+     "controversy",
+     "bicker",
+     "oppose"
+    ]
+   }
+  ]
+ },
+ {
+  "group": "Time, order, change",
+  "idea": "Moves",
+  "shades": [
+   {
+    "label": "gather",
+    "words": [
+     "converge",
+     "assemble",
+     "convene",
+     "congregate",
+     "muster"
+    ]
+   },
+   {
+    "label": "go apart",
+    "words": [
+     "disperse",
+     "scatter",
+     "dissipate",
+     "diverge"
+    ]
+   },
+   {
+    "label": "back or down",
+    "words": [
+     "recede",
+     "retreat",
+     "plummet",
+     "plunge",
+     "collapse",
+     "descend"
+    ]
+   },
+   {
+    "label": "across or around",
+    "words": [
+     "traverse",
+     "meander",
+     "roam",
+     "wander",
+     "nomadic",
+     "nomad",
+     "ramble"
+    ]
+   },
+   {
+    "label": "stay near",
+    "words": [
+     "hover",
+     "loiter",
+     "linger",
+     "tarry"
+    ]
+   },
+   {
+    "label": "fast",
+    "words": [
+     "swift",
+     "brisk",
+     "fleet",
+     "nimble",
+     "agile",
+     "hasten",
+     "pursue",
+     "accelerate"
+    ]
+   },
+   {
+    "label": "up",
+    "words": [
+     "soar",
+     "ascend",
+     "hoist",
+     "surge"
+    ]
+   }
+  ]
+ },
+ {
+  "group": "Thinking, knowing, showing",
+  "idea": "Think or guess",
+  "shades": [
+   {
+    "label": "think hard",
+    "words": [
+     "ponder",
+     "contemplate",
+     "deliberate",
+     "ruminate",
+     "meditate",
+     "muse",
+     "reflect",
+     "cogitate"
+    ]
+   },
+   {
+    "label": "guess",
+    "words": [
+     "speculate",
+     "surmise",
+     "conjecture",
+     "hypothesis",
+     "premise",
+     "presume",
+     "infer",
+     "deduce",
+     "theory"
+    ]
+   },
+   {
+    "label": "see clearly or study",
+    "words": [
+     "discern",
+     "scrutinize",
+     "perceive",
+     "inspect",
+     "peruse",
+     "analyze",
+     "calculate",
+     "detect"
+    ]
+   },
+   {
+    "label": "see the future",
+    "words": [
+     "anticipate",
+     "clairvoyant",
+     "foresee",
+     "predict",
+     "forecast",
+     "prophesy"
+    ]
+   }
+  ]
+ },
+ {
+  "group": "Thinking, knowing, showing",
+  "idea": "Easy to see or understand",
+  "shades": [
+   {
+    "label": null,
+    "words": [
+     "lucid",
+     "explicit",
+     "manifest",
+     "evident",
+     "transparent",
+     "legible",
+     "patent",
+     "unmistakable",
+     "obvious"
+    ]
+   },
+   {
+    "label": "stands out",
+    "words": [
+     "conspicuous",
+     "blatant",
+     "prominent",
+     "salient",
+     "flagrant",
+     "glaring",
+     "vivid"
+    ]
+   }
+  ]
+ },
+ {
+  "group": "Thinking, knowing, showing",
+  "idea": "Hard to understand",
+  "shades": [
+   {
+    "label": null,
+    "words": [
+     "obscure",
+     "ambiguous",
+     "cryptic",
+     "enigmatic",
+     "nebulous",
+     "abstruse",
+     "esoteric",
+     "vague",
+     "arcane",
+     "inscrutable",
+     "unintelligible",
+     "illegible",
+     "hazy"
+    ]
+   },
+   {
+    "label": "tangled",
+    "words": [
+     "convoluted",
+     "intricate",
+     "labyrinth",
+     "complex"
+    ]
+   },
+   {
+    "label": "puzzle",
+    "words": [
+     "enigma",
+     "paradox",
+     "quandary",
+     "dilemma",
+     "conundrum",
+     "predicament",
+     "perplex",
+     "bewilder",
+     "baffle"
+    ]
+   }
+  ]
+ },
+ {
+  "group": "Thinking, knowing, showing",
+  "idea": "Hide",
+  "shades": [
+   {
+    "label": null,
+    "words": [
+     "conceal",
+     "shroud",
+     "secrete",
+     "camouflage",
+     "mask",
+     "veil",
+     "cloak",
+     "obliterate",
+     "efface"
+    ]
+   },
+   {
+    "label": "keep apart",
+    "words": [
+     "seclude",
+     "cloister",
+     "sequester",
+     "isolate",
+     "recluse",
+     "hermit",
+     "solitary"
+    ]
+   },
+   {
+    "label": "keep back",
+    "words": [
+     "withhold",
+     "retain"
+    ]
+   },
+   {
+    "label": "secret",
+    "words": [
+     "covert",
+     "clandestine",
+     "furtive",
+     "surreptitious",
+     "stealthy"
+    ]
+   }
+  ]
+ },
+ {
+  "group": "Thinking, knowing, showing",
+  "idea": "Show or tell",
+  "shades": [
+   {
+    "label": null,
+    "words": [
+     "divulge",
+     "expose",
+     "exhibit",
+     "unveil",
+     "reveal",
+     "disclose",
+     "confess",
+     "betray"
+    ]
+   },
+   {
+    "label": "make clear",
+    "words": [
+     "elucidate",
+     "clarify",
+     "explicate",
+     "illustrate",
+     "expound"
+    ]
+   },
+   {
+    "label": "tell many people",
+    "words": [
+     "proclaim",
+     "disseminate",
+     "impart",
+     "broadcast",
+     "publicize",
+     "herald"
+    ]
+   }
+  ]
+ },
+ {
+  "group": "What things are like",
+  "idea": "Ordinary or boring",
+  "shades": [
+   {
+    "label": "ordinary",
+    "words": [
+     "mundane",
+     "prosaic",
+     "conventional",
+     "mediocre",
+     "commonplace",
+     "banal",
+     "trite",
+     "hackneyed",
+     "pedestrian"
+    ]
+   },
+   {
+    "label": "dull",
+    "words": [
+     "monotonous",
+     "tedious",
+     "insipid",
+     "drab",
+     "vapid",
+     "stale",
+     "humdrum",
+     "dreary",
+     "stagnant",
+     "arid",
+     "bland"
+    ]
+   },
+   {
+    "label": "found everywhere",
+    "words": [
+     "ubiquitous",
+     "rampant",
+     "prevalent",
+     "widespread",
+     "pervasive",
+     "frequent"
+    ]
+   }
+  ]
+ },
+ {
+  "group": "What things are like",
+  "idea": "Strange, rare or new",
+  "shades": [
+   {
+    "label": "strange",
+    "words": [
+     "bizarre",
+     "eccentric",
+     "anomalous",
+     "peculiar",
+     "quaint",
+     "outlandish",
+     "aberration",
+     "anomaly",
+     "quirky"
+    ]
+   },
+   {
+    "label": "rare or from far away",
+    "words": [
+     "singular",
+     "exotic",
+     "unique"
+    ]
+   },
+   {
+    "label": "new",
+    "words": [
+     "novel",
+     "unprecedented",
+     "innovative",
+     "original",
+     "contemporary",
+     "avant-garde"
+    ]
+   }
+  ]
+ },
+ {
+  "group": "What things are like",
+  "idea": "Beautiful or bright",
+  "shades": [
+   {
+    "label": null,
+    "words": [
+     "resplendent",
+     "exquisite",
+     "picturesque",
+     "comely",
+     "elegant",
+     "sublime"
+    ]
+   },
+   {
+    "label": "decorated",
+    "words": [
+     "ornate",
+     "elaborate",
+     "embellished"
+    ]
+   },
+   {
+    "label": "giving light",
+    "words": [
+     "luminous",
+     "radiant",
+     "luster",
+     "lustrous",
+     "brilliant",
+     "incandescent"
+    ]
+   },
+   {
+    "label": "clean, untouched",
+    "words": [
+     "immaculate",
+     "pristine",
+     "spotless",
+     "untainted"
+    ]
+   }
+  ]
+ },
+ {
+  "group": "What things are like",
+  "idea": "Ugly, dirty or bad to taste and smell",
+  "shades": [
+   {
+    "label": "ugly",
+    "words": [
+     "hideous",
+     "grotesque",
+     "unsightly",
+     "repulsive",
+     "ghastly"
+    ]
+   },
+   {
+    "label": "dirty",
+    "words": [
+     "sordid",
+     "filthy",
+     "foul",
+     "grimy",
+     "sullied"
+    ]
+   },
+   {
+    "label": "sharp taste or smell",
+    "words": [
+     "acrid",
+     "pungent",
+     "rancid",
+     "putrid",
+     "fetid"
+    ]
+   },
+   {
+    "label": "pleasant smell",
+    "words": [
+     "fragrance",
+     "aroma",
+     "scent"
+    ]
+   }
+  ]
+ },
+ {
+  "group": "Places, parts, rules",
+  "idea": "Places and edges",
+  "shades": [
+   {
+    "label": "building",
+    "words": [
+     "edifice",
+     "citadel",
+     "sanctuary",
+     "refuge",
+     "haven",
+     "outpost",
+     "dwelling",
+     "abode"
+    ]
+   },
+   {
+    "label": "next to",
+    "words": [
+     "adjacent",
+     "neighboring",
+     "bordering"
+    ]
+   },
+   {
+    "label": "deep or steep",
+    "words": [
+     "abyss",
+     "chasm",
+     "ravine",
+     "precipice",
+     "crevice"
+    ]
+   },
+   {
+    "label": "edge or way in",
+    "words": [
+     "threshold",
+     "brink",
+     "verge",
+     "periphery",
+     "portal"
+    ]
+   },
+   {
+    "label": "land and shape",
+    "words": [
+     "terrain",
+     "landscape",
+     "sphere"
+    ]
+   }
+  ]
+ },
+ {
+  "group": "Places, parts, rules",
+  "idea": "Parts and pieces",
+  "shades": [
+   {
+    "label": null,
+    "words": [
+     "fragment",
+     "facet",
+     "remnant",
+     "vestige",
+     "quota",
+     "segment",
+     "component",
+     "fraction",
+     "morsel",
+     "shard",
+     "portion",
+     "fracture"
+    ]
+   },
+   {
+    "label": "put together",
+    "words": [
+     "fuse",
+     "merge",
+     "erect",
+     "integrate",
+     "coalesce"
+    ]
+   },
+   {
+    "label": "take apart",
+    "words": [
+     "dismantle",
+     "sever",
+     "dissect",
+     "detach"
+    ]
+   },
+   {
+    "label": "empty or left out",
+    "words": [
+     "vacant",
+     "void",
+     "hollow",
+     "omit"
+    ]
+   }
+  ]
+ },
+ {
+  "group": "Places, parts, rules",
+  "idea": "Rules, standards and positions",
+  "shades": [
+   {
+    "label": "standard",
+    "words": [
+     "criterion",
+     "benchmark",
+     "norm",
+     "precept",
+     "tenet",
+     "doctrine"
+    ]
+   },
+   {
+    "label": "order someone",
+    "words": [
+     "mandate",
+     "decree",
+     "edict",
+     "compel",
+     "dictate",
+     "usurp"
+    ]
+   },
+   {
+    "label": "position or view",
+    "words": [
+     "stance",
+     "fallacy",
+     "bias",
+     "prejudice",
+     "perspective"
+    ]
+   },
+   {
+    "label": "acceptable",
+    "words": [
+     "legitimate",
+     "valid",
+     "acceptable",
+     "apt",
+     "suitable"
+    ]
+   },
+   {
+    "label": "guard or doubter",
+    "words": [
+     "sentinel",
+     "sentry",
+     "skeptic",
+     "cynic"
+    ]
+   }
+  ]
+ }
+]

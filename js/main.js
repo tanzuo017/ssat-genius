@@ -1,0 +1,135 @@
+/* Boot: theme variables, the signed-in profile, smooth scrolling, and the router. */
+(function () {
+  'use strict';
+  const T = window.THEME;
+  const root = document.getElementById('root');
+
+  // theme.js → CSS variables
+  const css = document.documentElement.style;
+  Object.entries(T.colors).forEach(([k, v]) => css.setProperty('--' + k, v));
+  ['topBar', 'strip', 'bottomBar', 'bottomLine', 'railWidth', 'railButton', 'question', 'choice', 'essay', 'contentMaxWidth']
+    .forEach(k => css.setProperty('--' + k, T.sizes[k] + 'px'));
+  css.setProperty('--choiceBorderW', T.sizes.choiceBorder + 'px');
+  css.setProperty('--chosenBorderW', T.sizes.chosenBorder + 'px');
+
+  function applyProfile() { Store.load(); T.candidate = Store.displayName() || 'Candidate'; }
+  applyProfile();
+  window.addEventListener('examroom:signin', () => { applyProfile(); setTimeout(route, 0); });
+
+  // Smooth scrolling on the website pages only. The exam scrolls like the real one.
+  let lenis = null, raf = 0;
+  function smooth(on) {
+    if (on && !lenis && window.Lenis && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      lenis = new window.Lenis({ duration: 1.15, smoothWheel: true, easing: t => 1 - Math.pow(1 - t, 4) });
+      lenis.on('scroll', onScroll); window.__lenis = lenis;
+      const loop = t => { lenis.raf(t); raf = requestAnimationFrame(loop); };
+      raf = requestAnimationFrame(loop);
+    } else if (!on && lenis) { cancelAnimationFrame(raf); lenis.destroy(); lenis = null; window.__lenis = null; }
+  }
+
+  // Reveal on scroll, a small stagger, and slow parallax for the pencils. Never inside the exam.
+  const still = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let io = null, pars = [];
+  function onScroll() {
+    const y = lenis ? lenis.scroll : window.scrollY;
+    pars.forEach(el => { const r = el.dataset.tilt ? Math.max(-14, Math.min(14, y * +el.dataset.tilt)) : 0; el.style.transform = `translate3d(0, ${(y * +el.dataset.par).toFixed(1)}px, 0) rotate(${r.toFixed(2)}deg)`; });
+  }
+  window.addEventListener('scroll', () => { if (!lenis) onScroll(); }, { passive: true });
+  function motion(scope) {
+    pars = [...scope.querySelectorAll('[data-par]')];
+    if (io) io.disconnect();
+    if (still()) return;
+    const els = new Set();
+    scope.querySelectorAll('[data-rv]').forEach(el => els.add(el));
+    scope.querySelectorAll('[data-stagger]').forEach(g => [...g.children].forEach((c, i) => { c.style.setProperty('--d', i * 90 + 'ms'); els.add(c); }));
+    scope.querySelectorAll('.plain h1, .plain h2, .plain .tiles, .plain .chart, .plain table.r, .plain .card2, .plain .ins, .plain .card-word, .plain .banner').forEach(el => els.add(el));
+    scope.querySelectorAll('.plain .tests, .plain .ws').forEach(g => [...g.children].forEach((c, i) => { c.style.setProperty('--d', (i % 4) * 70 + 'ms'); els.add(c); }));
+    io = new IntersectionObserver(es => es.forEach(e => {
+      if (!e.isIntersecting) return;
+      const el = e.target; io.unobserve(el); el.classList.add('on');
+      const done = () => { el.classList.remove('rv', 'on'); el.style.removeProperty('--d'); el.removeEventListener('transitionend', done); };
+      el.addEventListener('transitionend', done);
+    }), { rootMargin: '0px 0px -6% 0px', threshold: 0.08 });
+    els.forEach(el => { el.classList.add('rv'); io.observe(el); });
+  }
+
+  const titles = { home: 'Dashboard', progress: 'Progress', errors: 'Mistakes', words: 'Vocabulary', worksheets: 'Worksheets', report: 'Report', sections: 'One section', paper: 'Paper answers', welcome: 'Free SSAT Practice Tests (Upper Level)', ssat: 'What is the SSAT?' };
+  const isRunning = () => { const st = Store.state; return !!(st.active && st.attempts[st.active] && st.attempts[st.active].phase !== 'complete'); };
+
+  let booted = false;
+  function route() {
+    if (window.Fx) Fx.unmount();
+    const h = location.hash.replace(/^#/, '') || 'home';
+    const [page, arg] = h.split('/');
+
+    // Not signed in: the landing page, plus the public SSAT explainer.
+    if (!Store.currentProfile() && page === 'ssat') {
+      Exam.unmount(); smooth(true);
+      document.title = 'What is the SSAT? Upper Level format, sections and scoring | ' + T.appName;
+      Pages.about(root, false); booted = true; Fx.mountPublic(root, 'ssat');
+      if (lenis) lenis.scrollTo(0, { immediate: true }); else window.scrollTo(0, 0);
+      motion(root); onScroll(); return;
+    }
+    if (!Store.currentProfile()) {
+      Exam.unmount(); smooth(true);
+      document.title = titles.welcome + ' | ' + T.appName;
+      Pages.welcome(root); booted = true; motion(root); onScroll(); Fx.mountPublic(root, 'welcome'); return;
+    }
+    if (page === 'welcome') { location.replace('#home'); return; }
+
+    // During a test the exam is the only page. Back, forward and typed addresses return to it.
+    // (On first load the dashboard is allowed, so a reload or crash offers "Continue".)
+    const running = isRunning();
+    if (running && page !== 'exam' && (booted || page !== 'home')) { history.replaceState(null, '', '#exam'); return route(); }
+    booted = true;
+
+    if (page === 'exam') {
+      if (!running) { location.replace('#home'); return; }
+      smooth(false);
+      document.title = T.appName + ' · exam in progress';
+      if (!Exam.attempt || Exam.attempt.id !== Store.state.active) Exam.resume(Store.state.active);
+      Exam.mount(root);
+      history.pushState(null, '', '#exam'); // keep the browser's Back button inside the test
+      return;
+    }
+
+    Exam.unmount();
+    document.title = T.appName + ' · ' + (titles[page] || 'Dashboard');
+    root.innerHTML = `${Pages.topbar(titles[page] ? page : 'home')}<div data-page></div>`;
+    const el = root.querySelector('[data-page]');
+    smooth(true);
+    if (lenis) lenis.scrollTo(0, { immediate: true }); else window.scrollTo(0, 0);
+    el.classList.add('page-in');
+    if (page === 'report') Report.render(el, arg);
+    else if (page === 'sections') Pages.sections(el, arg);
+    else if (page === 'paper') Pages.paper(el, arg);
+    else if (page === 'progress') Pages.progress(el);
+    else if (page === 'errors') Pages.errors(el);
+    else if (page === 'words') Pages.words(el);
+    else if (page === 'worksheets') Pages.worksheets(el);
+    else if (page === 'ssat') Pages.about(el, true);
+    else Pages.home(el);
+    motion(el);
+  }
+
+  window.addEventListener('popstate', () => {
+    if (isRunning() && Exam.attempt && Exam.attempt.phase !== 'complete') history.pushState(null, '', '#exam');
+  });
+  document.addEventListener('click', e => {
+    const menu = document.querySelector('[data-acct-menu]');
+    const btn = e.target.closest('[data-acct]');
+    if (btn && menu) { const open = menu.hidden; menu.hidden = !open; btn.setAttribute('aria-expanded', String(open)); return; }
+    if (e.target.closest('[data-logout]')) {
+      if (isRunning()) return;
+      Store.signOut(); applyProfile();
+      if (location.hash === '#welcome') route(); else location.hash = '#welcome';
+      return;
+    }
+    if (menu && !menu.hidden && !e.target.closest('[data-acct-menu]')) menu.hidden = true;
+  });
+  document.addEventListener('keydown', e => { const m = document.querySelector('[data-acct-menu]'); if (e.key === 'Escape' && m) m.hidden = true; });
+  let lastPage = '';
+  window.addEventListener('hashchange', () => { const pg = (location.hash.slice(1) || 'home').split('/')[0]; if (window.Fx && !Store.currentProfile() && pg !== lastPage && (pg === 'ssat' || lastPage === 'ssat')) Fx.Sound.play('swoosh'); lastPage = pg; });
+  window.addEventListener('hashchange', route);
+  route();
+})();

@@ -1,0 +1,27 @@
+.fig{display:block;max-width:100%;height:auto;color:#111}
+.fig .s{fill:none;stroke:currentColor;stroke-width:1.5;stroke-linejoin:round}
+.fig .g{fill:none;stroke:currentColor;stroke-opacity:.22;stroke-width:1}
+.fig .d{fill:none;stroke:currentColor;stroke-width:1.2;stroke-dasharray:4 3}
+.fig .h{fill:none;stroke:currentColor;stroke-width:1.1}
+.fig .b{fill:none;stroke:currentColor;stroke-width:2.3}
+.fig .bb{stroke:currentColor;stroke-width:4}
+.fig .sh{fill:currentColor;fill-opacity:.26;stroke:currentColor;stroke-width:1.5}
+.fig .sh2{fill:currentColor;fill-opacity:.45;stroke:currentColor;stroke-width:1.5}
+.fig .w{fill:#fff;stroke:currentColor;stroke-width:1.5}
+.fig .op{fill:#fff;stroke:currentColor;stroke-width:1.8}
+.fig .fill{fill:currentColor;fill-opacity:.55;stroke:none}
+.fig .dot{fill:currentColor;stroke:none}
+.fig .t{font:14px "Liberation Serif","Times New Roman",serif;fill:currentColor}
+.fig .tt{font:12px "Liberation Sans",Arial,sans-serif;fill:currentColor}
+.qt{border-collapse:collapse;font-size:.92em}.qt th,.qt td{border:1px solid #555;padding:2px 8px;text-align:center;font-weight:400}.qt tr:first-child th{font-weight:700}
+.pg td{text-align:left;border:0;border-bottom:1px solid #999}
+.sum{font:15px "Liberation Mono",monospace;line-height:1.25;margin:0}
+.f{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;font-size:.82em;line-height:1.12;margin:0 .1em}
+.f>span:first-child{border-bottom:1px solid currentColor;padding:0 .2em}.f>span:last-child{padding:0 .2em}
+.o{display:inline-block;border-top:1.2px solid currentColor;padding:.5px .08em 0;line-height:1.12;vertical-align:baseline}
+sup{font-size:.7em;line-height:0}
+.fig .c1{fill:#cfcfcf;stroke:currentColor;stroke-width:1.5}.fig .c2{fill:#9a9a9a;stroke:currentColor;stroke-width:1.5}
+.fig.nl{height:30px;width:auto}
+
+.nw{white-space:nowrap}
+.bx{display:inline-block;border:1px solid #111;padding:.1em .4em;margin:0 0 .35em}
