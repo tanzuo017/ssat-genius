@@ -2,7 +2,8 @@
 //   node seo/build.js
 // 1. Writes the homepage's real content into index.html (between the <!--pre--> markers),
 //    plus structured data, so search engines and AI crawlers that don't run JavaScript see it.
-// 2. Writes static pages: /what-is-the-ssat/, /free-ssat-practice-test/, /prometric-ssat-practice/.
+// 2. Writes static pages: /free-ssat-practice-test/, /prometric-ssat-practice/, and the blog (/blog/,
+//    one page per topic, one per post from seo/posts.js, and an RSS feed).
 // 3. Writes sitemap.xml and llms.txt.
 // Re-run after changing the homepage, the SSAT page, or the copy below.
 const fs = require('fs'), vm = require('vm'), path = require('path');
@@ -24,14 +25,15 @@ vm.createContext(ctx);
   .forEach(f => vm.runInContext(read(f), ctx, { filename: f }));
 const render = (name, ...a) => { const r = el(); ctx.Pages[name](r, ...a); return r.innerHTML; };
 const welcomeHTML = render('welcome');
-const aboutHTML = render('about', false);
 
 // ---------------------------------------------------------------- helpers
 const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 // Hash links in the app → real URLs on static pages. `up` is '' at the root, '../' one folder down.
 function relink(html, up) {
   return html
-    .replace(/href="#ssat"/g, `href="${up}what-is-the-ssat/"`)
+    .replace(/href="#ssat"/g, `href="${up}blog/what-is-the-ssat/"`)
+    .replace(/href="blog\//g, `href="${up}blog/`)
+    .replace(/<button[^>]*data-sound[^>]*>[\s\S]*?<\/button>/g, '')
     .replace(/href="#(welcome|start)"/g, `href="${up || './'}${up ? '#welcome' : ''}"`)
     .replace(/href="LICENSE\.md"/g, `href="${up}LICENSE.md"`)
     .replace(/href="(free-ssat-practice-test|prometric-ssat-practice)\/"/g, `href="${up}$1/"`)
@@ -41,9 +43,9 @@ function relink(html, up) {
 const ld = o => `<script type="application/ld+json">${JSON.stringify(o)}</script>`;
 const ORG = { '@type': 'Organization', '@id': SITE + '#org', name: 'SSAT Genius', url: SITE, logo: SITE + 'assets/brand/logo.svg', founder: { '@type': 'Person', name: 'Tanzim' } };
 const faqLD = qa => ({ '@type': 'FAQPage', mainEntity: qa.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) });
-const crumbs = (name, slug) => ({ '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'SSAT Genius', item: SITE }, { '@type': 'ListItem', position: 2, name, item: SITE + slug }] });
+const crumbs = (name, slug, mid) => ({ '@type': 'BreadcrumbList', itemListElement: [[ 'SSAT Genius', '' ], ...(mid || []), [name, slug]].map(([n, u], i) => ({ '@type': 'ListItem', position: i + 1, name: n, item: SITE + u })) });
 
-const head = ({ title, desc, slug, up, graph }) => `<!doctype html>
+const head = ({ title, desc, slug, up, graph, type, extra }) => `<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
@@ -53,7 +55,8 @@ const head = ({ title, desc, slug, up, graph }) => `<!doctype html>
 <link rel="canonical" href="${SITE}${slug}">
 <meta property="og:title" content="${esc(title)}">
 <meta property="og:description" content="${esc(desc)}">
-<meta property="og:type" content="article">
+<meta property="og:type" content="${type || 'article'}">${extra || ''}
+<link rel="alternate" type="application/rss+xml" title="SSAT Genius blog" href="${SITE}blog/feed.xml">
 <meta property="og:url" content="${SITE}${slug}">
 <meta property="og:site_name" content="SSAT Genius">
 <meta name="twitter:card" content="summary">
@@ -61,7 +64,7 @@ const head = ({ title, desc, slug, up, graph }) => `<!doctype html>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Host+Grotesk:wght@300;400;500;600&display=swap">
-<link rel="stylesheet" href="${up}site.css?v=49">
+<link rel="stylesheet" href="${up}site.css?v=51">
 ${ld({ '@context': 'https://schema.org', '@graph': graph })}
 </head>`;
 const tail = up => `<script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
@@ -70,9 +73,9 @@ const tail = up => `<script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.j
 </html>
 `;
 
-// shared chrome for the hand-written pages, taken from the rendered SSAT page
-const HEADER = aboutHTML.match(/<header class="topbar">[\s\S]*?<\/header>/)[0];
-const FOOTER = aboutHTML.match(/<footer>[\s\S]*?<\/footer>/)[0];
+// shared chrome for the static pages, taken from the rendered homepage
+const HEADER = welcomeHTML.match(/<header class="topbar">[\s\S]*?<\/header>/)[0].replace(/ data-focus/g, '');
+const FOOTER = welcomeHTML.match(/<footer>[\s\S]*?<\/footer>/)[0];
 
 // ---------------------------------------------------------------- 1. homepage
 const HOME_FAQ = [
@@ -100,6 +103,7 @@ const homeHead = `<!--seo-->
 <meta property="og:url" content="${SITE}">
 <meta property="og:site_name" content="SSAT Genius">
 <meta name="robots" content="index, follow, max-snippet:-1">
+<link rel="alternate" type="application/rss+xml" title="SSAT Genius blog" href="${SITE}blog/feed.xml">
 ${ld({ '@context': 'https://schema.org', '@graph': homeGraph })}
 <!--/seo-->`;
 index = index.replace(/<title>[^<]*<\/title>/, `<title>${esc(homeTitle)}</title>`)
@@ -112,18 +116,9 @@ const snap = `<div id="root"><!--pre-->${relink(welcomeHTML, '')}<!--/pre--></di
 index = index.replace(/<div id="root">(<!--pre-->[\s\S]*?<!--\/pre-->)?<\/div>/, snap);
 write('index.html', index);
 
-// ---------------------------------------------------------------- 2. What is the SSAT? (static)
-const ABOUT_FAQ = [
-  ['How many questions are on the Upper Level SSAT?', 'The Upper Level SSAT has 167 questions over 3 hours 5 minutes: a writing sample (25 min), Quantitative 1 (25 questions, 30 min), Reading (40 questions, 40 min), Verbal (60 questions, 30 min), Quantitative 2 (25 questions, 30 min) and an unscored experimental section (16 questions, 15 min), with two breaks.'],
-  ['How is the SSAT scored?', 'On the Middle and Upper Level tests each right answer earns 1 point, each wrong answer loses a quarter point and blanks score 0. The raw score is converted to a scaled score: 500–800 per section and 1500–2400 in total on the Upper Level. The percentile compares you with students in your grade.'],
-  ['What are the ways to take the SSAT?', 'At a Prometric test centre on a computer, at home on your own computer with an online proctor, or on paper at a school or test centre. The Elementary Level is paper only.']
-];
-const aboutPage = head({ title: 'What is the SSAT? Upper Level format, sections and scoring | SSAT Genius',
-  desc: 'The Upper Level SSAT explained: 167 questions in 3 h 5 min, every section and timing, how scoring and percentiles work, Prometric, at-home and paper formats, and study techniques.',
-  slug: 'what-is-the-ssat/', up: '../',
-  graph: [ORG, crumbs('What is the SSAT?', 'what-is-the-ssat/'), { '@type': 'Article', headline: 'What is the SSAT? Upper Level format, sections and scoring', dateModified: TODAY, author: { '@id': SITE + '#org' }, publisher: { '@id': SITE + '#org' }, mainEntityOfPage: SITE + 'what-is-the-ssat/' }, faqLD(ABOUT_FAQ)] })
-  + `\n<body>\n${relink(aboutHTML, '../')}\n` + tail('../');
-write('what-is-the-ssat/index.html', aboutPage);
+// ---------------------------------------------------------------- 2. old address → blog
+const moved = to => `<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Moved: SSAT Genius</title><link rel="canonical" href="${SITE}${to}"><meta name="robots" content="noindex, follow"><meta http-equiv="refresh" content="0; url=../${to}"></head><body><p>This page has moved to <a href="../${to}">${SITE}${to}</a>.</p></body></html>\n`;
+write('what-is-the-ssat/index.html', moved('blog/what-is-the-ssat/'));
 
 // ---------------------------------------------------------------- 3. hand-written answer pages
 function page({ slug, title, desc, h1, lead, answer, body, faq, cta }) {
@@ -133,7 +128,7 @@ function page({ slug, title, desc, h1, lead, answer, body, faq, cta }) {
 <div class="site">
 ${relink(HEADER, '../')}
 <main class="about seo">
-    <p class="crumb"><a href="../">← Home</a></p>
+    <p class="crumb"><a href="../">← Home</a> · <a href="../blog/">Blog</a></p>
     <section class="a-hero"><h1>${h1}</h1>
     <p class="lede">${lead}</p></section>
     <div class="answer"><b>Short answer.</b> ${answer}</div>
@@ -195,7 +190,7 @@ write('free-ssat-practice-test/index.html', page({
     </section>
     <section id="q-why"><h2>Why it is free</h2>
       <blockquote>“If the SSAT is truly a fair judge of students’ intellectual abilities, then a student’s financial background should be irrelevant. I couldn’t afford two practice tests for $80, so I built my own, by analysing the difficulty, patterns and mix of question types in official tests.” <cite>Tanzim, founder</cite></blockquote>
-      <p>More on the test itself: <a href="../what-is-the-ssat/">What is the SSAT?</a> · Testing on a computer: <a href="../prometric-ssat-practice/">Prometric SSAT practice</a></p>
+      <p>More on the test itself: <a href="../blog/what-is-the-ssat/">What is the SSAT?</a> · Testing on a computer: <a href="../prometric-ssat-practice/">Prometric SSAT practice</a> · <a href="../blog/how-to-study-for-the-ssat/">How to study for the SSAT</a></p>
     </section>`,
   faq: FREE_FAQ,
   cta: 'Your first full test is one email away.'
@@ -245,14 +240,116 @@ write('prometric-ssat-practice/index.html', page({
         <li><b>Practise typing the essay in 25 minutes.</b> Plan for 5, write for 15, check for 5.</li>
         <li><b>Do the maths on scratch paper.</b> Copy figures down rather than working in your head.</li>
       </ol>
-      <p>More on the test: <a href="../what-is-the-ssat/">What is the SSAT?</a> · All tests: <a href="../free-ssat-practice-test/">Free SSAT practice tests</a></p>
+      <p>More on the test: <a href="../blog/what-is-the-ssat/">What is the SSAT?</a> · <a href="../blog/ssat-prometric-home-or-paper/">Prometric, at home or paper</a> · All tests: <a href="../free-ssat-practice-test/">Free SSAT practice tests</a></p>
     </section>`,
   faq: PRO_FAQ,
   cta: 'Try the test-centre screen now.'
 }));
 
+// ---------------------------------------------------------------- 3b. blog
+const { CATS, POSTS } = require('./posts.js');
+const BY_SLUG = Object.fromEntries(POSTS.map(p => [p.slug, p]));
+const words = h => h.replace(/<[^>]+>/g, ' ').split(/\s+/).filter(Boolean).length;
+const nice = d => new Date(d + 'T12:00:00Z').toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+const AUTHOR = { '@type': 'Person', name: 'Tanzim', jobTitle: 'Founder, SSAT Genius', url: SITE };
+// The two practice landing pages are listed in the blog under "Practice"
+const EXTRA = [
+  { href: 'free-ssat-practice-test/', cat: 'practice', title: 'Free SSAT practice tests: 12 full-length Upper Level tests', desc: 'What is in each free test, what the report shows, and how it compares with other free options.' },
+  { href: 'prometric-ssat-practice/', cat: 'practice', title: 'Prometric SSAT practice: the computer-based test screen', desc: 'What changes at a Prometric centre and how to rehearse the test-centre screen for free.' }
+];
+const card = (p, up) => p.href
+  ? `<a class="bcard" href="${up}${p.href}"><span class="bcat">${esc(CATS[p.cat].name)}</span><b>${esc(p.title)}</b><span>${esc(p.desc)}</span></a>`
+  : `<a class="bcard" href="${up}blog/${p.slug}/"><span class="bcat">${esc(CATS[p.cat].name)} · ${Math.max(2, Math.round(words(p.body) / 200))} min read</span><b>${esc(p.title)}</b><span>${esc(p.desc)}</span></a>`;
+const inCat = c => [...POSTS.filter(p => p.cat === c), ...EXTRA.filter(e => e.cat === c)];
+const shell = (up, inner) => `
+<body>
+<div class="site">
+${relink(HEADER, up).replace(/href="([^"]*)blog\/"/, 'href="$1blog/" aria-current="page"')}
+<main class="about seo blog">
+${inner}
+</main>
+${relink(FOOTER, up)}
+</div>
+` + tail(up);
+const topics = (up, on) => `<nav class="toc topics" aria-label="Blog topics"><a href="${up}blog/"${on ? '' : ' class="on"'}>All</a>${Object.entries(CATS).map(([k, c]) => `<a href="${up}blog/${k}/"${on === k ? ' class="on"' : ''}>${esc(c.name)}</a>`).join('')}</nav>`;
+
+// the blog home
+write('blog/index.html', head({
+  title: 'SSAT Blog: Guides to the SSAT Format, Scoring, Registration and Study | SSAT Genius',
+  desc: 'Plain, accurate guides to the SSAT: test day, sections, scoring and guessing, Prometric vs at-home vs paper, study plans, and techniques for verbal, reading, maths and the essay.',
+  slug: 'blog/', up: '../', type: 'website',
+  graph: [ORG, crumbs('Blog', 'blog/'), { '@type': 'Blog', '@id': SITE + 'blog/#blog', name: 'SSAT Genius blog', url: SITE + 'blog/', publisher: { '@id': SITE + '#org' },
+    blogPost: POSTS.map(p => ({ '@type': 'BlogPosting', headline: p.title, url: SITE + 'blog/' + p.slug + '/', datePublished: p.date, author: AUTHOR })) }]
+}) + shell('../', `
+  <p class="crumb"><a href="../">← Home</a></p>
+  <section class="a-hero"><h1>SSAT blog</h1>
+  <p class="lede">Short, accurate guides to the SSAT, from what is on the test to how to answer each question type.</p>
+  ${topics('../', '')}</section>
+  <section class="start-here"><h2>Start here</h2><div class="bcards">${['what-is-the-ssat', 'how-to-study-for-the-ssat', 'how-the-ssat-is-scored'].map(s => card(BY_SLUG[s], '../')).join('')}</div></section>
+  ${Object.entries(CATS).map(([k, c]) => `<section id="t-${k}"><h2><a href="${k}/">${esc(c.name)}</a></h2><p class="muted">${esc(c.blurb)}</p><div class="bcards">${inCat(k).map(p => card(p, '../')).join('')}</div></section>`).join('\n  ')}
+  <section class="a-cta"><h2>Put it into practice on a full Upper Level test.</h2><p><a class="pbtn go" href="../#welcome">Start free</a> <span class="muted">Email only. No password, no card.</span></p></section>`));
+
+// one page per topic
+Object.entries(CATS).forEach(([k, c]) => {
+  const list = inCat(k);
+  write(`blog/${k}/index.html`, head({
+    title: `SSAT ${c.name === 'The test' ? 'Format and Test Day' : c.name}: Guides and Tips | SSAT Genius Blog`,
+    desc: `${c.blurb} ${list.length} guide${list.length > 1 ? 's' : ''} from the SSAT Genius blog.`,
+    slug: `blog/${k}/`, up: '../../', type: 'website',
+    graph: [ORG, crumbs(c.name, `blog/${k}/`, [['Blog', 'blog/']]), { '@type': 'CollectionPage', name: `SSAT ${c.name}`, url: `${SITE}blog/${k}/`, isPartOf: { '@id': SITE + 'blog/#blog' },
+      hasPart: list.map(p => ({ '@type': p.href ? 'WebPage' : 'BlogPosting', name: p.title, url: SITE + (p.href || `blog/${p.slug}/`) })) }]
+  }) + shell('../../', `
+  <p class="crumb"><a href="../../">← Home</a> · <a href="../">Blog</a></p>
+  <section class="a-hero"><h1>${esc(c.name)}</h1><p class="lede">${esc(c.blurb)}</p>${topics('../../', k)}</section>
+  <section><div class="bcards">${list.map(p => card(p, '../../')).join('')}</div></section>
+  <section class="a-cta"><h2>Try it on a full Upper Level test.</h2><p><a class="pbtn go" href="../../#welcome">Start free</a></p></section>`));
+});
+
+// the posts
+POSTS.forEach((p, i) => {
+  const up = '../../', c = CATS[p.cat], wc = words(p.body);
+  const prev = POSTS[i - 1], next = POSTS[i + 1];
+  write(`blog/${p.slug}/index.html`, head({
+    title: `${p.seo} | SSAT Genius`, desc: p.desc, slug: `blog/${p.slug}/`, up,
+    extra: `\n<meta property="article:published_time" content="${p.date}">\n<meta property="article:modified_time" content="${p.updated || p.date}">\n<meta property="article:section" content="${esc(c.name)}">\n<meta name="author" content="Tanzim">`,
+    graph: [ORG, crumbs(p.title, `blog/${p.slug}/`, [['Blog', 'blog/'], [c.name, `blog/${p.cat}/`]]),
+      { '@type': 'BlogPosting', headline: p.title, description: p.desc, datePublished: p.date, dateModified: p.updated || p.date, author: AUTHOR, publisher: { '@id': SITE + '#org' },
+        mainEntityOfPage: `${SITE}blog/${p.slug}/`, articleSection: c.name, wordCount: wc, inLanguage: 'en', isPartOf: { '@id': SITE + 'blog/#blog' },
+        about: { '@type': 'Thing', name: 'SSAT (Secondary School Admission Test)' } },
+      faqLD(p.faq)]
+  }) + shell(up, `
+  <article>
+  <p class="crumb"><a href="${up}">← Home</a> · <a href="../">Blog</a> · <a href="../${p.cat}/">${esc(c.name)}</a></p>
+  <header class="a-hero post-head"><h1>${esc(p.title)}</h1>
+  <p class="byline">By <b>Tanzim</b>, founder of SSAT Genius · <time datetime="${p.updated || p.date}">${p.updated ? 'Updated' : 'Published'} ${nice(p.updated || p.date)}</time> · ${Math.max(2, Math.round(wc / 200))} min read</p></header>
+  <div class="answer keys"><b>Key points</b><ul>${p.keys.map(k => `<li>${k.replace(/&(?!\w+;)/g, '&amp;')}</li>`).join('')}</ul></div>
+  <div class="post-body">${p.body}</div>
+  <section id="q-faq"><h2>Frequently asked questions</h2>
+    ${p.faq.map(([q, a]) => `<details class="qa"><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('\n    ')}
+  </section>
+  <p class="note src">Facts checked against the <i>SSAT Prep Guide</i> by Test Innovators (used with permission) and <a href="https://www.ssat.org">ssat.org</a>. Dates, fees and retake rules change each season, so confirm them on ssat.org before you register. Examples are our own. SSAT is a registered trademark of The Enrollment Management Association; SSAT Genius is unofficial practice and is not affiliated with EMA or Prometric.</p>
+  </article>
+  <section class="a-cta"><h2>Try it on a full Upper Level test.</h2><p><a class="pbtn go" href="${up}#welcome">Start free</a> <span class="muted">12 tests on a Prometric-style screen. Free forever.</span></p></section>
+  <section class="related"><h2>Keep reading</h2><div class="bcards">${p.related.map(s => card(BY_SLUG[s], up)).join('')}</div></section>
+  <nav class="pn">${prev ? `<a href="../${prev.slug}/">← ${esc(prev.title)}</a>` : '<span></span>'}${next ? `<a href="../${next.slug}/">${esc(next.title)} →</a>` : '<span></span>'}</nav>`));
+});
+
+// RSS
+write('blog/feed.xml', `<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>SSAT Genius blog</title>
+<link>${SITE}blog/</link>
+<atom:link href="${SITE}blog/feed.xml" rel="self" type="application/rss+xml"/>
+<description>Guides to the SSAT: format, scoring, registration and study techniques.</description>
+<language>en</language>
+${POSTS.map(p => `<item><title>${esc(p.title)}</title><link>${SITE}blog/${p.slug}/</link><guid>${SITE}blog/${p.slug}/</guid><pubDate>${new Date(p.date + 'T12:00:00Z').toUTCString()}</pubDate><category>${esc(CATS[p.cat].name)}</category><description>${esc(p.desc)}</description></item>`).join('\n')}
+</channel>
+</rss>
+`);
+
 // ---------------------------------------------------------------- 4. sitemap + llms.txt
-const urls = ['', 'free-ssat-practice-test/', 'prometric-ssat-practice/', 'what-is-the-ssat/'];
+const urls = ['', 'free-ssat-practice-test/', 'prometric-ssat-practice/', 'blog/', ...Object.keys(CATS).map(c => `blog/${c}/`), ...POSTS.map(p => `blog/${p.slug}/`)];
 write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 ${urls.map((u, i) => `  <url><loc>${SITE}${u}</loc><lastmod>${TODAY}</lastmod><priority>${i ? '0.8' : '1.0'}</priority></url>`).join('\n')}
@@ -275,5 +372,8 @@ Key facts:
 - [Home: start a free test](${SITE}): sign up with an email and take a full test
 - [Free SSAT practice tests](${SITE}free-ssat-practice-test/): what is in each test, what the report shows, comparison with other free options
 - [Prometric SSAT practice](${SITE}prometric-ssat-practice/): how the computer-based SSAT works and how SSAT Genius copies its screen
-- [What is the SSAT?](${SITE}what-is-the-ssat/): levels, Upper Level test day, sections, scoring, registration, study techniques, the essay
+- [SSAT blog](${SITE}blog/): guides to the SSAT, by topic
+
+## Blog posts
+${POSTS.map(p => `- [${p.title}](${SITE}blog/${p.slug}/): ${p.desc}`).join('\n')}
 `);

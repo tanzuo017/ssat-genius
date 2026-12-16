@@ -63,13 +63,8 @@
     const [page, arg] = h.split('/');
 
     // Not signed in: the landing page, plus the public SSAT explainer.
-    if (!Store.currentProfile() && page === 'ssat') {
-      Exam.unmount(); smooth(true);
-      document.title = 'What is the SSAT? Upper Level format, sections and scoring | ' + T.appName;
-      Pages.about(root, false); booted = true; Fx.mountPublic(root, 'ssat');
-      if (lenis) lenis.scrollTo(0, { immediate: true }); else window.scrollTo(0, 0);
-      motion(root); onScroll(); return;
-    }
+    // the old SSAT explainer now lives in the blog
+    if (page === 'ssat') { location.replace('blog/what-is-the-ssat/'); return; }
     if (!Store.currentProfile()) {
       Exam.unmount(); smooth(true);
       document.title = titles.welcome + ' | ' + T.appName;
@@ -107,7 +102,6 @@
     else if (page === 'errors') Pages.errors(el);
     else if (page === 'words') Pages.words(el);
     else if (page === 'worksheets') Pages.worksheets(el);
-    else if (page === 'ssat') Pages.about(el, true);
     else Pages.home(el);
     motion(el);
   }
