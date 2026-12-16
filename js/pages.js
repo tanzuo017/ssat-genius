@@ -746,19 +746,40 @@
     Object.entries(Store.state.words).forEach(([k, v]) => { if (v.custom && !base.some(b => b.key === k)) base.push({ ...v.custom, key: k, list: 'added' }); });
     return base;
   }
-  let wt = { mode: 'list', list: 1, deck: [], i: 0, shown: false, score: { knew: 0, missed: 0 } };
+  let wt = { mode: 'list', list: 1, deck: [], i: 0, shown: false, size: 10, score: { knew: 0, missed: 0 } };
 
   function words(root) {
     const W = allWords();
     const weak = W.filter(w => (Store.state.words[w.key] || {}).weak);
     const lists = [...new Set(Data.D.words.map(w => w.list))];
     let h = `<div class="plain"><div class="wrap"><h1>Vocabulary</h1>${nav('words')}
-      <p class="muted">Say the synonym out loud, then reveal.</p>
+      <div class="vmodes">
+        <button class="vmode" data-vx="focus"><b>Focus mode</b><span>One big card at a time. Zoom in, flip with space, arrows to mark.</span></button>
+        <button class="vmode hot" data-vx="test"><b>Test mode</b><span>Multiple choice, then type it. Misses come back until you've got them.</span></button>
+        <div class="vsize"><span>Words per test</span>${[10, 20, 0].map(n => `<button class="${wt.size === n ? 'on' : ''}" data-size="${n}">${n || 'All'}</button>`).join('')}</div>
+      </div>
+      <p class="muted">Pick a list below, then choose a mode. Or use the quick cards underneath: say the synonym out loud, then reveal.</p>
       <div class="tiles">${Report.tile('Words', W.length, `${lists.length} lists`)}${Report.tile('Weak pile', weak.length, 'missed and not yet cleared')}${Report.tile('This session', `${wt.score.knew} / ${wt.score.knew + wt.score.missed}`, 'knew it')}</div>
       <p class="row"><b>Practise:</b> ${lists.map(l => `<button class="pbtn${wt.mode === 'list' && wt.list === l ? ' go' : ''}" data-list="${l}">List ${l}</button>`).join('')}
       <button class="pbtn${wt.mode === 'weak' ? ' go' : ''}" data-weakmode ${weak.length ? '' : 'disabled'}>Weak pile (${weak.length})</button>
       <button class="pbtn${wt.mode === 'ideas' ? ' go' : ''}" data-ideas>Ideas: name eight words</button></p><div data-card></div></div></div>`;
     root.innerHTML = h;
+    if (window.Fx) Fx.Sound.preload();
+    const current = () => wt.mode === 'weak' ? weak.slice() : W.filter(w => w.list === wt.list);
+    root.querySelectorAll('[data-size]').forEach(b => b.onclick = () => { wt.size = +b.dataset.size; words(root); });
+    root.querySelectorAll('[data-vx]').forEach(b => b.onclick = () => {
+      const base = current(); if (!base.length) return;
+      const reopen = () => words(root);
+      if (b.dataset.vx === 'focus') return Vocab.focus(shuffle(base.slice()), { mark, onClose: reopen });
+      const start = () => {
+        // weak and unseen words first, then the rest
+        const rank = w => { const e = Store.state.words[w.key]; return !e ? 1 : e.weak ? 0 : 2; };
+        const pickd = shuffle(base.slice()).sort((a, c) => rank(a) - rank(c));
+        const deck = wt.size ? pickd.slice(0, wt.size) : pickd;
+        Vocab.test(deck, { mark, pool: W, onClose: reopen, again: start });
+      };
+      start();
+    });
     root.querySelectorAll('[data-list]').forEach(b => b.onclick = () => { wt.mode = 'list'; wt.list = +b.dataset.list; wt.deck = shuffle(W.filter(w => w.list === wt.list)); wt.i = 0; wt.shown = false; words(root); });
     const wb = root.querySelector('[data-weakmode]'); if (wb) wb.onclick = () => { wt.mode = 'weak'; wt.deck = shuffle(weak.slice()); wt.i = 0; wt.shown = false; words(root); };
     root.querySelector('[data-ideas]').onclick = () => { wt.mode = 'ideas'; wt.idea = Math.floor(Math.random() * Data.D.ideas.length); wt.shown = false; words(root); };
