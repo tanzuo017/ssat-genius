@@ -53,7 +53,7 @@
     els.forEach(el => { el.classList.add('rv'); io.observe(el); });
   }
 
-  const titles = { home: 'Dashboard', progress: 'Progress', errors: 'Mistakes', words: 'Vocabulary', worksheets: 'Worksheets', report: 'Report', sections: 'One section', paper: 'Paper answers', welcome: 'Free SSAT Practice Tests (Upper Level) on a Prometric-Style Screen', ssat: 'What is the SSAT?' };
+  const titles = { home: 'Dashboard', progress: 'Progress', errors: 'Mistakes', words: 'Vocabulary', patterns: 'Maths by pattern', worksheets: 'Worksheets', report: 'Report', sections: 'One section', paper: 'Paper answers', welcome: 'Free SSAT Practice Tests (Upper Level) on a Prometric-Style Screen', ssat: 'What is the SSAT?' };
   const isRunning = () => { const st = Store.state; return !!(st.active && st.attempts[st.active] && st.attempts[st.active].phase !== 'complete'); };
 
   let booted = false;
@@ -101,6 +101,7 @@
     else if (page === 'progress') Pages.progress(el);
     else if (page === 'errors') Pages.errors(el);
     else if (page === 'words') Pages.words(el);
+    else if (page === 'patterns') Patterns.page(el);
     else if (page === 'worksheets') Pages.worksheets(el);
     else Pages.home(el);
     motion(el);

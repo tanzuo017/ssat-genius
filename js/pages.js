@@ -72,7 +72,7 @@
   const SPK = `<button class="snd" data-sound aria-label="Sound" title="Sound on"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z" fill="currentColor"/><path class="w" d="M16 9.5a3.5 3.5 0 0 1 0 5M18.5 7a7 7 0 0 1 0 10" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><path class="x" d="M16.5 9.5l5 5M21.5 9.5l-5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button>`;
   const FOOTER = `<footer><span>© 2026 SSAT Genius · Unofficial SSAT practice. Not affiliated with EMA or Prometric.</span><span><a href="free-ssat-practice-test/">Free SSAT practice tests</a> · <a href="prometric-ssat-practice/">Prometric SSAT practice</a> · <a href="blog/">SSAT blog</a> · <a href="LICENSE.md">Licence</a></span></footer>`;
   function topbar(on) {
-    const items = [['home', 'Dashboard'], ['progress', 'Progress'], ['errors', 'Mistakes'], ['words', 'Vocabulary'], ['worksheets', 'Worksheets']];
+    const items = [['home', 'Dashboard'], ['progress', 'Progress'], ['errors', 'Mistakes'], ['words', 'Vocabulary'], ['patterns', 'Maths patterns'], ['worksheets', 'Worksheets']];
     const p = Store.currentProfile();
     const name = Store.displayName();
     return `<header class="topbar noprint"><div class="in">${BRAND}

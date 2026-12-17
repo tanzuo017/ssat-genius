@@ -267,5 +267,5 @@
     next();
   }
 
-  window.Vocab = { focus, test, Tone };
+  window.Vocab = { focus, test, Tone, shell, closeShell, setStreak, confetti };
 })();
