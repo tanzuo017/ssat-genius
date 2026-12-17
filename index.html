@@ -19,19 +19,14 @@
 <style id="ld-css">
 #ld{position:fixed;inset:0;z-index:10000;display:flex;align-items:center;justify-content:center;flex-direction:column;background:#fbfaf6;background-image:linear-gradient(rgba(30,33,39,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(30,33,39,.05) 1px,transparent 1px);background-size:28px 28px;font-family:"Host Grotesk",system-ui,sans-serif;color:#1e2127;transition:opacity .45s cubic-bezier(.2,.7,.2,1),transform .55s cubic-bezier(.6,0,.3,1)}
 #ld.out{opacity:0;transform:translateY(-24px);pointer-events:none}
-#ld .sheet{position:relative;width:min(340px,84vw);aspect-ratio:280/150}
+#ld .sheet{position:relative;width:150px;aspect-ratio:100/60;transform:translateX(-20px)}
 #ld .sheet>svg,#ld .sheet>canvas{position:absolute;inset:0;width:100%;height:100%}
 #ld .lpen,#ld .lsh{position:absolute;left:0;top:0;transform-origin:0 0;will-change:transform}
 #ld .lpen svg{display:block;overflow:visible}
-#ld .lsh{width:16px;height:6px;margin:-3px 0 0 -8px;border-radius:50%;background:rgba(30,33,39,.22);filter:blur(2px)}
+#ld .lsh{width:12px;height:5px;margin:-2.5px 0 0 -6px;border-radius:50%;background:rgba(30,33,39,.22);filter:blur(2px)}
 #ld .halo{opacity:0;transition:opacity .25s}
 #ld .bulb{transition:fill .2s}
 #ld .lit .halo{opacity:.55}#ld .lit .bulb{fill:#ffe27a}
-#ld .cap{margin-top:26px;font-size:16px;letter-spacing:.01em;color:#6b6f76;height:20px;overflow:hidden;text-align:center}
-#ld .cap span{display:block;animation:ldCap 6.4s steps(1) infinite}
-#ld .cap i{display:block;font-style:normal;height:20px;line-height:20px}
-@keyframes ldCap{0%{transform:translateY(0)}25%{transform:translateY(-20px)}50%{transform:translateY(-40px)}75%{transform:translateY(-60px)}}
-@media (prefers-reduced-motion:reduce){#ld .cap span{animation:none}}
 </style>
 <!--seo-->
 <link rel="canonical" href="https://tanzuo017.github.io/ssat-genius/">
@@ -45,14 +40,10 @@
 <body>
 <div id="ld" role="status" aria-label="Loading SSAT Genius">
   <div class="sheet">
-    <svg viewBox="0 0 280 150" aria-hidden="true" font-family="Host Grotesk,system-ui,sans-serif" text-anchor="middle">
-      <g font-size="15" font-weight="500" fill="#6b6f76"><text x="24" y="37">1</text><text x="24" y="81">2</text><text x="24" y="125">3</text></g>
-      <g fill="#fff" stroke="#1e2127" stroke-width="1.4"><circle cx="72" cy="32" r="13"/><circle cx="124" cy="32" r="13"/><circle cx="176" cy="32" r="13"/><circle cx="228" cy="32" r="13"/><circle cx="72" cy="76" r="13"/><circle cx="124" cy="76" r="13"/><circle cx="176" cy="76" r="13"/><circle cx="228" cy="76" r="13"/><circle cx="72" cy="120" r="13"/><circle cx="124" cy="120" r="13"/><circle cx="176" cy="120" r="13"/><circle cx="228" cy="120" r="13"/></g>
-      <g font-size="11" fill="#9a9ea5"><text x="72" y="36">A</text><text x="124" y="36">B</text><text x="176" y="36">C</text><text x="228" y="36">D</text><text x="72" y="80">A</text><text x="124" y="80">B</text><text x="176" y="80">C</text><text x="228" y="80">D</text><text x="72" y="124">A</text><text x="124" y="124">B</text><text x="176" y="124">C</text><text x="228" y="124">D</text></g>
-    </svg>
+    <svg viewBox="0 0 100 60" aria-hidden="true"><circle cx="50" cy="36" r="13" fill="#fff" stroke="#1e2127" stroke-width="1.4"/></svg>
     <canvas></canvas>
     <div class="lsh"></div>
-    <div class="lpen"><svg width="1" height="1" aria-hidden="true"><g transform="rotate(-52) scale(1.3)">
+    <div class="lpen"><svg width="1" height="1" aria-hidden="true"><g transform="rotate(-52) scale(1.05)">
       <circle class="halo" cx="73" cy="0" r="17" fill="#f5c330"/>
       <polygon points="0,0 14,-4.5 14,4.5" fill="#e8c48c" stroke="#1e2127" stroke-width="1" stroke-linejoin="round"/>
       <polygon points="0,0 5.5,-1.75 5.5,1.75" fill="#2a2d33"/>
@@ -61,7 +52,6 @@
       <circle class="bulb" cx="73" cy="0" r="8" fill="#f3e7bf" stroke="#1e2127" stroke-width="1.3"/>
     </g></svg></div>
   </div>
-  <div class="cap"><span><i>Sharpening pencils</i><i>Bubbling in answers</i><i>Shuffling flashcards</i><i>Starting the clock</i></span></div>
 </div>
 <script>
 /* Loading screen: a pencil fills in answer bubbles. The scribble sound is made live from the
@@ -71,9 +61,9 @@
   var sheet = ld.querySelector('.sheet'), cv = ld.querySelector('canvas'), pen = ld.querySelector('.lpen'), sh = ld.querySelector('.lsh');
   var ctx = cv.getContext('2d'), rnd = Math.random, PI2 = Math.PI * 2;
   var RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  var BX = [72, 124, 176, 228], BY = [32, 76, 120];
-  var W = sheet.clientWidth || 300, S = W / 280, dpr = Math.min(2, window.devicePixelRatio || 1);
-  cv.width = Math.round(W * dpr); cv.height = Math.round(W * 150 / 280 * dpr);
+  
+  var W = sheet.clientWidth || 150, S = W / 100, dpr = Math.min(2, window.devicePixelRatio || 1);
+  cv.width = Math.round(W * dpr); cv.height = Math.round(W * 60 / 100 * dpr);
   ctx.setTransform(dpr * S, 0, 0, dpr * S, 0, 0);
   ctx.strokeStyle = ctx.fillStyle = '#34373e'; ctx.lineCap = ctx.lineJoin = 'round';
 
@@ -113,17 +103,16 @@
   function hold(a, h, lit) { return function () { return { x: a.x, y: a.y, h: h, down: false, p: 0, lit: lit }; }; }
 
   var acts, LEN, cycle = 0;
-  function build() {
-    acts = []; var t = 0, at = { x: 268, y: 6 };
+  function build() { // one bubble: glide in, fill it, lift, light up, fade, again
+    acts = []; var t = 0, rest = { x: 86, y: 14 };
     function add(fn, d, extra) { acts.push({ t0: t, t1: t + d, fn: fn, x: extra }); t += d; }
-    for (var r = 0; r < 3; r++) {
-      var f = fill(BX[Math.floor(rnd() * 4)], BY[r]), st = f(0);
-      add(move(at, st, r > 0), (r ? .2 : .12) + Math.hypot(st.x - at.x, st.y - at.y) / 650);
-      add(f, .95 + rnd() * .12); at = f(1);
-    }
-    add(move(at, { x: 266, y: 128 }, true), .4);
-    add(hold({ x: 266, y: 128 }, 1, true), .45);
-    add(hold({ x: 266, y: 128 }, 1, false), .35, 'clear');
+    var f = fill(50, 36), st = f(0);
+    add(hold(rest, 1, false), .1);
+    add(move(rest, st, false), .34);
+    add(f, 1 + rnd() * .12);
+    add(move(f(1), rest, true), .38);
+    add(hold(rest, 1, true), .4);
+    add(hold(rest, 1, false), .3, 'clear');
     LEN = t;
   }
   function pose(t) {
@@ -192,7 +181,7 @@
   build();
   if (RM) { // no motion: show the bubbles already filled, pencil resting, no sound
     acts.forEach(function (a) { if (a.fn.length) { var pts = []; for (var u = 0; u <= 1; u += .004) { var o = a.fn(u); if (o.down) pts.push(o); } stroke(pts); } });
-    place({ x: 266, y: 128, h: 1 }, 0); return;
+    place({ x: 86, y: 14, h: 1 }, 0); return;
   }
   audio();
   var T0 = performance.now(), lastT = 0, lastNow = T0, prev = pose(0);
@@ -202,7 +191,7 @@
     if (now - lastNow > 250) T0 += now - lastNow - 16;          // tab was hidden: carry on, don't jump
     var dt = Math.max(.001, (now - lastNow) / 1000); lastNow = now;
     var t = (now - T0) / 1000;
-    if (t >= LEN) { T0 = now; t = 0; lastT = 0; cycle++; ctx.clearRect(0, 0, 280, 150); cv.style.opacity = 1; build(); prev = pose(0); }
+    if (t >= LEN) { T0 = now; t = 0; lastT = 0; cycle++; ctx.clearRect(0, 0, 100, 60); cv.style.opacity = 1; build(); prev = pose(0); }
     var pts = [], dist = 0, tt = lastT, cur = prev, x0 = prev.x;
     if (prev.down) pts.push(prev);
     while (tt < t) {
