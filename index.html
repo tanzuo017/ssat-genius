@@ -19,24 +19,19 @@
 <style id="ld-css">
 #ld{position:fixed;inset:0;z-index:10000;display:flex;align-items:center;justify-content:center;flex-direction:column;background:#fbfaf6;background-image:linear-gradient(rgba(30,33,39,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(30,33,39,.05) 1px,transparent 1px);background-size:28px 28px;font-family:"Host Grotesk",system-ui,sans-serif;color:#1e2127;transition:opacity .45s cubic-bezier(.2,.7,.2,1),transform .55s cubic-bezier(.6,0,.3,1)}
 #ld.out{opacity:0;transform:translateY(-24px);pointer-events:none}
-#ld svg{width:min(460px,84vw);height:auto;overflow:visible}
-#ld .line{fill:none;stroke:#d4432c;stroke-width:3.6;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:420;stroke-dashoffset:420;animation:ldDraw 1.6s cubic-bezier(.5,0,.3,1) infinite}
-#ld .pen{offset-path:path("M20 70 C60 30 90 100 130 62 S200 40 230 70 S280 90 300 58");offset-rotate:0deg;animation:ldMove 1.6s cubic-bezier(.5,0,.3,1) infinite}
-#ld .bulb{animation:ldBulb 1.6s infinite}
-#ld .halo{animation:ldHalo 1.6s infinite;transform-origin:center;transform-box:fill-box}
-#ld .cap{margin-top:22px;font-size:16px;letter-spacing:.01em;color:#6b6f76;height:20px;overflow:hidden;text-align:center}
+#ld .sheet{position:relative;width:min(340px,84vw);aspect-ratio:280/150}
+#ld .sheet>svg,#ld .sheet>canvas{position:absolute;inset:0;width:100%;height:100%}
+#ld .lpen,#ld .lsh{position:absolute;left:0;top:0;transform-origin:0 0;will-change:transform}
+#ld .lpen svg{display:block;overflow:visible}
+#ld .lsh{width:16px;height:6px;margin:-3px 0 0 -8px;border-radius:50%;background:rgba(30,33,39,.22);filter:blur(2px)}
+#ld .halo{opacity:0;transition:opacity .25s}
+#ld .bulb{transition:fill .2s}
+#ld .lit .halo{opacity:.55}#ld .lit .bulb{fill:#ffe27a}
+#ld .cap{margin-top:26px;font-size:16px;letter-spacing:.01em;color:#6b6f76;height:20px;overflow:hidden;text-align:center}
 #ld .cap span{display:block;animation:ldCap 6.4s steps(1) infinite}
 #ld .cap i{display:block;font-style:normal;height:20px;line-height:20px}
-#ld .dots{display:flex;gap:7px;margin-top:14px}
-#ld .dots b{width:9px;height:9px;border-radius:50%;border:1.6px solid #1e2127;animation:ldBub 1.6s infinite}
-#ld .dots b:nth-child(2){animation-delay:.2s}#ld .dots b:nth-child(3){animation-delay:.4s}#ld .dots b:nth-child(4){animation-delay:.6s}
-@keyframes ldDraw{0%{stroke-dashoffset:420}70%{stroke-dashoffset:0}100%{stroke-dashoffset:0;opacity:0}}
-@keyframes ldMove{0%{offset-distance:0%}70%,100%{offset-distance:100%}}
-@keyframes ldBulb{0%,55%{fill:#f3e7bf}62%{fill:#fff3b0}66%{fill:#f3e7bf}72%,92%{fill:#ffe27a}100%{fill:#f3e7bf}}
-@keyframes ldHalo{0%,60%{opacity:0;transform:scale(.6)}72%,90%{opacity:.8;transform:scale(1)}100%{opacity:0;transform:scale(1.2)}}
-@keyframes ldBub{0%,100%{background:transparent;transform:scale(1)}30%{background:#1e2127;transform:scale(1.15)}60%{background:#1e2127;transform:scale(1)}}
 @keyframes ldCap{0%{transform:translateY(0)}25%{transform:translateY(-20px)}50%{transform:translateY(-40px)}75%{transform:translateY(-60px)}}
-@media (prefers-reduced-motion:reduce){#ld *{animation:none!important}#ld .line{stroke-dashoffset:0}}
+@media (prefers-reduced-motion:reduce){#ld .cap span{animation:none}}
 </style>
 <!--seo-->
 <link rel="canonical" href="https://tanzuo017.github.io/ssat-genius/">
@@ -49,19 +44,183 @@
 </head>
 <body>
 <div id="ld" role="status" aria-label="Loading SSAT Genius">
-  <svg viewBox="0 0 320 120" aria-hidden="true">
-    <path class="line" d="M20 70 C60 30 90 100 130 62 S200 40 230 70 S280 90 300 58"/>
-    <g class="pen"><g transform="rotate(-38) scale(1.45) translate(-4 -4)">
-      <circle class="halo" cx="-66" cy="4" r="20" fill="#f5c330" opacity="0"/>
-      <polygon points="0,4 14,0 14,8" fill="#e8c48c"/><polygon points="0,4 5,2.6 5,5.4" fill="#2a2d33"/>
-      <rect x="14" y="-.5" width="44" height="9" rx="1" fill="#f5c330" stroke="#1e2127" stroke-width="1.4"/>
-      <rect x="58" y="-1" width="8" height="10" fill="#c9ced6" stroke="#1e2127" stroke-width="1.4"/>
-      <circle class="bulb" cx="73" cy="4" r="8" fill="#f3e7bf" stroke="#1e2127" stroke-width="1.4"/>
-    </g></g>
-  </svg>
-  <div class="dots"><b></b><b></b><b></b><b></b></div>
-  <div class="cap"><span><i>Sharpening pencils</i><i>Shuffling flashcards</i><i>Bubbling in answers</i><i>Starting the clock</i></span></div>
+  <div class="sheet">
+    <svg viewBox="0 0 280 150" aria-hidden="true" font-family="Host Grotesk,system-ui,sans-serif" text-anchor="middle">
+      <g font-size="15" font-weight="500" fill="#6b6f76"><text x="24" y="37">1</text><text x="24" y="81">2</text><text x="24" y="125">3</text></g>
+      <g fill="#fff" stroke="#1e2127" stroke-width="1.4"><circle cx="72" cy="32" r="13"/><circle cx="124" cy="32" r="13"/><circle cx="176" cy="32" r="13"/><circle cx="228" cy="32" r="13"/><circle cx="72" cy="76" r="13"/><circle cx="124" cy="76" r="13"/><circle cx="176" cy="76" r="13"/><circle cx="228" cy="76" r="13"/><circle cx="72" cy="120" r="13"/><circle cx="124" cy="120" r="13"/><circle cx="176" cy="120" r="13"/><circle cx="228" cy="120" r="13"/></g>
+      <g font-size="11" fill="#9a9ea5"><text x="72" y="36">A</text><text x="124" y="36">B</text><text x="176" y="36">C</text><text x="228" y="36">D</text><text x="72" y="80">A</text><text x="124" y="80">B</text><text x="176" y="80">C</text><text x="228" y="80">D</text><text x="72" y="124">A</text><text x="124" y="124">B</text><text x="176" y="124">C</text><text x="228" y="124">D</text></g>
+    </svg>
+    <canvas></canvas>
+    <div class="lsh"></div>
+    <div class="lpen"><svg width="1" height="1" aria-hidden="true"><g transform="rotate(-52) scale(1.3)">
+      <circle class="halo" cx="73" cy="0" r="17" fill="#f5c330"/>
+      <polygon points="0,0 14,-4.5 14,4.5" fill="#e8c48c" stroke="#1e2127" stroke-width="1" stroke-linejoin="round"/>
+      <polygon points="0,0 5.5,-1.75 5.5,1.75" fill="#2a2d33"/>
+      <rect x="14" y="-4.5" width="44" height="9" rx="1" fill="#f5c330" stroke="#1e2127" stroke-width="1.3"/>
+      <rect x="58" y="-5" width="8" height="10" fill="#c9ced6" stroke="#1e2127" stroke-width="1.3"/>
+      <circle class="bulb" cx="73" cy="0" r="8" fill="#f3e7bf" stroke="#1e2127" stroke-width="1.3"/>
+    </g></svg></div>
+  </div>
+  <div class="cap"><span><i>Sharpening pencils</i><i>Bubbling in answers</i><i>Shuffling flashcards</i><i>Starting the clock</i></span></div>
 </div>
+<script>
+/* Loading screen: a pencil fills in answer bubbles. The scribble sound is made live from the
+   pencil's own movement (speed and pressure), so it plays only while the tip is on the paper. */
+(function () {
+  var ld = document.getElementById('ld'); if (!ld) return;
+  var sheet = ld.querySelector('.sheet'), cv = ld.querySelector('canvas'), pen = ld.querySelector('.lpen'), sh = ld.querySelector('.lsh');
+  var ctx = cv.getContext('2d'), rnd = Math.random, PI2 = Math.PI * 2;
+  var RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var BX = [72, 124, 176, 228], BY = [32, 76, 120];
+  var W = sheet.clientWidth || 300, S = W / 280, dpr = Math.min(2, window.devicePixelRatio || 1);
+  cv.width = Math.round(W * dpr); cv.height = Math.round(W * 150 / 280 * dpr);
+  ctx.setTransform(dpr * S, 0, 0, dpr * S, 0, 0);
+  ctx.strokeStyle = ctx.fillStyle = '#34373e'; ctx.lineCap = ctx.lineJoin = 'round';
+
+  // smooth wobble: a few slow sines with random phases (hand tremor, pressure drift)
+  function wob() { var a = []; for (var i = 0; i < 4; i++) a.push([rnd() * PI2, .7 + i * 1.37 + rnd() * .4]);
+    return function (t) { var s = 0; for (var k = 0; k < 4; k++) s += Math.sin(t * a[k][1] * PI2 + a[k][0]) / (k + 1); return s / 2.08; }; }
+  function sstep(x) { x = Math.max(0, Math.min(1, x)); return x * x * (3 - 2 * x); }
+
+  // How a person fills a bubble: quick elliptical loops whose centre sweeps across and back,
+  // speeding up and slowing down every loop, then one tidy pass round the edge.
+  function fill(cx, cy) {
+    var N = 7 + Math.floor(rnd() * 2), tilt = -.45 + rnd() * .3, ph = rnd() * PI2, dir = rnd() < .5 ? 1 : -1;
+    var nx = wob(), ny = wob(), np = wob(), cut = rnd() < .8 ? .8 : 1, end;
+    function loops(v) {
+      var q = PI2 * N * v, a = ph + dir * (q + .5 * Math.sin(q));
+      var mx = cx + 5.4 * Math.sin(Math.PI * (2 * v - .5)), my = cy + 2 * Math.sin(PI2 * 1.5 * v + ph);
+      var rx = 5.3 + .7 * nx(v * 3), ry = 6.6 + .7 * ny(v * 3), lx = rx * Math.cos(a), ly = ry * Math.sin(a);
+      return { x: mx + lx * Math.cos(tilt) - ly * Math.sin(tilt) + .45 * nx(v * 40), y: my + lx * Math.sin(tilt) + ly * Math.cos(tilt) + .45 * ny(v * 37 + 3) };
+    }
+    end = loops(1);
+    var a0 = Math.atan2(end.y - cy, end.x - cx), d0 = Math.hypot(end.x - cx, end.y - cy);
+    return function (u) {
+      var o;
+      if (u < cut) o = loops(u / cut);
+      else { var w = (u - cut) / (1 - cut), a = a0 + dir * PI2 * 1.08 * w, r = d0 + (10.4 + .4 * nx(w * 5) - d0) * sstep(w / .3);
+        o = { x: cx + r * Math.cos(a), y: cy + r * Math.sin(a) }; }
+      var dx = o.x - cx, dy = o.y - cy, d = Math.hypot(dx, dy);
+      if (d > 11.6) { var k = (11.6 + (d - 11.6) * .25) / d; o.x = cx + dx * k; o.y = cy + dy * k; }
+      o.p = (.82 + .18 * np(u * 6)) * Math.min(1, u / .05, (1 - u) / .04);
+      o.down = true; o.h = 0; return o;
+    };
+  }
+  function move(a, b, lit) {
+    return function (u) { var e = sstep(u);
+      return { x: a.x + (b.x - a.x) * e, y: a.y + (b.y - a.y) * e - Math.sin(Math.PI * u) * 6, h: Math.min(1, u / .22, (1 - u) / .22), down: false, p: 0, lit: lit && u < .75 }; };
+  }
+  function hold(a, h, lit) { return function () { return { x: a.x, y: a.y, h: h, down: false, p: 0, lit: lit }; }; }
+
+  var acts, LEN, cycle = 0;
+  function build() {
+    acts = []; var t = 0, at = { x: 268, y: 6 };
+    function add(fn, d, extra) { acts.push({ t0: t, t1: t + d, fn: fn, x: extra }); t += d; }
+    for (var r = 0; r < 3; r++) {
+      var f = fill(BX[Math.floor(rnd() * 4)], BY[r]), st = f(0);
+      add(move(at, st, r > 0), (r ? .2 : .12) + Math.hypot(st.x - at.x, st.y - at.y) / 650);
+      add(f, .95 + rnd() * .12); at = f(1);
+    }
+    add(move(at, { x: 266, y: 128 }, true), .4);
+    add(hold({ x: 266, y: 128 }, 1, true), .45);
+    add(hold({ x: 266, y: 128 }, 1, false), .35, 'clear');
+    LEN = t;
+  }
+  function pose(t) {
+    for (var i = 0; i < acts.length; i++) { var a = acts[i]; if (t < a.t1 || i === acts.length - 1) { var o = a.fn(Math.min(1, (t - a.t0) / (a.t1 - a.t0))); o.clear = a.x === 'clear' ? (t - a.t0) / (a.t1 - a.t0) : 0; return o; } }
+  }
+
+  // ---- sound: looped "graphite on paper" noise, shaped every frame by the pencil's speed ----
+  var AC = window.AudioContext || window.webkitAudioContext, ac = null, gain, band, src, off = false;
+  var muted = false; try { muted = localStorage.getItem('examroom.muted') === '1'; } catch (e) {}
+  function audio() {
+    if (ac || muted || RM || !AC) return;
+    try { ac = new AC(); } catch (e) { return; }
+    var sr = ac.sampleRate, n = Math.floor(sr * 3), buf = ac.createBuffer(1, n, sr), d = buf.getChannelData(0), slow = 0, tick = 0, i;
+    for (i = 0; i < n; i++) {
+      slow += ((rnd() * 2 - 1) - slow) * .015;                           // paper grain: lumpy, not even hiss
+      if (rnd() < .0018) tick = (rnd() < .5 ? -1 : 1) * (.5 + rnd() * .6); // tiny catches on paper fibres
+      d[i] = (rnd() * 2 - 1) * (.4 + .6 * Math.min(1, Math.abs(slow) * 3.2)) * .55 + tick; tick *= .82;
+    }
+    for (i = 0; i < 400; i++) { var k = i / 400; d[i] = d[i] * k + d[n - 400 + i] * (1 - k); } // seamless loop
+    src = ac.createBufferSource(); src.buffer = buf; src.loop = true;
+    var hp = ac.createBiquadFilter(); hp.type = 'highpass'; hp.frequency.value = 650;
+    band = ac.createBiquadFilter(); band.type = 'peaking'; band.frequency.value = 3200; band.Q.value = .9; band.gain.value = 7;
+    var top = ac.createBiquadFilter(); top.type = 'lowpass'; top.frequency.value = 9000;
+    gain = ac.createGain(); gain.gain.value = 0;
+    src.connect(hp); hp.connect(band); band.connect(top); top.connect(gain); gain.connect(ac.destination); src.start();
+    if (ac.state !== 'running') ac.resume().catch(function () {});
+    ld.__snd = { ac: ac, gain: gain };
+  }
+  function voice(speed, p, down) {
+    if (!ac || ac.state !== 'running') return;
+    var t = ac.currentTime, k = Math.min(1.3, speed / 420);
+    gain.gain.setTargetAtTime(down && !off ? p * Math.pow(k, .8) * .28 : 0, t, down ? .012 : .006);
+    band.frequency.setTargetAtTime(1900 + 2600 * Math.min(1, k), t, .02);   // faster stroke = brighter scratch
+    src.playbackRate.setTargetAtTime(.6 + .6 * Math.min(1.2, k), t, .02);   // and denser grain
+  }
+  function unlock() { audio(); if (ac && ac.state !== 'running') ac.resume().catch(function () {}); }
+  ['pointerdown', 'keydown', 'touchstart'].forEach(function (e) { window.addEventListener(e, unlock, { once: true, passive: true }); });
+  document.addEventListener('visibilitychange', function () { if (document.hidden) voice(0, 0, false); });
+  new MutationObserver(function () { if (ld.classList.contains('out')) { off = true; voice(0, 0, false); } }).observe(ld, { attributes: true });
+
+  // ---- drawing ----
+  function stroke(pts) {
+    if (pts.length < 2) return;
+    for (var pass = 0; pass < 2; pass++) {
+      var j = (rnd() - .5) * .7, p = 0, i;
+      for (i = 0; i < pts.length; i++) p += pts[i].p; p /= pts.length;
+      ctx.globalAlpha = (.2 + .32 * p) * (.75 + .25 * rnd()); ctx.lineWidth = 1.2 + 1 * p + rnd() * .35;
+      ctx.beginPath(); ctx.moveTo(pts[0].x + j, pts[0].y - j);
+      for (i = 1; i < pts.length; i++) ctx.lineTo(pts[i].x + j + (rnd() - .5) * .25, pts[i].y - j + (rnd() - .5) * .25);
+      ctx.stroke();
+    }
+    // paper tooth: graphite skips the tiny pits in the paper, and leaves the odd fleck beside the line
+    ctx.globalCompositeOperation = 'destination-out';
+    for (var g = 0; g < pts.length; g++) for (var m = 0; m < 3; m++) { var q = pts[g]; ctx.globalAlpha = .25 + rnd() * .35; ctx.fillRect(q.x + (rnd() - .5) * 3.2, q.y + (rnd() - .5) * 3.2, .5, .5); }
+    ctx.globalCompositeOperation = 'source-over';
+    for (g = 0; g < pts.length; g += 3) if (rnd() < .4) { q = pts[g]; ctx.globalAlpha = .3; ctx.fillRect(q.x + (rnd() - .5) * 3.4, q.y + (rnd() - .5) * 3.4, .6, .6); }
+  }
+  function place(o, vx) {
+    var y = o.y - o.h * 9;
+    pen.style.transform = 'translate(' + (o.x * S).toFixed(1) + 'px,' + (y * S).toFixed(1) + 'px) rotate(' + Math.max(-5, Math.min(5, vx / 90)).toFixed(2) + 'deg)';
+    sh.style.transform = 'translate(' + ((o.x + o.h * 7) * S).toFixed(1) + 'px,' + ((o.y + 1) * S).toFixed(1) + 'px)';
+    sh.style.opacity = (.35 + .4 * (1 - o.h)).toFixed(2);
+    pen.classList.toggle('lit', !!o.lit);
+  }
+
+  build();
+  if (RM) { // no motion: show the bubbles already filled, pencil resting, no sound
+    acts.forEach(function (a) { if (a.fn.length) { var pts = []; for (var u = 0; u <= 1; u += .004) { var o = a.fn(u); if (o.down) pts.push(o); } stroke(pts); } });
+    place({ x: 266, y: 128, h: 1 }, 0); return;
+  }
+  audio();
+  var T0 = performance.now(), lastT = 0, lastNow = T0, prev = pose(0);
+  place(prev, 0);
+  function frame(now) {
+    if (!ld.isConnected) { if (ac) ac.close().catch(function () {}); return; }
+    if (now - lastNow > 250) T0 += now - lastNow - 16;          // tab was hidden: carry on, don't jump
+    var dt = Math.max(.001, (now - lastNow) / 1000); lastNow = now;
+    var t = (now - T0) / 1000;
+    if (t >= LEN) { T0 = now; t = 0; lastT = 0; cycle++; ctx.clearRect(0, 0, 280, 150); cv.style.opacity = 1; build(); prev = pose(0); }
+    var pts = [], dist = 0, tt = lastT, cur = prev, x0 = prev.x;
+    if (prev.down) pts.push(prev);
+    while (tt < t) {
+      tt = Math.min(t, tt + .003); cur = pose(tt);
+      if (cur.down && prev.down) { dist += Math.hypot(cur.x - prev.x, cur.y - prev.y); pts.push(cur); }
+      else if (pts.length) { stroke(pts); pts = cur.down ? [cur] : []; }
+      else if (cur.down) pts = [cur];
+      prev = cur;
+    }
+    stroke(pts); lastT = t;
+    if (cur.clear) cv.style.opacity = (1 - cur.clear).toFixed(2);
+    place(cur, (cur.x - x0) / dt);
+    voice(dist / dt, cur.p, cur.down);
+    requestAnimationFrame(frame);
+  }
+  requestAnimationFrame(frame);
+})();
+</script>
 <div id="root"><!--pre--><div class="site"><svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
     <linearGradient id="pb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fbe08a"/><stop offset=".32" stop-color="#f7cf4c"/><stop offset=".34" stop-color="#f5c330"/><stop offset=".66" stop-color="#f0b923"/><stop offset=".68" stop-color="#e2a90f"/><stop offset="1" stop-color="#c99206"/></linearGradient>
     <linearGradient id="pm" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eef0f3"/><stop offset=".45" stop-color="#b9bdc4"/><stop offset="1" stop-color="#7f858e"/></linearGradient>
