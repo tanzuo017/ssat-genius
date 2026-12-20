@@ -81,7 +81,7 @@
     const locked = FULL.filter(t => !testDone(t));
     root.innerHTML = `<div class="plain"><div class="wrap pt">
       <h1>Maths by pattern</h1>
-      <p class="lead-in">Every maths question on the SSAT is one of 68 patterns, asked in a few set ways. Pick a pattern and keep going until each way of asking it is right, in ${LIMIT} seconds or less. Get it right again two days later and it's locked in.</p>
+      <p class="lead-in">The 600 maths questions in our 12 tests fall into 68 patterns, each asked in a few set ways. Pick a pattern and keep going until each way of asking it is right, in ${LIMIT} seconds or less. Get it right again two days later and it's locked in.</p>
       <div class="pt-head">
         <div class="pt-meter"><div class="pt-meter-n"><b>${mastered}</b> of ${all.length} patterns mastered${gold ? ` · <b>${gold}</b> locked in` : ''}${dueN ? ` · <span class="due">${dueN} due for review</span>` : ''}</div>
           <div class="vx-bar"><i style="width:${(mastered / all.length * 100).toFixed(1)}%"></i></div></div>
@@ -141,9 +141,9 @@
     if (practice) work = F.slice();
     const el = V.shell('test', P.code + ' ' + P.name);
     const body = el.querySelector('[data-body]'), sheet = el.querySelector('[data-sheet]');
-    const items = work.map(f => ({ f, done: false, misses: 0, last: null }));
+    const items = work.map(f => ({ f, done: false, misses: 0, slow: 0, last: null }));
     let queue = items.slice(), cur = null, q = null, locked = false, t0 = 0, timer = 0;
-    let streak = 0, best = 0, right = 0, asked = 0, slow = 0;
+    let streak = 0, best = 0, clean = 0;
     const was = status(P).mastered;
     const prog = () => { el.querySelector('[data-prog]').style.width = (items.filter(x => x.done).length / items.length * 100) + '%'; };
 
@@ -172,18 +172,17 @@
       const ok = b.dataset.opt === q.answer, fast = secs <= LIMIT;
       body.querySelectorAll('[data-opt]').forEach(x => { x.disabled = true; if (x.dataset.opt === q.answer) x.classList.add('good'); });
       if (!ok) b.classList.add('bad');
-      asked++;
       const S = st(), now = Date.now(), qk = q.part + ':' + q.id;
       const qr = S.qs[qk] || (S.qs[qk] = { n: 0 }); qr.n++; qr.t = now; if (ok) qr.ok = 1;
       const fr = S.forms[cur.f.key] || (S.forms[cur.f.key] = { lvl: 0 }); fr.seen = 1;
       let r;
       if (ok && fast) {
-        r = 'right'; right++; streak++; best = Math.max(best, streak); cur.done = true;
+        r = 'right'; if (!cur.misses && !cur.slow) clean++; streak++; best = Math.max(best, streak); cur.done = true;
         if (fr.lvl === 0) { fr.lvl = 1; fr.at = now; }
         else if (due(fr)) { fr.lvl = 2; fr.at = now; }
         Tone.right(); if (streak % 5 === 0) setTimeout(Tone.streak, 200);
       } else if (ok) {
-        r = 'slow'; right++; slow++; streak = 0;
+        r = 'slow'; cur.slow++; streak = 0;
         queue.splice(Math.min(queue.length, 2), 0, cur); Tone.almost();
       } else {
         r = 'wrong'; streak = 0; cur.misses++; fr.lvl = 0; fr.at = 0;
@@ -206,10 +205,10 @@
     }
     function finish() {
       clearInterval(timer);
-      const s = status(P), acc = asked ? Math.round(right / asked * 100) : 0;
+      const s = status(P), acc = Math.round(clean / items.length * 100);
       const newly = s.mastered && !was;
       Tone.done(); V.confetti(el);
-      const tough = items.filter(x => x.misses).map(x => x.f.title);
+      const tough = items.filter(x => x.misses || x.slow).map(x => x.f.title);
       const nx = nextUp();
       body.innerHTML = `<div class="vx-end">
         <div class="vx-big">${s.cls === 'gold' ? `${esc(P.code)} locked in` : newly ? `${esc(P.code)} mastered!` : practice ? 'Practice done' : 'Every form right'}</div>
