@@ -9,7 +9,12 @@ Object.values(box.EXAM_DATA.tests).forEach(t => t.sections.forEach(s => (s.quest
 if (sets.length !== 70 || sets.some(s => s.items.length !== 8)) bad('expected 70 sets of 8 words');
 const fams = new Set(box.EXAM_DATA.words.map(w => w.family));
 V._near.flat().forEach(f => { if (!fams.has(f)) bad('unknown family ' + f); });
-const defs = {}; box.EXAM_DATA.words.forEach(w => { (defs[w.synonym.toLowerCase()] = defs[w.synonym.toLowerCase()] || new Set()).add(w.family); });
+const inUnits = V._units.flat();
+if (new Set(inUnits).size !== 70 || inUnits.length !== 70 || inUnits.some(f => !fams.has(f))) bad('every group must be in exactly one unit');
+V._path().filter(s => s.kind === 'cps').forEach(c => { for (let i = 0; i < 5; i++) {
+  const m = V._mix(c); if (m.length !== c.groups.length * 6) bad(c.key + ' checkpoint length');
+  m.filter(o => o.x.c).forEach(o => { if (new Set(o.x.c.map(s => s.toLowerCase())).size !== 5 || !o.x.c.includes(o.x.a)) bad(c.key + ' ' + o.x.id + ' choices'); });
+} });
 sets.forEach(s => s.items.forEach(({ w }) => ['synonym', 'word'].forEach(f => {
   for (let i = 0; i < 20; i++) { const x = V._wrongs(w, f); if (x.length !== 3 || new Set([...x, w[f]]).size !== 4) { bad(w.word + ' has too few wrong answers'); break; } }
 })));

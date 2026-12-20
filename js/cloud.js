@@ -33,7 +33,7 @@
     return out;
   }
   const each = (a, b, f) => { const out = {}; Object.keys(Object.assign({}, a, b)).forEach(k => { out[k] = f((a || {})[k], (b || {})[k]); }); return out; };
-  function mergeVerbal(x, y) { return { words: each(x && x.words, y && y.words, mergeForm), syn: each(x && x.syn, y && y.syn, mergeForm) }; }
+  function mergeVerbal(x, y) { return { words: each(x && x.words, y && y.words, mergeForm), syn: each(x && x.syn, y && y.syn, mergeForm), cps: each(x && x.cps, y && y.cps, mergeForm) }; }
   function mergePatterns(x, y) {
     return { forms: each(x && x.forms, y && y.forms, mergeForm), qs: each(x && x.qs, y && y.qs, mergeQ) };
   }

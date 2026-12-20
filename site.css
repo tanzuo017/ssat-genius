@@ -648,3 +648,13 @@ html.vx-open{overflow:hidden}
 .vb-meet{text-align:center}.vb-syn{font-size:26px;font-weight:600;margin:24px 0 6px}.vb-mean{font-size:18px;color:var(--muted);margin:0}
 .vb-stem{text-align:left;margin:8px 0 0}
 .vx-sheet p b{font-size:inherit}
+/* vocabulary groups: the eight words on show, and checkpoint tiles */
+.vb-lead{font-size:17px;line-height:1.5;color:var(--muted);margin:0 0 18px;max-width:560px}
+.vb-list{list-style:none;margin:0 0 12px;padding:4px 20px;background:#fff;border:1px solid var(--line);border-radius:14px}
+.vb-list li{display:grid;grid-template-columns:34px minmax(120px,170px) 1fr;gap:12px;align-items:baseline;padding:11px 0;border-top:1px solid var(--line)}
+.vb-list li:first-child{border-top:0}.vb-list b{font-size:18px;font-weight:600}.vb-list span{font-size:15px;color:var(--muted)}
+.vb-list em{font-style:normal;font-weight:500;color:var(--ink);margin-right:10px}
+.vb-list .ticks{font-size:13px;letter-spacing:2px;color:var(--faint)}.vb-list .l1 .ticks,.vb-list .l2 .ticks{color:#3f8a44}.vb-list .due .ticks{color:var(--red)}
+.vb-list.hid li>span:last-child{visibility:hidden}
+.pt-tile.cp{border-style:dashed;border-color:#cfcabd}.pt-tile.cp.ready{border:1px solid var(--yellow-d);background:#fffbea}.pt-tile.cp.done,.pt-tile.cp.gold{border-style:solid}
+@media (max-width:700px){.vb-list{padding:2px 14px}.vb-list li{grid-template-columns:30px 1fr;gap:2px 8px}.vb-list li>span:last-child{grid-column:2}}
