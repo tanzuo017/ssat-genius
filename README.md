@@ -1,6 +1,6 @@
 # SSAT Genius: Upper Level SSAT practice (unofficial)
 
-A static website: a landing page with email-only sign-in, a dashboard, 12 full practice tests on a test-centre style exam screen, and a diagnostic report after every test or section.
+A static website: a landing page, a dashboard, 12 full practice tests on a test-centre style exam screen, and a diagnostic report after every test or section.
 
 ## Open it
 
@@ -8,7 +8,19 @@ A static website: a landing page with email-only sign-in, a dashboard, 12 full p
 
 **As a website:** upload this whole folder to any static host (Hostinger, Netlify, GitHub Pages). No server code is needed.
 
-Each person signs in with their email only. Their results are saved in **that browser**, under that email. Nothing is sent anywhere. "Download my results" / "Load my results" on the dashboard move results between computers.
+Anyone can use everything without signing in. A guest's results stay in the browser tab and go when it is closed. "Continue with Google" saves them to an account and moves over what was already done. "Download my results" / "Load my results" on the dashboard move results between computers.
+
+## Google sign-in and saved results
+
+Off until you set `supabaseKey` in `theme.js`. To turn it on:
+
+1. Supabase dashboard > SQL Editor: run `supabase/setup.sql` (kept one folder above this one, so it is not published).
+2. Google Cloud console: create an OAuth client of type "Web application". Authorised redirect URI: `https://ywczzdkurtzjqqtrouky.supabase.co/auth/v1/callback`.
+3. Supabase > Authentication > Sign In / Providers > Google: enable it and paste the client ID and secret.
+4. Supabase > Authentication > URL Configuration: set the Site URL to `https://tanzuo017.github.io/ssat-genius/` and add `http://localhost:8000/` to the redirect URLs for testing.
+5. Put the publishable key (Project Settings > API Keys) in `theme.js`, then run `node seo/build.js` to update the public wording.
+
+Signing in does not work from a double-clicked file; that keeps email-only sign-in.
 
 ## Practise faster for testing
 

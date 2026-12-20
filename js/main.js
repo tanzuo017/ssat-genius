@@ -62,10 +62,13 @@
     const h = location.hash.replace(/^#/, '') || 'home';
     const [page, arg] = h.split('/');
 
-    // Not signed in: the landing page, plus the public SSAT explainer.
-    // the old SSAT explainer now lives in the blog
+    // The old SSAT explainer now lives in the blog
     if (page === 'ssat') { location.replace('blog/what-is-the-ssat/'); return; }
-    if (!Store.currentProfile()) {
+    // Guests can use everything; their landing page is the website. Opened as a file there are no accounts
+    // to save to, so that version still asks for an email first.
+    const guest = !Store.currentProfile();
+    const landing = guest && (!Cloud.enabled || page === 'welcome' || !location.hash);
+    if (landing && !(booted && isRunning())) {
       Exam.unmount(); smooth(true);
       document.title = titles.welcome + ' | ' + T.appName;
       Pages.welcome(root); booted = true; motion(root); onScroll(); Fx.mountPublic(root, 'welcome'); return;
@@ -82,7 +85,8 @@
       if (!running) { location.replace('#home'); return; }
       smooth(false);
       document.title = T.appName + ' · exam in progress';
-      if (!Exam.attempt || Exam.attempt.id !== Store.state.active) Exam.resume(Store.state.active);
+      // Compare the object itself: after a sign-in the state is a new copy.
+      if (!Exam.attempt || Exam.attempt !== Store.state.attempts[Store.state.active]) Exam.resume(Store.state.active);
       Exam.mount(root);
       history.pushState(null, '', '#exam'); // keep the browser's Back button inside the test
       return;
@@ -100,7 +104,7 @@
     else if (page === 'paper') Pages.paper(el, arg);
     else if (page === 'progress') Pages.progress(el);
     else if (page === 'errors') Pages.errors(el);
-    else if (page === 'words') Pages.words(el);
+    else if (page === 'words') { if (arg === 'cards') Pages.words(el); else Verbal.page(el, arg); }
     else if (page === 'patterns') Patterns.page(el);
     else if (page === 'worksheets') Pages.worksheets(el);
     else Pages.home(el);
@@ -114,10 +118,24 @@
     const menu = document.querySelector('[data-acct-menu]');
     const btn = e.target.closest('[data-acct]');
     if (btn && menu) { const open = menu.hidden; menu.hidden = !open; btn.setAttribute('aria-expanded', String(open)); return; }
+    const g = e.target.closest('[data-google]');
+    if (g) {
+      g.disabled = true;
+      Cloud.signInWithGoogle().catch(err => {
+        g.disabled = false;
+        const box = g.closest('[data-ask]'), out = box && box.querySelector('[data-err]');
+        if (out) out.textContent = err.message; else alert(err.message);
+      });
+      return;
+    }
+    if (e.target.closest('[data-save]')) { Pages.saveDialog(); return; }
+    if (e.target.closest('[data-savelater]')) { Pages.saveLater(); e.target.closest('[data-ask]').remove(); return; }
     if (e.target.closest('[data-logout]')) {
       if (isRunning()) return;
-      Store.signOut(); applyProfile();
-      if (location.hash === '#welcome') route(); else location.hash = '#welcome';
+      Cloud.signOut().then(() => {
+        applyProfile();
+        if (location.hash === '#welcome') route(); else location.hash = '#welcome';
+      });
       return;
     }
     if (menu && !menu.hidden && !e.target.closest('[data-acct-menu]')) menu.hidden = true;
@@ -127,6 +145,7 @@
   window.addEventListener('hashchange', () => { const pg = (location.hash.slice(1) || 'home').split('/')[0]; if (window.Fx && !Store.currentProfile() && pg !== lastPage && (pg === 'ssat' || lastPage === 'ssat')) Fx.Sound.play('swoosh'); lastPage = pg; });
   window.addEventListener('hashchange', route);
   route();
+  Cloud.init().catch(e => console.warn('Sign-in unavailable', e));
 
   // Loading screen: stays at least a moment (no flash), waits for the font and, on the homepage,
   // for the 3D pencil, but never longer than 3 seconds.

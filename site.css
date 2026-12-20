@@ -407,9 +407,6 @@ html.cur-text .cur-arrow{opacity:0!important}
 .site .pbtn.go:hover{box-shadow:0 8px 0 -4px var(--red)}
 
 /* sound switch */
-.snd{background:none;border:0;padding:6px;color:var(--muted);cursor:pointer;display:flex;margin-right:2px}
-.snd:hover{color:var(--ink)}
-.snd .x{display:none}.snd.off .x{display:inline}.snd.off .w{display:none}
 @media (pointer:coarse){.cur-arrow{display:none}}
 /* SSAT page, expanded */
 .about .crumb{margin:0 0 26px;font-size:14px}.about .crumb a{color:var(--muted);text-decoration:none}.about .crumb a:hover{color:var(--ink)}
@@ -630,3 +627,24 @@ html.vx-open{overflow:hidden}
 @media (max-width:700px){.pt-head .pbtn{width:100%}.pt-card dl{grid-template-columns:1fr;gap:2px}.pt-card dd{margin-bottom:8px}.pt-stem{font-size:18px}}
 .vx-body:has(.pt-q),.vx-body:has(.pt-card){justify-content:flex-start;overflow-y:auto;min-height:0;padding-top:28px;padding-bottom:260px}
 .vx-sheet:has(.pt-work),.vx-sheet:has(.pt-wimg){max-height:55vh;overflow-y:auto}
+
+/* guests: start button, and the save-progress dialog */
+.start{margin:30px 0 12px}.cta-band .start{margin:0;position:relative;z-index:2}
+.pbtn.big{font-size:16px;font-weight:600;padding:15px 28px}
+.savedlg{border:1px solid var(--line);background:var(--card);color:var(--ink);padding:26px 28px;max-width:420px;width:calc(100% - 32px);margin:auto;font:15.5px/1.5 var(--font);box-shadow:0 30px 60px -24px rgba(30,33,39,.4)}
+.savedlg::backdrop{background:rgba(30,33,39,.35)}
+.savedlg h2{margin:0 0 8px;font-size:21px;font-weight:600}.savedlg p{margin:0 0 20px;color:var(--muted)}
+.savedlg .row{display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+[data-err]:empty{display:none}
+
+/* vocabulary and synonym practice */
+.vb-tabs{margin:14px 0 4px;max-width:100%;overflow-x:auto}
+.vb-tabs a{padding:9px 16px;font:500 14px var(--font);color:var(--muted);text-decoration:none!important;white-space:nowrap}
+.vb-tabs a:hover{background:var(--yellow-soft);color:var(--ink)}.vb-tabs a.on{background:var(--ink);color:#fff}
+.vb-est{display:flex;align-items:center;gap:16px;margin-top:22px;max-width:560px}
+.vb-est b{font-size:38px;font-weight:600;line-height:1;font-variant-numeric:tabular-nums}.vb-est span{font-size:15px;color:var(--muted);line-height:1.4}
+.pt-tile.shut{opacity:.55;cursor:default}.pt-tile.shut:hover,.pt-tile.shut:active{transform:none;box-shadow:none;border-color:var(--line)}
+.pt-forms.two{grid-template-columns:repeat(auto-fill,minmax(170px,1fr))}.pt-forms i{color:var(--faint)}
+.vb-meet{text-align:center}.vb-syn{font-size:26px;font-weight:600;margin:24px 0 6px}.vb-mean{font-size:18px;color:var(--muted);margin:0}
+.vb-stem{text-align:left;margin:8px 0 0}
+.vx-sheet p b{font-size:inherit}

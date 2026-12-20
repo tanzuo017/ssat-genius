@@ -21,10 +21,14 @@ const ctx = { console, setTimeout, clearTimeout, localStorage: { getItem: () => 
   requestAnimationFrame() {}, IntersectionObserver: function () { return { observe() {}, disconnect() {} }; } };
 ctx.window = ctx; ctx.addEventListener = () => {}; ctx.removeEventListener = () => {};
 vm.createContext(ctx);
-['theme.js', 'data/bundle.js', 'worksheets/index.js', 'js/scoring.js', 'js/clock.js', 'js/store.js', 'js/data.js', 'js/analysis.js', 'js/charts.js', 'js/report.js', 'js/pages.js']
+['theme.js', 'data/bundle.js', 'worksheets/index.js', 'js/scoring.js', 'js/clock.js', 'js/store.js', 'js/cloud.js', 'js/data.js', 'js/analysis.js', 'js/charts.js', 'js/report.js', 'js/pages.js']
   .forEach(f => vm.runInContext(read(f), ctx, { filename: f }));
 const render = (name, ...a) => { const r = el(); ctx.Pages[name](r, ...a); return r.innerHTML; };
 const welcomeHTML = render('welcome');
+
+// Sign-up wording follows theme.js: Google accounts once supabaseKey is set.
+const GOOGLE = !!ctx.THEME.supabaseKey;
+const SIGNUP_SHORT = GOOGLE ? 'No sign-up. No card.' : 'Email only. No password, no card.';
 
 // ---------------------------------------------------------------- helpers
 const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
@@ -34,7 +38,8 @@ function relink(html, up) {
     .replace(/href="#ssat"/g, `href="${up}blog/what-is-the-ssat/"`)
     .replace(/href="blog\//g, `href="${up}blog/`)
     .replace(/<button[^>]*data-sound[^>]*>[\s\S]*?<\/button>/g, '')
-    .replace(/href="#(welcome|start)"/g, `href="${up || './'}${up ? '#welcome' : ''}"`)
+    .replace(/href="#(home|start)"/g, `href="${up}#home"`)
+    .replace(/href="#(welcome)"/g, `href="${up || './'}${up ? '#welcome' : ''}"`)
     .replace(/href="LICENSE\.md"/g, `href="${up}LICENSE.md"`)
     .replace(/href="(free-ssat-practice-test|prometric-ssat-practice)\/"/g, `href="${up}$1/"`)
     .replace(/(src|href)="assets\//g, `$1="${up}assets/`)
@@ -64,7 +69,7 @@ const head = ({ title, desc, slug, up, graph, type, extra }) => `<!doctype html>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Host+Grotesk:wght@300;400;500;600&display=swap">
-<link rel="stylesheet" href="${up}site.css?v=51">
+<link rel="stylesheet" href="${up}site.css?v=55">
 ${ld({ '@context': 'https://schema.org', '@graph': graph })}
 </head>`;
 const tail = up => `<script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
@@ -79,14 +84,14 @@ const FOOTER = welcomeHTML.match(/<footer>[\s\S]*?<\/footer>/)[0];
 
 // ---------------------------------------------------------------- 1. homepage
 const HOME_FAQ = [
-  ['Is there a free full-length SSAT practice test?', 'Yes. SSAT Genius has 12 free full-length Upper Level SSAT practice tests. Each one is a complete test day: writing sample, two quantitative sections, reading, verbal and the experimental section, timed like the real test. You only need an email address. There is no card, password or paywall.'],
+  ['Is there a free full-length SSAT practice test?', 'Yes. SSAT Genius has 12 free full-length Upper Level SSAT practice tests. Each one is a complete test day: writing sample, two quantitative sections, reading, verbal and the experimental section, timed like the real test. ' + (GOOGLE ? 'You can start without signing up. There is no card or paywall, and you only continue with Google if you want to save your progress.' : 'You only need an email address. There is no card, password or paywall.')],
   ['Can I practise on the Prometric SSAT screen before test day?', 'Yes. SSAT Genius runs every practice test on a screen laid out like the computer-based SSAT at Prometric test centres: question number and section timer at the top, Back, Next and flag buttons, a review grid, locked sections and enforced breaks. It is unofficial practice and is not affiliated with The Enrollment Management Association (EMA) or Prometric.'],
   ['Is SSAT Genius really free?', 'Yes. All 12 tests, score reports, vocabulary practice and worksheets are free, with no trial and no paywall, and it stays that way.'],
   ['Is SSAT Genius the official SSAT?', 'No. SSAT Genius is independent and not affiliated with the SSAT, EMA or Prometric. Scaled scores and percentiles are estimates.'],
-  ['Where does my data go?', 'Nowhere. Results stay in your own browser, under your email address.']
+  ['Where does my data go?', GOOGLE ? 'Nowhere, unless you choose to save it. Without an account, results stay in your browser tab and go when you close it. If you continue with Google, they are saved to your account and in your browser, and other users cannot see them. Sign-in uses your Google name and email.' : 'Nowhere. Results stay in your own browser, under your email address.']
 ];
 let index = read('index.html');
-const homeDesc = '12 free full-length Upper Level SSAT practice tests on a Prometric-style computer screen. Timed, scored and explained, with estimated percentiles. Email only, no card. Free forever.';
+const homeDesc = '12 free full-length Upper Level SSAT practice tests on a Prometric-style computer screen. Timed, scored and explained, with estimated percentiles. ' + (GOOGLE ? 'No sign-up, no card.' : 'Email only, no card.') + ' Free forever.';
 const homeTitle = 'Free SSAT Practice Tests (Upper Level) on a Prometric-Style Screen | SSAT Genius';
 const homeGraph = [
   ORG,
@@ -136,7 +141,7 @@ ${relink(HEADER, '../')}
     <section id="q-faq"><h2>Questions</h2>
       ${faq.map(([q, a]) => `<details class="qa"><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('\n      ')}
     </section>
-    <section class="a-cta"><h2>${cta}</h2><p><a class="pbtn go" href="../#welcome">Start free</a> <span class="muted">Email only. No password, no card.</span></p></section>
+    <section class="a-cta"><h2>${cta}</h2><p><a class="pbtn go" href="../#home">Start free</a> <span class="muted">${SIGNUP_SHORT}</span></p></section>
     <p class="note">SSAT is a registered trademark of The Enrollment Management Association (EMA). SSAT Genius is unofficial practice and is not affiliated with EMA or Prometric. Scores are estimates. Updated ${TODAY}.</p>
 </main>
 ${relink(FOOTER, '../')}
@@ -147,7 +152,7 @@ ${relink(FOOTER, '../')}
 const FREE_FAQ = [
   ['Is there a free full-length SSAT practice test?', HOME_FAQ[0][1]],
   ['How many free SSAT practice tests does SSAT Genius have?', 'Twelve full-length Upper Level tests. Six of them carry harder maths for students aiming at the top percentiles.'],
-  ['Do I need to pay or make an account?', 'No payment, ever. You type an email address so your results are saved, and that is all: no password and no card. Results stay in your own browser.'],
+  ['Do I need to pay or make an account?', GOOGLE ? 'No, to both. Every test is free and opens without an account. If you want to keep your progress, continue with Google and it is saved to your account. No card.' : 'No payment, ever. You type an email address so your results are saved, and that is all: no password and no card. Results stay in your own browser.'],
   ['Who is it for?', 'Students in grades 8 to 11 taking the Upper Level SSAT, whether they test at a Prometric centre, at home or on paper. The questions, timing and scoring are the same either way.'],
   ['What do I get after a practice test?', 'An estimated scaled score and percentile for each section compared with your grade, every wrong answer with an explanation, and a breakdown of where your time went.'],
   ['Is it the official SSAT?', HOME_FAQ[3][1]]
@@ -158,7 +163,7 @@ write('free-ssat-practice-test/index.html', page({
   desc: 'Take a free full-length Upper Level SSAT practice test online. 12 complete tests with real timing, scoring with estimated percentiles, and explanations. No card, no password.',
   h1: 'Free SSAT practice tests',
   lead: '12 full-length Upper Level tests, timed and scored like the real thing. Free, forever.',
-  answer: 'SSAT Genius has <b>12 free full-length Upper Level SSAT practice tests</b> online. Each is a complete test day with the real sections, timing and breaks, scored with the SSAT’s +1 / −¼ rule and reported as an estimated scaled score and percentile. You only need an email: no card, no password, no trial.',
+  answer: 'SSAT Genius has <b>12 free full-length Upper Level SSAT practice tests</b> online. Each is a complete test day with the real sections, timing and breaks, scored with the SSAT’s +1 / −¼ rule and reported as an estimated scaled score and percentile. ' + (GOOGLE ? 'You can start without signing up: no card, no trial.' : 'You only need an email: no card, no password, no trial.'),
   body: `
     <section id="q-whats-in"><h2>What is in each test</h2>
       <table class="day"><thead><tr><th>Section</th><th>Questions</th><th>Time</th></tr></thead><tbody>
@@ -193,7 +198,7 @@ write('free-ssat-practice-test/index.html', page({
       <p>More on the test itself: <a href="../blog/what-is-the-ssat/">What is the SSAT?</a> · Testing on a computer: <a href="../prometric-ssat-practice/">Prometric SSAT practice</a> · <a href="../blog/how-to-study-for-the-ssat/">How to study for the SSAT</a></p>
     </section>`,
   faq: FREE_FAQ,
-  cta: 'Your first full test is one email away.'
+  cta: `Your first full test is one ${GOOGLE ? 'click' : 'email'} away.`
 }));
 
 const PRO_FAQ = [
@@ -287,7 +292,7 @@ write('blog/index.html', head({
   ${topics('../', '')}</section>
   <section class="start-here"><h2>Start here</h2><div class="bcards">${['what-is-the-ssat', 'how-to-study-for-the-ssat', 'how-the-ssat-is-scored'].map(s => card(BY_SLUG[s], '../')).join('')}</div></section>
   ${Object.entries(CATS).map(([k, c]) => `<section id="t-${k}"><h2><a href="${k}/">${esc(c.name)}</a></h2><p class="muted">${esc(c.blurb)}</p><div class="bcards">${inCat(k).map(p => card(p, '../')).join('')}</div></section>`).join('\n  ')}
-  <section class="a-cta"><h2>Put it into practice on a full Upper Level test.</h2><p><a class="pbtn go" href="../#welcome">Start free</a> <span class="muted">Email only. No password, no card.</span></p></section>`));
+  <section class="a-cta"><h2>Put it into practice on a full Upper Level test.</h2><p><a class="pbtn go" href="../#home">Start free</a> <span class="muted">${SIGNUP_SHORT}</span></p></section>`));
 
 // one page per topic
 Object.entries(CATS).forEach(([k, c]) => {
@@ -302,7 +307,7 @@ Object.entries(CATS).forEach(([k, c]) => {
   <p class="crumb"><a href="../../">← Home</a> · <a href="../">Blog</a></p>
   <section class="a-hero"><h1>${esc(c.name)}</h1><p class="lede">${esc(c.blurb)}</p>${topics('../../', k)}</section>
   <section><div class="bcards">${list.map(p => card(p, '../../')).join('')}</div></section>
-  <section class="a-cta"><h2>Try it on a full Upper Level test.</h2><p><a class="pbtn go" href="../../#welcome">Start free</a></p></section>`));
+  <section class="a-cta"><h2>Try it on a full Upper Level test.</h2><p><a class="pbtn go" href="../../#home">Start free</a></p></section>`));
 });
 
 // the posts
@@ -329,7 +334,7 @@ POSTS.forEach((p, i) => {
   </section>
   <p class="note src">Facts checked against the <i>SSAT Prep Guide</i> by Test Innovators (used with permission) and <a href="https://www.ssat.org">ssat.org</a>. Dates, fees and retake rules change each season, so confirm them on ssat.org before you register. Examples are our own. SSAT is a registered trademark of The Enrollment Management Association; SSAT Genius is unofficial practice and is not affiliated with EMA or Prometric.</p>
   </article>
-  <section class="a-cta"><h2>Try it on a full Upper Level test.</h2><p><a class="pbtn go" href="${up}#welcome">Start free</a> <span class="muted">12 tests on a Prometric-style screen. Free forever.</span></p></section>
+  <section class="a-cta"><h2>Try it on a full Upper Level test.</h2><p><a class="pbtn go" href="${up}#home">Start free</a> <span class="muted">12 tests on a Prometric-style screen. Free forever.</span></p></section>
   <section class="related"><h2>Keep reading</h2><div class="bcards">${p.related.map(s => card(BY_SLUG[s], up)).join('')}</div></section>
   <nav class="pn">${prev ? `<a href="../${prev.slug}/">← ${esc(prev.title)}</a>` : '<span></span>'}${next ? `<a href="../${next.slug}/">${esc(next.title)} →</a>` : '<span></span>'}</nav>`));
 });
@@ -358,18 +363,18 @@ ${urls.map((u, i) => `  <url><loc>${SITE}${u}</loc><lastmod>${TODAY}</lastmod><p
 write('robots.txt', `User-agent: *\nAllow: /\n\nSitemap: ${SITE}sitemap.xml\n`);
 write('llms.txt', `# SSAT Genius
 
-> Free, unofficial Upper Level SSAT practice: 12 full-length practice tests on a Prometric-style computer-based test screen, with scoring, estimated percentiles and explanations. Free forever; sign-up needs only an email. Not affiliated with The Enrollment Management Association (EMA), the SSAT or Prometric.
+> Free, unofficial Upper Level SSAT practice: 12 full-length practice tests on a Prometric-style computer-based test screen, with scoring, estimated percentiles and explanations. Free forever; ${GOOGLE ? 'no sign-up needed (a Google account is used only to save progress).' : 'sign-up needs only an email.'} Not affiliated with The Enrollment Management Association (EMA), the SSAT or Prometric.
 
 Key facts:
 - 12 full-length Upper Level SSAT practice tests (167 questions, 3 h 5 min each, same sections, order, timing and breaks as the real test). Six carry harder maths.
 - Runs on a screen laid out like the Prometric computer-based SSAT: section timer, Back/Next, flag, review grid, locked sections, enforced breaks.
 - Reports: estimated scaled score and percentile by grade, wrong answers with explanations, time analysis.
 - Also: vocabulary practice (focus mode and spaced-repetition quiz), single-section practice, printable synonym worksheets, a guide to the SSAT.
-- Cost: free. No card, no password, no trial. Results are stored in the user's own browser.
+- Cost: free. No card, no password, no trial. ${GOOGLE ? "No account needed. Progress is saved only if the user continues with Google." : "Results are stored in the user's own browser."}
 - Who it is for: students in grades 8–11 preparing for the Upper Level SSAT at a Prometric centre, at home or on paper, especially those who can't afford paid prep.
 
 ## Pages
-- [Home: start a free test](${SITE}): sign up with an email and take a full test
+- [Home: start a free test](${SITE}): ${GOOGLE ? 'start without signing up' : 'sign up with an email'} and take a full test
 - [Free SSAT practice tests](${SITE}free-ssat-practice-test/): what is in each test, what the report shows, comparison with other free options
 - [Prometric SSAT practice](${SITE}prometric-ssat-practice/): how the computer-based SSAT works and how SSAT Genius copies its screen
 - [SSAT blog](${SITE}blog/): guides to the SSAT, by topic

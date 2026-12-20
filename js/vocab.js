@@ -8,7 +8,6 @@
 
   // ------------------------------------------------------------ Synthesised feedback sounds
   let ac = null;
-  const muted = () => (window.Fx ? Fx.Sound.muted : false);
   function ctx() {
     if (!ac) { const A = window.AudioContext || window.webkitAudioContext; if (A) ac = new A(); }
     if (ac && ac.state === 'suspended') ac.resume();
@@ -26,13 +25,13 @@
     o.start(c.currentTime + t0); o.stop(c.currentTime + t0 + dur + 0.02);
   }
   const Tone = {
-    right() { if (muted()) return; note(784, 0, .14, 'triangle', .22); note(1175, .085, .28, 'triangle', .2); note(2350, .085, .2, 'sine', .04); },
-    almost() { if (muted()) return; note(659, 0, .14, 'triangle', .18); note(880, .09, .22, 'triangle', .14); },
-    wrong() { if (muted()) return; note(311, 0, .16, 'square', .05, 280); note(233, .12, .3, 'square', .05, 207); },
-    streak() { if (muted()) return; [784, 988, 1175, 1568].forEach((f, i) => note(f, i * .06, .22, 'triangle', .16)); },
-    done() { if (muted()) return; [523, 659, 784, 1047].forEach((f, i) => note(f, i * .11, .35, 'triangle', .18)); [1047, 1319, 1568].forEach(f => note(f, .5, .9, 'sine', .07)); },
-    tick() { if (muted()) return; note(1400, 0, .04, 'sine', .05); },
-    flip() { if (muted()) return; if (window.Fx) Fx.Sound.play('flip'); else note(900, 0, .05, 'sine', .05); }
+    right() { note(784, 0, .14, 'triangle', .22); note(1175, .085, .28, 'triangle', .2); note(2350, .085, .2, 'sine', .04); },
+    almost() { note(659, 0, .14, 'triangle', .18); note(880, .09, .22, 'triangle', .14); },
+    wrong() { note(311, 0, .16, 'square', .05, 280); note(233, .12, .3, 'square', .05, 207); },
+    streak() { [784, 988, 1175, 1568].forEach((f, i) => note(f, i * .06, .22, 'triangle', .16)); },
+    done() { [523, 659, 784, 1047].forEach((f, i) => note(f, i * .11, .35, 'triangle', .18)); [1047, 1319, 1568].forEach(f => note(f, .5, .9, 'sine', .07)); },
+    tick() { note(1400, 0, .04, 'sine', .05); },
+    flip() { if (window.Fx) Fx.Sound.play('flip'); else note(900, 0, .05, 'sine', .05); }
   };
 
   // ------------------------------------------------------------ Shared shell
@@ -46,16 +45,11 @@
         <div class="vx-tools">
           <span class="vx-streak" data-streak hidden></span>
           ${kind === 'focus' ? '<button class="vx-tool" data-zoom="-1" aria-label="Zoom out">A−</button><button class="vx-tool" data-zoom="1" aria-label="Zoom in">A+</button>' : ''}
-          <button class="vx-tool" data-snd aria-label="Sound"></button>
         </div>
       </div><div class="vx-body" data-body></div><div class="vx-sheet" data-sheet hidden></div>`;
     document.body.appendChild(el);
     document.documentElement.classList.add('vx-open');
     if (window.__lenis) window.__lenis.stop();
-    const snd = el.querySelector('[data-snd]');
-    const paint = () => { snd.textContent = muted() ? 'Sound off' : 'Sound on'; snd.classList.toggle('off', muted()); };
-    paint();
-    snd.onclick = () => { if (window.Fx) Fx.Sound.muted = !Fx.Sound.muted; paint(); if (!muted()) Tone.tick(); };
     requestAnimationFrame(() => el.classList.add('in'));
     return el;
   }

@@ -5,6 +5,10 @@ window.THEME = {
   candidate: 'Candidate',            // replaced by the signed-in person's name
   testName: 'Upper Level SSAT (unofficial practice)',
   appName: 'SSAT Genius',
+  // Google sign-in and saved results. Both values are safe to publish (the database rules protect the data).
+  // Leave the key empty to keep email-only sign-in with results in this browser.
+  supabaseUrl: 'https://ywczzdkurtzjqqtrouky.supabase.co',
+  supabaseKey: 'sb_publishable_dcoYuJnRcfLQSK6hT1_0jg_F_b5tuwl',
   contactEmail: 'tanzimredwan18@gmail.com',                  // shown on the homepage for permission requests; empty = hidden
   appSubtitle: 'Unofficial SSAT practice',
   language: 'English',

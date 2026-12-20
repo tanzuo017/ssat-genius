@@ -221,7 +221,7 @@
     </div></div>`;
     root.querySelector('[data-a=confirm]').onclick = () => { att.phase = 'rules'; Store.save(); render(); };
     root.querySelector('[data-a=cancel]').onclick = () => {
-      delete Store.state.attempts[att.id]; Store.state.active = null; Store.save(); att = null; unmount(); location.hash = '#home';
+      Store.removeAttempt(att.id); att = null; unmount(); location.hash = '#home';
     };
   }
 

@@ -54,7 +54,7 @@
     const scoredRows = sum.rows.filter(r => r.sec.scored);
     const timedSecs = sum.sections.filter(s => s.rows && s.used != null && att.mode !== 'paper');
 
-    let h = `<div class="plain"><div class="wrap">`;
+    let h = `<div class="plain"><div class="wrap">${window.Pages ? Pages.saveBar() : ''}`;
 
     // ---- headline
     const what = att.mode === 'full' ? 'full test' : att.mode === 'paper' ? 'maths marked from paper' : sum.sections.map(s => s.sec.title).join(', ');

@@ -69,15 +69,38 @@
   const doodle = (k, style, par) => `<div class="doodle" data-par="${par || 0.04}" style="${style}" aria-hidden="true">${DOODLE[k]}</div>`;
   const WORDMARK = `<path transform="translate(0 0)" d="M25 9.5C23 6 19 4 14 4C8 4 3.5 7.5 3.5 13C3.5 18.5 8 21 14 23C20.5 25 25.5 28 25.5 34C25.5 40 20.5 44 14 44C8 44 4 41.5 2.5 37.5" fill="none" stroke="#1e2127" stroke-width="7.2" stroke-linecap="round" stroke-linejoin="round"/><path transform="translate(31 0)" d="M25 9.5C23 6 19 4 14 4C8 4 3.5 7.5 3.5 13C3.5 18.5 8 21 14 23C20.5 25 25.5 28 25.5 34C25.5 40 20.5 44 14 44C8 44 4 41.5 2.5 37.5" fill="none" stroke="#1e2127" stroke-width="7.2" stroke-linecap="round" stroke-linejoin="round"/><path transform="translate(61 0)" d="M0 44L13 4L26 44M6 30.5H20" fill="none" stroke="#1e2127" stroke-width="7.2" stroke-linecap="round" stroke-linejoin="round"/><path transform="translate(93 0)" d="M0 4H26M13 4V44" fill="none" stroke="#1e2127" stroke-width="7.2" stroke-linecap="round" stroke-linejoin="round"/><path transform="translate(136 0)" d="M27 11C24.5 6.5 20 4 15 4C8 4 3 10 3 24C3 38 8 44 15 44C21 44 26 40 27 33V25H18" fill="none" stroke="#1e2127" stroke-width="5.4" stroke-linecap="round" stroke-linejoin="round"/><path transform="translate(170 0)" d="M3 29H25C25 20 20.5 14 14 14C7 14 3 20 3 29C3 38 8 44 14.5 44C19 44 22.5 42 24.5 38.5" fill="none" stroke="#1e2127" stroke-width="5.4" stroke-linecap="round" stroke-linejoin="round"/><path transform="translate(201 0)" d="M3 14V44M3 27C3 18.5 7 14 13 14C19 14 23 18 23 25V44" fill="none" stroke="#1e2127" stroke-width="5.4" stroke-linecap="round" stroke-linejoin="round"/><path transform="translate(247.5 0)" d="M3 14V33C3 40 7 44 13 44C19 44 23 40 23 33M23 14V44" fill="none" stroke="#1e2127" stroke-width="5.4" stroke-linecap="round" stroke-linejoin="round"/><path transform="translate(277 0)" d="M21 18.5C19.5 15.5 16 14 12.5 14C7.5 14 4 16.5 4 20.5C4 24.5 7.5 26 12.5 27.5C17.5 29 21.5 31 21.5 36C21.5 41 17.5 44 12.5 44C7.5 44 4 42 2.5 38.5" fill="none" stroke="#1e2127" stroke-width="5.4" stroke-linecap="round" stroke-linejoin="round"/><g transform="translate(232 0)"><circle cx="5" cy="4.5" r="8" fill="#f5c330" opacity=".28"/><path d="M5 -6.5v-2.5M-4.5 -1.5l-2-1.5M14.5 -1.5l2-1.5" stroke="#e2a90f" stroke-width="1.6" stroke-linecap="round"/><circle cx="5" cy="4.5" r="4.8" fill="#f5c330"/><path d="M2.6 3.3A2.8 2.8 0 0 1 5 1.8" fill="none" stroke="#fff" stroke-width="1.3" stroke-linecap="round"/><rect x="0.5" y="13" width="9" height="4.5" fill="#b9bec6"/><path d="M0.5 15.2h9" stroke="#8f959d" stroke-width=".8"/><rect x="0.5" y="17.5" width="9" height="18.5" fill="#f5c330"/><rect x="6.5" y="17.5" width="3" height="18.5" fill="#e2a90f"/><path d="M0.5 36H9.5L5 44.5Z" fill="#f1d3a1"/><path d="M3.4 41.4H6.6L5 44.5Z" fill="#1e2127"/></g>`;
   const BRAND = `<a class="brand" href="#welcome" aria-label="SSAT Genius home"><svg viewBox="-4 -10 306 58" height="34" aria-hidden="true">${WORDMARK}</svg></a>`;
-  const SPK = `<button class="snd" data-sound aria-label="Sound" title="Sound on"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z" fill="currentColor"/><path class="w" d="M16 9.5a3.5 3.5 0 0 1 0 5M18.5 7a7 7 0 0 1 0 10" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><path class="x" d="M16.5 9.5l5 5M21.5 9.5l-5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button>`;
   const FOOTER = `<footer><span>© 2026 SSAT Genius · Unofficial SSAT practice. Not affiliated with EMA or Prometric.</span><span><a href="free-ssat-practice-test/">Free SSAT practice tests</a> · <a href="prometric-ssat-practice/">Prometric SSAT practice</a> · <a href="blog/">SSAT blog</a> · <a href="LICENSE.md">Licence</a></span></footer>`;
+
+  // ------------------------------------------------------------ Saving: the only place Google sign-in is asked for
+  const guest = () => !!(window.Cloud && Cloud.enabled) && !Store.currentProfile();
+  const LATER = 'examroom.later';
+  const doneCount = () => Object.values(Store.state.attempts).filter(a => a.phase === 'complete').length;
+  function saveLater() { try { sessionStorage.setItem(LATER, String(doneCount())); } catch (e) { /* ignore */ } }
+  // Asks once there is something to lose. After "Not now" it stays quiet until another test is finished.
+  function saveBar() {
+    if (!guest() || !Store.hasProgress()) return '';
+    let later = null; try { later = sessionStorage.getItem(LATER); } catch (e) { /* ignore */ }
+    if (later != null && doneCount() <= +later && !Cloud.error) return '';
+    return `<div class="banner noprint" data-ask><div><b>Do you want to save your progress?</b> It's only in this tab for now, and goes when you close it.<div class="err" data-err>${esc(Cloud.error)}</div></div><div class="row" style="margin-left:auto"><button class="pbtn go" data-google>Continue with Google</button><button class="linkbtn" data-savelater>Not now</button></div></div>`;
+  }
+  function saveDialog() {
+    const d = document.createElement('dialog');
+    d.className = 'savedlg'; d.setAttribute('data-ask', ''); d.setAttribute('aria-labelledby', 'savedlg-t');
+    d.innerHTML = `<h2 id="savedlg-t">Save your progress</h2><p>Without an account, your progress goes when you close this tab. Saved before? This brings it back.</p>
+      <div class="row"><button class="pbtn go" data-google>Continue with Google</button><button class="linkbtn" data-close>Not now</button></div><div class="err" data-err></div>`;
+    document.body.appendChild(d);
+    d.addEventListener('close', () => d.remove());
+    d.addEventListener('click', e => { if (e.target === d || e.target.closest('[data-close]')) d.close(); });
+    d.showModal();
+  }
+
   function topbar(on) {
     const items = [['home', 'Dashboard'], ['progress', 'Progress'], ['errors', 'Mistakes'], ['words', 'Vocabulary'], ['patterns', 'Maths patterns'], ['worksheets', 'Worksheets']];
     const p = Store.currentProfile();
     const name = Store.displayName();
     return `<header class="topbar noprint"><div class="in">${BRAND}
       <nav class="nav">${items.map(([k, l]) => `<a href="#${k}" class="${on === k ? 'on' : ''}">${l}</a>`).join('')}</nav>
-      <div class="who">${p ? `<button class="acct" data-acct aria-haspopup="true" aria-expanded="false"><span>${esc(name)}</span><span class="avatar"><svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" fill="#f3f1ea"/><path d="M4 0v32M0 4h32" stroke="#e6e2d8" stroke-width=".6"/><path d="M8 0v32M0 8h32" stroke="#e6e2d8" stroke-width=".6"/><path d="M12 0v32M0 12h32" stroke="#e6e2d8" stroke-width=".6"/><path d="M16 0v32M0 16h32" stroke="#d8d3c6" stroke-width=".6"/><path d="M20 0v32M0 20h32" stroke="#e6e2d8" stroke-width=".6"/><path d="M24 0v32M0 24h32" stroke="#e6e2d8" stroke-width=".6"/><path d="M28 0v32M0 28h32" stroke="#e6e2d8" stroke-width=".6"/><g transform="translate(17 14) rotate(135) scale(.19) translate(-47 -12)">${PENCIL}</g><path d="M9 27.2q3-2 6 0t6 0t5-.5" fill="none" stroke="#d4432c" stroke-width=".9" stroke-linecap="round" opacity=".7"/></svg></span></button><div class="acct-menu" data-acct-menu hidden><div class="acct-email">${esc(p.email)}</div><a href="blog/">SSAT blog</a><button data-logout>Log out</button></div>` : ''}</div></div></header>`;
+      <div class="who">${p ? `<button class="acct" data-acct aria-haspopup="true" aria-expanded="false"><span>${esc(name)}</span><span class="avatar"><svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" fill="#f3f1ea"/><path d="M4 0v32M0 4h32" stroke="#e6e2d8" stroke-width=".6"/><path d="M8 0v32M0 8h32" stroke="#e6e2d8" stroke-width=".6"/><path d="M12 0v32M0 12h32" stroke="#e6e2d8" stroke-width=".6"/><path d="M16 0v32M0 16h32" stroke="#d8d3c6" stroke-width=".6"/><path d="M20 0v32M0 20h32" stroke="#e6e2d8" stroke-width=".6"/><path d="M24 0v32M0 24h32" stroke="#e6e2d8" stroke-width=".6"/><path d="M28 0v32M0 28h32" stroke="#e6e2d8" stroke-width=".6"/><g transform="translate(17 14) rotate(135) scale(.19) translate(-47 -12)">${PENCIL}</g><path d="M9 27.2q3-2 6 0t6 0t5-.5" fill="none" stroke="#d4432c" stroke-width=".9" stroke-linecap="round" opacity=".7"/></svg></span></button><div class="acct-menu" data-acct-menu hidden><div class="acct-email">${esc(p.email)}</div><a href="blog/">SSAT blog</a><button data-logout>Log out</button></div>` : guest() ? '<button class="pbtn sm" data-save>Save progress</button>' : ''}</div></div></header>`;
   }
   function daysToTest() {
     const ds = Store.state.settings.examDate;
@@ -275,7 +298,7 @@
 
       <section class="a-cta" data-rv>
         <h2>Put it into practice on a full Upper Level test.</h2>
-        <a class="pbtn go" href="${signedIn ? '#home' : '#start'}">${signedIn ? 'Go to my tests' : 'Start free'}</a>
+        <a class="pbtn go" href="#home">${signedIn ? 'Go to my tests' : 'Start free'}</a>
       </section>
     </div>`;
     const wire = scope => scope.querySelectorAll('[data-jump]').forEach(b => b.addEventListener('click', () => {
@@ -284,24 +307,25 @@
     }));
     if (signedIn) { el.innerHTML = body; wire(el); return; }
     el.innerHTML = `<div class="site">
-      <header class="topbar"><div class="in">${BRAND}<div class="who">${SPK}<a class="toplink" href="#welcome">Home</a><a class="toplink on" href="#ssat">What is the SSAT?</a><a class="pbtn sm" href="#start">Start free</a></div></div></header>
+      <header class="topbar"><div class="in">${BRAND}<div class="who"><a class="toplink" href="#welcome">Home</a><a class="toplink on" href="#ssat">What is the SSAT?</a><a class="pbtn sm" href="#home">Start free</a></div></div></header>
       ${body}${FOOTER}</div>`;
     wire(el);
   }
 
   // ------------------------------------------------------------ Landing (no profile yet)
   function welcome(root) {
+    const google = !!(window.Cloud && Cloud.enabled);
     const prev = Store.profiles();
-    const joinForm = (id) => `<form class="join" data-join><input type="email" required placeholder="Your email" autocomplete="email" aria-label="Email" id="${id}"><button class="pbtn go" type="submit">Start free</button></form><div class="err" data-err></div>`;
+    const joinForm = (id) => google ? `<p class="start"><a class="pbtn go big" href="#home" id="${id}">Start practising</a></p>` : `<form class="join" data-join><input type="email" required placeholder="Your email" autocomplete="email" aria-label="Email" id="${id}"><button class="pbtn go" type="submit">Start free</button></form><div class="err" data-err></div>`;
     root.innerHTML = `<div class="site">${ILL_DEFS}
-      <header class="topbar"><div class="in">${BRAND}<div class="who">${SPK}<a class="toplink" href="blog/">Blog</a><a class="pbtn sm" href="#start" data-focus>Start free</a></div></div></header>
+      <header class="topbar"><div class="in">${BRAND}<div class="who"><a class="toplink" href="blog/">Blog</a><a class="pbtn sm" href="${google ? '#home' : '#start'}"${google ? '' : ' data-focus'}>Start free</a></div></div></header>
       <div class="hero">
         <div data-rv>
           <h1>Practise the SSAT on the screen <span class="hl">you'll actually see.<span class="hl-pen" aria-hidden="true">${pencil()}</span></span></h1>
           <p class="lede">12 full-length Upper Level tests. Timed, scored and explained. Free, forever.</p>
           ${joinForm('email-top')}
-          <p class="fine">Email only. No password, no card.</p>
-          ${prev.length ? `<p class="fine" style="margin-top:14px">Welcome back: ${prev.slice(-3).map(p => `<button class="linkbtn" data-as="${esc(p.email)}">${esc(p.email)}</button>`).join(' · ')}</p>` : ''}
+          <p class="fine">${google ? 'No sign-up. No card.' : 'Email only. No password, no card.'}</p>
+          ${prev.length && google ? `<p class="fine" data-ask style="margin-top:14px">Saved your progress before? <button class="linkbtn" data-google>Continue with Google</button> to open it.<span class="err" data-err>${esc(Cloud.error)}</span></p>` : prev.length ? `<p class="fine" style="margin-top:14px">Welcome back: ${prev.slice(-3).map(p => `<button class="linkbtn" data-as="${esc(p.email)}">${esc(p.email)}</button>`).join(' · ')}</p>` : ''}
         </div>
         <div class="stage" data-rv>
           <div class="ill sheet" data-par="-0.03" data-tilt="-0.006">${graphSheet()}</div>
@@ -360,8 +384,8 @@
         ${doodle('analogy', 'right:-116px;top:6px;width:108px', 0.06)}
         <div class="label" data-rv>How it works</div>
         <div class="steps" data-stagger>
-          <div><i>1</i><b>Enter your email</b></div>
-          <div><i>2</i><b>Sit a timed test</b></div>
+          <div><i>1</i><b>${google ? 'Pick a test' : 'Enter your email'}</b></div>
+          <div><i>2</i><b>${google ? 'Sit it, timed' : 'Sit a timed test'}</b></div>
           <div><i>3</i><b>Read your report</b></div>
         </div>
       </section>
@@ -381,14 +405,14 @@
         <div class="faq" data-stagger>
           <div><b>Is it really free?</b><span>Yes. No trial, no paywall, and it stays that way.</span></div>
           <div><b>Is this the official SSAT?</b><span>No. ${esc(T.appName)} is independent and not affiliated with the SSAT, EMA or Prometric. Scores are estimates.</span></div>
-          <div><b>Where does my data go?</b><span>Nowhere. Results stay in this browser, under your email.</span></div>
+          <div><b>Where does my data go?</b><span>${google ? 'Nowhere, unless you choose to save it. Without an account, results stay in your browser tab and go when you close it. If you continue with Google, they are saved to your account and in this browser, and other users cannot see them. Sign-in uses your Google name and email.' : 'Nowhere. Results stay in this browser, under your email.'}</span></div>
           <div><b>Can I reuse ${esc(T.appName)}?</b><span>Practise and print freely. Copying, hosting or building on it needs written permission${T.contactEmail ? `: <a href="mailto:${esc(T.contactEmail)}">${esc(T.contactEmail)}</a>` : ''}. <a href="LICENSE.md">Licence</a></span></div>
         </div>
       </section>
 
       <section>
         <div class="cta-band" data-rv><div class="grid"></div><div class="band-pen" aria-hidden="true">${pencil()}</div>
-          <h2>Your first full test is one email away.</h2>
+          <h2>Your first full test is one ${google ? 'click' : 'email'} away.</h2>
           <div>${joinForm('email-bottom')}<p class="fine">Free forever.</p></div>
         </div>
       </section>
@@ -397,7 +421,7 @@
     </div>`;
     const fit = () => { const m = root.querySelector('[data-mock]'); if (m) m.querySelector('.scaler').style.transform = `scale(${m.clientWidth / 1280})`; };
     fit(); window.removeEventListener('resize', window.__fitMock || (() => {})); window.__fitMock = fit; window.addEventListener('resize', fit);
-    root.querySelector('[data-focus]').onclick = e => { e.preventDefault(); const i = root.querySelector('#email-top'); i.focus(); window.scrollTo({ top: 0, behavior: 'smooth' }); };
+    const fo = root.querySelector('[data-focus]'); if (fo) fo.onclick = e => { e.preventDefault(); const i = root.querySelector('#email-top'); i.focus({ preventScroll: true }); window.scrollTo({ top: 0, behavior: 'smooth' }); };
     root.querySelectorAll('[data-join]').forEach(form => form.onsubmit = e => {
       e.preventDefault();
       const v = form.querySelector('input').value.trim();
@@ -440,9 +464,10 @@
     const slowShare = timed.length ? Math.round(100 * timed.filter(r => r.time > Data.paceLimit(r.q)).length / timed.length) : null;
 
     let h = `<div class="plain"><div class="wrap">
-      <div class="hello"><div><p class="muted" style="margin:0">${greet},</p><h1>${esc(name)}</h1>
+      <div class="hello"><div>${name ? `<p class="muted" style="margin:0">${greet},</p><h1>${esc(name)}</h1>` : `<h1>${greet}</h1>`}
         <p class="muted">${dtt == null ? '' : dtt > 0 ? `<b style="color:var(--s-ink)">${dtt} day${dtt === 1 ? '' : 's'}</b> until your test.` : dtt === 0 ? '<b>Test day. Good luck.</b>' : 'Your test date has passed. Update it below if you are sitting again.'}</p></div>
         <div class="row noprint"><a class="pbtn" href="#worksheets">Worksheets</a><a class="pbtn go" href="#" data-next>${nextLabel()}</a></div></div>`;
+    h += saveBar();
     if (active) {
       const t = Data.test(active.testId);
       const step = active.steps[active.stepIndex];
@@ -488,12 +513,13 @@
 
     const prof = Store.currentProfile();
     h += `<h2>Your details</h2><div class="card2"><div class="settings-grid">
-        <label class="field">Name on the exam screen<input data-name value="${esc(prof.name || '')}" placeholder="${esc(name)}"></label>
+        <label class="field">Name on the exam screen<input data-name value="${esc(prof ? prof.name || '' : name)}" placeholder="${esc(name || 'Candidate')}"></label>
         <label class="field">Grade<select data-gradesel><option value="">Choose…</option>${[8, 9, 10, 11].map(g => `<option ${st.settings.grade === g ? 'selected' : ''}>${g}</option>`).join('')}</select></label>
         <label class="field">Test date<input type="date" data-date value="${esc(st.settings.examDate || '')}"></label>
-        <div class="field">Signed in as<span style="color:var(--s-ink);font-weight:400;padding:10px 0">${esc(prof.email)} · <button class="linkbtn" data-signout>Switch account</button></span></div>
+        ${prof ? `<div class="field">Signed in as<span style="color:var(--s-ink);font-weight:400;padding:10px 0">${esc(prof.email)} · <button class="linkbtn" data-signout>Switch account</button></span></div>`
+          : `<div class="field">Progress<span style="color:var(--s-ink);font-weight:400;padding:10px 0">Not saved · <button class="linkbtn" data-save>Save it</button></span></div>`}
       </div>
-      <p class="muted" style="margin-top:16px">Saved in this browser only.</p>
+      <p class="muted" style="margin-top:16px">${guest() ? 'Kept in this tab only, until you close it.' : window.Cloud && Cloud.enabled ? 'Saved to your account and in this browser.' : 'Saved in this browser only.'}</p>
       <p class="row"><button class="pbtn" data-export>Download my results</button><label class="pbtn" style="cursor:pointer">Load my results<input type="file" accept=".json,application/json" data-import hidden></label></p>
       ${speed() !== 1 ? `<p class="banner">Speed ×${speed()} is on: every clock runs ${speed()} times faster. Remove <code>?speed=${speed()}</code> from the address for real timing.</p>` : ''}
     </div></div></div>`;
@@ -503,12 +529,12 @@
     root.querySelectorAll('[data-grade]').forEach(b => b.onclick = () => saveG(+b.dataset.grade));
     root.querySelector('[data-gradesel]').onchange = e => saveG(e.target.value ? +e.target.value : null);
     root.querySelector('[data-date]').onchange = e => { st.settings.examDate = e.target.value || null; Store.save(); home(root); };
-    root.querySelector('[data-name]').onchange = e => { Store.updateProfile({ name: e.target.value.trim() }); T.candidate = Store.displayName(); home(root); };
-    root.querySelector('[data-signout]').onclick = () => { Store.signOut(); window.dispatchEvent(new Event('examroom:signin')); };
+    root.querySelector('[data-name]').onchange = e => { Store.updateProfile({ name: e.target.value.trim() }); T.candidate = Store.displayName() || 'Candidate'; home(root); };
+    const so = root.querySelector('[data-signout]'); if (so) so.onclick = () => { (window.Cloud ? Cloud.signOut() : Promise.resolve(Store.signOut())).then(() => window.dispatchEvent(new Event('examroom:signin'))); };
     const c = root.querySelector('[data-continue]'); if (c) c.onclick = () => { location.hash = '#exam'; };
     const ab = root.querySelector('[data-abandon]'); if (ab) ab.onclick = () => {
       if (!confirm('Abandon this attempt? Its answers will be deleted.')) return;
-      delete st.attempts[st.active]; st.active = null; Store.save(); home(root);
+      Store.removeAttempt(st.active); home(root);
     };
     const startFull = id => {
       if (st.active) { alert('Finish or abandon the test in progress first.'); return; }
@@ -517,12 +543,12 @@
     };
     root.querySelectorAll('[data-full]').forEach(a => a.onclick = e => { e.preventDefault(); startFull(a.dataset.full); });
     root.querySelector('[data-next]').onclick = e => { e.preventDefault(); const n = nextTest(); if (st.active) location.hash = '#exam'; else startFull(n); };
-    root.querySelectorAll('[data-del]').forEach(b => b.onclick = () => { if (confirm('Delete this report?')) { delete st.attempts[b.dataset.del]; Store.save(); home(root); } });
+    root.querySelectorAll('[data-del]').forEach(b => b.onclick = () => { if (confirm('Delete this report?')) { Store.removeAttempt(b.dataset.del); home(root); } });
     root.querySelector('[data-export]').onclick = Store.exportFile;
     if (!st.settings.tourDone && !st.active && !document.querySelector('.tour')) setTimeout(() => { if (root.isConnected) tour(root); }, 900);
     root.querySelector('[data-import]').onchange = e => {
       const f = e.target.files[0]; if (!f) return;
-      if (!confirm('Replace everything saved for this account with this file?')) return;
+      if (!confirm('Replace all your current results with this file?')) return;
       Store.importFile(f, err => { if (err) alert('Could not load that file: ' + err.message); else home(root); });
     };
   }
@@ -652,7 +678,7 @@
 
   // ------------------------------------------------------------ Progress
   function progress(root) {
-    let h = `<div class="plain"><div class="wrap"><h1>Progress</h1>${nav('progress')}`;
+    let h = `<div class="plain"><div class="wrap"><h1>Progress</h1>${nav('progress')}${saveBar()}`;
     const marks = Data.D.index.map((ix, i) => ({ i: i + 1, m: Analysis.testMarks(ix.id) }));
     const series = [['Maths', 'maths', 50], ['Reading', 'reading', 40], ['Verbal', 'verbal', 60]];
     series.forEach(([label, k, max]) => {
@@ -695,7 +721,7 @@
       return since >= T.retryAfterDays;
     });
     const fixed = all.filter(r => { const lr = lastRetry(r.q.id); return lr && lr.correct; });
-    let h = `<div class="plain"><div class="wrap"><h1>Mistakes</h1>${nav('errors')}
+    let h = `<div class="plain"><div class="wrap"><h1>Mistakes</h1>${nav('errors')}${saveBar()}
       <p class="muted">Each miss comes back ${T.retryAfterDays} days later, until you get it right.</p>
       <div class="tiles">${Report.tile('Misses logged', all.length, '')}${Report.tile('Due today', due.length, '')}${Report.tile('Fixed on retry', fixed.length, '')}</div>`;
     if (due.length) h += `<p><button class="pbtn go" data-retry>Retry the ${due.length} due question${due.length === 1 ? '' : 's'}</button></p>`;
@@ -752,7 +778,7 @@
     const W = allWords();
     const weak = W.filter(w => (Store.state.words[w.key] || {}).weak);
     const lists = [...new Set(Data.D.words.map(w => w.list))];
-    let h = `<div class="plain"><div class="wrap"><h1>Vocabulary</h1>${nav('words')}
+    let h = `<div class="plain"><div class="wrap"><h1>Vocabulary</h1>${Verbal.tabs('cards')}${saveBar()}
       <div class="vmodes">
         <button class="vmode" data-vx="focus"><b>Focus mode</b><span>One big card at a time. Zoom in, flip with space, arrows to mark.</span></button>
         <button class="vmode hot" data-vx="test"><b>Test mode</b><span>Multiple choice, then type it. Misses come back until you've got them.</span></button>
@@ -822,5 +848,5 @@
   }
   function shuffle(a) { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
 
-  window.Pages = { home, welcome, about, topbar, worksheets, sections, paper, progress, errors, words };
+  window.Pages = { markWord: mark, saveBar, saveDialog, saveLater, home, welcome, about, topbar, worksheets, sections, paper, progress, errors, words };
 })();

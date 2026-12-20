@@ -9,7 +9,6 @@
   const SFX = { click: .32, pop: .5, scribble: .35, flip: .5, swoosh: .3 };
   const LEN = { pop: .2, swoosh: .45, flip: .45 };   // seconds; cut with a quick fade so they stay snappy
   let woke = false;
-  const MUTE = 'examroom.muted';
   // Web Audio plays a decoded buffer with no start-up delay; leading silence is trimmed so the
   // sound lands on the click. <audio> is only a fallback (e.g. when opened from file://).
   let ctx = null;
@@ -32,10 +31,8 @@
     }).catch(fallback);
   }
   const Sound = {
-    get muted() { try { return localStorage.getItem(MUTE) === '1'; } catch (e) { return false; } },
-    set muted(v) { try { localStorage.setItem(MUTE, v ? '1' : '0'); } catch (e) { /* ignore */ } },
     play(name) {
-      if (this.muted || !SFX[name]) return;
+      if (!SFX[name]) return;
       try {
         if (buf[name] && ctx) {
           if (ctx.state === 'suspended') ctx.resume();
@@ -326,13 +323,6 @@
     on('.faq summary', 'click', 'flip');
     on('.ill.card', 'click', 'flip');
     root.querySelectorAll('[data-join]').forEach(f => f.addEventListener('submit', () => { if (f.checkValidity()) Sound.play('scribble'); }));
-    // the mute switch
-    const b = root.querySelector('[data-sound]');
-    if (b) {
-      const paint = () => { b.classList.toggle('off', Sound.muted); b.setAttribute('aria-pressed', String(!Sound.muted)); b.title = Sound.muted ? 'Sound off' : 'Sound on'; };
-      paint();
-      b.addEventListener('click', () => { Sound.muted = !Sound.muted; paint(); Sound.play('click'); });
-    }
   }
 
   function mountPublic(root, page) {

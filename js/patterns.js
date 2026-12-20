@@ -83,7 +83,7 @@
     all.forEach(x => { let g = groups.find(g => g.k === x.P.group); if (!g) groups.push(g = { k: x.P.group, name: x.P.groupName, items: [] }); g.items.push(x); });
     const locked = FULL.filter(t => !testDone(t));
     root.innerHTML = `<div class="plain"><div class="wrap pt">
-      <h1>Maths by pattern</h1>
+      <h1>Maths by pattern</h1>${Pages.saveBar()}
       <p class="lead-in">The 600 maths questions in our 12 tests fall into 68 patterns, each asked in a few set ways. Pick a pattern and keep going until each way of asking it is right, in ${LIMIT} seconds or less. Get it right again two days later and it's locked in.</p>
       <div class="pt-head">
         <div class="pt-meter"><div class="pt-meter-n"><b>${mastered}</b> of ${all.length} patterns mastered${gold ? ` · <b>${gold}</b> locked in` : ''}${dueN ? ` · <span class="due">${dueN} due for review</span>` : ''}</div>
@@ -235,5 +235,5 @@
     render();
   }
 
-  window.Patterns = { page, _status: status, _forms: formsOf, _load: load };
+  window.Patterns = { page, _status: status, _forms: formsOf, _load: load, _ring: ring };
 })();
