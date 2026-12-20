@@ -63,6 +63,8 @@
       draw(root);
     });
   }
+  // A sync can redraw the page under an open session, so go back to the page that is there now.
+  const host = root => root.isConnected ? root : document.querySelector('[data-page]') || root;
   function ring(pct, cls) {
     const r = 17, c = 2 * Math.PI * r;
     return `<svg class="pt-ring ${cls}" viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="${r}" class="bg"/><circle cx="22" cy="22" r="${r}" class="fg" stroke-dasharray="${c.toFixed(1)}" stroke-dashoffset="${(c * (1 - pct / 100)).toFixed(1)}"/></svg>`;
@@ -72,6 +74,7 @@
     return (list.find(x => x.s.cls === 'due') || list.find(x => x.s.cls === 'learn') || list.find(x => !x.s.mastered) || list[0]).P;
   }
   function draw(root) {
+    root = host(root);
     const all = PP.patterns.map(P => ({ P, s: status(P) }));
     const mastered = all.filter(x => x.s.mastered).length, gold = all.filter(x => x.s.cls === 'gold').length;
     const dueN = all.filter(x => x.s.cls === 'due').length;
@@ -178,14 +181,14 @@
       let r;
       if (ok && fast) {
         r = 'right'; if (!cur.misses && !cur.slow) clean++; streak++; best = Math.max(best, streak); cur.done = true;
-        if (fr.lvl === 0) { fr.lvl = 1; fr.at = now; }
+        if (fr.lvl === 0) { fr.lvl = 1; fr.at = fr.t1 = now; } // t1 and miss let two devices' progress be combined
         else if (due(fr)) { fr.lvl = 2; fr.at = now; }
         Tone.right(); if (streak % 5 === 0) setTimeout(Tone.streak, 200);
       } else if (ok) {
         r = 'slow'; cur.slow++; streak = 0;
         queue.splice(Math.min(queue.length, 2), 0, cur); Tone.almost();
       } else {
-        r = 'wrong'; streak = 0; cur.misses++; fr.lvl = 0; fr.at = 0;
+        r = 'wrong'; streak = 0; cur.misses++; fr.lvl = 0; fr.at = 0; fr.miss = now; delete fr.t1;
         queue.splice(Math.min(queue.length, 2 + Math.floor(Math.random() * 2)), 0, cur);
         Tone.wrong(); body.classList.remove('shake'); void body.offsetWidth; body.classList.add('shake');
       }
@@ -216,7 +219,7 @@
         <div class="vx-stats"><div><b>${items.length}</b>forms</div><div><b>${acc}%</b>right first time</div><div><b>${best}</b>best streak</div></div>
         ${tough.length ? `<p class="vx-tough">Took a few goes: ${tough.map(t => `<b>${esc(t)}</b>`).join(', ')}</p>` : '<p>No misses at all.</p>'}
         <div class="vx-row">${nx.code !== P.code ? `<button class="vx-btn know" data-next>Next: ${esc(nx.code)} ${esc(nx.name)}</button>` : ''}<button class="vx-btn" data-close2>All patterns</button></div></div>`;
-      const n = body.querySelector('[data-next]'); if (n) n.onclick = () => V.closeShell(el, key, () => { draw(root); intro(nx.code, root); });
+      const n = body.querySelector('[data-next]'); if (n) n.onclick = () => V.closeShell(el, key, () => { draw(root); intro(nx.code, host(root)); });
       body.querySelector('[data-close2]').onclick = close;
     }
     const key = e => {
