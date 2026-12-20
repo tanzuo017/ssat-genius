@@ -6,7 +6,11 @@ Key facts:
 - 12 full-length Upper Level SSAT practice tests (167 questions, 3 h 5 min each, same sections, order, timing and breaks as the real test). Six carry harder maths.
 - Runs on a screen laid out like the Prometric computer-based SSAT: section timer, Back/Next, flag, review grid, locked sections, enforced breaks.
 - Reports: estimated scaled score and percentile by grade, wrong answers with explanations, time analysis.
-- Also: vocabulary practice (focus mode and spaced-repetition quiz), single-section practice, printable synonym worksheets, a guide to the SSAT.
+- Maths by pattern: the 600 maths questions sorted into 68 patterns, practised until every form is right.
+- Vocabulary in groups: 560 words in 70 groups of eight, with mixed checkpoints and an estimated mastery level; 396 synonym questions.
+- Mistakes list: every missed question returns two days later until it is right.
+- Also: single-section practice, an extra verbal section for each test, printable synonym worksheets, a guide to the SSAT.
+- Method follows published research on problem types (Peltier and Vannest, 2017, doi:10.3102/0034654317720163), mixed practice (Rohrer et al., 2020, doi:10.1037/edu0000367) and self-testing (Roediger and Karpicke, 2006, doi:10.1111/j.1467-9280.2006.01693.x). Those studies tested the methods, not SSAT Genius.
 - Cost: free. No card, no password, no trial. No account needed. Progress is saved only if the user continues with Google.
 - Who it is for: students in grades 8–11 preparing for the Upper Level SSAT at a Prometric centre, at home or on paper, especially those who can't afford paid prep.
 

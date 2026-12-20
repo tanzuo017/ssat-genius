@@ -55,6 +55,46 @@
     const card = (w, d, rot, x) => `<g transform="translate(${x} 20) rotate(${rot} 80 110)"><rect width="160" height="104" y="58" fill="#fff" stroke="#e6e2d8"/><path d="M10 92h140" stroke="#e7a3a3"/><path d="M10 116h140M10 134h140" stroke="#cfe0ee"/><text x="12" y="84" font-family="Host Grotesk,Arial" font-weight="600" font-size="17" letter-spacing="1" fill="#1e2127">${w}</text><text x="12" y="112" font-family="Host Grotesk,Arial" font-size="11.5" fill="#6c7078">${d}</text></g>`;
     return `<svg viewBox="0 0 240 200" width="100%" aria-hidden="true" style="overflow:visible">${card('ZEAL', 'great energy for a cause', -14, 6)}${card('TERSE', 'short, to the point', -4, 34)}${card('LUCID', 'clear, easy to follow', 8, 62)}</svg>`;
   }
+  // Homepage features: one drawing each, in the style of the app's own screens.
+  const ft = (x, y, t, o = '') => `<text x="${x}" y="${y}" font-family="Host Grotesk,Arial" font-size="13" fill="#1e2127" ${o}>${t}</text>`;
+  const fbox = (x, y, w, h, o = 'fill="#fff" stroke="#e0dcd2"') => `<rect x="${x}" y="${y}" width="${w}" height="${h}" ${o}/>`;
+  const ftick = (x, y, c = '#3f8a44') => `<path d="M${x - 5} ${y}l4 4 7-8" fill="none" stroke="${c}" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>`;
+  const fring = (x, y, pct, c) => `<circle cx="${x}" cy="${y}" r="12" fill="none" stroke="#ebe8df" stroke-width="4"/><circle cx="${x}" cy="${y}" r="12" fill="none" stroke="${c}" stroke-width="4" pathLength="100" stroke-dasharray="${pct} 100" transform="rotate(-90 ${x} ${y})"/>`;
+  const fsvg = (inner, w = 440) => `<svg viewBox="0 0 ${w} 200" width="100%" aria-hidden="true">${inner}</svg>`;
+  const FEAT = {
+    // one shape of question, asked three ways, filling one ring
+    pattern: () => {
+      const q = (x, y, rot, t) => `<g transform="rotate(${rot} ${x + 78} ${y + 18})">${fbox(x, y, 156, 36)}${ft(x + 14, y + 23, t)}</g>`;
+      return fsvg(`${q(14, 22, -3, '20% of 50 is ?')}${q(30, 80, 2, '10 is 20% of ?')}${q(12, 138, -2, '10 is ?% of 50')}
+        <path d="M186 42C214 46 222 78 244 92M200 99h44M184 156C212 152 222 122 244 108" fill="none" stroke="#c9c5bb" stroke-width="1.4" stroke-dasharray="4 5"/>
+        ${fbox(254, 62, 172, 76, 'fill="#fff" stroke="#f5c330" stroke-width="2" rx="8"')}${fring(284, 100, 67, '#f5c330')}${ft(308, 96, 'Percents', 'font-weight="600"')}${ft(308, 115, '2 of 3 ways', 'style="font-size:12px;fill:#6c7078"')}`);
+    },
+    // three groups, then one mixed checkpoint
+    vocab: () => {
+      const col = (x, t, w) => `${ft(x + 59, 24, t, 'font-weight="600" text-anchor="middle"')}${w.map((k, i) => `${fbox(x, 36 + i * 30, 118, 24)}${ft(x + 59, 52 + i * 30, k, 'text-anchor="middle" style="font-size:12.5px"')}`).join('')}`;
+      return fsvg(`${col(22, 'Praise', ['laud', 'extol'])}${col(161, 'Criticize', ['berate', 'rebuke'])}${col(300, 'Reduce', ['abate', 'dwindle'])}
+        <path d="M81 98C81 126 160 112 178 138M220 98v36M359 98C359 126 280 112 262 138" fill="none" stroke="#c9c5bb" stroke-width="1.4" stroke-dasharray="4 5"/>
+        ${fbox(120, 142, 200, 40, 'fill="#f5c330"')}${ft(220, 167, 'Checkpoint: all mixed', 'font-weight="600" text-anchor="middle"')}`);
+    },
+    // the same progress on two screens
+    save: () => fsvg(`${fbox(18, 46, 158, 104, 'fill="#fff" stroke="#1e2127" stroke-width="2" rx="6"')}<path d="M4 158h186" stroke="#1e2127" stroke-width="4" stroke-linecap="round"/>
+        ${ft(34, 74, 'Test 3', 'font-weight="600"')}${fbox(34, 86, 124, 7, 'fill="#ebe8df"')}${fbox(34, 86, 82, 7, 'fill="#f5c330"')}${fbox(34, 104, 96, 5, 'fill="#ebe8df"')}${fbox(34, 117, 70, 5, 'fill="#ebe8df"')}
+        <path d="M184 84C200 62 218 62 234 80" fill="none" stroke="#c9c5bb" stroke-width="1.4" stroke-dasharray="4 5"/>
+        ${fbox(230, 72, 56, 98, 'fill="#fff" stroke="#1e2127" stroke-width="2" rx="8"')}${fbox(239, 90, 38, 6, 'fill="#ebe8df"')}${fbox(239, 90, 25, 6, 'fill="#f5c330"')}${fbox(239, 105, 30, 4, 'fill="#ebe8df"')}${fbox(239, 115, 22, 4, 'fill="#ebe8df"')}
+        <circle cx="209" cy="46" r="15" fill="#3f8a44"/>${ftick(208, 46, '#fff')}`, 300),
+    // seconds on each question, against the limit
+    report: () => fsvg(`${[38, 56, 30, 92, 48, 64, 112, 42, 58, 34].map((h, i) => `<rect x="${22 + i * 26}" y="${168 - h}" width="16" height="${h}" fill="${h > 80 ? '#d4432c' : '#1e2127'}" opacity="${h > 80 ? 1 : .82}"/>`).join('')}
+        <path d="M14 88h272" stroke="#e2ad14" stroke-width="1.6" stroke-dasharray="5 5"/><path d="M14 168h272" stroke="#c9c5bb"/>${ft(286, 80, 'limit', 'text-anchor="end" style="font-size:12px;fill:#8a6a00"')}${ft(14, 30, 'Seconds per question', 'style="font-size:12.5px;fill:#6c7078"')}${ft(22, 188, '1', 'style="font-size:11px;fill:#6c7078"')}${ft(254, 188, '10', 'style="font-size:11px;fill:#6c7078"')}`, 300),
+    // missed on Monday, back on Wednesday
+    mistakes: () => fsvg(`${['Mon', 'Tue', 'Wed'].map((d, i) => `${fbox(18 + i * 92, 78, 80, 88, i === 2 ? 'fill="#fdf2cc" stroke="#f5c330" stroke-width="1.6"' : undefined)}${ft(58 + i * 92, 100, d, 'text-anchor="middle" style="font-size:12.5px;fill:#6c7078"')}`).join('')}
+        <path d="M48 122l20 20M68 122l-20 20" stroke="#d4432c" stroke-width="3" stroke-linecap="round"/><path d="M232 132l8 9 15-18" fill="none" stroke="#3f8a44" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M58 68C92 22 204 22 238 62" fill="none" stroke="#1e2127" stroke-width="1.5"/><path d="M229 56l9 7 2-11" fill="none" stroke="#1e2127" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>`, 300)
+  };
+  const STUDIES = [
+    { fig: '61% vs 38%', h: 'Mixing beats blocks', p: 'In 54 maths classes, students who practised mixed problem types beat those who did one type at a time, on a surprise test a month later.', so: 'So checkpoints and full tests mix everything.', c: 'Rohrer, Dedrick, Hartwig and Cheung, 2020', t: 'A Randomized Controlled Trial of Interleaved Mathematics Practice', j: 'Journal of Educational Psychology', u: 'https://doi.org/10.1037/edu0000367' },
+    { fig: '21 studies', h: 'Learn the type of problem', p: 'Across 3,408 elementary students, teaching the structure behind each type of problem improved problem solving.', so: 'So maths is sorted by pattern.', c: 'Peltier and Vannest, 2017', t: 'A Meta-Analysis of Schema Instruction on the Problem-Solving Performance of Elementary School Students', j: 'Review of Educational Research', u: 'https://doi.org/10.3102/0034654317720163' },
+    { fig: '2 days, 1 week', h: 'Answering beats rereading', p: 'After both gaps, students who had tested themselves remembered substantially more than those who had studied again.', so: 'So you answer, and misses come back days later.', c: 'Roediger and Karpicke, 2006', t: 'Test-Enhanced Learning: Taking Memory Tests Improves Long-Term Retention', j: 'Psychological Science', u: 'https://doi.org/10.1111/j.1467-9280.2006.01693.x' }
+  ];
   // Faint line drawings for section backgrounds.
   const DOODLE = {
     triangle: `<svg viewBox="0 0 200 170" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M20 150L180 150L20 20Z"/><path d="M20 132h18v18"/><path d="M60 150a40 40 0 0 0-10-26"/><text x="66" y="142" font-size="13" fill="currentColor" stroke="none" font-family="Arial">θ</text><text x="92" y="166" font-size="12" fill="currentColor" stroke="none" font-family="Arial">8</text><text x="2" y="90" font-size="12" fill="currentColor" stroke="none" font-family="Arial">6</text></svg>`,
@@ -355,6 +395,27 @@
         </div>
       </section>
 
+      <section id="features">
+        <h2 data-rv>Everything you need to improve</h2>
+        <div class="feats" data-stagger>
+          <div class="half"><div class="fill">${FEAT.pattern()}</div><b>Maths by pattern</b><p>600 test questions come down to 68 patterns. Learn the method, then get every version of it right.</p>${google ? '<a href="#patterns">Try a pattern</a>' : ''}</div>
+          <div class="half"><div class="fill">${FEAT.vocab()}</div><b>Words in groups</b><p>560 words, eight at a time, grouped by meaning. Checkpoints mix in everything you've learned so far.</p>${google ? '<a href="#words">Learn your first group</a>' : ''}</div>
+          ${google ? `<div><div class="fill">${FEAT.save()}</div><b>Save your progress</b><p>Start without an account. Continue with Google when you want your tests, words and mistakes kept.</p></div>` : ''}
+          <div><div class="fill">${FEAT.report()}</div><b>Reports that show why</b><p>Estimated score and percentile, time on every question, and a worked answer for each one.</p></div>
+          <div><div class="fill">${FEAT.mistakes()}</div><b>Mistakes come back</b><p>Every question you miss returns two days later, until you get it right.</p></div>
+        </div>
+      </section>
+
+      <section class="has-doodle" id="research">
+        ${doodle('book', 'right:-116px;top:10px;width:100px', 0.05)}
+        <h2 data-rv>Learn the pattern. <span class="hl2">Then mix it.</span></h2>
+        <p class="muted res-lead" data-rv>The way you practise here follows published research.</p>
+        <div class="studies" data-stagger>
+          ${STUDIES.map(x => `<div><span class="fig">${x.fig}</span><b>${x.h}</b><p>${x.p}</p><p class="so">${x.so}</p><p class="cite">${x.c}. <a href="${x.u}" target="_blank" rel="noopener">${x.t}</a>. <i>${x.j}</i>.</p></div>`).join('')}
+        </div>
+        <p class="muted split-note" data-rv>These studies tested the methods, not SSAT Genius itself.</p>
+      </section>
+
       <section class="has-doodle">
         ${doodle('triangle', 'right:-10px;top:-30px;width:170px')}${doodle('protractor', 'left:-116px;top:150px;width:100px', 0.05)}
         <h2 data-rv>As close to the real test as practice gets</h2>
@@ -377,7 +438,7 @@
       </section>
 
       <section class="has-doodle">
-        ${doodle('book', 'left:-116px;top:16px;width:100px', 0.05)}
+        ${doodle('compass', 'left:-116px;top:16px;width:90px', 0.05)}
         <div class="head-row"><h2 data-rv>Built for every SSAT student</h2>
         <div class="side-ill fan" data-par="-0.03" data-tilt="-0.008">${cardFan()}</div></div>
         <div class="who" data-stagger>
