@@ -3,8 +3,11 @@
   'use strict';
   const D = window.EXAM_DATA;
 
+  // Extra sections (Verbal 2) sit beside a test: they can be sat on their own but are never part of the full test or its marks.
+  const X = window.VERBAL_2 || {};
   function test(id) { return D.tests[id]; }
-  function section(testId, sectionId) { return test(testId).sections.find(s => s.id === sectionId); }
+  function extras(testId) { return X[testId] ? [X[testId]] : []; }
+  function section(testId, sectionId) { return test(testId).sections.concat(extras(testId)).find(s => s.id === sectionId); }
 
   // All questions of a section in number order, each with its passage (if any).
   function questions(sec) {
@@ -37,5 +40,5 @@
 
   function indexEntry(id) { return D.index.find(t => t.id === id); }
 
-  window.Data = { D, test, section, questions, scoredSections, area, paceLimit, skillLabel, pattern, indexEntry };
+  window.Data = { D, test, extras, section, questions, scoredSections, area, paceLimit, skillLabel, pattern, indexEntry };
 })();

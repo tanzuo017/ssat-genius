@@ -21,5 +21,19 @@ syn.forEach(s => {
   if (new Set(s.c).size !== 5 || !'ABCDE'.includes(s.a)) bad(s.id + ' choices');
   if (s.o && (!s.c.includes(s.o) || s.o === s.c['ABCDE'.indexOf(s.a)])) bad(s.id + ' opposite');
 });
-console.log(`${sets.length} word sets, ${V._syn().length} synonym sets, ${syn.length} synonym questions: ${fail ? fail + ' problems' : 'all good'}`);
+// Verbal 2: 12 extra sections beside the tests
+run('data/verbal-2.js'); let v2 = 0;
+Object.entries(box.VERBAL_2).forEach(([t, s]) => {
+  if (s.questions.length !== 60 || s.id !== t + '-V2') bad(s.id + ' should have 60 questions');
+  s.questions.forEach((x, i) => {
+    v2++;
+    if (q[x.id]) bad(x.id + ' clashes with a test question');
+    if (x.number !== i + 1 || x.type !== (i < 30 ? 'synonym' : 'analogy') || new Set(x.choices_html).size !== 5 || !x.solution_html) bad(x.id + ' incomplete');
+    const a = x.choices_html['ABCDE'.indexOf(x.answer)];
+    if (!a || !x.solution_html.includes(a.split(' ').pop())) bad(x.id + ' answer does not match its explanation');
+  });
+  if (Object.values(box.EXAM_DATA.tests).some(T => T.sections.some(y => y.id === s.id))) bad(s.id + ' is inside a full test');
+});
+if (v2 !== 720) bad('expected 720 Verbal 2 questions');
+console.log(`${v2} Verbal 2 questions, ${sets.length} word sets, ${V._syn().length} synonym sets, ${syn.length} synonym questions: ${fail ? fail + ' problems' : 'all good'}`);
 process.exit(fail ? 1 : 0);

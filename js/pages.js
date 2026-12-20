@@ -639,10 +639,10 @@
     let h = `<div class="plain"><div class="wrap"><p class="muted" style="margin:0"><a href="#home">Dashboard</a> / ${esc(t.title)}</p><h1>One section</h1>${nav('')}
       <p>The same exam screen with the true time limit, and a report at the end.</p>
       <table class="r"><tr><th>Section</th><th class="num">Minutes</th><th class="num">Questions</th><th>Last result</th><th></th></tr>`;
-    t.sections.filter(s => s.kind !== 'break').forEach(s => {
+    t.sections.filter(s => s.kind !== 'break').concat(Data.extras(testId)).forEach(s => {
       const n = s.kind === 'writing' ? 1 : Data.questions(s).length;
       const last = L[s.id];
-      h += `<tr><td>${esc(s.title)}${s.scored ? '' : ' <span class="muted">(not scored)</span>'}</td><td class="num">${s.minutes}</td><td class="num">${n}</td>
+      h += `<tr><td>${esc(s.title)}${s.extra ? ' <span class="muted">(extra: the same words as Verbal, with new choices)</span>' : s.scored ? '' : ' <span class="muted">(not scored)</span>'}</td><td class="num">${s.minutes}</td><td class="num">${n}</td>
         <td>${last ? (last.rows ? `${last.right} right, ${last.wrong} wrong, ${last.blank} blank` : 'done') + ` · <a href="#report/${last.att.id}">report</a>` : ''}</td>
         <td><a href="#" data-sec="${s.id}">Start</a></td></tr>`;
     });
