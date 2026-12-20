@@ -83,15 +83,22 @@
     if (later != null && doneCount() <= +later && !Cloud.error) return '';
     return `<div class="banner noprint" data-ask><div><b>Do you want to save your progress?</b> It's only in this tab for now, and goes when you close it.<div class="err" data-err>${esc(Cloud.error)}</div></div><div class="row" style="margin-left:auto"><button class="pbtn go" data-google>Continue with Google</button><button class="linkbtn" data-savelater>Not now</button></div></div>`;
   }
-  function saveDialog() {
+  function dialog(html) {
     const d = document.createElement('dialog');
     d.className = 'savedlg'; d.setAttribute('data-ask', ''); d.setAttribute('aria-labelledby', 'savedlg-t');
-    d.innerHTML = `<h2 id="savedlg-t">Save your progress</h2><p>Without an account, your progress goes when you close this tab. Saved before? This brings it back.</p>
-      <div class="row"><button class="pbtn go" data-google>Continue with Google</button><button class="linkbtn" data-close>Not now</button></div><div class="err" data-err></div>`;
+    d.innerHTML = html;
     document.body.appendChild(d);
     d.addEventListener('close', () => d.remove());
-    d.addEventListener('click', e => { if (e.target === d || e.target.closest('[data-close]')) d.close(); });
+    d.addEventListener('click', e => { if (e.target === d || e.target.closest('[data-close], a')) d.close(); });
     d.showModal();
+  }
+  // The test screen copies a desktop screen, so it can't be used on a phone. Everything else can.
+  const phone = () => Math.min(screen.width, screen.height) < 600;
+  const phoneDialog = () => dialog(`<h2 id="savedlg-t">Switch to a computer</h2><p>The practice tests copy the Prometric screen, so they don't work on a phone. Open SSAT Genius on a laptop or desktop to sit one. Vocabulary and maths patterns work fine here.</p>
+      <div class="row"><a class="pbtn go" href="#words">Practise vocabulary</a><a class="pbtn" href="#patterns">Maths patterns</a><button class="linkbtn" data-close>Close</button></div>`);
+  function saveDialog() {
+    dialog(`<h2 id="savedlg-t">Save your progress</h2><p>Without an account, your progress goes when you close this tab. Saved before? This brings it back.</p>
+      <div class="row"><button class="pbtn go" data-google>Continue with Google</button><button class="linkbtn" data-close>Not now</button></div><div class="err" data-err></div>`);
   }
 
   function topbar(on) {
@@ -100,7 +107,7 @@
     const name = Store.displayName();
     return `<header class="topbar noprint"><div class="in">${BRAND}
       <nav class="nav">${items.map(([k, l]) => `<a href="#${k}" class="${on === k ? 'on' : ''}">${l}</a>`).join('')}</nav>
-      <div class="who">${p ? `<button class="acct" data-acct aria-haspopup="true" aria-expanded="false"><span>${esc(name)}</span><span class="avatar"><svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" fill="#f3f1ea"/><path d="M4 0v32M0 4h32" stroke="#e6e2d8" stroke-width=".6"/><path d="M8 0v32M0 8h32" stroke="#e6e2d8" stroke-width=".6"/><path d="M12 0v32M0 12h32" stroke="#e6e2d8" stroke-width=".6"/><path d="M16 0v32M0 16h32" stroke="#d8d3c6" stroke-width=".6"/><path d="M20 0v32M0 20h32" stroke="#e6e2d8" stroke-width=".6"/><path d="M24 0v32M0 24h32" stroke="#e6e2d8" stroke-width=".6"/><path d="M28 0v32M0 28h32" stroke="#e6e2d8" stroke-width=".6"/><g transform="translate(17 14) rotate(135) scale(.19) translate(-47 -12)">${PENCIL}</g><path d="M9 27.2q3-2 6 0t6 0t5-.5" fill="none" stroke="#d4432c" stroke-width=".9" stroke-linecap="round" opacity=".7"/></svg></span></button><div class="acct-menu" data-acct-menu hidden><div class="acct-email">${esc(p.email)}</div><a href="blog/">SSAT blog</a><button data-logout>Log out</button></div>` : guest() ? '<button class="pbtn sm" data-save>Save progress</button>' : ''}</div></div></header>`;
+      <div class="who">${p ? `<button class="acct" data-acct aria-haspopup="true" aria-expanded="false"><span>${esc(name)}</span><span class="avatar"><svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" fill="#f3f1ea"/><path d="M4 0v32M0 4h32" stroke="#e6e2d8" stroke-width=".6"/><path d="M8 0v32M0 8h32" stroke="#e6e2d8" stroke-width=".6"/><path d="M12 0v32M0 12h32" stroke="#e6e2d8" stroke-width=".6"/><path d="M16 0v32M0 16h32" stroke="#d8d3c6" stroke-width=".6"/><path d="M20 0v32M0 20h32" stroke="#e6e2d8" stroke-width=".6"/><path d="M24 0v32M0 24h32" stroke="#e6e2d8" stroke-width=".6"/><path d="M28 0v32M0 28h32" stroke="#e6e2d8" stroke-width=".6"/><g transform="translate(17 14) rotate(135) scale(.19) translate(-47 -12)">${PENCIL}</g><path d="M9 27.2q3-2 6 0t6 0t5-.5" fill="none" stroke="#d4432c" stroke-width=".9" stroke-linecap="round" opacity=".7"/></svg></span></button><div class="acct-menu" data-acct-menu hidden><div class="acct-email">${esc(p.email)}</div><a href="blog/">SSAT blog</a><button data-logout>Log out</button></div>` : guest() ? '<button class="pbtn sm" data-savedlg>Save progress</button>' : ''}</div></div></header>`;
   }
   function daysToTest() {
     const ds = Store.state.settings.examDate;
@@ -517,7 +524,7 @@
         <label class="field">Grade<select data-gradesel><option value="">Choose…</option>${[8, 9, 10, 11].map(g => `<option ${st.settings.grade === g ? 'selected' : ''}>${g}</option>`).join('')}</select></label>
         <label class="field">Test date<input type="date" data-date value="${esc(st.settings.examDate || '')}"></label>
         ${prof ? `<div class="field">Signed in as<span style="color:var(--s-ink);font-weight:400;padding:10px 0">${esc(prof.email)} · <button class="linkbtn" data-signout>Switch account</button></span></div>`
-          : `<div class="field">Progress<span style="color:var(--s-ink);font-weight:400;padding:10px 0">Not saved · <button class="linkbtn" data-save>Save it</button></span></div>`}
+          : `<div class="field">Progress<span style="color:var(--s-ink);font-weight:400;padding:10px 0">Not saved · <button class="linkbtn" data-savedlg>Save it</button></span></div>`}
       </div>
       <p class="muted" style="margin-top:16px">${guest() ? 'Kept in this tab only, until you close it.' : window.Cloud && Cloud.enabled ? 'Saved to your account and in this browser.' : 'Saved in this browser only.'}</p>
       <p class="row"><button class="pbtn" data-export>Download my results</button><label class="pbtn" style="cursor:pointer">Load my results<input type="file" accept=".json,application/json" data-import hidden></label></p>
@@ -531,18 +538,19 @@
     root.querySelector('[data-date]').onchange = e => { st.settings.examDate = e.target.value || null; Store.save(); home(root); };
     root.querySelector('[data-name]').onchange = e => { Store.updateProfile({ name: e.target.value.trim() }); T.candidate = Store.displayName() || 'Candidate'; home(root); };
     const so = root.querySelector('[data-signout]'); if (so) so.onclick = () => { (window.Cloud ? Cloud.signOut() : Promise.resolve(Store.signOut())).then(() => window.dispatchEvent(new Event('examroom:signin'))); };
-    const c = root.querySelector('[data-continue]'); if (c) c.onclick = () => { location.hash = '#exam'; };
+    const c = root.querySelector('[data-continue]'); if (c) c.onclick = () => { if (phone()) return phoneDialog(); location.hash = '#exam'; };
     const ab = root.querySelector('[data-abandon]'); if (ab) ab.onclick = () => {
       if (!confirm('Abandon this attempt? Its answers will be deleted.')) return;
       Store.removeAttempt(st.active); home(root);
     };
     const startFull = id => {
+      if (phone()) return phoneDialog();
       if (st.active) { alert('Finish or abandon the test in progress first.'); return; }
       if (!st.settings.grade) { alert('Choose your grade first, so percentiles make sense.'); return; }
       Exam.startFull(id, speed()); location.hash = '#exam';
     };
     root.querySelectorAll('[data-full]').forEach(a => a.onclick = e => { e.preventDefault(); startFull(a.dataset.full); });
-    root.querySelector('[data-next]').onclick = e => { e.preventDefault(); const n = nextTest(); if (st.active) location.hash = '#exam'; else startFull(n); };
+    root.querySelector('[data-next]').onclick = e => { e.preventDefault(); const n = nextTest(); if (st.active && !phone()) location.hash = '#exam'; else startFull(n); };
     root.querySelectorAll('[data-del]').forEach(b => b.onclick = () => { if (confirm('Delete this report?')) { Store.removeAttempt(b.dataset.del); home(root); } });
     root.querySelector('[data-export]').onclick = Store.exportFile;
     if (!st.settings.tourDone && !st.active && !document.querySelector('.tour')) setTimeout(() => { if (root.isConnected) tour(root); }, 900);
@@ -642,6 +650,7 @@
     root.innerHTML = h;
     root.querySelectorAll('[data-sec]').forEach(a => a.onclick = e => {
       e.preventDefault();
+      if (phone()) return phoneDialog();
       if (st.active) { alert('Finish or abandon the test in progress first (see Home).'); return; }
       if (!st.settings.grade) st.settings.grade = 9;
       Exam.startSection(testId, a.dataset.sec, speed()); location.hash = '#exam';
@@ -848,5 +857,5 @@
   }
   function shuffle(a) { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
 
-  window.Pages = { markWord: mark, saveBar, saveDialog, saveLater, home, welcome, about, topbar, worksheets, sections, paper, progress, errors, words };
+  window.Pages = { phone, phoneDialog, markWord: mark, saveBar, saveDialog, saveLater, home, welcome, about, topbar, worksheets, sections, paper, progress, errors, words };
 })();

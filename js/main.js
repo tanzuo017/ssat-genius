@@ -78,7 +78,9 @@
     // During a test the exam is the only page. Back, forward and typed addresses return to it.
     // (On first load the dashboard is allowed, so a reload or crash offers "Continue".)
     const running = isRunning();
-    if (running && page !== 'exam' && (booted || page !== 'home')) { history.replaceState(null, '', '#exam'); return route(); }
+    // Phones never open the test screen: it needs a computer.
+    if (page === 'exam' && Pages.phone()) { history.replaceState(null, '', '#home'); route(); Pages.phoneDialog(); return; }
+    if (running && !Pages.phone() && page !== 'exam' && (booted || page !== 'home')) { history.replaceState(null, '', '#exam'); return route(); }
     booted = true;
 
     if (page === 'exam') {
@@ -128,7 +130,7 @@
       });
       return;
     }
-    if (e.target.closest('[data-save]')) { Pages.saveDialog(); return; }
+    if (e.target.closest('[data-savedlg]')) { Pages.saveDialog(); return; }
     if (e.target.closest('[data-savelater]')) { Pages.saveLater(); e.target.closest('[data-ask]').remove(); return; }
     if (e.target.closest('[data-logout]')) {
       if (isRunning()) return;
@@ -148,20 +150,20 @@
   Cloud.init().catch(e => console.warn('Sign-in unavailable', e));
 
   // Loading screen: stays at least a moment (no flash), waits for the font and, on the homepage,
-  // for the 3D pencil, but never longer than 3 seconds.
+  // for the 3D pencil, but never longer than about 2 seconds.
   (function () {
     const ld = document.getElementById('ld'); if (!ld) return;
     const started = performance.now();
     let gone = false;
     const hide = () => {
       if (gone) return; gone = true;
-      const wait = Math.max(0, 900 - (performance.now() - started));
+      const wait = Math.max(0, 300 - (performance.now() - started));
       setTimeout(() => { ld.classList.add('out'); setTimeout(() => ld.remove(), 600); }, wait);
     };
     const fonts = document.fonts && document.fonts.ready ? document.fonts.ready : Promise.resolve();
     const onHome = !!document.querySelector('[data-pencil3d]');
     const pencil = onHome && !matchMedia('(prefers-reduced-motion: reduce)').matches
-      ? new Promise(r => { document.addEventListener('pencilready', r, { once: true }); setTimeout(r, 2500); })
+      ? new Promise(r => { document.addEventListener('pencilready', r, { once: true }); setTimeout(r, 1500); })
       : Promise.resolve();
     Promise.all([fonts, pencil]).then(hide);
     setTimeout(hide, 3000);
