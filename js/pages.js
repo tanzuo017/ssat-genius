@@ -91,9 +91,21 @@
         <path d="M58 68C92 22 204 22 238 62" fill="none" stroke="#1e2127" stroke-width="1.5"/><path d="M229 56l9 7 2-11" fill="none" stroke="#1e2127" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>`, 300)
   };
   const STUDIES = [
-    { fig: '61% vs 38%', h: 'Mixing beats blocks', p: 'In 54 maths classes, students who practised mixed problem types beat those who did one type at a time, on a surprise test a month later.', so: 'So checkpoints and full tests mix everything.', c: 'Rohrer, Dedrick, Hartwig and Cheung, 2020', t: 'A Randomized Controlled Trial of Interleaved Mathematics Practice', j: 'Journal of Educational Psychology', u: 'https://doi.org/10.1037/edu0000367' },
-    { fig: '21 studies', h: 'Learn the type of problem', p: 'Across 3,408 elementary students, teaching the structure behind each type of problem improved problem solving.', so: 'So maths is sorted by pattern.', c: 'Peltier and Vannest, 2017', t: 'A Meta-Analysis of Schema Instruction on the Problem-Solving Performance of Elementary School Students', j: 'Review of Educational Research', u: 'https://doi.org/10.3102/0034654317720163' },
-    { fig: '2 days, 1 week', h: 'Answering beats rereading', p: 'After both gaps, students who had tested themselves remembered substantially more than those who had studied again.', so: 'So you answer, and misses come back days later.', c: 'Roediger and Karpicke, 2006', t: 'Test-Enhanced Learning: Taking Memory Tests Improves Long-Term Retention', j: 'Psychological Science', u: 'https://doi.org/10.1111/j.1467-9280.2006.01693.x' }
+    // the type of problem stays the same while the story changes
+    { art: () => fsvg(`${[['3 pens cost $6', 22], ['5 apples cost $4', 78], ['2 books cost $9', 134]].map(([t, y]) => `${fbox(10, y, 132, 38)}${ft(76, y + 24, t, 'text-anchor="middle"')}`).join('')}
+        <path d="M150 41C172 44 174 84 190 94M150 97h40M150 153C172 150 174 110 190 100" fill="none" stroke="#c9c5bb" stroke-width="1.4" stroke-dasharray="4 5"/>
+        ${fbox(198, 70, 92, 54, 'fill="#f5c330"')}${ft(244, 94, 'Same', 'font-weight="600" text-anchor="middle"')}${ft(244, 111, 'pattern', 'font-weight="600" text-anchor="middle"')}`, 300),
+      h: 'Spot the pattern', p: 'Students solve problems better when they learn to recognise each type.', l: '21 studies, reviewed in 2017', t: 'Peltier and Vannest, A Meta-Analysis of Schema Instruction on the Problem-Solving Performance of Elementary School Students', u: 'https://doi.org/10.3102/0034654317720163' },
+    // the two test scores, to scale
+    { art: () => fsvg(`${ft(10, 40, 'Mixed practice', 'font-weight="600"')}${fbox(10, 52, 280, 34, 'fill="#ebe8df"')}${fbox(10, 52, 171, 34, 'fill="#f5c330"')}${ft(171, 75, '61%', 'font-weight="600" text-anchor="end" style="font-size:17px"')}
+        ${ft(10, 124, 'One type at a time', 'style="fill:#6c7078"')}${fbox(10, 136, 280, 34, 'fill="#ebe8df"')}${fbox(10, 136, 106, 34, 'fill="#cfcabd"')}${ft(106, 159, '38%', 'text-anchor="end" style="font-size:17px"')}`, 300),
+      h: 'Then mix it up', p: 'Students who mixed question types scored far higher on a surprise test a month later.', l: '54 maths classes, 2020', t: 'Rohrer, Dedrick, Hartwig and Cheung, A Randomized Controlled Trial of Interleaved Mathematics Practice', u: 'https://doi.org/10.1037/edu0000367' },
+    // reading again, or answering
+    { art: () => fsvg(`<g opacity=".55"><path d="M72 62C54 50 32 48 14 54v86c18-6 40-4 58 8 18-12 40-14 58-8V54c-18-6-40-4-58 8zM72 62v86" fill="#fff" stroke="#9a9ea5" stroke-width="1.6"/><path d="M26 74q18-4 34 3M26 90q18-4 34 3M26 106q18-4 34 3M84 77q18-7 34-3M84 93q18-7 34-3M84 109q18-7 34-3" fill="none" stroke="#c9c5bb" stroke-width="1.6"/></g>
+        ${ft(72, 178, 'Read again', 'text-anchor="middle" style="fill:#6c7078"')}
+        ${fbox(168, 40, 120, 108, 'fill="#fff" stroke="#f5c330" stroke-width="2" rx="6"')}${ft(228, 66, 'LAUD = ?', 'font-weight="600" text-anchor="middle"')}${fbox(182, 80, 92, 22, 'fill="#fdf2cc" stroke="#f5c330"')}${ft(194, 95, 'praise', 'style="font-size:12px"')}${ftick(259, 91)}${fbox(182, 110, 92, 22)}${ft(194, 125, 'blame', 'style="font-size:12px;fill:#6c7078"')}
+        ${ft(228, 178, 'Quiz yourself', 'font-weight="600" text-anchor="middle"')}`, 300),
+      h: 'Quiz, don\'t reread', p: 'A week later, students who tested themselves remembered more than those who read it again.', l: 'Two experiments, 2006', t: 'Roediger and Karpicke, Test-Enhanced Learning: Taking Memory Tests Improves Long-Term Retention', u: 'https://doi.org/10.1111/j.1467-9280.2006.01693.x' }
   ];
   // Faint line drawings for section backgrounds.
   const DOODLE = {
@@ -408,12 +420,11 @@
 
       <section class="has-doodle" id="research">
         ${doodle('book', 'right:-116px;top:10px;width:100px', 0.05)}
-        <h2 data-rv>Learn the pattern. <span class="hl2">Then mix it.</span></h2>
-        <p class="muted res-lead" data-rv>The way you practise here follows published research.</p>
-        <div class="studies" data-stagger>
-          ${STUDIES.map(x => `<div><span class="fig">${x.fig}</span><b>${x.h}</b><p>${x.p}</p><p class="so">${x.so}</p><p class="cite">${x.c}. <a href="${x.u}" target="_blank" rel="noopener">${x.t}</a>. <i>${x.j}</i>.</p></div>`).join('')}
+        <h2 data-rv>Practice <span class="hl2">grounded in research</span></h2>
+        <div class="feats" data-stagger>
+          ${STUDIES.map(x => `<div><div class="fill">${x.art()}</div><b>${x.h}</b><p>${x.p}</p><a class="src" href="${x.u}" target="_blank" rel="noopener" title="${esc(x.t)}" aria-label="Read the study: ${esc(x.t)}">${x.l}</a></div>`).join('')}
         </div>
-        <p class="muted split-note" data-rv>These studies tested the methods, not SSAT Genius itself.</p>
+        <p class="muted split-note" data-rv>SSAT Genius is built on these methods. The studies didn't test the site itself.</p>
       </section>
 
       <section class="has-doodle">
