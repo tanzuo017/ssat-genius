@@ -1,6 +1,6 @@
 // Vocabulary and synonyms, practised like the maths patterns: one small set at a time until it's mastered.
 //   Words:    70 groups of 8 words that share a meaning. See all eight, then choose each synonym and type each word.
-//             After every three contrasting groups, a checkpoint mixes them: which group, and test-style questions.
+//             After every three contrasting groups, a checkpoint mixes them with every earlier group: which group, and test-style questions.
 //   Synonyms: 396 test-style questions (5 choices), in sets of 11 that get harder from test to test.
 // Two ticks each, as in maths: right now, then right again at least two days later. A miss clears the ticks.
 // Synonyms from the full tests (4, 7, 9 and 11) open only after that test's verbal is done.
@@ -51,7 +51,7 @@
       const title = groups.map((g, i) => i ? g.name.charAt(0).toLowerCase() + g.name.slice(1) : g.name).join(', ');
       groups.forEach(g => { g.group = title; g.mates = groups.filter(x => x !== g); });
       wordSets.push(...groups);
-      path.push(...groups, { kind: 'cps', unit: n, group: title, groups, code: 'Checkpoint', name: 'Mix all ' + (groups.length === 3 ? 'three' : 'four'), key: 'c' + n, items: [{ id: fams[0] }] });
+      path.push(...groups, { kind: 'cps', unit: n, group: title, groups, code: 'Checkpoint', name: n === 1 ? 'Mix of all three' : 'Mix of everything so far', key: 'c' + n, items: [{ id: fams[0] }] });
     });
     return wordSets;
   }
@@ -133,7 +133,7 @@
     else { const e = synEstimate(); est = e.tried >= 20 ? `<b>${e.pct}%</b><span>Right first time on new questions. That's about ${e.of30} of the 30 synonyms on a test (estimated).</span>` : `<b>—</b><span>Try ${20 - e.tried} more question${e.tried === 19 ? '' : 's'} to see your estimated mark out of 30.</span>`; }
     root.innerHTML = `<div class="plain"><div class="wrap pt">
       <h1>Vocabulary</h1>${tabs(W ? '' : 'synonyms')}${Pages.saveBar()}
-      <p class="lead-in">${W ? '560 words in 70 groups, eight words with a shared meaning in each. See the group first, then answer on it. After every three groups, a checkpoint mixes them up, SSAT style. Get it all right again two days later and it\'s locked in.'
+      <p class="lead-in">${W ? '560 words in 70 groups, eight words with a shared meaning in each. See the group first, then answer on it. After every three groups, a checkpoint mixes them with everything before, SSAT style. Get it all right again two days later and it\'s locked in.'
         : `Synonym questions the way the test asks them: one word, five choices. Answer each one right in ${LIMIT} seconds or less, then again two days later to lock it in.`}</p>
       <div class="vb-est">${est}</div>
       <div class="pt-head">
@@ -161,7 +161,7 @@
     // A group opens with all eight words on show. Once they've been met the meanings are covered, so going back is a real test.
     if (W) mid = `<p class="vb-lead">${unseen ? 'Eight words that share a meaning. Read them through, then answer on them.' : 'You\'ve met these. Try them before you look.'}</p>
       <ul class="vb-list${unseen ? '' : ' hid'}" data-list>${s.items.map(x => li(rec('words', x.id), `<b>${esc(x.w.word)}</b><span><em>${esc(x.w.synonym)}</em>${esc(x.w.meaning)}</span>`)).join('')}</ul>${unseen ? '' : '<button class="linkbtn" data-show>Show the meanings</button>'}`;
-    else if (CP) mid = `<p class="vb-lead">Can you tell these groups apart? ${3 * s.groups.length} quick sorts, then ${3 * s.groups.length} SSAT-style questions. Get ${Math.round(PASS * 100)}% right first time to pass.</p>
+    else if (CP) mid = `<p class="vb-lead">${earlier(s).length ? `These groups, mixed with words from ${earlier(s).length === 1 ? 'the earlier group' : `all ${earlier(s).length} earlier groups`} you\'ve met.` : 'Can you tell these groups apart?'} Quick sorts first, then SSAT-style questions. Get ${Math.round(PASS * 100)}% right first time to pass.</p>
       <ul class="pt-forms">${s.groups.map(g => `<li class="${learned(g) ? 'l1' : ''}"><span class="ticks">${learned(g) ? '✓' : '○'}</span>${esc(g.name)}</li>`).join('')}</ul>`;
     // A synonym set shows its words only once they've been met, so the first try stays a real one.
     else mid = `<dl><dt>First</dt><dd>Think of your own word for it before you read the choices.</dd><dt>Then</dt><dd>Pick the choice closest to your word.</dd><dt>Traps</dt><dd>A word that only looks similar, a word from the same topic, or the opposite.</dd></dl>
@@ -212,18 +212,30 @@
     }
     return out;
   }
-  // A checkpoint: three words from each group to sort, then three more as five-choice test questions.
+  // Groups from earlier units that have been met.
+  const earlier = s => words().filter(g => g.unit < s.unit && g.items.some(x => rec('words', x.id).seen));
+  // A checkpoint: words from its own groups plus a spread from every earlier one, first to sort, then as five-choice test questions.
+  const OLD = 10;                        // how many of the questions come from earlier groups
   function mix(s) {
-    const sort = [], ask = [];
-    s.groups.forEach(g => {
-      const it = shuffle(g.items.slice());
-      const real = x => ((window.VERBAL_PRACTICE || {}).synonyms || []).find(q => q.w === x.id && !(FULL.includes(q.id.split('-')[0]) && !verbalDone(q.id.split('-')[0])));
-      it.slice(0, 3).forEach(x => sort.push({ x: { id: x.id, w: x.w, g }, steps: ['sort'] }));
-      it.slice(3, 6).forEach(x => {
-        const q = real(x), c = q ? q.c : shuffle([x.w.synonym, ...wrongs(x.w, 'synonym', 4, s.groups.filter(o => o !== g).map(o => o.family))]);
-        ask.push({ x: { id: x.id, w: x.w, g, c, a: q ? q.c[LET.indexOf(q.a)] : x.w.synonym, m: x.w.meaning }, steps: ['ssat'] });
-      });
-    });
+    const sort = [], ask = [], old = earlier(s), pool = [...s.groups, ...old];
+    const apart = g => pool.filter(o => o !== g && (g.mates.includes(o) || !near(o.family, g.family)));
+    const real = x => ((window.VERBAL_PRACTICE || {}).synonyms || []).find(q => q.w === x.id && !(FULL.includes(q.id.split('-')[0]) && !verbalDone(q.id.split('-')[0])));
+    const addSort = (x, g) => {
+      const o = apart(g), m = shuffle(o.filter(k => g.mates.includes(k))), rest = shuffle(o.filter(k => !g.mates.includes(k)));
+      sort.push({ x: { id: x.id, w: x.w, g, o: shuffle([g, ...shuffle([...m.slice(0, rest.length ? 2 : 3), ...rest]).slice(0, 3)]) }, steps: ['sort'] });
+    };
+    const addAsk = (x, g) => {
+      const q = real(x), c = q ? q.c : shuffle([x.w.synonym, ...wrongs(x.w, 'synonym', 4, apart(g).map(o => o.family))]);
+      ask.push({ x: { id: x.id, w: x.w, g, c, a: q ? q.c[LET.indexOf(q.a)] : x.w.synonym, m: x.w.meaning }, steps: ['ssat'] });
+    };
+    const n = old.length ? 2 : 3;
+    s.groups.forEach(g => { const it = shuffle(g.items.slice()); it.slice(0, n).forEach(x => addSort(x, g)); it.slice(n, 2 * n).forEach(x => addAsk(x, g)); });
+    // Earlier words: lost or due ones first, then the ones not asked for longest, spread over as many groups as possible.
+    const rank = x => { const k = rec('words', x.id); return k.lvl === 0 || due(k) ? 0 : k.at || 1; };
+    const lines = shuffle(old.slice()).map(g => ({ g, it: shuffle(g.items.filter(x => rec('words', x.id).seen)).sort((a, b) => rank(a) - rank(b)) })).sort((a, b) => rank(a.it[0]) - rank(b.it[0]));
+    const picks = [];
+    for (let k = 0; picks.length < OLD && lines.some(l => l.it[k]); k++) lines.forEach(l => { if (l.it[k] && picks.length < OLD) picks.push([l.it[k], l.g]); });
+    picks.forEach(([x, g], k) => (k % 2 ? addSort : addAsk)(x, g));
     return [...shuffle(sort), ...shuffle(ask)].map(o => Object.assign(o, { i: 0, misses: 0, slow: 0 }));
   }
   function lev(a, b) {
@@ -258,7 +270,7 @@
       if (step === 'sort') {
         cur.ans = cur.x.g.name;
         body.innerHTML = `<div class="q-kind">Which group does it belong to?</div><div class="q-prompt">${esc(w.word.toUpperCase())}</div><div class="q-pos">${esc(w.part_of_speech)}</div>
-          <div class="q-opts">${s.groups.map((g, k) => `<button class="q-opt" data-opt="${esc(g.name)}"><kbd>${k + 1}</kbd>${esc(g.name)}</button>`).join('')}</div>`;
+          <div class="q-opts">${cur.x.o.map((g, k) => `<button class="q-opt" data-opt="${esc(g.name)}"><kbd>${k + 1}</kbd>${esc(g.name)}</button>`).join('')}</div>`;
       } else if (step === 'ssat') {
         cur.ans = cur.x.a;
         const ch = cur.misses ? shuffle(cur.x.c.slice()) : cur.x.c;
@@ -352,7 +364,7 @@
       if (CP) score('cps', s.items[0].id, pass);
       const V2 = W || CP, t = status(s), name = label(s), nx = nextUp(V2 ? wordPath() : synSets), e = V2 ? wordEstimate() : synEstimate();
       Tone.done(); if (!CP || pass) V.confetti(el);
-      const weakG = CP ? s.groups.map(g => ({ g, n: items.filter(it => it.x.g === g && it.misses).length })).filter(x => x.n).sort((a, b) => b.n - a.n) : [];
+      const weakG = CP ? [...new Set(items.map(it => it.x.g))].map(g => ({ g, n: items.filter(it => it.x.g === g && it.misses).length })).filter(x => x.n).sort((a, b) => b.n - a.n) : [];
       const tough = items.filter(it => it.misses).map(it => V2 ? `<b>${esc(it.x.w.word)}</b> (${esc(it.x.w.synonym)})` : `<b>${esc(it.x.q.w)}</b> (${esc(it.x.q.c[LET.indexOf(it.x.q.a)])})`);
       body.innerHTML = `<div class="vx-end">
         <div class="vx-big">${CP && !pass ? 'Not yet' : CP && t.cls !== 'gold' ? esc(name) + ' passed!' : t.cls === 'gold' ? esc(name) + ' locked in' : t.mastered && !was ? esc(name) + ' mastered!' : practice ? 'Practice done' : 'All done'}</div>
