@@ -20,6 +20,9 @@ Key facts:
 - [Prometric SSAT practice](https://tanzuo017.github.io/ssat-genius/prometric-ssat-practice/): how the computer-based SSAT works and how SSAT Genius copies its screen
 - [SSAT blog](https://tanzuo017.github.io/ssat-genius/blog/): guides to the SSAT, by topic
 
+## Full text
+- [All blog guides as plain text](https://tanzuo017.github.io/ssat-genius/llms-full.txt): every post in one file, with key points and FAQs
+
 ## Blog posts
 - [What is the SSAT? A plain guide for families](https://tanzuo017.github.io/ssat-genius/blog/what-is-the-ssat/): The SSAT is the admission test for private and boarding schools, grades 4 to 12. Levels, sections, scoring, formats and how schools use it, in one page.
 - [Upper Level SSAT test day: sections, timing and breaks](https://tanzuo017.github.io/ssat-genius/blog/upper-level-ssat-test-day/): The Upper Level SSAT runs 3 h 5 min: 167 questions in six sections with two breaks. The exact order and timing, what to bring and what to leave at home.
@@ -34,3 +37,11 @@ Key facts:
 - [SSAT reading section: question types and how to answer them](https://tanzuo017.github.io/ssat-genius/blog/ssat-reading-section/): The SSAT reading section has about 8 passages and 40 questions in 40 minutes. The six question types and a technique for each, from main idea to tone.
 - [SSAT maths without a calculator: four techniques](https://tanzuo017.github.io/ssat-genius/blog/ssat-math-without-a-calculator/): Four techniques for the SSAT quantitative sections: read carefully, work backwards from the answers, estimate first and pick easy numbers. With worked examples.
 - [The SSAT writing sample: plan, write and revise in 25 minutes](https://tanzuo017.github.io/ssat-genius/blog/ssat-essay-writing-sample/): The SSAT writing sample isn't scored but every school reads it. How to choose a prompt, structure the essay, use your 25 minutes and what schools look for.
+- [What is a good SSAT score?](https://tanzuo017.github.io/ssat-genius/blog/what-is-a-good-ssat-score/): A good Upper Level SSAT score is about the 75th percentile or higher for most schools, and the 90th or higher for the most selective. What the numbers mean, by grade.
+- [SSAT vs ISEE: which test should you take?](https://tanzuo017.github.io/ssat-genius/blog/ssat-vs-isee/): SSAT vs ISEE compared: sections, timing, scoring, guessing penalty, analogies vs sentence completions, and how to choose if your schools accept both.
+- [How hard is the SSAT?](https://tanzuo017.github.io/ssat-genius/blog/how-hard-is-the-ssat/): The SSAT is built so the average student gets about half the questions right. Why it feels hard, which parts are hardest, and how younger students are scored fairly.
+- [How long should you study for the SSAT?](https://tanzuo017.github.io/ssat-genius/blog/how-long-to-study-for-the-ssat/): Most students need 8–12 weeks of steady SSAT study, about 4–6 hours a week. Week-by-week plans for 12, 8, 4 and 2 weeks, and what to cut when time is short.
+- [SSAT vocabulary: the word roots worth learning](https://tanzuo017.github.io/ssat-genius/blog/ssat-vocabulary-word-roots/): The Latin and Greek roots and prefixes that appear most in SSAT vocabulary, with examples, and how to use them to work out words you have never seen.
+- [What maths is on the Upper Level SSAT?](https://tanzuo017.github.io/ssat-genius/blog/what-math-is-on-the-ssat/): The full list of maths topics on the Upper Level SSAT: number, algebra, geometry and data. How far the maths goes, how questions are asked, and what to practise first.
+- [The SSAT experimental section: what it is and how to treat it](https://tanzuo017.github.io/ssat-genius/blog/ssat-experimental-section/): The SSAT experimental section is 16 unscored questions in 15 minutes at the end of the test. What is in it, why it exists, and whether you should try hard on it.
+- [How many times can you take the SSAT, and should you retake it?](https://tanzuo017.github.io/ssat-genius/blog/how-many-times-can-you-take-the-ssat/): Middle and Upper Level students can take the SSAT more than once a year, within limits for each testing format. When a retake is worth it, how to prepare, and which scores to send.

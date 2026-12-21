@@ -1,0 +1,2740 @@
+# SSAT Genius: the full blog
+
+> Free, unofficial Upper Level SSAT practice at https://tanzuo017.github.io/ssat-genius/. Below is every guide on the blog as plain text. Facts come from the SSAT's official guide, Peterson's and ssat.org; score tables are SSAT Genius estimates. Not affiliated with EMA, the SSAT or Prometric.
+
+## What is the SSAT? A plain guide for families
+URL: https://tanzuo017.github.io/ssat-genius/blog/what-is-the-ssat/
+Updated: 2026-12-22
+
+Key points:
+- The SSAT (Secondary School Admission Test) is used by private and boarding schools to compare applicants for grades 4 to 12.
+- There are three levels: Elementary, Middle and Upper. Students are compared only with others in the same grade.
+- The Upper Level test has 167 questions over 3 hours 5 minutes. Verbal, Reading and Quantitative are scored; the essay is not.
+
+Who uses the SSAT?
+
+Independent day and boarding schools, mostly in the United States and Canada and some international schools, ask applicants to sit the SSAT. Students come from very different schools with different grading, so the SSAT gives admissions teams one common measure. It is run by The Enrollment Management Association (EMA).
+
+It is not the SAT. The SAT is the College Board's test for university admission; the SSAT is for entry to secondary school.
+
+Which level should my child take?
+
+ | Level | Taken in | Applying to | Formats
+
+ | Elementary 3 | Grade 3 | Grade 4 | Paper only
+
+ | Elementary 4 | Grade 4 | Grade 5 | Paper only
+
+ | Middle | Grades 5–7 | Grades 6–8 | Computer or paper
+
+ | Upper | Grades 8–11 | Grades 9–12 | Computer or paper
+
+Everyone at one level sits the same paper, so an 8th grader and an 11th grader see the same Upper Level questions. Scores are only compared within a grade, which is why the percentile matters more than the raw count. It also means some questions are written to separate the strongest older students. Skipping a few of those is normal.
+
+What is on the test?
+
+Three scored sections (Verbal, Reading, Quantitative), an unscored writing sample that is sent to schools, and an unscored experimental section that EMA uses to try out new questions. The full timetable is in Upper Level SSAT test day, and what each section asks is in What each SSAT section tests.
+
+How much does the score matter?
+
+It is one part of an application, next to the school transcript, interview, recommendations and the family's essays. Still, at very competitive schools a low score can hold an application back, so it is worth preparing. Scoring is explained in How the SSAT is scored.
+
+Where to go next
+
+Choosing a format and a date: Prometric, at home or paper
+
+Making a plan: How to study for the SSAT
+
+Trying it: 5 free full-length Upper Level practice tests
+
+What does the SSAT actually measure?
+
+The SSAT is not an achievement test. A school maths test checks whether you learned this term's topics; the SSAT measures verbal, quantitative and reading skills built up over years, in and out of school. It also does not try to measure motivation, creativity or persistence, which schools learn about from references, interviews and the essay.
+
+The test is built so the average student answers about half the questions correctly. That is deliberate: an admission test has to separate many capable applicants. Questions are written and reviewed by committees of subject experts and independent school teachers, then tried out on real students before they count. Scores are also adjusted between versions of the test through a process called equating, so a 700 in Verbal means the same thing whichever test date you sat.
+
+How is the SSAT different from school tests?
+
+ |  | School test | SSAT
+
+ | What it checks | What was taught this term | Skills built over years
+
+ | Typical score | Most students score highly | Average student gets about half right
+
+ | Compared with | Your class | Students in your grade applying to independent schools
+
+ | Wrong answers | Usually no penalty | Lose a quarter point (Middle and Upper Levels)
+
+ | Calculator | Often allowed | Never allowed
+
+This explains why many strong students find their first practice test a shock. Expect to meet questions you cannot answer; everyone does.
+
+How the SSAT fits into an application
+
+Schools read your scores alongside your transcript, teacher recommendations, interview, essays and activities. The test makers repeat that the SSAT is only one piece of the application, and that most schools admit students across a wide range of scores. A good score helps most when it confirms what the rest of the file already says; a weaker score can be outweighed by strong grades and references.
+
+The writing sample is worth a mention here. It is not scored, but a copy goes to every school that receives your scores, so admission officers read it as an example of your writing done under time pressure.
+
+What does it cost, and when can you take it?
+
+Fees, dates and formats change every testing year, which runs from August to July. You can take the SSAT on paper on set dates, on computer at a Prometric test centre, or at home with an online proctor, though not every format is offered everywhere. Fee waivers exist for families who need them, usually arranged through the schools you are applying to. Check current details on ssat.org before you register; we keep our guides free of figures that go out of date quickly.
+
+A simple plan for families new to the SSAT
+
+Confirm the test. Check whether your schools want the SSAT, the ISEE, or accept either.
+
+Pick a date. Work back from the earliest application deadline and leave room for a second attempt.
+
+Take one full practice test. It shows where your child stands and which section to work on first.
+
+Study for 8 to 12 weeks if you can, with daily vocabulary at the centre.
+
+Keep it in proportion. The SSAT matters, but it is one part of a whole application.
+
+Common myths about the SSAT
+
+"You need to get almost everything right." No. The test is pitched so the average student gets about half right. Strong students still miss or skip questions.
+
+"Younger students are at a disadvantage." Each student is compared only with others in the same grade, so an eighth grader is not judged against eleventh graders.
+
+"Schools have a cut-off score." Most don't. They read scores alongside grades, references, the interview and the essay.
+
+"Paid prep is the only way to do well." Free official information, free practice tests and steady daily study go a long way. SSAT Genius exists because good practice shouldn't depend on what a family can pay.
+
+"The essay doesn't matter." It isn't scored, but every school you send scores to can read it.
+
+Key numbers for the Upper Level
+
+ | Item | Number
+
+ | Total items | 167, of which 150 are scored
+
+ | Total time | 3 hours 5 minutes, including two breaks
+
+ | Scaled score per section | 500–800
+
+ | Total scaled score | 1500–2400
+
+ | Answer choices per question | 5
+
+ | Penalty per wrong answer | ¼ point
+
+ | Percentile range | 1–99, compared with your grade
+
+FAQ:
+Q: Is the SSAT the same as the SAT?
+A: No. The SSAT is for admission to private and boarding secondary schools (grades 4 to 12). The SAT is the College Board test for university admission.
+Q: What grades take the Upper Level SSAT?
+A: Students in grades 8 to 11 who are applying for grades 9 to 12.
+Q: Is the SSAT hard?
+A: It is designed to be challenging because everyone at a level sits the same test. Younger students will meet questions on topics they have not been taught yet; their score is compared only with students in their own grade.
+Q: Who runs the SSAT?
+A: The Enrollment Management Association (EMA). Registration, dates and fees are on ssat.org.
+Q: Is the SSAT an IQ test?
+A: No. It measures verbal, reading and maths skills that students build over years. It does not measure intelligence in general, or qualities like motivation and creativity.
+Q: Is the SSAT the same as the SAT?
+A: No. The SSAT is for students applying to private and boarding schools for grades 4 to 12. The SAT is a university admission test run by a different organisation.
+
+---
+
+## Upper Level SSAT test day: sections, timing and breaks
+URL: https://tanzuo017.github.io/ssat-genius/blog/upper-level-ssat-test-day/
+Updated: 2026-12-22
+
+Key points:
+- Upper Level: 167 questions in 3 hours 5 minutes, plus a 5-minute and a 10-minute break.
+- Order: writing sample, Quantitative 1, Reading, break, Verbal, Quantitative 2, experimental.
+- No calculators or phones. Bring a snack and water in a clear bag, plus what your format needs.
+
+What is the order of sections?
+
+The Middle Level follows the same layout.
+
+ | Section | Questions | Time
+
+ | Writing sample | 1 of 2 prompts | 25 min
+
+ | Break |  | 5 min
+
+ | Quantitative 1 | 25 | 30 min
+
+ | Reading | 40 | 40 min
+
+ | Break |  | 10 min
+
+ | Verbal | 60 | 30 min
+
+ | Quantitative 2 | 25 | 30 min
+
+ | Experimental (not scored) | 16 | 15 min
+
+ | Total | 167 | 3 h 5 min
+
+Look at the pace this asks for. Verbal is 60 questions in 30 minutes, so 30 seconds each. Reading allows about a minute per question, but that includes reading eight passages. Maths gives just over a minute per question. Practising with a timer is the only way to get used to these speeds.
+
+What about the Elementary Level?
+
+Elementary is shorter: Quantitative (30 questions, 30 min), Verbal (30, 20 min), a 15-minute break, Reading (28, 30 min), a picture-prompt writing sample (15 min) and an experimental section (15–17 questions, 15 min). 89 questions in 2 hours 5 minutes, on paper only.
+
+What should I bring?
+
+Every format: a snack and water in a clear bag with your name on it. You can only reach them during breaks.
+
+Paper test: your admission ticket and four sharpened #2 pencils with erasers.
+
+Prometric test centre: your confirmation email.
+
+At home: one pencil and two sheets of blank scratch paper.
+
+Leave calculators, phones, notes and backpacks at home. Test centres provide scratch materials, and on paper you work in the test booklet.
+
+What should I do the day before?
+
+Don't cram. Sleep well the whole week, not only the night before. Eat breakfast and arrive at least 30 minutes early. If you are testing at home, set up the room and check your computer and internet connection the day before.
+
+How do I build stamina for a three-hour test?
+
+Sit at least one complete practice test with the breaks, in the format you will use. Every practice test on SSAT Genius runs the sections in this order with the breaks enforced, so you feel the length before test day.
+
+What happens when you arrive?
+
+At a test centre, expect a check-in with ID and your admission ticket, a seat assignment and a short set of instructions before the timer starts. At a paper test, the proctor reads standard directions for every section; at a Prometric centre, the directions appear on screen. Either way, the test is run in the same standard way everywhere, and any problems on the day are reported in writing, so tell the proctor at once if something goes wrong.
+
+Plan for about three and a half hours from arrival to leaving: 3 hours 5 minutes of testing and breaks, plus check-in and instructions.
+
+How to use the two breaks
+
+First break (5 minutes, after the essay): stand up, drink water, and switch from writing to multiple choice. Don't rethink the essay.
+
+Second break (10 minutes, after reading): eat a small snack. The verbal section and second maths section that follow need sharp focus, and the experimental section comes last.
+
+Don't discuss questions. Talking about the test during breaks is against the rules and only unsettles you.
+
+Pacing, section by section
+
+ | Section | Time per question | Pacing tip
+
+ | Quantitative | About 72 seconds | Early questions are faster; bank time for the last third.
+
+ | Reading | About 60 seconds, or 4–5 minutes per passage | Read each passage once, then answer all its questions before moving on.
+
+ | Verbal | About 30 seconds | Synonyms are quick if you know the word; don't spend a minute on one you don't.
+
+ | Experimental | About 56 seconds | Unscored; work steadily.
+
+If something goes wrong
+
+If your child feels ill, panics or freezes, they can leave the test. Know the consequences first: the results are cancelled, the family must tell the test makers promptly so no scores are sent, and the fee is usually not refunded, though you can reschedule for a service charge. A cancelled test is far better than a score from a day when your child was unwell.
+
+On paper: protect your answer sheet
+
+On the paper test, answers only count if they are marked on the answer sheet. The commonest avoidable error is marking the right answer in the wrong row, especially after skipping a question. Two habits help: lay the test booklet on the answer sheet as a ruler under the current row, and check the question number every time you skip one. If you work a question out in the booklet, mark it on the sheet straight away rather than saving them up.
+
+At home: set up the day before
+
+For the at-home test, check the computer, camera, microphone and internet connection with the official system check before test day. Clear the desk, close other programs, and make sure the room will be quiet for the full time. Keep your ID ready. Technical problems are the main thing that goes wrong at home, and most are caught by a check the day before.
+
+A test-day checklist
+
+Admission ticket printed or saved, and photo ID if required
+
+Two or more sharpened No. 2 pencils and an eraser (paper test)
+
+A watch without alarms or internet, if allowed at your centre
+
+Water and a small snack for the breaks
+
+A light layer, since rooms can be cold
+
+Directions to the centre and a plan to arrive early
+
+For at home: computer charged, system check passed, desk clear, room quiet
+
+Leave at home: phones (or switch them off and store them as instructed), calculators, rulers, highlighters, notes and smartwatches.
+
+The morning of the test
+
+Eat a normal breakfast with something that lasts, such as eggs, toast or porridge, rather than just sugar. Don't study new material. A five-minute warm-up, like a few easy synonyms or two simple maths questions, can help you start the first section alert without adding stress. Leave early enough that traffic doesn't matter.
+
+After the test
+
+Try not to replay questions. Most students remember the hard ones and forget the many they got right, so the test almost always feels worse than it went. Scores are released online after the test; check ssat.org for the current timing for your format. If the result is lower than hoped, there is usually time for another attempt, and the score report shows exactly where to focus.
+
+FAQ:
+Q: How long is the Upper Level SSAT?
+A: 3 hours 5 minutes of testing plus two breaks (5 and 10 minutes), so plan for about three and a half hours.
+Q: How many questions are on the Upper Level SSAT?
+A: 167: one writing sample, 25 + 25 quantitative, 40 reading, 60 verbal and 16 unscored experimental questions.
+Q: Can I use a calculator on the SSAT?
+A: No. Calculators are not allowed on any section.
+Q: Is the experimental section scored?
+A: No. It is used to test new questions, but you will not know which questions are which, so treat it seriously.
+Q: How early should I arrive for the SSAT?
+A: Aim to arrive at least 30 minutes early so check-in is calm. Follow the arrival time on your admission ticket.
+Q: Can I bring snacks to the SSAT?
+A: Yes, a small snack and water to have during the breaks. They are not allowed at the desk during sections.
+
+---
+
+## What each SSAT section tests
+URL: https://tanzuo017.github.io/ssat-genius/blog/ssat-sections-explained/
+Updated: 2026-12-22
+
+Key points:
+- Verbal: 60 questions in 30 minutes, the first half synonyms and the second half analogies.
+- Reading: about 8 passages, around 5 questions each, across six question types.
+- Quantitative: two sections of 25 questions, no calculator, including topics not yet taught.
+
+Verbal: synonyms and analogies
+
+60 questions in 30 minutes. The first half are synonyms: pick the word closest in meaning to the word in capitals. The second half are analogies in two forms: "A is to B as…" with five pairs to choose from, or "A is to B as C is to…" with five single words. Techniques for each: synonyms and analogies.
+
+Reading: eight passages
+
+40 questions in 40 minutes. Expect around 8 passages, each with roughly 5 questions, drawn from fiction, humanities, science and social studies. The question types are:
+
+Main idea
+Supporting detail
+Inference
+Vocabulary in context
+Tone, style and figurative language
+Organisation and logic
+
+How to answer each type: SSAT reading section.
+
+Quantitative: two maths sections
+
+25 questions in 30 minutes, twice. No calculator. Topics are numbers and operations, algebra, geometry, measurement, data analysis and probability, and problem solving. Because one test covers grades 8 to 11, younger students will see some topics they haven't been taught, and everyone will see some they haven't used in years. Techniques: SSAT maths without a calculator.
+
+Writing sample: not scored, but read
+
+25 minutes, one of two prompts: a personal one (for example "Who do you admire, and why?") or a general one (for example "Should students have to learn a second language?"). Middle Level offers a creative story prompt instead of the general one. The essay is not scored, but a copy goes to every school that receives your scores. Schools look at topic choice, structure, examples and details, and spelling, punctuation and grammar. Some compare it with the application essays, so those should be the student's own work. More in the SSAT writing sample.
+
+Experimental: not scored
+
+16 questions in 15 minutes at the end. EMA uses them to try out new questions. You won't know which questions are experimental, so give them full effort.
+
+What the reading questions ask
+
+Reading passages run roughly 250 to 350 words and come from literary fiction, poetry and biography, science and social studies. Across a test, the questions ask you to:
+
+find the main idea
+
+locate a stated detail
+
+make an inference
+
+work out a word's meaning from context
+
+identify the author's purpose, attitude or tone
+
+understand and evaluate an opinion or argument
+
+predict what would most likely follow
+
+On the score report, these are grouped into main idea questions and higher-order questions, so the report shows which kind cost you points.
+
+What the maths covers
+
+The official content list has four areas: number concepts and operations (arithmetic word problems with percent and ratio, estimation, rational numbers, sequences, frequencies); algebra (exponents, word problems, equations of lines, patterns, absolute value); geometry and measurement (circles, polygons, volume, right and special triangles, parallel and perpendicular lines, coordinate geometry, slope); and data analysis and probability (tables and graphs, trends, probability). The two sections are scored together as one Quantitative score.
+
+How the sections are scored
+
+ | Section | Scored questions | Scaled score
+
+ | Verbal | 60 | 500–800
+
+ | Quantitative (two parts) | 50 | 500–800
+
+ | Reading | 40 | 500–800
+
+ | Writing sample | Not scored | Sent to schools
+
+ | Experimental | Not scored | Not reported
+
+Of 167 items, 150 are scored. Every scored question is worth the same one point, whether it is easy or hard.
+
+Which section should you practise first?
+
+Take a full timed test and compare your estimated percentile in each section. Most students gain fastest in the section where they are lowest, but vocabulary is worth daily practice regardless, because it drives synonyms, analogies and the vocabulary-in-context reading questions. If two sections are close, start with maths patterns: they improve quickly and the gains show within a week or two.
+
+Questions get harder within each section
+
+In each section, questions broadly move from easier to harder. Early questions usually have straightforward answers, so don't overthink them; late questions often include a tempting wrong choice, so slow down and check. Because every question is worth one point, careless errors on early questions are the most expensive mistakes on the test.
+
+Verbal in more detail
+
+Synonym questions give a word in capitals and five choices; you pick the closest meaning. They are a direct vocabulary test, though roots and prefixes help with unfamiliar words. Analogy questions give a pair of words and ask for the pair with the same relationship, or give one and a half pairs to complete. They test reasoning as well as vocabulary. With 60 questions in 30 minutes, the verbal section rewards students who know words quickly and don't linger on the ones they don't.
+
+Reading in more detail
+
+Passages are deliberately varied. In one section a student might read a short story extract, a poem, a passage about an artist's life, one on animal behaviour, one on a historical event and an opinion piece. Questions after each passage mix easy detail questions with harder inference questions. The wrong answers are designed to tempt: statements that are true but not in the passage, details that are in the passage but don't answer the question, and choices that go too far.
+
+Quantitative in more detail
+
+Some maths questions state the operation outright, such as finding a slope or an area. Others are word problems where you have to decide which operations the situation needs. Word problems become more common in the last third of each section. Typical late-section questions combine two ideas, such as a ratio inside a percent problem or an area question that needs an equation.
+
+How to practise each section
+
+ | Section | Best practice
+
+ | Verbal | Daily vocabulary in groups with roots; analogies by relationship type
+
+ | Reading | Timed passage sets; review every miss by finding the line that proves the answer
+
+ | Quantitative | Practise by question pattern without a calculator, then mixed sets
+
+ | Writing sample | Three or four timed 25-minute samples
+
+FAQ:
+Q: How many sections does the SSAT have?
+A: Six on the Upper and Middle Levels: writing sample, two quantitative sections, reading, verbal and an experimental section. Three are scored: Verbal, Reading and Quantitative (the two maths sections together).
+Q: Is the SSAT essay scored?
+A: No, but it is sent to every school that receives your scores, and schools read it.
+Q: What maths is on the Upper Level SSAT?
+A: Numbers and operations, algebra, geometry, measurement, data analysis and probability, and problem solving, without a calculator.
+Q: How many reading passages are on the SSAT?
+A: About 8 on the Middle and Upper Levels, with around 5 questions each.
+Q: How many sections are on the Upper Level SSAT?
+A: Six: the writing sample, two quantitative sections, reading, verbal and an unscored experimental section.
+Q: Which SSAT section is the hardest?
+A: It depends on the student. Many find verbal hardest because of the vocabulary, and reading is the least forgiving at the top because it has the fewest questions.
+
+---
+
+## How the SSAT is scored: raw scores, scaled scores and percentiles
+URL: https://tanzuo017.github.io/ssat-genius/blog/how-the-ssat-is-scored/
+Updated: 2026-12-22
+
+Key points:
+- Middle and Upper Level: +1 per right answer, −¼ per wrong answer, 0 for a blank. Elementary has no penalty.
+- Upper Level scaled scores run 500–800 per section and 1500–2400 in total.
+- The grade percentile is the number schools focus on. It compares you only with students in your grade.
+
+How is the raw score worked out?
+
+Each right answer earns 1 point. On the Middle and Upper Levels each wrong answer loses a quarter of a point, and a blank scores 0. The Elementary Level has no penalty for wrong answers.
+
+Example. On the 60-question Verbal section you get 40 right, 12 wrong and leave 8 blank. Raw score = 40 − 12 × ¼ = 37.
+Should you guess, given the penalty? Usually yes, once you can rule out a choice. The maths is in Should you guess on the SSAT?
+
+What is a scaled score?
+
+Each raw score is converted to a scaled score. The conversion evens out differences between harder and easier versions of the test, so a lower raw score on a hard form can equal a higher raw score on an easy one. Verbal, Reading and Quantitative each get a scaled score, and the three add up to the total.
+
+ | Level | Each section | Total
+
+ | Elementary | 300–600 | 900–1800
+
+ | Middle | 440–710 | 1320–2130
+
+ | Upper | 500–800 | 1500–2400
+
+Why does the percentile matter most?
+
+The scaled score doesn't account for grade: 11th graders taking the Upper Level will usually score higher than 9th graders. The percentile does. It compares you only with students in your grade. A 60th percentile means you scored higher than 60% of them. The report also shows a percentile by grade and gender, which schools rarely use.
+
+Why does my score look low?
+
+Two reasons. First, the number right isn't a good guide: on a hard form, half right can be an excellent result. Second, SSAT takers are a strong group, so the 50th percentile is the middle of a talented pool, not an average student.
+
+What else is on the report?
+
+Each section is broken down by question type, with how many you got right, wrong or left blank. That breakdown is the most useful part for studying, because it shows exactly what to practise next. See How to study for the SSAT.
+
+Can I choose which scores schools see?
+
+You can see your scores before sending them, and choose where they go. There is no superscoring across dates: a school sees the whole report for each test you send. So don't list schools when you register. Wait until you have your scores.
+
+Formula scoring, explained
+
+The SSAT uses what testers call formula scoring: one point for a right answer, nothing for a blank and minus a quarter for a wrong answer. With five choices, the quarter-point penalty is set so that random guessing gains nothing on average. Most tests students meet at school use right-only scoring, so formula scoring takes practice. Students are told to leave a question blank when they cannot make an educated guess.
+
+A worked example
+
+Say a student answers 48 of the 60 verbal questions: 40 right and 8 wrong, with 12 blank.
+
+Right: 40 × 1 = 40
+
+Wrong: 8 × −¼ = −2
+
+Blank: 12 × 0 = 0
+
+Raw score: 38
+
+That raw score is then converted to the 500–800 scaled score using a table for that particular version of the test. The same raw score can give slightly different scaled scores on different versions, because some versions are a little harder; that is what equating corrects for.
+
+What is the personal score range?
+
+Next to each scaled score, the report gives a range, often about 20 points either side. It reflects the fact that no single test measures ability perfectly: if you had sat a different version on a different day, your score would probably have landed in that range. Treat two scores within each other's ranges as roughly the same.
+
+Who are you compared with?
+
+Percentiles compare you with students in the same grade who took the SSAT for the first time on a standard test date in the US and Canada over the last three years. The report shows two comparisons: everyone in your grade, and students of your grade and gender. International and flex test takers are scored on the same scale but are not part of that comparison group. Because the group is so competitive, being in the middle of it is a strong result.
+
+Read the question breakdown
+
+The last part of the report lists right, wrong and not-answered questions by type: synonyms, analogies, number concepts, algebra and geometry, main-idea reading and higher-order reading. Two patterns are worth looking for:
+
+Many wrong, few blank: the student guessed too freely. A stricter guessing rule can raise the score without learning anything new.
+
+Many blank at the end: a pacing problem, often fixed with timed section practice.
+
+Don't compare the right/wrong counts across different test dates; they depend on how hard that version was. Compare scaled scores instead.
+
+Common scoring questions, answered
+
+Are hard questions worth more?
+
+No. Every scored question is worth one point, however hard. That is why careless errors on easy questions are so costly.
+
+Does the essay affect my score?
+
+No. It is not scored, but it is sent to the schools that receive your scores.
+
+Can my percentile change without my score changing?
+
+Yes. Percentiles are based on a rolling three-year comparison group, so the same scaled score can map to a slightly different percentile from one year to the next.
+
+Can I compare my SSAT percentile with my school test percentiles?
+
+Not directly. Different tests have different comparison groups. The SSAT group is students applying to independent schools, which is far more competitive than all students nationally.
+
+How to estimate your score at home
+
+After a full practice test, work out the raw score for each section (right minus a quarter of wrong), then convert it with the test's scaling table. On SSAT Genius this happens automatically: each full test gives estimated scaled scores, a total and estimated percentiles for your grade. Treat any estimate as a range, not an exact figure; real conversion tables differ slightly between versions of the test.
+
+What moves a score most
+
+Cutting wrong guesses. Each blind guess avoided saves a quarter point on average.
+
+Protecting easy questions. Checking early answers for slips is the cheapest gain on the test.
+
+Finishing sections. Pacing practice turns blanks at the end into points.
+
+Targeted study. The question breakdown shows exactly which types to practise.
+
+FAQ:
+Q: What is a good SSAT score?
+A: It depends on the schools you apply to. Look at the grade percentile rather than the scaled score, and compare it with what your target schools say about their admitted students.
+Q: Is there a penalty for wrong answers on the SSAT?
+A: On the Middle and Upper Levels, yes: a wrong answer loses a quarter point. Blank answers score 0. The Elementary Level has no penalty.
+Q: What is the highest SSAT score?
+A: On the Upper Level, 800 per section and 2400 in total. On the Middle Level, 710 per section and 2130 in total.
+Q: Does the SSAT superscore?
+A: No. Schools see the complete report for each test date you send, though you can choose which reports to send.
+Q: What is a raw score on the SSAT?
+A: The number of right answers minus a quarter of the number of wrong answers. Blank questions count zero. It is then converted to a scaled score.
+Q: What is the SSAT personal score range?
+A: A band of about 20 points either side of your scaled score, showing where your score would probably fall on a different version of the test.
+
+---
+
+## Should you guess on the SSAT? The quarter-point penalty, worked out
+URL: https://tanzuo017.github.io/ssat-genius/blog/should-you-guess-on-the-ssat/
+Updated: 2026-12-22
+
+Key points:
+- A random guess on a five-choice question breaks even on average: the −¼ penalty cancels the 1-in-5 chance.
+- Rule out one choice and guessing gains points on average. Rule out two and the odds become 1 in 3.
+- Blind guessing on questions you haven't read gains nothing on average, so use leftover time on questions you can narrow down.
+
+Why does random guessing break even?
+
+Every SSAT question has five choices. Guess on five questions at random and on average you get one right (+1) and four wrong (4 × −¼ = −1). Net: 0. The penalty is designed to cancel out pure luck, not to punish good guesses.
+
+What happens when you eliminate a choice?
+
+ | Choices left | Chance of being right | Average points per guess
+
+ | 5 | 1 in 5 | 0
+
+ | 4 | 1 in 4 | +0.06
+
+ | 3 | 1 in 3 | +0.17
+
+ | 2 | 1 in 2 | +0.38
+
+Average points = chance right × 1 − chance wrong × ¼. With three choices left: ⅓ − ⅔ × ¼ = 0.17.
+
+Example. You narrow ten verbal questions down to two choices each and guess. On average you get five right (+5) and five wrong (−1.25): a gain of 3.75 raw points over leaving them blank.
+
+So what is the rule?
+
+If you can rule out at least one answer, guess. If you have no idea at all, a blank and a guess are worth the same on average, so leave it blank and spend the time on a question you can narrow down.
+
+How do I eliminate quickly?
+
+Verbal: decide whether the word feels positive, negative or neutral, and cross out choices with the wrong charge. See synonym techniques.
+
+Maths: estimate first. If the answer must be less than 6, cross out everything above 6. See maths techniques.
+
+Reading: cross out any choice with a word the passage doesn't support, and be wary of extremes like always and never. See reading techniques.
+
+Does this apply to the Elementary Level?
+
+No. The Elementary Level has no wrong-answer penalty, so students should answer every question.
+
+The numbers, in a table
+
+ | Choices left | Chance of being right | Average result of guessing
+
+ | 5 | 1 in 5 | 0 points (breaks even)
+
+ | 4 | 1 in 4 | +0.06 points
+
+ | 3 | 1 in 3 | +0.17 points
+
+ | 2 | 1 in 2 | +0.38 points
+
+Every choice you rule out makes a guess worth more. With two left, a guess is worth about three-eighths of a point on average, which is well worth taking.
+
+What the score report reveals about guessing
+
+The SSAT score report lists right, wrong and not-answered questions by type, so families and schools can see a student's approach. A report with many wrong answers and almost no blanks usually means a student guessed on everything, which drags the score down. A report with very few wrong but many blanks may mean a student was too cautious and left points on the table. The aim is in between: answer what you know, guess when you can rule something out, and skip the rest.
+
+Practise your guessing rule
+
+A guessing rule only works if it is automatic on test day. During practice tests:
+
+Mark every answer you guessed with a small dot.
+
+After marking the test, count how many guesses were right.
+
+If your guesses after ruling out one or more choices were right more than about a quarter of the time, keep guessing that way. Most students find they are.
+
+If your "blind" guesses are costing points, stop making them.
+
+Time matters as much as the maths
+
+Guessing is also a time tool. A question that has taken 90 seconds with no progress is costing you easier questions later. Rule out what you can, guess if at least one choice is gone, flag it, and move on. If time allows at the end, come back to flagged questions with fresh eyes.
+
+Blind guessing at the very end
+
+When time is about to run out on a section, random guesses on the questions you haven't reached still break even on average. They don't help and don't hurt in the long run, but they add risk to a single test. Most students are better off using the last minute to check a few answers they are unsure of.
+
+A worked example
+
+Suppose a student meets ten questions they can't fully solve. On each, they can rule out exactly two choices, leaving three. If they guess on all ten, they expect to get about 3⅓ right and 6⅔ wrong.
+
+Right: 3⅓ × 1 = 3.33
+
+Wrong: 6⅔ × −¼ = −1.67
+
+Net: about +1.67 points
+
+Leaving all ten blank scores zero. So informed guessing is worth almost two raw points here, which can be worth several scaled points in a section.
+
+How to rule out choices in each section
+
+ | Section | Quick ways to eliminate
+
+ | Synonyms | Wrong charge (positive vs negative), wrong part of speech, look-alike words
+
+ | Analogies | Pairs whose bridge sentence doesn't fit; reversed order
+
+ | Reading | Extreme words (always, never), true-but-not-stated, off-topic
+
+ | Maths | Answers far from your estimate; wrong sign or units; impossible values like a negative length
+
+Common guessing mistakes
+
+Guessing on every question "just in case", which piles up quarter-point losses.
+
+Never guessing, even with two choices left, which leaves points behind.
+
+Changing a first answer without a clear reason. Change it when you find a mistake, not because of a feeling.
+
+Losing track of rows on a paper answer sheet after skipping a question.
+
+FAQ:
+Q: Should I leave questions blank on the SSAT?
+A: Only when you can't rule out any choice. If you can eliminate even one, guessing gains points on average.
+Q: How much do you lose for a wrong answer on the SSAT?
+A: A quarter of a point on the Middle and Upper Levels. Nothing on the Elementary Level.
+Q: Does guessing hurt your SSAT score?
+A: Random guessing neither helps nor hurts on average. Guessing after eliminating at least one choice helps.
+Q: How much is a wrong answer worth on the SSAT?
+A: Minus a quarter of a point on the Middle and Upper Levels. A right answer is worth one point and a blank is worth zero.
+Q: Should I answer every question on the SSAT?
+A: No. Skip questions where you cannot rule out any choice. Guess when you can eliminate at least one.
+
+---
+
+## Prometric, at home or paper: choosing how to take the SSAT
+URL: https://tanzuo017.github.io/ssat-genius/blog/ssat-prometric-home-or-paper/
+Updated: 2026-12-22
+
+Key points:
+- Middle and Upper Level students can test at a Prometric centre, at home with an online proctor, or on paper.
+- Plan to test twice, 3–4 weeks apart, with the first sitting at least a month before your last usable date.
+- Don't list schools when you register. See your scores first, then send them.
+
+What are the three formats?
+
+ |  | Prometric centre | At home | Paper
+
+ | Where | A test centre, alongside adults sitting other exams | Your own computer, with an online proctor | A school or test centre, with students your age
+
+ | Answers | Clicked on screen | Clicked on screen | Bubbled on an answer sheet
+
+ | Essay | Typed | Typed | Handwritten
+
+ | Scores | Usually within a few business days | Usually within a few business days | About two weeks
+
+The Elementary Level is paper only. The at-home format needs a quiet room and a steady internet connection, and it can usually be taken more times in a season than the other formats. Retake limits, dates and fees change each season, so check ssat.org before you register.
+
+Which format is best?
+
+None is easier. Match the format to the student. A slow typist may do better on paper, where the essay is handwritten. A student who makes bubbling slips or has messy handwriting may do better on a computer. If you aren't sure, sit one practice test each way. For the computer formats, see Prometric SSAT practice.
+
+When should I register?
+
+Plan to test twice, 3–4 weeks apart. It takes the pressure off one date, and if the first test goes well you don't need the second. Find the last test date that meets your schools' deadlines, then book your first sitting at least a month before it. Later dates have one more advantage: more maths will have been covered in class.
+
+When should I send scores?
+
+When you register you can list schools to receive scores. Leave it blank. You can see your scores first and then choose where to send them. Schools see the full report for every date you send; there is no superscoring.
+
+Are there fee waivers?
+
+Yes, from the schools you are applying to, not from the SSAT directly. Ask their admissions offices.
+
+What about extra time?
+
+Accommodations have their own process and must be approved before you register. See SSAT accommodations.
+
+What is different about the computer-based test?
+
+One question at a time. You see each question on its own, with Back and Next buttons to move around the section.
+
+An on-screen timer counts down for each section.
+
+Flag and review. You can flag questions and see a review screen of answered, unanswered and flagged items before the section ends.
+
+Sections lock. Once a section ends you cannot go back to it.
+
+Scratch paper replaces the margins of a test booklet for maths working, and the essay is typed.
+
+None of these change the questions, but each takes a little getting used to. A student who has practised on a similar screen saves time and stress.
+
+Choosing, if you have the option
+
+ | If your child… | Consider
+
+ | Writes faster by hand and likes marking up passages | Paper
+
+ | Types well and is comfortable reading on screen | Prometric centre or at home
+
+ | Is easily distracted by other test takers | At home, in a quiet room
+
+ | Gets anxious about technology going wrong | Paper or a Prometric centre
+
+ | Needs a flexible date | Prometric centre
+
+Practise in the format you will take
+
+Whichever format you choose, practise in it. For paper, use printed tests, a pencil and an answer sheet. For the computer-based test, practise on screen with scratch paper, and type at least one essay in 25 minutes. Switching formats close to the test date, without practice, is a common cause of a disappointing score.
+
+Testing outside the US
+
+International families can usually take the SSAT at a Prometric centre in their country, or at home where that is offered. Check availability early, because centres outside major cities can fill up and some formats are not offered everywhere. International test takers are scored on the same scale; their percentiles are still worked out against the standard comparison group.
+
+Registration timeline
+
+Two to three months before: confirm which test your schools want and the deadlines.
+
+Six to eight weeks before: register for a date. Popular dates and centres fill early, especially in autumn.
+
+Several weeks before, if needed: apply for accommodations, which take time to approve.
+
+One week before: confirm the centre address or run the at-home system check.
+
+After the test: check the score report and send scores to schools before their deadlines.
+
+Common mistakes when registering
+
+Entering the wrong grade. Use your current grade, not the grade you are applying to. The grade decides which comparison group you are scored against.
+
+Misspelled names or wrong birth dates. Check the details on the confirmation; mistakes can delay score reports.
+
+Leaving it late. Late fees, full centres and missed school deadlines are all avoidable.
+
+Practising the computer-based screen
+
+SSAT Genius runs every practice test on a screen laid out like the computer-based SSAT: section timer, Back and Next, flagging, a review grid, sections that lock when time is up, and enforced breaks. It is unofficial practice, but it means the format holds no surprises on the day.
+
+FAQ:
+Q: What is the Prometric SSAT?
+A: The computer-based SSAT taken at a Prometric test centre. The questions and scoring match the paper test; you answer on screen and type the essay.
+Q: Is the SSAT at home easier?
+A: No. The content and scoring are the same. It suits students who test better in a familiar room and have a quiet space and reliable internet.
+Q: How many times can you take the SSAT?
+A: Limits depend on the format and change each season. Check ssat.org for current rules.
+Q: How long do SSAT scores take?
+A: Computer-based scores usually arrive within a few business days; paper scores within about two weeks.
+Q: Is the computer-based SSAT the same as the paper test?
+A: The content, timing and scoring are the same. The differences are on screen: one question at a time, an on-screen timer, flags, a review screen, scratch paper and a typed essay.
+Q: Can I take the SSAT outside the United States?
+A: Usually yes, at a Prometric test centre or at home where available. Check current availability for your country on ssat.org.
+
+---
+
+## SSAT accommodations: who qualifies and how to apply
+URL: https://tanzuo017.github.io/ssat-genius/blog/ssat-accommodations/
+Updated: 2026-12-22
+
+Key points:
+- You need a documented learning difference or disability and current accommodations at your school.
+- The most common accommodation is 50% extra time on each section.
+- Approval can take up to two weeks and must come before you register. Schools never see it on the report.
+
+Who is eligible?
+
+Students with a documented learning difference or disability who already receive accommodations at school for that need.
+
+What accommodations are available?
+
+50% extra time on each section (the most common)
+
+Permission to mark answers in the test booklet
+
+Large-print booklet and materials
+
+A laptop with a spelling aid for the writing sample
+
+A small-group room
+
+A reader or scribe, provided by the family
+
+How do I apply, and when?
+
+Apply through ssat.org with your documentation. Processing can take up to two weeks, and the request must be approved before you can register for a date with accommodations. Test sites that offer accommodations often fill up before the registration deadline, so send the documents as early as you can.
+
+Will schools know?
+
+No. Accommodations do not appear on the score report that schools receive.
+
+How should I practise with extra time?
+
+Practise with the same timing you will get. With 50% extra time, the 30-minute Verbal section becomes 45 minutes, so a practice routine built around 30 seconds a question no longer fits. Rehearse your own pace.
+
+Common accommodations
+
+ | Accommodation | Typical reason
+
+ | Extended time (often 1.5×) | Learning or attention differences, processing speed
+
+ | Extra or longer breaks | Medical needs, attention
+
+ | Large print or screen magnification | Visual impairment
+
+ | Use of a computer for the essay (paper test) | Writing difficulties
+
+ | Separate room | Attention, anxiety or medical needs
+
+What is offered and how it works depends on the format and changes over time, so check the current list on ssat.org. Students approved for 1.5 times the standard time are not required to complete the unscored experimental section.
+
+What you will need to apply
+
+Documentation of the need, usually a recent evaluation by a qualified professional
+
+Evidence the student already receives similar support at school, such as a formal plan
+
+A completed request, submitted well before the registration deadline you are aiming for
+
+Approval takes time, so apply weeks ahead of your chosen date. If the request is still being reviewed, register for a later date rather than testing without the support your child normally uses.
+
+Practising with extended time
+
+Extra time changes pacing, and the change needs practice. With 1.5 times the standard time, the verbal section goes from 30 to 45 minutes and the reading section from 40 to 60. Students who have only ever practised at standard time often rush anyway, out of habit, or tire before the end. Run full practice tests at the extended times, with breaks, and plan how to use the extra minutes: usually a second look at flagged questions in maths and reading.
+
+Talking to schools
+
+Schools see your scores, not the reasons behind any accommodation. Many families choose to talk to admission offices about a child's learning profile anyway, because it helps schools understand the whole student and plan support. That is your choice to make.
+
+A step-by-step timeline
+
+Early autumn, or earlier: gather documentation. A recent evaluation and the school's current support plan are the usual starting point.
+
+Before registering: read the current accommodations policy on ssat.org for your format.
+
+Submit the request well ahead of the registration deadline for your chosen date.
+
+Once approved: register for a date and format that supports the accommodation.
+
+Practise with the same accommodation at home, including extended timings and breaks.
+
+Paper or computer with accommodations?
+
+Not every accommodation is available in every format. Some families find a paper test suits large print or a reader better; others prefer a computer because of screen magnification or typing. Check which formats can provide your approved accommodations before choosing a date.
+
+If the request is not approved
+
+Ask what further documentation would help, and whether you can resubmit. Meanwhile, consider a later test date rather than testing without the support your child normally uses. If a school deadline is close, talk to the admission office; schools are used to these situations and can often advise.
+
+Supporting the student
+
+Students with learning differences often bring more anxiety to a long test. Full practice tests under the approved conditions, a familiar routine on test day and frequent reminders that the SSAT is one part of the application all help.
+
+Accommodations and practice tests
+
+Most practice tests, including SSAT Genius's, use standard timing by default. To practise with extended time, run each section with the clock multiplied by 1.5 (for example 45 minutes for verbal and 60 for reading), keep the breaks, and note where the extra time helped. That shows whether the plan for using the extra minutes is working.
+
+FAQ:
+Q: Can you get extra time on the SSAT?
+A: Yes, if you have a documented learning difference or disability and currently receive accommodations at school. The usual amount is 50% extra time.
+Q: Do schools see SSAT accommodations?
+A: No. They are not shown on the score report sent to schools.
+Q: How long does SSAT accommodation approval take?
+A: Up to two weeks, and it must be approved before you register.
+Q: Does extended time on the SSAT show on the score report?
+A: Score reports focus on scores. Check the current policy on ssat.org, and decide for yourself whether to discuss your child’s learning needs with schools.
+Q: Do students with extra time take the experimental section?
+A: Students approved for 1.5 times the standard time are not required to complete the experimental section.
+
+---
+
+## How to study for the SSAT: a four-step loop
+URL: https://tanzuo017.github.io/ssat-genius/blog/how-to-study-for-the-ssat/
+Updated: 2026-12-22
+
+Key points:
+- Start with a timed full-length test. It shows the format, your timing and your weak spots.
+- Use section percentiles, then topic breakdowns, to decide what to study first.
+- Review every miss until you know why the right answer is right and why yours was wrong.
+
+Step 1: Sit a full practice test
+
+A timed diagnostic shows the question types, the difficulty, the pace and the scoring before you do anything else. Take it as early as you can. It is never too late to start: even a week of learning the format can lift a score.
+
+Step 2: Find your weak spots
+
+Start with section percentiles. Suppose your report shows:
+
+Verbal 88th · Reading 46th · Quantitative 15th
+Maths comes first, then reading. Next, drill into topics. If the quantitative breakdown shows algebra 2 of 9, data and probability 2 of 4, geometry 4 of 5, then algebra is the priority. Finally, check timing: did you run out of time, or rush and make careless errors?
+
+Step 3: Review every miss
+
+This is where the learning happens. For each wrong or skipped question, make sure you could answer it if you saw it again: know why the right answer is right and why the one you chose is wrong.
+
+Verbal: add every unknown word to your list, including words from the wrong choices.
+
+Maths: name the skill each miss tested. Review topics you've seen before first, then learn the new ones.
+
+Reading: find the line that proves each right answer, and what in the passage rules out each wrong one.
+
+Step 4: Practise the gaps, then test again
+
+Targeted practice on the question types you miss works better than sitting section after section. Then take the next full test to measure progress, and repeat the loop.
+
+How long should I study?
+
+Six months is ideal because there is time to learn without rushing, but start whenever you can. Consistency beats volume: one hour every week works better than four hours once a month. Stop a session when you stop taking things in.
+
+Should I practise on paper or on screen?
+
+Both, weighted to your test format. On paper, practise bubbling an answer sheet so a bubbling slip happens in practice, not on the day. On a computer, practise reading from a screen for three hours. Online practice also gives timing feedback for either format.
+
+How SSAT Genius fits the loop
+
+Each of the 5 free practice tests ends with a report: estimated percentiles by section, every wrong answer, and where your time went. Missed words go to a weak pile for the vocabulary practice, and single sections let you practise one gap at a time.
+
+Make a mistakes log
+
+The most useful study tool costs nothing: a list of every question you got wrong, with four columns.
+
+ | Question | Type | Why I missed it | The fix
+
+ | Test 1, Q2-14 | Percent change | Used the new price as the base | Percent change is always on the original
+
+ | Test 1, V-41 | Analogy (degree) | Bridge sentence too loose | Say "a lot of X", not "related to X"
+
+ | Test 2, R-22 | Inference | Picked a true statement not supported by the passage | Point to the line that proves it
+
+After a few tests, patterns jump out: the same three or four causes account for most lost points. Fix those and the score moves. SSAT Genius keeps this list for you and brings each missed question back two days later until you get it right.
+
+A sample week
+
+Monday: vocabulary (20 min) and one maths pattern (20 min)
+
+Tuesday: vocabulary and one reading passage set, reviewed
+
+Wednesday: vocabulary and analogies by relationship type
+
+Thursday: vocabulary and a second maths pattern
+
+Friday: mixed review of the week: old words, old patterns, mistakes log
+
+Saturday: a full timed test or two timed sections
+
+Sunday: review Saturday's test, or rest
+
+Why testing yourself beats rereading
+
+Rereading notes feels productive because the material looks familiar, but familiarity is not recall. Research on learning finds that retrieving an answer from memory, as in a quiz or flashcard, makes it stick far better than reading it again. Spacing reviews out over days and mixing topics together also help, even though they feel harder in the moment. Build your study around questions, not notes.
+
+Advice for parents
+
+Parents help most by keeping the routine steady and the pressure low. Proctor a practice test under real conditions now and then: no phone, no calculator, timed sections and real breaks. Afterwards, look at the missed questions together, ask what made the wrong answer tempting, and help find the cause. Keep the SSAT in perspective; it is one part of the application, and a calm student scores better than an anxious one.
+
+Common study mistakes
+
+Doing only practice tests. Tests measure; focused practice on weak question types improves.
+
+Skipping the review. Most improvement comes from understanding why an answer was wrong.
+
+Cramming vocabulary. Words learned in one long session fade fast. Short daily sessions with self-testing last.
+
+Studying only strengths. It feels good but moves the score least.
+
+Practising with a calculator. The SSAT doesn't allow one, so don't build a habit you can't use.
+
+How to measure progress
+
+Track your estimated total and section percentiles after each full test, along with the number of wrong answers and blanks per section. Expect a jagged line rather than a smooth climb: practice tests vary in difficulty, and so do you. Look at the trend over three or four tests. If a section stops moving for two tests in a row, change how you study it, not just how much.
+
+FAQ:
+Q: How long does it take to prepare for the SSAT?
+A: Six months is ideal, but any amount helps. Even a week spent learning the format and timing can raise a score.
+Q: How many practice tests should I take before the SSAT?
+A: Enough to run the loop several times: a diagnostic first, then a full test after each round of targeted practice. Sit at least one with the breaks, in your test format.
+Q: How many hours a week should I study for the SSAT?
+A: Consistency matters more than hours. One focused hour every week beats four hours once a month; add 10–15 minutes of vocabulary a day if you have more than two weeks.
+Q: What is the best way to study for the SSAT?
+A: Take a timed practice test, find the weakest section and question types, practise those with self-testing, review every mistake, and re-test every week or two. Keep a daily vocabulary habit throughout.
+Q: Should I use a mistakes log for the SSAT?
+A: Yes. Recording each missed question with its type, the reason you missed it and the fix shows the few causes behind most lost points.
+
+---
+
+## SSAT synonyms: five techniques for words you don't know
+URL: https://tanzuo017.github.io/ssat-genius/blog/ssat-synonyms-techniques/
+Updated: 2026-12-22
+
+Key points:
+- Synonyms are the first 30 of the 60 Verbal questions, at about 30 seconds each.
+- Unknown word? Use roots, the word's positive or negative charge, and a sentence you've heard it in.
+- Study 10–15 minutes of words a day. Short daily sessions build vocabulary best.
+
+1. Break unknown words apart
+
+Roots carry the core meaning; prefixes and suffixes adjust it. Look for a piece you recognise from another word.
+
+BENEVOLENT: "bene" as in benefit, something good → kind.
+INCREDULOUS: "in" (not) + "cred" as in credible, believable → disbelieving.
+
+2. Feel the charge
+
+Even if you can't define a word, you can often tell whether it's positive, negative or neutral. The answer must have the same charge, so cross out the rest.
+
+MALICIOUS feels negative → rule out cheerful and generous straight away.
+
+3. Predict before you look
+
+Cover the choices and think of your own word, or a phrase you've heard the word in. Then pick the closest choice. This protects you from look-alike traps.
+
+DORMANT: "a dormant volcano" → sleeping → inactive.
+
+4. Eliminate, then guess
+
+Each choice you rule out improves the odds. With one choice gone, a guess gains points on average despite the quarter-point penalty. See Should you guess on the SSAT?
+
+5. Build vocabulary every day
+
+If you have more than two weeks, vocabulary study pays off. Do 10–15 minutes a day; short, regular sessions work better than long ones. Try different methods and keep the ones that stick:
+
+Flashcards
+
+Writing your own sentence with each word
+
+Saying words aloud and using them in conversation
+
+Quick sketches for words that are easy to picture
+
+Add every word you miss in practice, including words from the wrong choices.
+
+Practise with SSAT Genius
+
+SSAT Genius has 300 synonym and analogy questions across its five tests, and 760 vocabulary words in eleven lists. Focus mode shows one large flashcard at a time. Test mode asks multiple choice first, then has you type the word, and brings missed words back until you know them.
+
+What makes the hard synonyms hard
+
+Later synonym questions are hard in three ways: the question word is rarer; the right answer is itself a less common word; and the wrong choices are chosen to tempt. Common traps include a choice that looks like the question word (for credulous, a choice like incredible), a choice from the same topic but the wrong meaning, and a choice with the opposite meaning, which catches students who half-know the word.
+
+Words with more than one meaning
+
+Some SSAT synonyms test a less common meaning of an everyday word. If none of the choices match the meaning you expect, think about the word's other meanings and its part of speech. Champion as a verb means to support a cause. Sound as an adjective can mean healthy or reliable. Check can mean to hold back. When the obvious meaning isn't there, the question is usually after the other one.
+
+A synonym routine for test day
+
+Know it? Pick the answer in a few seconds and move on.
+
+Half know it? Make up a short phrase you have heard the word in, then test each choice in that phrase.
+
+Don't know it? Break it into parts and decide if it feels positive or negative. Cross out choices that don't fit.
+
+Two or more choices gone? Guess. None gone? Skip it.
+
+The whole routine should take under 30 seconds. Synonyms are the fastest points on the test; don't let one hard word cost you three easy ones.
+
+Learning words that stay learned
+
+Learn words in groups with a shared meaning, such as words for praise, words for stubbornness or words for calm, rather than in alphabetical lists. A group gives each word a home, and it mirrors the test, where wrong choices often come from neighbouring meanings. Test yourself instead of rereading, come back to each group after a day, then a few days, then a week, and mix older groups in with new ones. SSAT Genius's vocabulary works this way, with 760 words in 95 groups and checkpoints that mix earlier groups back in.
+
+A worked example
+
+Take PLACATE (our own example) with choices: (A) annoy (B) appease (C) decorate (D) replace (E) postpone.
+
+Root: plac means calm or peace.
+
+Charge: calming someone is positive in effect, so (A) annoy is out.
+
+Look-alikes: (D) replace shares letters but not meaning. Out.
+
+(C) decorate and (E) postpone have nothing to do with calm. Out.
+
+(B) appease, to calm someone by giving them something, fits.
+
+Even if you only got as far as step 2, you could rule out one choice and guess with better than break-even odds.
+
+How the verbal section is timed
+
+Synonyms and analogies share 30 minutes, about 30 seconds each. Most students do best working through synonyms quickly, since they either know the word or don't, which saves time for analogies, where reasoning takes longer. Keep an eye on the clock at question 30: if you are well past the halfway mark in time, speed up on the synonyms you are unsure of.
+
+FAQ:
+Q: How many synonym questions are on the SSAT?
+A: The first half of the 60-question Verbal section, so about 30, on the Middle and Upper Levels.
+Q: How do you study vocabulary for the SSAT?
+A: 10–15 minutes a day with flashcards, your own sentences and saying words aloud. Add every word you miss in practice, including words from the wrong answer choices.
+Q: What if I don't know the word on an SSAT synonym question?
+A: Look for a familiar root, decide whether the word feels positive or negative, think of a phrase you've heard it in, and eliminate choices before guessing.
+Q: How many synonym questions are on the SSAT?
+A: The Upper Level verbal section has 30 synonym questions and 30 analogies, in 30 minutes.
+Q: How do I answer an SSAT synonym when I don’t know the word?
+A: Break it into roots and prefixes, decide whether it feels positive or negative, cross out choices that don’t fit, and guess if you can eliminate at least one.
+
+---
+
+## SSAT analogies: bridge sentences and the 8 relationships
+URL: https://tanzuo017.github.io/ssat-genius/blog/ssat-analogies-guide/
+Updated: 2026-12-22
+
+Key points:
+- Analogies are the second half of the Verbal section, in two forms: pair to pair, or A : B as C : ?
+- Link the first pair in a short sentence, then test every choice in that sentence.
+- Order and parts of speech must match: puppy : dog is not dog : puppy.
+
+What do SSAT analogy questions look like?
+
+Two forms. "A is to B as…" with five word pairs to choose from, or "A is to B as C is to…" with five single words. Either way, you are matching a relationship, not a topic.
+
+Build a bridge sentence
+
+Describe how the first two words are linked in one short, specific sentence. Then put each choice into the same sentence. Only one should still make sense.
+
+Petal : flower → "A petal is part of a flower." Test the choices: key : keyboard → "a key is part of a keyboard" ✓. Fish : river ✗.
+If two choices fit, make the sentence more specific. "Part of" might become "one of many identical parts of".
+
+Check order and parts of speech
+
+Puppy : dog (young to adult) is not dog : puppy. If the first pair is noun : adjective, the answer must be noun : adjective too. Any choice with the wrong order or wrong word types can be eliminated.
+
+Learn the eight common relationships
+
+ | Relationship | Example
+
+ | Same meaning | brave : bold
+
+ | Opposite | generous : stingy
+
+ | Part to whole | page : book
+
+ | Cause and effect | drought : famine
+
+ | Degree | warm : scorching
+
+ | Type of | oak : tree
+
+ | Characteristic | ice : cold
+
+ | Purpose | ladder : climb
+
+Naming the relationship first makes the bridge sentence quicker to write.
+
+Use the charge
+
+As with synonyms, notice whether the words are positive or negative. If the first pair goes from neutral to negative, the right answer usually does too.
+
+The five-step method
+
+Work out how the first two words are related.
+
+Say it as a short sentence: the bridge.
+
+Try that sentence on each choice and cross out those that don't fit.
+
+If more than one fits, or none does, make the sentence more precise and try again.
+
+Choose the best fit. The answer won't always be perfect; it only has to beat the others.
+
+Make the bridge more precise
+
+A loose bridge often lets several choices through. Take our own example: hive is to bees as … A loose bridge, "a hive is where you find bees", fits "kennel : dog", "library : books" and "garage : car". A precise bridge, "a hive is the home a group of bees lives in", fits only a choice like "colony : ants" or "den : wolves". When more than one choice survives, the problem is almost always the bridge, not the choices.
+
+Two kinds of SSAT analogy
+
+Most SSAT analogies give one pair and ask for the matching pair: A is to B as ? is to ?. Others give one and a half pairs: A is to B as C is to ?. In the second kind, build the bridge from the first pair and apply it to C directly. Both kinds reward the same skill.
+
+Common relationship types, with examples
+
+ | Relationship | Example (our own)
+
+ | Synonym | vast : huge
+
+ | Antonym | timid : bold
+
+ | Degree (a lot of) | drizzle : downpour
+
+ | Part to whole | petal : flower
+
+ | Tool to user or use | scalpel : surgeon
+
+ | Place where | bakery : bread
+
+ | Characteristic | miser : stingy
+
+ | Bad kind of | scribble : write
+
+ | Cause and effect | drought : famine
+
+ | Category and member | reptile : lizard
+
+The "bad kind of" type is worth special attention. Mumble is a bad kind of speaking; stagger is a bad kind of walking. Pairs like these turn up often and are easy to miss if you only look for synonyms.
+
+Traps to watch for
+
+Same topic, different link. If the question pair is about music, a choice about music is not more likely to be right.
+
+Reversed order. "Surgeon : scalpel" is not the same as "scalpel : surgeon".
+
+Mismatched parts of speech. If the first pair is noun : verb, the answer pair should be too.
+
+A worked example
+
+Our own example: Whisper is to shout as (A) walk : run (B) eat : drink (C) sleep : bed (D) cold : winter (E) read : book.
+
+Bridge: "a whisper is a very quiet version of a shout".
+
+(A): "a walk is a very slow version of a run": fits well.
+
+(B) eat : drink: different actions, not a degree. Out.
+
+(C) sleep : bed: place where. Out.
+
+(D) cold : winter: characteristic. Out.
+
+(E) read : book: action and object. Out.
+
+Only (A) shares the degree relationship, so it is the answer.
+
+How to practise analogies
+
+Learn the relationship types, then practise sets of each type until you spot them fast.
+
+Always say the bridge sentence, even on easy questions, so it is automatic on hard ones.
+
+When you miss one, write the precise bridge that would have worked.
+
+Build vocabulary alongside. Many missed analogies are really missed words.
+
+FAQ:
+Q: How many analogy questions are on the SSAT?
+A: The second half of the 60-question Verbal section, so about 30, on the Middle and Upper Levels.
+Q: What is a bridge sentence?
+A: A short sentence that states how the first two words are related, such as "a petal is part of a flower". You then test each answer choice in the same sentence.
+Q: What types of analogies are on the SSAT?
+A: Common ones are same meaning, opposite, part to whole, cause and effect, degree, type of, characteristic and purpose.
+Q: How many analogy questions are on the SSAT?
+A: The Upper Level verbal section has 30 analogy questions, alongside 30 synonyms, in 30 minutes.
+Q: Does the ISEE have analogies?
+A: No. Analogies are only on the SSAT. The ISEE uses sentence completions instead.
+
+---
+
+## SSAT reading section: question types and how to answer them
+URL: https://tanzuo017.github.io/ssat-genius/blog/ssat-reading-section/
+Updated: 2026-12-22
+
+Key points:
+- 40 questions in 40 minutes, from about 8 passages: fiction, humanities, science and social studies.
+- Every answer is supported by the passage. If any word of a choice isn't, it's wrong.
+- Predict an answer before reading the choices, and be wary of extremes like always and never.
+
+What is in the reading section?
+
+Around 8 passages with about 5 questions each, from fiction, humanities, science and social studies. That is one minute per question including the reading, so you can't reread whole passages.
+
+The rule that answers most questions
+
+Treat every question as a hunt for the line that proves the answer. The right choice is supported by the text; you don't need outside knowledge. If any part of a choice isn't supported, cross it out.
+
+Technique for each question type
+
+Main idea
+
+After reading, say the main point to yourself in one sentence. Torn between two choices? Pick the one that more of the passage is about, not one detail.
+
+Supporting detail
+
+Go back to the passage and find the line. Don't answer from memory.
+
+Inference
+
+The answer is not stated directly but must follow from what is. Choose the smallest step from the text, not a dramatic leap.
+
+Vocabulary in context
+
+Cover the word, reread the sentence, and put in your own word. Pick the closest choice and plug it back in to check. The common meaning of the word is often a trap.
+
+Tone, style and figurative language
+
+Ask: positive, negative or neutral? Follow the adjectives. Neutral passages tend to be "informative". Words like should, must and ought to signal a persuasive passage.
+
+Organisation and logic
+
+Ask why the author included a paragraph or sentence: to introduce, give an example, contrast, or conclude.
+
+Avoid extremes
+
+SSAT passages are moderate. Choices with always, never, only or best are usually wrong unless the passage says exactly that.
+
+How to practise
+
+When you review, find the line number that supports each right answer and what rules out each wrong one. Doing this for every missed question trains you to look for evidence on test day.
+
+A six-step routine for each passage
+
+Glance at the questions first, without the choices, to see what to look for.
+
+Read the passage once, at a steady pace, noting the main point of each paragraph.
+
+Answer vocabulary-in-context questions by going back to the line.
+
+Answer detail questions by scanning for a key word from the question.
+
+Answer main idea questions using the first and last sentences and your paragraph notes.
+
+Leave inference and tone questions for last, rule out what you can, and decide.
+
+Answer every question you can on a passage before you move on. Coming back later usually means rereading the whole passage.
+
+Vocabulary in context: the uncommon meaning
+
+When a question asks what a word means "as used in" a line, it usually tests a less common meaning. If the obvious meaning is one of the choices, be suspicious. Read the sentence with each choice in place of the word and choose the one that keeps the sentence's sense.
+
+Passages are meant to be unfamiliar
+
+Passages are chosen so no one has an advantage from background knowledge. Everything you need is on the page. If you know something about the topic, be careful: an answer that is true in the real world but not supported by the passage is wrong.
+
+Poetry and older fiction
+
+Many students find poems and older fiction the hardest passages. For poetry, read it once for the overall feeling and once for what happens or changes. Questions usually ask about mood, the speaker's attitude or what an image suggests. For older fiction, don't get stuck on unfamiliar wording; follow the characters and what each one wants. Reading a little classic fiction regularly, such as short stories from the 1800s, makes these passages far less strange.
+
+Pacing the section
+
+Forty questions in forty minutes across roughly eight passages works out at about five minutes per passage, including its questions. If one passage is eating time, answer what you can, guess where you have ruled something out, and move on. Leave a couple of minutes at the end to check any questions you flagged.
+
+A worked example of an inference question
+
+Suppose a short passage of our own says: "Maya checked the weather three times before breakfast and packed her umbrella, though the sky was clear." A question asks what can be inferred about Maya. Choices might include: she distrusts forecasts; she expects rain later; she is going on holiday; she dislikes sunny days; she is always late.
+
+The best answer is that she expects rain later: checking the weather repeatedly and packing an umbrella despite a clear sky both point to it. "Distrusts forecasts" goes beyond the text; "holiday", "dislikes sunny days" and "always late" have no support. An inference must be supported by the words on the page, not just possible.
+
+Common wrong-answer types
+
+Too extreme: "always", "never", "completely" when the passage is more measured.
+
+True but irrelevant: stated in the passage, but not an answer to the question.
+
+Outside knowledge: true in the real world, but not in the passage.
+
+Half right: starts well and then adds an unsupported detail.
+
+FAQ:
+Q: How many passages are in the SSAT reading section?
+A: About 8 on the Middle and Upper Levels, with around 5 questions each. The Elementary Level has 7 passages with 4 questions each.
+Q: How long is the SSAT reading section?
+A: 40 minutes for 40 questions on the Upper Level.
+Q: What types of questions are on SSAT reading?
+A: Main idea, supporting detail, inference, vocabulary in context, tone, style and figurative language, and organisation and logic.
+Q: How many passages are on the SSAT reading section?
+A: The Upper Level reading section usually has about seven or eight passages, with 40 questions in 40 minutes.
+Q: What kinds of passages are on the SSAT?
+A: Literary fiction, poetry, humanities such as biography and art, science and social studies, usually 250 to 350 words each.
+
+---
+
+## SSAT maths without a calculator: four techniques
+URL: https://tanzuo017.github.io/ssat-genius/blog/ssat-math-without-a-calculator/
+Updated: 2026-12-22
+
+Key points:
+- Two quantitative sections, 25 questions in 30 minutes each, with no calculator.
+- Most lost points come from misreading. Underline numbers and words like not, twice and less than.
+- When algebra is slow, plug in the answer choices or friendly numbers instead.
+
+What maths is on the SSAT?
+
+Numbers and operations, algebra, geometry, measurement, data analysis and probability, and problem solving. No calculator is allowed. Expect a few topics you haven't been taught yet, and some you haven't used in years.
+
+1. Read slowly and underline
+
+Misreading is the most common way to lose a point. Underline the numbers and the words that change the meaning: twice, less than, product, and especially not. Before choosing, check you answered what was asked, not a step on the way.
+
+2. Work backwards from the answers
+
+The answer is one of the five on screen. Plug in the choices, starting with the middle one (C). If it's too big or too small, you know which way to go.
+
+15 vehicles, 36 wheels, only bikes and trikes. How many trikes? Try C = 6: 9 bikes × 2 + 6 trikes × 3 = 18 + 18 = 36. Done, without setting up an equation.
+
+3. Estimate first
+
+Before solving, ask: positive or negative? Whole number or fraction? Bigger or smaller than the numbers given? Words like "about" or "approximately" invite estimation. Then cross out choices that can't be right.
+
+¾ of a job takes 6 hours. How long does the rest take? The rest is ¼, a third as much work, so it must take less than 6 hours. Cross out anything 6 or more. (It is 2 hours.)
+
+4. Pick easy numbers
+
+For percent changes, ratios or variables, swap in friendly values and test the choices. For percentages, start from 100, and use 10% (move the decimal one place) as an anchor.
+
+A price rises 20% then falls 20%. Net change? 100 → 120 → 96. A 4% drop, not 0%.
+
+Flag and move on
+
+Every question is worth one point. If you don't see how to start within a few seconds, flag it, do the ones you can, and come back. Three easy points beat one hard one.
+
+How to practise
+
+When you review, name the skill each missed question tested. Rebuild topics you've seen before first, then learn new ones. Do your working on scratch paper in practice, as you'll have to on test day.
+
+Fractions, decimals and percents to know by heart
+
+ | Fraction | Decimal | Percent
+
+ | 1/2 | 0.5 | 50%
+
+ | 1/3 | 0.333… | 33⅓%
+
+ | 1/4 | 0.25 | 25%
+
+ | 1/5 | 0.2 | 20%
+
+ | 1/6 | 0.1666… | 16⅔%
+
+ | 1/8 | 0.125 | 12.5%
+
+ | 3/8 | 0.375 | 37.5%
+
+ | 2/3 | 0.666… | 66⅔%
+
+ | 5/8 | 0.625 | 62.5%
+
+The official strategies, in short
+
+Read the problem carefully, and circle what the question is actually asking for.
+
+Pace yourself; don't let one question take three minutes.
+
+Do all scratch work on paper, neatly enough to check.
+
+Watch the units: hours or minutes, metres or centimetres.
+
+Draw a diagram when a problem is hard to picture.
+
+On paper, mark every answer on the answer sheet as you go.
+
+Shortcuts worth learning
+
+Percent of: 18% of 50 is the same as 50% of 18, which is 9. Swap the numbers when one way is easier.
+
+Multiplying by 5: multiply by 10 and halve. 48 × 5 = 480 ÷ 2 = 240.
+
+Squaring numbers ending in 5: 35² = 3 × 4 = 12, then add 25: 1225.
+
+Averages: the sum is the average times the count. Most average questions become easy with that one line.
+
+Right triangles: look for 3-4-5, 5-12-13 and their multiples before using the full theorem.
+
+Common arithmetic slips
+
+Simple arithmetic mistakes are among the commonest causes of lost maths points. Most come from rushing: a dropped negative sign, a misplaced decimal point, or 7 × 8 written as 54. Write each step on its own line, keep columns lined up, and check any answer that took more than one step by estimating. If your estimate and your answer disagree, look again before moving on.
+
+A worked example: working backwards
+
+Our own example: A number is tripled and then 7 is subtracted. The result is 26. What is the number? Choices: (A) 9 (B) 10 (C) 11 (D) 12 (E) 13.
+
+Start with the middle choice, (C) 11: 11 × 3 = 33, and 33 − 7 = 26. Done in one step. If (C) had given too big a result, you would try smaller choices; too small, larger ones. Working backwards is fast whenever the answers are numbers and the problem describes steps.
+
+A worked example: picking numbers
+
+Our own example: If n is an odd number, which must be even? Choices: n + 2, 2n + 1, 3n, n + n + 1, n² + 1.
+
+Try n = 3: 5, 7, 9, 7, 10. Only n² + 1 is even. Try n = 5 to be sure: 25 + 1 = 26, still even. Picking small, easy numbers turns abstract questions into arithmetic. For "must be true" questions, test two or three values, including awkward ones like 1, 0 or negatives where allowed.
+
+Practice routine
+
+Ten minutes a day of mental arithmetic: times tables, fraction conversions, percents.
+
+One maths pattern at a time until it is fast and accurate, then mixed sets.
+
+Time every set: about 72 seconds a question is the real pace.
+
+FAQ:
+Q: Can you use a calculator on the SSAT?
+A: No. Calculators are not allowed on either quantitative section.
+Q: What math is on the Upper Level SSAT?
+A: Numbers and operations, algebra, geometry, measurement, data analysis and probability, and problem solving.
+Q: How many math questions are on the SSAT?
+A: 50 on the Upper and Middle Levels: two sections of 25 questions, 30 minutes each.
+Q: Can you bring a calculator to the SSAT?
+A: No. Calculators are not allowed on any section of the SSAT.
+Q: How can I get faster at SSAT maths without a calculator?
+A: Memorise common fraction, decimal and percent equivalents, learn shortcuts for percents and averages, estimate before calculating, and practise each question type under a time limit.
+
+---
+
+## The SSAT writing sample: plan, write and revise in 25 minutes
+URL: https://tanzuo017.github.io/ssat-genius/blog/ssat-essay-writing-sample/
+Updated: 2026-12-22
+
+Key points:
+- 25 minutes, one of two prompts: personal or general (a creative story on the Middle Level).
+- Not scored, but sent to every school that receives your scores.
+- Spend 2–5 minutes planning, 15–20 writing and 2–5 revising.
+
+Why does an unscored essay matter?
+
+A copy goes to every school you send scores to. Schools read it for topic choice, structure, examples and details, and spelling, punctuation and grammar. Some compare it with the application essays, so the application essays should be the student's own work.
+
+How should I use the 25 minutes?
+
+ | Plan | Write | Revise
+ | 2–5 min | 15–20 min | 2–5 min
+
+Which prompt should I choose?
+
+Choose the one you can fill with real stories from your own life, and that shows schools who you are outside class. A personal prompt might be "Who do you admire, and why?"; a general one might be "Should students have to learn a second language?". Practise both kinds so you know which suits you.
+
+How should I structure it?
+
+Introduction (4–5 sentences)
+
+Open with a hook: a question, an image or a moment. Then a sentence that answers the prompt, and one sentence for each of your two or three reasons.
+
+Body paragraphs (5–7 sentences each)
+
+One reason per paragraph, each backed by a specific example from your experience. Details of sight, sound and touch make it vivid. Stay on topic.
+
+Conclusion
+
+Restate your points in fresh words and add something new, such as what this means for what you'll do next.
+
+What about the creative prompt?
+
+On the Middle Level, the general prompt is replaced by a story prompt. Keep it small: one setting, one or two characters, one problem. Set it up, build to a confrontation with some dialogue, then give a full resolution in which the character changes. Avoid cliffhangers.
+
+What should I check when revising?
+
+Spelling, capitals and punctuation first. Then swap weak words for vivid ones ("walked" → "dashed"). On paper, make sure your handwriting is readable. On a computer, you'll be typing, so practise typing an essay in 25 minutes beforehand.
+
+The two kinds of prompt
+
+On the Upper Level, you choose between a creative prompt and an essay prompt. The creative prompt gives you an opening line or situation to start a story from; the essay prompt asks a question about ideas, school life or yourself, such as what a perfect school would be like or which historical figure you would like to meet. Read both before choosing, and pick the one you can say the most about in 25 minutes, not the one that sounds most impressive.
+
+A 25-minute plan
+
+ | Minutes | Do this
+
+ | 0–3 | Read both prompts and choose one.
+
+ | 3–6 | Plan on scratch paper: a working title, your main point or story arc, and two or three examples or scenes.
+
+ | 6–21 | Write. Beginning, middle and end; one idea per paragraph.
+
+ | 21–25 | Reread. Fix spelling, punctuation and any sentence that doesn't make sense.
+
+A working title isn't required, but it keeps you on track.
+
+What admission officers look for
+
+A clear point or a story that goes somewhere
+
+Specific details: a real example, a sensory image or a feeling, rather than general statements
+
+Organisation: a beginning, a middle and an end
+
+Correct spelling, punctuation and grammar
+
+Your own voice: this is the one part of the test where schools hear you
+
+Keep it appropriate. Creativity is welcome, but write something you would be happy to hand in at school, because admission officers will read it.
+
+Handwriting and corrections on paper
+
+On the paper test, write in pencil, legibly, inside the margins. If you change something, strike it through neatly and write the new words clearly. You don't need to fill both pages; a complete, well-organised piece matters more than length.
+
+How to practise
+
+Write three or four timed samples before test day, using a mix of creative and essay prompts. Ask a teacher or parent to read them for clarity and correctness, not for grand ideas. If you will test on computer, type your practice essays; if on paper, handwrite them.
+
+Common mistakes
+
+Starting without a plan. Three minutes of planning saves a rambling essay.
+
+No ending. Leave time to finish, even with a short final paragraph.
+
+Too general. "Hard work is important" says little; one specific example says a lot.
+
+A memorised essay that doesn't fit the prompt. Admission officers notice.
+
+Skipping the reread. Simple spelling and punctuation errors are the easiest marks against you to avoid.
+
+A simple essay structure
+
+Opening: answer the question in one or two sentences.
+
+Example one: a specific moment, person or detail that supports your answer.
+
+Example two: a different angle or a contrast.
+
+Closing: what this shows about you or the idea, without simply repeating the opening.
+
+For a creative prompt, swap examples for scenes: a beginning that sets up a situation, a middle where something changes, and an ending that resolves it or leaves a strong final image.
+
+FAQ:
+Q: Is the SSAT essay scored?
+A: No, but a copy is sent to every school that receives your scores, and admissions teams read it.
+Q: How long is the SSAT essay?
+A: 25 minutes on the Middle and Upper Levels. The Elementary Level has a 15-minute picture prompt.
+Q: What are SSAT essay prompts like?
+A: Upper Level students choose between a personal prompt, such as "Who do you admire, and why?", and a general one, such as "Should students have to learn a second language?". Middle Level offers a creative story prompt instead of the general one.
+Q: Can I write a story for the SSAT essay?
+A: Yes. The Upper Level offers a creative prompt that asks you to start a story, as well as an essay-type prompt. Choose whichever you can write well in 25 minutes.
+Q: Do parents get a copy of the SSAT writing sample?
+A: Schools receive the writing sample with your scores. Families can usually buy a copy to see alongside the online score report.
+
+---
+
+## What is a good SSAT score?
+URL: https://tanzuo017.github.io/ssat-genius/blog/what-is-a-good-ssat-score/
+Updated: 2026-12-22
+
+Key points:
+- There is no pass mark. A good SSAT score is one that sits in the range of students admitted to the schools you are applying to.
+- As a rough guide: around the 50th percentile is solid, 75th and up is strong, and 90th and up is what the most selective boarding schools tend to see.
+- Percentiles compare you only with students in your own grade who are also applying to independent schools, so they run lower than on school tests.
+
+A good SSAT score is one in the range of students your chosen schools admit. For most independent schools that means roughly the 50th to 75th percentile. For the most selective boarding schools, applicants usually sit around the 85th to 90th percentile or higher. No score passes or fails on its own.
+
+Why there is no single "good" number
+
+The SSAT is an admission test, not a classroom test. A classroom test checks whether you learned what was taught, and if everyone gets 95% the teacher is delighted. An admission test exists to tell applicants apart, so it is built so the average student gets about half the questions right. The test makers say plainly that the SSAT is difficult because it is designed to be.
+
+That changes what "good" means. A raw score that would be a disaster on a school quiz can be a strong SSAT result. What matters is where you stand compared with other applicants, and then how that compares with the school's own admitted students.
+
+Schools also read the score next to everything else: grades, teacher references, the interview, the essay and your interests. The SSAT's makers stress that at most schools, students with a wide range of scores are admitted. A score is one piece of the file, not a verdict.
+
+The three numbers on an SSAT score report
+
+ | Number | Range (Upper Level) | What it tells you
+
+ | Scaled score, per section | 500–800 | Your Verbal, Quantitative and Reading results on a fixed scale, comparable across test dates
+
+ | Total scaled score | 1500–2400 | The three section scores added together
+
+ | Percentile rank | 1–99 | The share of students in your grade (from recent first-time testers) who scored below you
+
+The scaled score is what schools record, and the percentile is what tells you how competitive it is. A percentile of 70 means you scored higher than 70% of students in your grade in the comparison group. It does not mean you got 70% of the questions right.
+
+The report also gives a score range of roughly 20 points either side of each scaled score. That is the test makers admitting that no single sitting measures you perfectly. If you had taken a different version on a different day, your score would probably have landed somewhere in that band.
+
+Why SSAT percentiles feel low
+
+Many families are surprised that a child who scores in the 95th percentile on school-wide tests lands in the 60s or 70s on the SSAT. That is normal. The comparison group is not every student in the country. It is students in the same grade who chose to apply to independent schools, many of them to some of the most selective schools in the world. Being in the middle of that group is genuinely good.
+
+Percentiles are worked out against first-time testers on standard test dates in the US and Canada over the last three years. International and flex test takers are scored on the same scale but are not part of that comparison group.
+
+What total score gives which percentile?
+
+The table below shows estimated total scaled scores needed for each percentile, by current grade. These are SSAT Genius's estimates, built from published percentile charts. The official figures change slightly every year, so treat them as a guide, not a promise.
+
+ | Percentile | Grade 8 | Grade 9 | Grade 10 | Grade 11
+
+ | 99th | 2343 | 2382 | 2361 | 2331
+
+ | 95th | 2277 | 2316 | 2295 | 2217
+
+ | 90th | 2229 | 2268 | 2250 | 2187
+
+ | 80th | 2163 | 2199 | 2184 | 2139
+
+ | 75th | 2133 | 2172 | 2163 | 2112
+
+ | 60th | 2058 | 2094 | 2088 | 2055
+
+Two things stand out. First, the top is crowded: in grade 9, the gap between the 90th and 99th percentile is only about 115 points across all three sections. Second, older students need higher scores for the same percentile in some grades, because they are compared with older students.
+
+What score do top schools look for?
+
+Schools rarely publish a minimum. Some publish the average or middle range of their admitted students, and you can usually find it on the school's admission pages or by asking the admission office. As a rough picture drawn from what schools share:
+
+Most independent day and boarding schools: admitted students spread widely, often centred around the 50th to 70th percentile.
+
+Selective schools: admitted students tend to cluster around the 70th to 85th percentile.
+
+The most selective boarding schools: admitted students are often around the 85th to 95th percentile, with plenty above.
+
+A score below a school's usual range does not rule you out, and a score above it does not guarantee a place. It does help to know where you sit, because it tells you whether the test is helping your application or whether the rest of the file has to do more of the work.
+
+How many questions can you miss?
+
+The SSAT gives one point for a right answer, takes away a quarter point for a wrong one and gives nothing for a blank. That raw score is then converted to the 500–800 scale for each section. Because the conversion differs from one version of the test to another, there is no fixed number of misses for a given score.
+
+Still, practice tests give a useful picture. For a total in the high 2300s you can afford very few mistakes. On SSAT Genius's estimated scales, near-perfect Verbal still reaches 800 with a handful of misses, while Reading is less forgiving because it has fewer questions, so each wrong answer moves the scaled score more. Maths sits in between. If you are aiming very high, Reading accuracy is usually the hardest part to protect.
+
+Which section matters most?
+
+All three scored sections count equally in the total. Some schools look closely at one section: a school with a strong maths and science programme may care more about Quantitative, and many schools read the Verbal and Reading scores as a sign of how a student will cope with a heavy reading load.
+
+A very uneven profile, such as 780 in Quantitative and 600 in Reading, is worth knowing about early. It usually means one section will give the biggest gain for the time you put in.
+
+How to set your own target
+
+Find the range at your schools. Look for published averages or middle ranges, or ask admission offices directly. They are used to the question.
+
+Take a full timed practice test. This gives you a starting point. On SSAT Genius you get an estimated scaled score and percentile for your grade at the end.
+
+Set a target a little above the range. Scores vary a little between sittings, so aim to be comfortably inside the range, not on its edge.
+
+Find the cheapest points. Look at the score report for the section and question type with the most wrong answers. That is where study time pays most.
+
+Re-test every one or two weeks. Track the total, not single questions, and change the plan if a section stops moving.
+
+If your score comes back lower than hoped
+
+Middle and Upper Level students can take the SSAT more than once in a testing year, and the test makers note that students whose first scores are lower tend to see bigger gains the second time. A second sitting after focused practice on the weakest section is often the best use of a month. You can also choose which scores to send, so a weaker first attempt does not have to reach every school.
+
+Above all, keep the score in proportion. It is one part of the application, and schools say so repeatedly. A strong interview, good grades and a clear sense of who you are carry real weight.
+
+FAQ:
+Q: What is a good SSAT score for the Upper Level?
+A: For most independent schools, a total score around the 50th to 75th percentile for your grade is good. The most selective boarding schools tend to see applicants around the 85th to 95th percentile. There is no pass mark.
+Q: What is the highest SSAT score?
+A: On the Upper Level SSAT each section is scored from 500 to 800, so the highest total is 2400. Percentiles go up to 99.
+Q: Is a 70th percentile SSAT score good?
+A: Yes. The comparison group is students applying to independent schools, which is a strong group. The 70th percentile means you scored higher than 70% of them, which is competitive at many schools.
+Q: Why is my SSAT percentile lower than on other tests?
+A: SSAT percentiles compare you only with students in your grade who are applying to independent schools, not with all students. That group is much more competitive, so the same ability shows up as a lower percentile.
+Q: Do schools have a minimum SSAT score?
+A: Most schools do not publish a minimum. Many publish the average or middle range of admitted students. Ask the admission office if you cannot find it.
+
+---
+
+## SSAT vs ISEE: which test should you take?
+URL: https://tanzuo017.github.io/ssat-genius/blog/ssat-vs-isee/
+Updated: 2026-12-22
+
+Key points:
+- Both are admission tests for independent schools. The SSAT has analogies and a quarter-point penalty for wrong answers; the ISEE has sentence completions, quantitative comparisons and no penalty.
+- First check which test each of your schools accepts. Many accept either.
+- If you have a choice, take a timed practice test of each and pick the one where you score higher compared with other applicants.
+
+The SSAT and ISEE are both admission tests for private schools, and many schools accept either. The SSAT tests verbal reasoning with analogies and takes a quarter point off for wrong answers. The ISEE uses sentence completions and quantitative comparisons, and has no penalty for guessing. If both are accepted, take a practice test of each and choose the one you do better on.
+
+Step one: check what your schools accept
+
+Before comparing anything, look at the admission pages of every school on your list, or ask the admission office. Some schools take only the SSAT, some only the ISEE, and many accept either. If even one school on your list takes only one of them, that usually decides it, because preparing for two tests at once spreads your time thin.
+
+Ask too about deadlines and whether the school runs its own testing date. If every school accepts both, convenience of date and location is a fair way to decide. So is which test suits you better.
+
+The two tests side by side (Upper Level)
+
+ |  | SSAT Upper Level | ISEE Upper Level
+
+ | Run by | The Enrollment Management Association (EMA) | Educational Records Bureau (ERB)
+
+ | Grades tested | 8–11 (applying to 9–12) | 8–11 (applying to 9–12)
+
+ | Verbal | 60 questions in 30 min: 30 synonyms, 30 analogies | 40 questions in 20 min: synonyms and sentence completions
+
+ | Reading | 40 questions in 40 min | 36 questions in 35–40 min
+
+ | Maths | Two sections, 25 questions each, 30 min each | Quantitative Reasoning (with quantitative comparisons) plus Mathematics Achievement
+
+ | Answer choices | Five (A–E) | Four (A–D)
+
+ | Wrong answers | Lose a quarter point | No penalty
+
+ | Essay | 25 min, at the start, not scored | 30 min, at the end, not scored
+
+ | Unscored questions | A 15-minute experimental section | Some unscored questions mixed into the scored sections
+
+ | Scores reported | Verbal, Quantitative, Reading and a total | Four section scores, shown as stanines and percentiles
+
+Exact ISEE timings and formats change from time to time, so check the current details on ERB's site before you plan around them.
+
+The biggest difference: analogies vs sentence completions
+
+Half of the SSAT Verbal section is analogies: "A is to B as C is to ?". You have to work out the link between two words and find a pair with the same link. It is a reasoning puzzle as much as a vocabulary test. Students who enjoy puzzles often like it. Students who find abstract word links slippery can find it hard at first, though analogies improve quickly with practice because the same few relationships come up again and again.
+
+The ISEE uses sentence completions instead: a sentence with one or two blanks, and you choose the words that fit. These lean on context and reading, and many strong readers find them more natural than analogies.
+
+Both tests have synonyms, and on both tests vocabulary is the foundation. Whichever you choose, building vocabulary is the single best investment for the verbal section.
+
+The maths is different too
+
+The SSAT has two maths sections with ordinary five-choice questions covering arithmetic, algebra, geometry and data. The ISEE splits maths into Quantitative Reasoning, which includes quantitative comparisons (deciding whether Column A or Column B is larger, whether they are equal, or whether you can't tell), and Mathematics Achievement, which is closer to school maths.
+
+Quantitative comparisons are a skill of their own. They reward estimating and spotting when you don't have enough information. Some students love them; others find the "cannot be determined" option a trap. If you have not seen them before, try a set before deciding.
+
+Neither test allows a calculator, so mental arithmetic and fractions matter on both.
+
+Guessing: the penalty changes your strategy
+
+On the ISEE a wrong answer costs nothing, so you should answer every question, guessing if you must.
+
+On the SSAT a wrong answer costs a quarter point. With five choices, a blind guess breaks even on average: one time in five you gain a point, four times in five you lose a quarter. But if you can rule out even one choice, guessing starts to pay. So on the SSAT you need a guessing policy: skip true blind guesses, but guess once you can cross out one or more choices. The SSAT score report even shows right, wrong and blank answers separately, so schools can see how you handled it.
+
+For students who freeze when unsure, the ISEE's no-penalty rule can feel easier. For confident students who know when they know, the SSAT's rule costs very little.
+
+Who tends to do better on which?
+
+A common rule of thumb from tutors is that the SSAT suits strong readers and puzzle-solvers, and the ISEE suits students who are strong at school maths. It is only a rule of thumb. The best evidence is your own result.
+
+Lean towards the SSAT if you enjoy word puzzles, read widely, and are comfortable leaving a question blank.
+
+Lean towards the ISEE if analogies feel random to you even after practice, if quantitative comparisons click, or if the guessing penalty makes you anxious.
+
+How to decide in one weekend
+
+Take a full, timed SSAT practice test. SSAT Genius has five free Upper Level tests with estimated percentiles.
+
+Take a full, timed ISEE practice test from ERB's official materials.
+
+Compare percentiles, not raw scores. The two tests have different scales and different comparison groups.
+
+Pick the test where you stand higher, and commit. Switching halfway through preparation wastes time.
+
+How the score reports differ
+
+An SSAT report gives a scaled score from 500 to 800 for each of Verbal, Quantitative and Reading, a total from 1500 to 2400, and a percentile for each, comparing you with students in your grade. It also breaks down how many questions you got right, got wrong and left blank by question type, such as synonyms, analogies, main idea and higher-order reading. That breakdown is useful for planning a retake.
+
+An ISEE report gives a scaled score, a percentile and a stanine for each of its four sections. Stanines are a 1-to-9 scale built from percentiles, and many schools talk about ISEE results in stanines, such as "we usually see 6s and above". There is no ISEE total score in the same sense as the SSAT total.
+
+Because of these differences, you cannot convert an SSAT score into an ISEE score directly. Compare percentiles if you want a rough sense of how two results line up, and remember that the comparison groups differ.
+
+How to prepare for whichever test you choose
+
+For both: vocabulary in groups and roots, reading practice with unfamiliar passages, no-calculator arithmetic, and full timed tests.
+
+SSAT only: analogies by relationship type, a clear guessing policy, and stamina for a test of over three hours.
+
+ISEE only: sentence completions using context clues, quantitative comparisons, and answering every question.
+
+Free full-length SSAT practice is available on SSAT Genius, with five Upper Level tests on a screen laid out like the computer-based test. ERB publishes official ISEE practice material on its own site.
+
+Can you send both?
+
+Usually you can, if a school accepts both, but there is rarely a reason to. Preparing for one test properly gives a better result than preparing for two halfway. Schools compare you with other applicants on the same test, so a strong result on one is all you need.
+
+Does one look better to schools?
+
+No. Schools that accept both treat them as equal. They know the two tests measure similar skills in slightly different ways and use each test's own percentiles to compare applicants. Choose the test that shows you at your best.
+
+FAQ:
+Q: Is the SSAT harder than the ISEE?
+A: Neither is simply harder. The SSAT has analogies and a guessing penalty; the ISEE has sentence completions, quantitative comparisons and no penalty. Each student tends to find one easier, so take a practice test of each.
+Q: Do schools prefer the SSAT or the ISEE?
+A: Schools that accept both treat them as equal. Check each school on your list, because some accept only one.
+Q: Does the ISEE have a guessing penalty?
+A: No. The ISEE has no penalty for wrong answers, so you should answer every question. The SSAT takes off a quarter point for each wrong answer.
+Q: Does the ISEE have analogies?
+A: No. The ISEE verbal section has synonyms and sentence completions. Analogies are only on the SSAT.
+Q: Can I use a calculator on the SSAT or ISEE?
+A: No. Neither test allows a calculator, so practise mental arithmetic and fractions.
+
+---
+
+## How hard is the SSAT?
+URL: https://tanzuo017.github.io/ssat-genius/blog/how-hard-is-the-ssat/
+Updated: 2026-12-22
+
+Key points:
+- The SSAT is hard on purpose: it is designed so the average test taker answers about half the questions correctly.
+- Eighth graders sit the same Upper Level test as eleventh graders, but each student is compared only with others in the same grade.
+- The hardest parts for most students are the vocabulary in the verbal section, inference questions in reading, and the last questions of each maths section.
+
+Yes, the SSAT is hard, and that is deliberate. The test makers design it so the average student answers about half the questions correctly, because an admission test has to separate strong applicants from each other. You do not need to get everything right: a student who answers 70–80% of questions correctly is usually well above average.
+
+Why it is built to be difficult
+
+A classroom test checks whether you learned a topic. If everyone gets 95%, it worked. An admission test does a different job: it has to tell hundreds of capable applicants apart. If everyone scored near the top, schools would learn nothing. So the SSAT includes questions that most students will miss, and its overall difficulty is set at about 50%.
+
+This also explains why it feels unlike school. The SSAT is not an achievement test of what your class covered. It measures verbal, reading and maths reasoning that builds over years, in and out of school.
+
+What makes each section hard
+
+Verbal: the words
+
+Sixty questions in 30 minutes: 30 synonyms and 30 analogies. The difficulty is mostly vocabulary. The later questions use words many adults would hesitate over, and the wrong choices are often close in meaning or look similar to the right one. Analogies add a reasoning step: you need to name the exact relationship between two words.
+
+The pace is also fast, about 30 seconds a question. Students who know the words answer quickly; students who don't can lose minutes staring.
+
+Reading: the inferences
+
+Forty questions in 40 minutes on passages of roughly 250–350 words: fiction, poetry, history, science and opinion pieces. Finding a stated detail is easy. The hard questions ask what the author implies, what their tone is, what a word means in this particular sentence, or what would most likely happen next. The wrong answers are designed to be tempting: true but not stated, stated but not the point, or too extreme.
+
+Reading is also the least forgiving section at the top. With 40 questions, each wrong answer moves the scaled score more than in Verbal's 60.
+
+Maths: the last third
+
+Two sections of 25 questions, 30 minutes each, no calculator. The early questions are quick. The later ones combine ideas, such as a percent change inside a word problem or an area question with algebra, and the obvious answer is often a trap. The maths itself rarely goes beyond algebra 1 and basic geometry. The difficulty is in reading carefully and working without a calculator under time pressure.
+
+The essay
+
+Twenty-five minutes, one of two prompts, not scored. It is not hard in the same way, but it goes to every school you send scores to, so it is worth practising a plan.
+
+Is it fair to younger students?
+
+The Upper Level test is the same for students in grades 8 through 11. An eighth grader will meet words and maths that an eleventh grader has had three more years to learn. That sounds unfair, but scoring corrects for it: your percentile compares you only with students in your own grade. An eighth grader with a lower scaled score than an eleventh grader can have a higher percentile.
+
+So younger students should expect to see more questions they can't answer, and should not panic when they do. Skipping a question that is beyond you is part of a good strategy, not a failure.
+
+Which questions are hardest?
+
+Within each section, questions roughly get harder as you go. Many guides divide each section into thirds: the first third straightforward, the middle third moderate, and the final third hard. That pattern helps you plan:
+
+Bank the easy points. Every question is worth the same one point. A careless slip on question 3 costs as much as missing question 25.
+
+Distrust easy-looking answers late in a section. If question 24 seems to need one quick step, check you have not fallen for the obvious wrong choice.
+
+Don't stall. If a question is eating time, flag it and move on. Come back if time allows.
+
+How many questions do strong students miss?
+
+More than you might think. Because the test is pitched at 50%, a student who gets three-quarters right in a section is doing well. Even students at the very top usually miss or skip a few questions. Aim for accuracy on what you can answer rather than trying to answer everything.
+
+What makes it feel harder than it is
+
+The guessing penalty. Losing a quarter point for a wrong answer makes many students anxious. In practice a blind guess breaks even on average, and a guess after ruling out one choice gains on average. Once you understand that, the penalty stops being scary.
+
+Unfamiliar passages. Reading passages are chosen to be unfamiliar on purpose, so no one has an advantage. Everything you need is on the page.
+
+The length. The Upper Level test runs over three hours including breaks. Tiredness causes late mistakes. Full timed practice tests build stamina.
+
+The computer screen. If you test at a Prometric centre or at home, the on-screen format takes some getting used to. Practising on a similar screen removes that surprise.
+
+How to make it easier
+
+Learn the format first. Knowing the order, timing and question types removes a lot of stress.
+
+Build vocabulary steadily. It drives both verbal question types and helps reading. Learning words in groups with a shared meaning is faster than learning random lists.
+
+Practise analogies by relationship type. The same handful of relationships (part to whole, tool to user, degree, cause and effect) repeat.
+
+Do maths by pattern. SSAT maths questions fall into recurring types. Practising each type until it is fast pays more than random worksheets.
+
+Take full timed practice tests. They build stamina and show which section needs work.
+
+Review every mistake. Ask why the right answer is right and why yours was tempting. That is where most improvement comes from.
+
+An example of a late-section trap
+
+Here is the kind of question that turns up near the end of a maths section (our own example). A jacket's price rises by 20%, then falls by 20%. How does the final price compare with the original?
+
+The tempting answer is "the same", because +20 and −20 seem to cancel. But the 20% fall is taken from a bigger number. Start with 100: it rises to 120, then falls by 20% of 120, which is 24, leaving 96. The final price is 4% lower. A question like this is not hard because of the maths, which is one or two steps. It is hard because the obvious answer is wrong. That is the main thing that makes the last third of each section hard.
+
+The same idea runs through Reading and Verbal. A reading answer that repeats words from the passage is often a trap, because the right answer usually paraphrases. In analogies, a pair of words that simply belong to the same topic as the question pair is often a trap, because the relationship is what has to match, not the subject.
+
+The right mindset
+
+Expect to meet questions you can't do. Everyone does. The test is measuring how far you get, not whether you get everything. Stay calm, collect every point you can, skip what is beyond you, and remember that schools look at your whole application.
+
+FAQ:
+Q: Is the SSAT hard?
+A: Yes, by design. The SSAT is built so the average test taker answers about half of the questions correctly, so it can separate strong applicants.
+Q: What is the hardest part of the SSAT?
+A: For most students it is the vocabulary in the verbal section, the inference and tone questions in reading, and the final questions in each maths section.
+Q: Do 8th graders take the same SSAT as 11th graders?
+A: Yes, the Upper Level test is the same for grades 8 to 11, but each student is compared only with others in the same grade, so younger students are not disadvantaged in their percentile.
+Q: How many questions can you get wrong on the SSAT and still do well?
+A: Quite a few. Answering about three-quarters of a section correctly is usually well above average. There is no fixed number because scaled scores depend on the version of the test.
+Q: Is the SSAT harder than the SAT?
+A: They test different things for different ages. The SSAT is for students entering grades 5 to 12 and is pitched to be hard for that group; the SAT is a university admission test.
+
+---
+
+## How long should you study for the SSAT?
+URL: https://tanzuo017.github.io/ssat-genius/blog/how-long-to-study-for-the-ssat/
+Updated: 2026-12-22
+
+Key points:
+- Most students do best with 8 to 12 weeks of study at about 4 to 6 hours a week. Vocabulary needs the longest runway.
+- Start with a timed diagnostic test, then spend most of your time on the section with the biggest gap.
+- With only two to four weeks, focus on format, guessing strategy, maths patterns and full timed tests rather than trying to learn hundreds of words.
+
+Most students need about 8 to 12 weeks to prepare well for the Upper Level SSAT, studying 4 to 6 hours a week. Vocabulary takes the longest to build, so start there early. With less time, a focused 2–4 week plan still helps a lot: learn the format, the guessing rule and the common maths patterns, and take full timed tests.
+
+Why 8 to 12 weeks?
+
+The SSAT measures skills that grow over time: vocabulary, reading and maths reasoning. Some of those improve fast. Learning the format, the guessing strategy and the common maths question types can lift a score within days. Vocabulary is different. Words stick when you meet them several times over weeks, not when you cram a list the night before. That is why the longer plans put vocabulary at the centre.
+
+Spacing also matters. Research on learning consistently finds that studying a little and often, with gaps between reviews, beats long cramming sessions. Testing yourself also beats rereading. Twelve weeks at 30–45 minutes a day will usually beat two weeks at five hours a day.
+
+Start with a diagnostic test
+
+Before planning anything, take one full, timed practice test under real conditions: no notes, no calculator, timed sections, and breaks of the real length. Then look at three things:
+
+Your estimated percentile for each section. The lowest one is usually where time pays most.
+
+Your wrong answers by question type. Synonyms or analogies? Detail questions or inference questions? Which maths topics?
+
+Your blanks and how you finished. Did you run out of time? Did you guess blindly? Both are fixable quickly.
+
+On SSAT Genius every full test ends with an estimated scaled score and percentile for your grade, a list of wrong answers with explanations, and time per question.
+
+A 12-week plan (about 5 hours a week)
+
+ | Weeks | Focus | What to do
+
+ | 1 | Diagnose | Full timed test. Read the format and scoring. Set a target percentile from your schools' ranges.
+
+ | 2–5 | Foundations | Vocabulary daily (15–20 min, words in groups with a shared meaning). Maths patterns three times a week. One reading passage set a week.
+
+ | 6 | Check | Second full timed test. Compare section by section and move time to the weakest section.
+
+ | 7–9 | Build | Keep vocabulary daily. Analogies by relationship type. Harder maths patterns. Two reading sets a week, focusing on inference and tone.
+
+ | 10 | Check | Third full test. Practise one essay in 25 minutes.
+
+ | 11 | Sharpen | Review every mistake from all tests. Timed section drills. Fourth full test at the end of the week.
+
+ | 12 | Rest and review | Light review only: mixed vocabulary, mistakes list, one or two timed sections. Sleep well. No new material in the last two days.
+
+An 8-week plan (about 5–6 hours a week)
+
+ | Weeks | Focus
+
+ | 1 | Diagnostic test, format, guessing rule, targets.
+
+ | 2–4 | Daily vocabulary; maths patterns four times a week; two reading sets a week; analogies twice a week.
+
+ | 5 | Full timed test; shift time to the weakest section.
+
+ | 6 | Hard maths patterns, inference questions, mixed vocabulary review; one essay.
+
+ | 7 | Two full timed tests, with full review of each.
+
+ | 8 | Light review, mistakes list, rest before test day.
+
+A 4-week plan (about 6–8 hours a week)
+
+Week 1: Diagnostic test. Learn the guessing rule and the test day routine. Start daily vocabulary with the most common SSAT word groups.
+
+Week 2: Maths patterns in your weakest topics. Analogies by relationship type. Two reading sets.
+
+Week 3: Two full timed tests with careful review. One timed essay.
+
+Week 4: One more full test early in the week, then mistakes and light vocabulary review only.
+
+A 2-week plan (the emergency version)
+
+Two weeks is not enough to transform a vocabulary, so spend it on the things that move scores fastest:
+
+Format and timing. Know the order of sections, the time for each and the breaks. Surprises cost points.
+
+The guessing rule. Skip blind guesses; guess when you can rule out one choice.
+
+Maths patterns. The same question types appear on every test: percent change, ratios, averages, angles, area, simple equations. Practise the ones you miss until they are fast.
+
+Analogy relationships. Learn the common types and the "bridge sentence" method. This can lift analogies quickly.
+
+Two or three full timed tests. Review each one carefully.
+
+A small, smart vocabulary set. Learn word roots and a few hundred high-frequency SSAT words in groups, not alphabetical lists.
+
+How to split time between sections
+
+Split time by need, not evenly. A simple rule: give the weakest section about half of your study time, the middle section about a third, and the strongest section the rest, just enough to stay sharp. Vocabulary is the exception. Keep a short daily vocabulary habit whatever your scores, because it feeds both verbal question types and reading, and because it fades fastest if you stop. Re-check the split after every full practice test, since the weakest section often changes as you improve.
+
+How many practice tests should you take?
+
+Three to five full tests over the preparation period is a good number for most students. More than that only helps if you review each one properly. A test you don't review mostly measures you; a test you review teaches you. Space them out so you have time to work on what each one shows.
+
+How much time each day?
+
+Weekdays: 30–45 minutes. Vocabulary every day, plus one other short block (maths patterns, a reading set or analogies).
+
+Weekends: one longer block, such as a full test or two timed sections with review.
+
+Long sittings are fine, with breaks. If you study for an hour or more, take short breaks and finish with mixed review of what you learned earlier, because the last words of a long session are the easiest to forget.
+
+When should you start?
+
+For a December or January test date, many families start in September or October. If your child is in grade 8 and testing for grade 9 entry, starting in the summer gives time for vocabulary to build without pressure. If you are planning to test twice, leave at least four weeks between sittings to study in between.
+
+The last two days
+
+Do not try to learn anything new. Read over your mistakes list, do a short mixed vocabulary review, and check the logistics: test centre address or home testing set-up, ID, admission ticket, time to arrive, snacks and water for the breaks. Go to bed at your normal time. A well-rested student often scores higher than a tired one who crammed.
+
+How parents can help
+
+Proctor a full practice test. Keep real conditions: quiet room, timed sections, no phone, no calculator, real breaks.
+
+Review mistakes together, briefly. Ask "what made the wrong answer tempting?" rather than "why did you get this wrong?"
+
+Protect the routine. Short daily vocabulary practice is worth more than an occasional long session.
+
+Keep perspective. The SSAT is one part of the application. Anxiety costs more points than a missed study day.
+
+Signs you are ready
+
+Your last two full practice tests are at or above your target percentile.
+
+You finish each section with a little time to check.
+
+Your wrong answers are mostly in the last third of each section, not careless early slips.
+
+You know exactly what to do when you are unsure of an answer.
+
+FAQ:
+Q: How long should I study for the SSAT?
+A: Most students do well with 8 to 12 weeks at about 4 to 6 hours a week. Two to four weeks of focused work still helps, especially on format, guessing strategy and maths patterns.
+Q: Can you study for the SSAT in two weeks?
+A: You can improve in two weeks by learning the format and guessing rule, practising common maths patterns and analogy types, and taking two or three full timed tests. Large vocabulary gains need longer.
+Q: How many SSAT practice tests should I take?
+A: Three to five full timed tests is a good number for most students, spaced out and each one reviewed carefully.
+Q: How many hours a day should I study for the SSAT?
+A: About 30 to 45 minutes on weekdays and one longer block at weekends works well. Daily vocabulary practice is the most important habit.
+Q: When should I start preparing for the SSAT?
+A: About two to three months before your test date. Start earlier if vocabulary is a weak area, since it takes the longest to build.
+
+---
+
+## SSAT vocabulary: the word roots worth learning
+URL: https://tanzuo017.github.io/ssat-genius/blog/ssat-vocabulary-word-roots/
+Updated: 2026-12-22
+
+Key points:
+- Most hard SSAT words are built from a small set of Latin and Greek parts. Knowing about 40 roots and prefixes lets you make sense of hundreds of words.
+- Roots work best for ruling out wrong choices and for telling whether a word is positive or negative, not for guessing an exact definition.
+- Learn roots alongside words in groups with a shared meaning, and test yourself on both. Rereading a list does not stick.
+
+Word roots are the fastest way to grow an SSAT vocabulary. Most difficult SSAT words are built from a few dozen Latin and Greek parts, such as bene (good), mal (bad), loqu (speak) and chron (time). Learn about 40 of them and you can work out the general meaning of many unfamiliar words, which is often enough to answer a synonym question.
+
+Why vocabulary matters so much on the SSAT
+
+The Upper Level Verbal section is 60 questions in 30 minutes: 30 synonyms and 30 analogies. Synonym questions are a direct vocabulary test. Analogies depend on knowing the words before you can see how they relate. Reading questions also ask what a word means in context. So vocabulary affects about half of the scored questions on the test.
+
+It is also the slowest skill to build. You cannot learn 2,000 words in a fortnight. Roots shorten the road: instead of learning each word on its own, you learn the parts and recognise them again and again.
+
+How words are built
+
+Most long English words have three kinds of parts:
+
+The root carries the core meaning. Spect means look, as in inspect and spectator.
+
+A prefix at the front changes the meaning. Circum- (around) plus spect gives circumspect: looking around, so cautious.
+
+A suffix at the end usually shows the word's job: -ous and -ful make adjectives, -ity and -tion make nouns, -ate and -ify make verbs.
+
+Breaking a word into parts and adding up their meanings is sometimes called word arithmetic. Bio (life) + graph (write) is a written life. Add auto (self) and you get a life written by the person themselves.
+
+Prefixes to know
+
+ | Prefix | Meaning | Examples
+
+ | a-, an- | not, without | amoral, anonymous, apathy
+
+ | ab- | away from | abstain, abdicate
+
+ | ante- | before | antecedent, antebellum
+
+ | anti- | against | antipathy, antidote
+
+ | bene- | good, well | benevolent, benefactor, benign
+
+ | circum- | around | circumspect, circumvent
+
+ | con-, com- | with, together | concur, compatible
+
+ | contra- | against | contradict, contrary
+
+ | de- | down, away, remove | deplete, deride, detract
+
+ | dis-, dif- | apart, not | disparage, diffident
+
+ | e-, ex- | out | exhale, extricate, eloquent
+
+ | in-, im- | not (or into) | impartial, inept, immutable
+
+ | mal- | bad | malevolent, malign, malady
+
+ | pre- | before | precede, precocious
+
+ | pro- | forward, for | proceed, prolific, profuse
+
+ | re- | again, back | recede, recant, reiterate
+
+ | sub- | under | subdue, subordinate
+
+ | super-, sur- | over, above | superfluous, surpass
+
+Roots to know
+
+ | Root | Meaning | Examples
+
+ | amb, ambul | walk, go | amble, ambulatory
+
+ | bell | war | belligerent, rebel
+
+ | chron | time | chronic, chronological
+
+ | cred | believe | credible, credulous, incredulous
+
+ | dict | say | contradict, verdict, edict
+
+ | duc, duct | lead | induce, conduct
+
+ | fid | faith, trust | fidelity, confide, diffident
+
+ | flu | flow | fluent, affluent, superfluous
+
+ | grat | pleasing, thankful | gratitude, ingrate, gratuitous
+
+ | loqu, locu | speak | eloquent, loquacious
+
+ | luc, lum | light | lucid, luminous, elucidate
+
+ | mut | change | mutable, immutable
+
+ | pac, plac | peace, calm | pacify, placate, implacable
+
+ | path | feeling | apathy, empathy, antipathy
+
+ | sci | know | conscious, omniscient
+
+ | spect | look | circumspect, introspective
+
+ | ten, tain | hold | tenacious, retain, tenable
+
+ | vac | empty | vacant, vacuous
+
+ | ver | true | veracity, verify
+
+ | voc, vok | call, voice | vocal, provoke, irrevocable
+
+ | vol | wish, will | benevolent, malevolent, voluntary
+
+Suffixes that tell you the word's job
+
+ | Suffix | Makes | Examples
+
+ | -ous, -ful, -ive, -ic | adjectives (describing) | tenacious, fruitful, pensive, laconic
+
+ | -ity, -ness, -tion, -ance | nouns (things, qualities) | veracity, keenness, petition, reluctance
+
+ | -ate, -ify, -ize | verbs (actions) | placate, pacify, scrutinize
+
+ | -less | adjectives meaning "without" | listless, relentless
+
+On a synonym question, the right answer is usually the same part of speech as the question word. If the question word ends in -ous, an answer ending in -tion is unlikely to be right.
+
+How to use roots on a real question
+
+Here is an example of our own. Say the question word is INCREDULOUS and the choices are: (A) amazing (B) doubtful (C) generous (D) careless (E) grateful.
+
+Find a part you know: cred means believe.
+
+Look at the prefix: in- here means not.
+
+Add them: not believing.
+
+Check the choices: doubtful matches. The answer is (B).
+
+Notice the trap in (A). Incredible means amazing, and it shares the root. Roots give you the general direction, but you still need to read the whole word carefully. Incredulous describes a person who doesn't believe. Incredible describes a thing that is hard to believe.
+
+Positive or negative? The quickest win
+
+Even when you can't pin down the exact meaning, roots often tell you whether a word is positive or negative. Bene and grat lean positive, while mal, bell and de often lean negative. If the question word feels clearly negative, you can rule out every positive answer. That alone can take you from five choices to two, and with the SSAT's quarter-point penalty, ruling out even one choice makes a guess worth taking.
+
+Where roots let you down
+
+Meanings drift. Gratuitous comes from a root meaning pleasing, but it now means unnecessary or unjustified. Some words have moved a long way from their parts.
+
+Look-alikes. In- can mean "not" (inept) or "into" (inhale). Context and other parts decide which.
+
+Short words. Many SSAT words, like wan, terse or rue, have no useful parts. You simply need to know them.
+
+So treat roots as a tool for ruling things out and getting the direction right, not as a replacement for learning the words themselves.
+
+A study method that sticks
+
+Learn words in families. Group words that share a meaning: words for praise, words for stubborn, words for calm. You learn eight words by learning one idea, and the wrong choices on a synonym question often come from a neighbouring family.
+
+Attach the root. For each word, note its root if it has a useful one. Implacable: im- (not) + plac (calm), so impossible to calm.
+
+Test yourself, don't reread. Cover the meaning and try to recall it. Retrieval practice is one of the most reliable findings in learning research.
+
+Space it out. Review a word a day later, then a few days later, then a week later. A word you can still recall after a gap is one you will know on test day.
+
+Mix old and new. Every few sessions, test words from earlier weeks mixed with new ones. That is closer to the real test, where any word can appear.
+
+SSAT Genius teaches 760 words in 95 groups of eight, shows the root where it helps, and mixes earlier groups into regular checkpoints so older words stay fresh.
+
+A week of root practice
+
+ | Day | Roots | Task
+
+ | 1 | bene, mal, grat, pac/plac | Sort 16 words into positive and negative, then define each.
+
+ | 2 | loqu, dict, voc, cred | Speaking and believing words: write one sentence for each.
+
+ | 3 | spect, sci, luc, ver | Seeing, knowing and truth words: match each to a synonym.
+
+ | 4 | Review days 1–3 | Self-test without looking. Mark the ones you miss.
+
+ | 5 | ten, mut, flu, vac | Holding, changing, flowing and emptiness words.
+
+ | 6 | in-, de-, dis-, circum-, sub- | Take ten words from days 1–5 and change their prefix. Does the meaning flip?
+
+ | 7 | Mixed | A timed set of 20 synonym questions using all the roots, then review every miss.
+
+Repeat the cycle with new words in week two, and keep reviewing week one's words. By the end of a month the roots start to feel obvious, and you will notice them in your school reading too.
+
+How roots help with analogies
+
+Analogies need you to know both words in a pair before you can name the link between them. Roots help you get there. In a pair like loquacious : talk, knowing loqu tells you the first word is about talking a lot, so the link is "someone who is X does Y a great deal". You can then test each answer pair with that sentence. Roots also help you spot answer pairs that share a theme but not the same link, which is a common trap.
+
+How many words do you need?
+
+There is no official list. A student who knows around 1,500–2,000 of the words that commonly appear in SSAT-style material, plus the main roots, is well placed for a strong Verbal score. Quality matters more than count: knowing 800 words well beats having seen 3,000 once.
+
+FAQ:
+Q: What are the most useful word roots for the SSAT?
+A: Prefixes such as bene-, mal-, in-, de- and circum-, and roots such as cred (believe), loqu (speak), plac (calm), spect (look), mut (change) and vol (wish) appear in many hard SSAT words.
+Q: Can I guess SSAT synonyms from word roots?
+A: Often you can work out the general meaning or whether the word is positive or negative, which lets you rule out choices. Roots are less reliable for exact definitions, so learn the words too.
+Q: How many vocabulary words should I learn for the SSAT?
+A: There is no official list. Around 1,500 to 2,000 common SSAT-style words plus the main roots is a strong base. Knowing fewer words well beats seeing many once.
+Q: What is the best way to learn SSAT vocabulary?
+A: Learn words in groups with a shared meaning, note their roots, test yourself instead of rereading, review after increasing gaps, and mix older words in with new ones.
+
+---
+
+## What maths is on the Upper Level SSAT?
+URL: https://tanzuo017.github.io/ssat-genius/blog/what-math-is-on-the-ssat/
+Updated: 2026-12-22
+
+Key points:
+- Upper Level SSAT maths covers four areas: number and operations, algebra, geometry and measurement, and data and probability.
+- It goes up to about algebra 1 and basic geometry: no trigonometry or calculus, and no calculator.
+- The difficulty is in word problems and multi-step questions near the end of each section, not advanced topics.
+
+The Upper Level SSAT tests maths up to about algebra 1 and basic geometry. There are four areas: number and operations (fractions, percents, ratios), algebra (equations, exponents, slope), geometry and measurement (area, volume, angles, right triangles), and data and probability. There are 50 questions in two 30-minute sections, and no calculator is allowed.
+
+The format
+
+The Upper Level SSAT has two quantitative sections, each with 25 multiple-choice questions and 30 minutes, so you have about 72 seconds a question. Every question has five choices, (A) to (E). The two sections are separated by the reading and verbal sections, and both count towards one Quantitative score from 500 to 800.
+
+No calculator is allowed, and the paper test gives you space in the booklet for working. On the computer-based test you get scratch paper. The questions are designed so heavy calculation is never needed. If you find yourself doing long division with big numbers, there is probably a shorter route.
+
+The four topic areas
+
+1. Number concepts and operations
+
+Fractions, decimals and percents, and switching between them
+
+Percent word problems: discounts, tax, percent change, percent of a percent
+
+Ratios and proportions, including scaling recipes and maps
+
+Rates: speed, distance and time; work rates; unit prices
+
+Factors, multiples, primes, divisibility, remainders
+
+Order of operations and negative numbers
+
+Estimation and rounding
+
+Sequences and patterns, such as finding the 20th term
+
+2. Algebra
+
+Solving linear equations and inequalities
+
+Writing an equation from a word problem
+
+Exponents and their rules, square roots
+
+Substituting values into expressions
+
+Absolute value
+
+Lines: slope, the equation of a line, parallel and perpendicular lines
+
+Simple functions and made-up operations, such as "a ◊ b = 2a − b"
+
+3. Geometry and measurement
+
+Area and perimeter of rectangles, triangles, parallelograms and trapezoids
+
+Circles: area and circumference, using π
+
+Volume and surface area of cubes, boxes and cylinders
+
+Angles: angles on a line, in a triangle and in polygons, and parallel lines cut by a transversal
+
+Right triangles and the Pythagorean theorem, including common side sets like 3-4-5 and 5-12-13
+
+Isosceles and equilateral triangle properties
+
+Coordinate geometry: plotting points, distance, midpoint
+
+Unit conversions
+
+4. Data analysis and probability
+
+Reading tables, bar graphs, line graphs and pie charts
+
+Mean, median, mode and range
+
+Working backwards from an average, for example finding a missing test score
+
+Simple probability and counting
+
+Trends and inferences from data
+
+How the questions are asked
+
+Some questions state the operation directly: "What is the slope of a line perpendicular to …?" Others are word problems that hide it: you have to decide which operation the situation calls for. Word problems make up a large share of the harder questions. Reading carefully, circling what is actually being asked, and checking units are often what separate a right answer from a wrong one.
+
+Here is an example of our own: A store has the same number of tricycles and cars in its car park. Together they have 35 wheels. How many tricycles are there? Each pair (one tricycle, one car) has 3 + 4 = 7 wheels, so there are 35 ÷ 7 = 5 pairs, and 5 tricycles. You could set up an equation, but spotting the pair saves time. That is typical: the maths is simple once you see the structure.
+
+How hard does it get?
+
+Within each section, questions roughly run from easier to harder. The early questions are single-step and the obvious answer is usually right. The last third combines ideas, and the obvious answer is often a trap. Common late-section traps include:
+
+Percent change on a changed base. Up 20% then down 20% is not back to the start.
+
+Averages with a twist. A new average after adding or removing a value.
+
+"Which must be true" questions about odd and even numbers, negatives or fractions, where testing one example is not enough.
+
+Figures not drawn to scale. Work from the given facts, not how the picture looks.
+
+Answering the wrong question. You find x, but the question asked for 2x + 1.
+
+What younger students need to know
+
+Eighth graders and eleventh graders take the same Upper Level test but are compared only with students in their own grade. An eighth grader is not expected to know everything an eleventh grader does. Focus on mastering the maths you have been taught rather than racing ahead. Percents, ratios, fractions and basic algebra show up on every test and are worth making fast and accurate.
+
+Formulas to know by heart
+
+ | What | Formula
+
+ | Area of a triangle | ½ × base × height
+
+ | Area of a trapezoid | ½ × (sum of parallel sides) × height
+
+ | Circle | Area = πr², circumference = 2πr
+
+ | Box | Volume = length × width × height
+
+ | Cylinder | Volume = πr² × height
+
+ | Right triangle | a² + b² = c²
+
+ | Angles | Triangle 180°, straight line 180°, around a point 360°, polygon (n − 2) × 180°
+
+ | Slope | (change in y) ÷ (change in x); perpendicular slopes multiply to −1
+
+ | Percent change | (new − old) ÷ old × 100
+
+ | Average | sum ÷ count, so sum = average × count
+
+Mental arithmetic that saves time
+
+Percents: 10% is moving the decimal point one place; 5% is half of that; 15% is 10% + 5%. 25% is a quarter; 12.5% is an eighth.
+
+Fraction–decimal pairs: know ⅛ = 0.125, ⅓ ≈ 0.333, ⅝ = 0.625, ⅚ ≈ 0.833 without working them out.
+
+Squares: know them up to 15² = 225, and that 25² = 625.
+
+Divisibility: a number divides by 3 or 9 when its digits add up to a multiple of 3 or 9; by 4 when its last two digits do.
+
+Estimate first: round the numbers and look at the choices. If only one answer is near your estimate, you are done.
+
+Work backwards: when the answers are numbers, try the middle choice (C) in the problem. If it is too big, the answer is smaller, and so on.
+
+How to practise SSAT maths
+
+Practise by pattern. The same question types come back on every test. Learn each pattern and practise it until it is fast and accurate, then move on.
+
+Time yourself. About 72 seconds a question is the real pace. A right answer that takes three minutes is a problem on test day.
+
+Mix the patterns. Once you know several, practise them mixed together. On the test, the hard part is often recognising which pattern a question is.
+
+No calculator, ever. Practise the way you will test.
+
+Review mistakes by cause. Was it a concept gap, a misread question or an arithmetic slip? Each needs a different fix.
+
+SSAT Genius sorts its 600 maths questions into 68 patterns, gives each a 72-second target, and has a mixed review that tests the patterns you learned longest ago.
+
+FAQ:
+Q: What math is on the SSAT Upper Level?
+A: Number and operations (fractions, percents, ratios), algebra (equations, exponents, slope), geometry and measurement (area, volume, angles, right triangles), and data and probability.
+Q: Is there algebra on the SSAT?
+A: Yes. Expect linear equations and inequalities, exponents, substitution, absolute value and basic line equations and slope. There is no advanced algebra.
+Q: Can you use a calculator on the SSAT?
+A: No. Calculators are not allowed, and the questions are designed to be solved without one.
+Q: How many math questions are on the SSAT?
+A: The Upper Level SSAT has 50 scored maths questions in two sections of 25, with 30 minutes for each section.
+Q: Is there geometry on the SSAT?
+A: Yes: area, perimeter, circles, volume, angles, right triangles and coordinate geometry.
+
+---
+
+## The SSAT experimental section: what it is and how to treat it
+URL: https://tanzuo017.github.io/ssat-genius/blog/ssat-experimental-section/
+Updated: 2026-12-22
+
+Key points:
+- The experimental section is the last section of the Upper Level SSAT: 16 questions in 15 minutes, with no effect on your score.
+- It contains six verbal, five reading and five maths questions that are being tested for future SSATs.
+- Do it properly but calmly. It is a chance to help future students, and it costs nothing if it goes badly.
+
+The SSAT experimental section is a short, unscored section at the end of the test. On the Upper Level it has 16 questions in 15 minutes: six verbal, five reading and five maths. The test makers use it to try out new questions for future tests. Your answers do not change your score, but you should still give it a fair effort.
+
+Where it sits in the test
+
+ | Order | Section | Questions | Time
+
+ | 1 | Writing sample | 1 prompt (choice of 2) | 25 min
+
+ |  | Break |  | 5 min
+
+ | 2 | Quantitative 1 | 25 | 30 min
+
+ | 3 | Reading | 40 | 40 min
+
+ |  | Break |  | 10 min
+
+ | 4 | Verbal | 60 | 30 min
+
+ | 5 | Quantitative 2 | 25 | 30 min
+
+ | 6 | Experimental | 16 | 15 min
+
+Of the 167 items on the Upper Level test, 150 are scored. The other 17 are the essay, which goes to schools but is not scored, and the 16 experimental questions.
+
+Why does it exist?
+
+Every question on a real SSAT has been tried out first. New questions are written and reviewed by committees of subject experts and independent school teachers, then given to real students in an experimental section. The results show whether a question is clear, fair and as hard as intended. Questions that pass can appear on future tests as scored questions.
+
+This is a large part of why the SSAT gives consistent results from one test date to the next. The questions on your scored sections were themselves tested on earlier students.
+
+Does it count?
+
+No. The experimental section does not affect your scaled scores, your percentiles or the right, wrong and blank breakdown on your score report. Schools do not see your answers to it.
+
+Does everyone take it?
+
+Most Upper Level test takers do. Students with an approved accommodation for 1.5 times the standard time are not required to complete it. Other levels and formats can differ, so check the current details for your test when you register.
+
+Should you try hard on it?
+
+Yes, but without stress. Here is why it is worth a real effort:
+
+It helps future students. The questions are judged by how students like you perform. Careless answers make the data worse.
+
+It keeps your routine steady. Switching off for the last 15 minutes can make you feel the whole test went badly, even when it didn't.
+
+It is useful practice. A mix of verbal, reading and maths in a short section keeps your mind working the way the real sections do.
+
+And here is why there is no need to worry about it: if it goes badly, nothing happens. If you are exhausted after three hours, it is fine to work steadily rather than at full speed. Just don't hand in a blank or random section.
+
+How to handle it on the day
+
+Expect it. You will know it is coming because it is always last on the Upper Level test. It is not an extra maths section you forgot about.
+
+Treat it like a short mixed practice set. About a minute a question is plenty for most of it.
+
+Use the same guessing rule. It doesn't matter for your score, but sticking to your normal method keeps your habits steady.
+
+Don't judge your test by it. New questions can be oddly worded or unusually hard, since that is what the trial is checking. A strange question in this section says nothing about how you did overall.
+
+Does it make the test longer?
+
+Yes, by 15 minutes. The Upper Level SSAT takes 3 hours 5 minutes including the essay, the two breaks and the experimental section. With check-in, instructions and the end of the session, plan for about three and a half hours at a test centre. Build that stamina in practice: at least a few of your practice tests should be full length, including a last short mixed section, so the final 15 minutes don't come as a shock.
+
+Is the experimental section in practice tests?
+
+Most published practice tests leave it out, because it isn't scored. SSAT Genius includes an experimental section in three of its five full Upper Level tests, so you can practise the full length and the full order of the real test, with the same breaks and timing.
+
+What the experimental section looks like
+
+It is a mixed set: a few synonyms and analogies, one short reading passage with questions, and a handful of maths questions. On paper they appear in one block; on screen they appear one at a time like the other sections. The directions match the scored sections, so nothing about the format should be new. The only difference is that the questions are newly written, so some can feel more awkward than usual.
+
+If you are taking the test with extended time, check your confirmation materials. Students with 1.5 times the standard time are not required to complete the experimental section, so their test may end after the second maths section.
+
+Common questions families ask
+
+Could an experimental question be a repeat of a scored one?
+
+No. Experimental questions are new questions being tried out. They are kept separate from the scored questions on your form.
+
+Can I skip it?
+
+You should complete it. Skipping it or answering at random will not hurt your score, but test centres expect students to work through every section, and it is part of the standard test.
+
+What if I run out of energy?
+
+Eat a snack and drink water at the second break, and remind yourself it is the last 15 minutes. Work at a steady pace. Nothing in this section can lower your score.
+
+Is the experimental section always at the end?
+
+On the current Upper Level SSAT it is the final section. If the format changes, the registration materials and the test day instructions will say so, and the section will still be unscored.
+
+Why do some practice books not mention it?
+
+Some older practice books and some free online tests leave it out because it doesn't affect scores. The Official Guide describes it, and it appears on the real test, so it is worth knowing about and practising the full length at least once or twice.
+
+FAQ:
+Q: Is the SSAT experimental section scored?
+A: No. It has no effect on your scaled scores, percentiles or score report. Schools do not see your answers to it.
+Q: How long is the SSAT experimental section?
+A: On the Upper Level SSAT it has 16 questions in 15 minutes: six verbal, five reading and five maths.
+Q: Where is the experimental section on the SSAT?
+A: It is the last section of the Upper Level test, after the second maths section.
+Q: Do I have to do the SSAT experimental section?
+A: Most test takers complete it. Students with an approved accommodation for 1.5 times the standard time are not required to.
+Q: Why does the SSAT have an experimental section?
+A: To try out new questions with real students before they are used as scored questions on future tests.
+
+---
+
+## How many times can you take the SSAT, and should you retake it?
+URL: https://tanzuo017.github.io/ssat-genius/blog/how-many-times-can-you-take-the-ssat/
+Updated: 2026-12-22
+
+Key points:
+- Middle and Upper Level students can take the SSAT more than once in a testing year. Each format (paper, test centre, at home) has its own limits, so check the current rules when you register.
+- Students whose first scores are lower tend to gain the most on a second attempt, especially after focused study on the weakest section.
+- Two or three attempts is plenty for most students. You choose which scores go to schools.
+
+Middle and Upper Level students can take the SSAT more than once in a testing year. There are limits on how often you can use each format (paper, Prometric test centre and at-home testing), and the current numbers are published by the test makers at registration. Most students who retake do so once or twice, and you choose which scores schools receive.
+
+The rules, in plain terms
+
+More than one attempt is allowed for Middle and Upper Level students in a testing year (which runs from August to July).
+
+Each format has its own limit. The paper test, the computer-based test at a Prometric centre and the at-home test are counted separately, and not every format is available everywhere.
+
+Elementary Level is different. Younger students have stricter limits, so check if you are registering a younger child.
+
+The rules change. The exact numbers and formats are updated from year to year. Always check the current policy on the official SSAT site (admission.org) before planning a retake.
+
+Do schools see every attempt?
+
+You decide which scores to send. Families can choose which test dates go to which schools, so a weaker first sitting does not have to reach anyone. Some schools ask applicants to send all scores, and you should respect that if a school asks. Check each school's policy before you register.
+
+The SSAT does not combine your best sections from different dates into a new total, and schools differ in how they read multiple results. Some look at the highest total, some look at each section's best, and some consider all of them. If this matters for your list, ask the admission offices.
+
+When is a retake worth it?
+
+A retake is most worth it when at least one of these is true:
+
+Your score is below the range of your target schools. Moving from below a school's usual range into it makes a real difference.
+
+One section dragged the total down. An uneven profile, such as strong maths and weak reading, often has the most room to grow with focused work.
+
+Something went wrong on the day. Illness, a disturbed night, a technical problem or panic in one section are all good reasons to try again.
+
+Your practice scores were clearly higher. If your last two practice tests were well above your real result, a retake will probably land closer to them.
+
+The test makers note that scores do vary between sittings and that, in general, the lower the first score, the more likely it is to rise the second time. Students already near the top have less room to move and may see small ups and downs that are just normal variation.
+
+When a retake is probably not worth it
+
+Your score is already within or above your schools' range. Time is better spent on interviews, essays and applications.
+
+You have no time to study before the next date. Retaking without preparation usually gives a similar score.
+
+The test is causing real distress. Schools look at the whole application, and wellbeing matters more than a few points.
+
+How to prepare for a second attempt
+
+Read your score report closely. It shows right, wrong and blank answers for each question type: synonyms, analogies, reading main idea and higher-order questions, and the maths areas. That shows exactly where points were lost.
+
+Look at wrong versus blank. Many wrong answers and few blanks means you were guessing too much. Many blanks near the end means a pacing problem. Each has its own fix.
+
+Put most of your time into one section. Usually the weakest. Keep a short daily vocabulary habit whatever you are working on.
+
+Take two or three full timed tests before the new date, and review each one.
+
+Fix the day itself. If anything practical went wrong, such as arriving late, being hungry or struggling with the screen, plan around it this time.
+
+How long to wait between attempts
+
+Four to six weeks is a sensible gap for most students: enough to make real progress on a weak area, but short enough to keep momentum. A retake one week later rarely changes much unless the first attempt went badly for a one-off reason such as illness.
+
+Keep the admission deadlines in mind. Many schools want scores by January or February for autumn entry. Work back from the earliest deadline on your list, and leave time for scores to be reported to schools.
+
+Switching formats
+
+If your first attempt was on paper and you are retaking at a test centre or at home, or the other way round, practise in the new format. The computer-based test has an on-screen timer, a way to flag questions, and scratch paper instead of a booklet. These small differences can cost time if they are new on the day. SSAT Genius's tests run on a screen laid out like the computer-based test, so you can get used to it in advance.
+
+Is retaking a sign of weakness to schools?
+
+No. Admission officers know that test scores vary and that students improve with preparation. Retaking to show your best work is normal and expected. What schools care about is the result you send and the rest of your application.
+
+An example retake plan
+
+Say a ninth grader scores Verbal 700, Quantitative 740 and Reading 640, with many wrong answers on inference questions and a few blanks at the end of reading. A five-week plan might be:
+
+Weeks 1–2: two reading sets a day of four to five passages each, focusing on inference, tone and "the author would most likely agree" questions. Review every miss by asking which words in the passage prove the right answer.
+
+Week 3: timed reading sections at full length to fix pacing, about 4–5 minutes a passage. Daily vocabulary continues.
+
+Week 4: one full timed test; adjust the plan if reading has moved and verbal now lags.
+
+Week 5: one more full test early, then light review and rest.
+
+Moving one weak section by 40–60 scaled points is realistic with this kind of focus, and on the total it can mean a jump of several percentile points.
+
+Practical checklist before you register again
+
+Check the current retake limits for the format you want.
+
+Check each school's deadline and score-sending policy.
+
+Pick a date four to six weeks away that still meets your earliest deadline.
+
+Plan weekly study around your score report's weakest areas.
+
+Book a full timed practice test for the weekend before the new date.
+
+FAQ:
+Q: How many times can you take the SSAT?
+A: Middle and Upper Level students can take the SSAT more than once in a testing year. Each format (paper, test centre, at home) has its own limit; check the current policy on the official SSAT site when you register.
+Q: Do schools see all of your SSAT scores?
+A: Usually you choose which scores to send to each school. Some schools ask for all scores, so check each school’s policy.
+Q: Does the SSAT superscore?
+A: The SSAT does not combine your best sections from different dates into a new total. Some schools look at your best section scores across attempts; ask each school how it reads multiple results.
+Q: Do SSAT scores go up on a retake?
+A: Often, especially when the first score was lower and the student studies the weakest section in between. Students near the top see smaller changes.
+Q: How long should I wait to retake the SSAT?
+A: Four to six weeks gives time to improve a weak area while keeping momentum, as long as the new date still meets your schools’ deadlines.

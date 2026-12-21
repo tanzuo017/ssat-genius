@@ -8,7 +8,9 @@
 // Re-run after changing the homepage, the SSAT page, or the copy below.
 const fs = require('fs'), vm = require('vm'), path = require('path');
 const ROOT = path.join(__dirname, '..');
-const SITE = 'https://tanzuo017.github.io/ssat-genius/';   // change this if you move to your own domain
+// The site's address. When you move to your own domain, build with: SITE_URL=https://yourdomain.com/ node seo/build.js
+// (or change the default here), and see seo/README-seo.md for the rest of the checklist.
+const SITE = (process.env.SITE_URL || 'https://tanzuo017.github.io/ssat-genius/').replace(/\/?$/, '/');
 const TODAY = new Date().toISOString().slice(0, 10);
 const read = f => fs.readFileSync(path.join(ROOT, f), 'utf8');
 const write = (f, s) => { fs.mkdirSync(path.dirname(path.join(ROOT, f)), { recursive: true }); fs.writeFileSync(path.join(ROOT, f), s); console.log('wrote', f, s.length); };
@@ -69,7 +71,7 @@ const head = ({ title, desc, slug, up, graph, type, extra }) => `<!doctype html>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Host+Grotesk:wght@300;400;500;600&display=swap">
-<link rel="stylesheet" href="${up}site.css?v=62">
+<link rel="stylesheet" href="${up}site.css?v=65">
 ${ld({ '@context': 'https://schema.org', '@graph': graph })}
 </head>`;
 const tail = up => `<script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
@@ -290,7 +292,7 @@ write('blog/index.html', head({
   <section class="a-hero"><h1>SSAT blog</h1>
   <p class="lede">Short, accurate guides to the SSAT, from what is on the test to how to answer each question type.</p>
   ${topics('../', '')}</section>
-  <section class="start-here"><h2>Start here</h2><div class="bcards">${['what-is-the-ssat', 'how-to-study-for-the-ssat', 'how-the-ssat-is-scored'].map(s => card(BY_SLUG[s], '../')).join('')}</div></section>
+  <section class="start-here"><h2>Start here</h2><div class="bcards">${['what-is-the-ssat', 'what-is-a-good-ssat-score', 'how-long-to-study-for-the-ssat', 'ssat-vs-isee'].map(s => card(BY_SLUG[s], '../')).join('')}</div></section>
   ${Object.entries(CATS).map(([k, c]) => `<section id="t-${k}"><h2><a href="${k}/">${esc(c.name)}</a></h2><p class="muted">${esc(c.blurb)}</p><div class="bcards">${inCat(k).map(p => card(p, '../')).join('')}</div></section>`).join('\n  ')}
   <section class="a-cta"><h2>Put it into practice on a full Upper Level test.</h2><p><a class="pbtn go" href="../#home">Start free</a> <span class="muted">${SIGNUP_SHORT}</span></p></section>`));
 
@@ -310,6 +312,35 @@ Object.entries(CATS).forEach(([k, c]) => {
   <section class="a-cta"><h2>Try it on a full Upper Level test.</h2><p><a class="pbtn go" href="../../#home">Start free</a></p></section>`));
 });
 
+// Calls to action inside each post, by topic: one SSAT Genius tool that fits the post, placed before the
+// third heading, plus a short list of other reputable practice sources before the FAQ.
+const CTA = {
+  test: ['Try the real format, free.', 'Take a full Upper Level practice test with the same sections, order, timing and breaks.', '#home', 'Start a free test'],
+  scores: ['Find out where you stand.', 'Take a full practice test and get an estimated scaled score and percentile for your grade.', '#home', 'Get my estimated score'],
+  registering: ['Testing on a computer?', 'Rehearse on a screen laid out like the Prometric computer-based test, with the timer, flags and review grid.', 'prometric-ssat-practice/', 'See the test screen'],
+  study: ['Start with a diagnostic.', 'One full timed test shows which section to work on first. Free, no sign-up.', '#home', 'Take a diagnostic test'],
+  verbal: ['Build vocabulary the fast way.', '760 SSAT words in 95 groups of eight, with roots and mixed checkpoints that bring older words back.', '#words', 'Learn words free'],
+  reading: ['Practise reading under time.', 'Full reading sections with explanations for every answer, on the computer-based test screen.', '#home', 'Start a free test'],
+  maths: ['Practise maths by pattern.', 'Upper Level maths sorted into 68 patterns, each practised until it is quick and right.', '#patterns', 'Practise maths patterns'],
+  essay: ['Practise the full test, essay included.', 'Every SSAT Genius test opens with a 25-minute writing sample, just like the real one.', '#home', 'Start a free test'],
+  practice: ['Ready to practise?', 'Five full-length Upper Level tests, free forever.', '#home', 'Start free']
+};
+const OFFICIAL = ['ssat.org: the official SSAT site', 'https://www.ssat.org/', 'Registration, dates, fees, score reports and the test makers\' own Official Guide and practice tests.'];
+const MORE = {
+  test: [OFFICIAL, ['ERB: the ISEE', 'https://www.erblearn.org/', 'Official ISEE information and practice, if your schools accept both tests.'], ['Khan Academy maths', 'https://www.khanacademy.org/math', 'Free lessons for the maths the SSAT tests.']],
+  scores: [OFFICIAL, ['CommonLit', 'https://www.commonlit.org/', 'Free reading practice, often the section with most room to grow at the top.']],
+  registering: [OFFICIAL, ['Prometric', 'https://www.prometric.com/', 'Test centre locations and what to expect at a centre.']],
+  study: [OFFICIAL, ['Khan Academy maths', 'https://www.khanacademy.org/math', 'Free lessons for pre-algebra, algebra 1 and geometry, the maths the SSAT tests.'], ['CommonLit', 'https://www.commonlit.org/', 'Free reading passages with questions, good for building reading stamina.']],
+  verbal: [['Merriam-Webster', 'https://www.merriam-webster.com/', 'Definitions with example sentences; check the word history for roots.'], ['Etymonline', 'https://www.etymonline.com/', 'Where words come from, the quickest way to look up a root.'], OFFICIAL],
+  reading: [['CommonLit', 'https://www.commonlit.org/', 'Free fiction, poetry and non-fiction passages with comprehension questions.'], ['Project Gutenberg', 'https://www.gutenberg.org/', 'Free classic fiction and essays, close to the older literary passages on the SSAT.'], OFFICIAL],
+  maths: [['Khan Academy maths', 'https://www.khanacademy.org/math', 'Free lessons and practice for pre-algebra, algebra 1 and geometry.'], OFFICIAL],
+  essay: [['Purdue OWL', 'https://owl.purdue.edu/', 'Free, reliable guides to essay structure, grammar and punctuation.'], OFFICIAL],
+  practice: [OFFICIAL]
+};
+const ctaBox = (c, up) => { const [h, t, href, btn] = CTA[c]; return `<aside class="a-cta in-post"><b>${esc(h)}</b> ${esc(t)} <a class="pbtn go" href="${up}${href}">${esc(btn)}</a></aside>`; };
+const withCta = (body, c, up) => { let n = 0; return body.replace(/<h2>/g, m => (++n === 3 ? ctaBox(c, up) + '\n' : '') + m); };
+const moreBox = c => `<section class="more-src"><h2>Other good practice sources</h2><ul>${MORE[c].map(([n, u, d]) => `<li><a href="${u}" rel="noopener">${esc(n)}</a>: ${esc(d)}</li>`).join('')}</ul><p class="muted">SSAT Genius is not affiliated with these sites. We link to them because they are free or official and reliable.</p></section>`;
+
 // the posts
 POSTS.forEach((p, i) => {
   const up = '../../', c = CATS[p.cat], wc = words(p.body);
@@ -328,11 +359,12 @@ POSTS.forEach((p, i) => {
   <header class="a-hero post-head"><h1>${esc(p.title)}</h1>
   <p class="byline">By <b>Tanzim</b>, founder of SSAT Genius · <time datetime="${p.updated || p.date}">${p.updated ? 'Updated' : 'Published'} ${nice(p.updated || p.date)}</time> · ${Math.max(2, Math.round(wc / 200))} min read</p></header>
   <div class="answer keys"><b>Key points</b><ul>${p.keys.map(k => `<li>${k.replace(/&(?!\w+;)/g, '&amp;')}</li>`).join('')}</ul></div>
-  <div class="post-body">${p.body}</div>
+  <div class="post-body">${withCta(p.body, p.cat, up)}</div>
+  ${moreBox(p.cat)}
   <section id="q-faq"><h2>Frequently asked questions</h2>
     ${p.faq.map(([q, a]) => `<details class="qa"><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('\n    ')}
   </section>
-  <p class="note src">Facts checked against the <i>SSAT Prep Guide</i> by Test Innovators (used with permission) and <a href="https://www.ssat.org">ssat.org</a>. Dates, fees and retake rules change each season, so confirm them on ssat.org before you register. Examples are our own. SSAT is a registered trademark of The Enrollment Management Association; SSAT Genius is unofficial practice and is not affiliated with EMA or Prometric.</p>
+  <p class="note src">Facts checked against ${p.both ? 'the <i>SSAT Prep Guide</i> by Test Innovators (used with permission), the SSATB\'s <i>Official Guide to the Upper Level SSAT</i>, Peterson\'s <i>Master the SSAT &amp; ISEE</i>,' : p.books ? 'the SSATB\'s <i>Official Guide to the Upper Level SSAT</i>, Peterson\'s <i>Master the SSAT &amp; ISEE</i>,' : 'the <i>SSAT Prep Guide</i> by Test Innovators (used with permission)'} and <a href="https://www.ssat.org">ssat.org</a>. Dates, fees and retake rules change each season, so confirm them on ssat.org before you register. Examples are our own. SSAT is a registered trademark of The Enrollment Management Association; SSAT Genius is unofficial practice and is not affiliated with EMA or Prometric.</p>
   </article>
   <section class="a-cta"><h2>Try it on a full Upper Level test.</h2><p><a class="pbtn go" href="${up}#home">Start free</a> <span class="muted">5 full tests on a Prometric-style screen. Free forever.</span></p></section>
   <section class="related"><h2>Keep reading</h2><div class="bcards">${p.related.map(s => card(BY_SLUG[s], up)).join('')}</div></section>
@@ -357,10 +389,15 @@ ${POSTS.map(p => `<item><title>${esc(p.title)}</title><link>${SITE}blog/${p.slug
 const urls = ['', 'free-ssat-practice-test/', 'prometric-ssat-practice/', 'blog/', ...Object.keys(CATS).map(c => `blog/${c}/`), ...POSTS.map(p => `blog/${p.slug}/`)];
 write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-${urls.map((u, i) => `  <url><loc>${SITE}${u}</loc><lastmod>${TODAY}</lastmod><priority>${i ? '0.8' : '1.0'}</priority></url>`).join('\n')}
+${urls.map((u, i) => { const p = BY_SLUG[u.replace(/^blog\/|\/$/g, '')]; return `  <url><loc>${SITE}${u}</loc><lastmod>${p && u.startsWith('blog/') ? (p.updated || p.date) : TODAY}</lastmod><priority>${i ? '0.8' : '1.0'}</priority></url>`; }).join('\n')}
 </urlset>
 `);
-write('robots.txt', `User-agent: *\nAllow: /\n\nSitemap: ${SITE}sitemap.xml\n`);
+// Search engines and AI answer engines are welcome: they are how families find free practice.
+write('robots.txt', `User-agent: *\nAllow: /\n\n# AI search and answer engines (allowed by the rule above; named so the intent is clear)\n${['Googlebot', 'Bingbot', 'OAI-SearchBot', 'ChatGPT-User', 'GPTBot', 'ClaudeBot', 'Claude-SearchBot', 'PerplexityBot', 'Google-Extended', 'Applebot'].map(b => `User-agent: ${b}\nAllow: /`).join('\n\n')}\n\nSitemap: ${SITE}sitemap.xml\n`);
+// llms-full.txt: every post as plain text, for AI tools that read a site in one go.
+const plain = h => h.replace(/<\/(p|li|h2|h3|tr)>/g, '\n').replace(/<(td|th)>/g, ' | ').replace(/<[^>]+>/g, '').replace(/&amp;/g, '&').replace(/&nbsp;/g, ' ').replace(/\n{3,}/g, '\n\n').trim();
+write('llms-full.txt', `# SSAT Genius: the full blog\n\n> Free, unofficial Upper Level SSAT practice at ${SITE}. Below is every guide on the blog as plain text. Facts come from the SSAT's official guide, Peterson's and ssat.org; score tables are SSAT Genius estimates. Not affiliated with EMA, the SSAT or Prometric.\n\n` +
+  POSTS.map(p => `## ${p.title}\nURL: ${SITE}blog/${p.slug}/\nUpdated: ${p.updated || p.date}\n\nKey points:\n${p.keys.map(k => '- ' + k).join('\n')}\n\n${plain(p.body)}\n\nFAQ:\n${p.faq.map(([q, a]) => `Q: ${q}\nA: ${a}`).join('\n')}`).join('\n\n---\n\n') + '\n');
 write('llms.txt', `# SSAT Genius
 
 > Free, unofficial Upper Level SSAT practice: 5 full-length practice tests on a Prometric-style computer-based test screen, with scoring, estimated percentiles and explanations. Free forever; ${GOOGLE ? 'no sign-up needed (a Google account is used only to save progress).' : 'sign-up needs only an email.'} Not affiliated with The Enrollment Management Association (EMA), the SSAT or Prometric.
@@ -383,6 +420,6 @@ Key facts:
 - [Prometric SSAT practice](${SITE}prometric-ssat-practice/): how the computer-based SSAT works and how SSAT Genius copies its screen
 - [SSAT blog](${SITE}blog/): guides to the SSAT, by topic
 
-## Blog posts
+## Full text\n- [All blog guides as plain text](${SITE}llms-full.txt): every post in one file, with key points and FAQs\n\n## Blog posts
 ${POSTS.map(p => `- [${p.title}](${SITE}blog/${p.slug}/): ${p.desc}`).join('\n')}
 `);

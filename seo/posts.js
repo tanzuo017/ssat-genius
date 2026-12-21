@@ -577,4 +577,12 @@ const POSTS = [
 }
 ];
 
+// Longer versions of the posts above (extra sections and FAQs), updated 22 Dec 2026.
+const MORE_3 = require('./posts-expand-3.js');
+const MORE_SECTIONS = { ...require('./posts-expand.js'), ...require('./posts-expand-2.js') };
+POSTS.forEach(p => { const e = MORE_SECTIONS[p.slug]; if (e) { p.body += e.more + (MORE_3[p.slug] || ''); p.faq = [...p.faq, ...e.faq]; p.updated = '2026-12-22'; p.both = true; } });
+
+// The most-asked SSAT questions, written to length (see seo/README-seo.md).
+POSTS.push(...[...require('./posts-questions.js'), ...require('./posts-questions-2.js')].map(p => ({ ...p, books: true })));
+
 module.exports = { CATS, POSTS };

@@ -682,3 +682,10 @@ html.vx-open{overflow:hidden}
 
 /* long-sitting credit line */
 .vb-grind{border-left:3px solid #e8b931;background:#fff8e1;padding:10px 14px;border-radius:6px;margin:0 0 14px;font-size:15px;line-height:1.45;text-align:left}
+
+/* blog: in-post call to action and other sources */
+.a-cta.in-post{display:block;border:1px solid var(--ink);border-radius:8px;padding:16px 18px;margin:28px 0;line-height:1.5}
+.a-cta.in-post .pbtn{display:inline-block;margin-left:6px;width:auto;margin-top:8px}
+.more-src{margin:36px 0 8px}
+.more-src ul{padding-left:20px}
+.more-src li{margin:6px 0}
