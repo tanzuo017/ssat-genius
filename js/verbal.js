@@ -307,19 +307,14 @@
     let work = s.items.filter(x => { const r = rec(s.kind, x.id); return r.lvl === 0 || due(r); });
     const practice = !CP && !work.length;
     if (practice) work = s.items.slice();
-    // Learning a word: pick, then type. A review: pick only.
-    const items = CP ? mix(s) : (W ? shuffle(work.slice()) : work).map(x => { const r = rec(s.kind, x.id); return { x, steps: !W || practice || due(r) ? ['pick'] : ['pick', 'type'], i: 0, misses: 0, slow: 0 }; });
-    // Late in a long sitting, a group also brings back a few words learned earlier in it, before they fade.
-    const S = Study(), sit = S ? S.sitNow() : {};
-    if (W && !practice && sit.long) {
-      const since = Date.now() - sit.mins * 60e3, mine = new Set(s.items.map(x => x.id));
-      const back = shuffle(words().flatMap(g => g.items).filter(x => { const r = rec('words', x.id); return !mine.has(x.id) && r.lvl >= 1 && (r.t1 || 0) >= since && (r.mxat || 0) < (r.t1 || 0); }));
-      back.slice(0, sit.veryLong ? 4 : 2).forEach((x, k) => items.splice(Math.min(items.length, 3 + k * 3), 0, { x, steps: ['pick'], i: 0, misses: 0, slow: 0, back: true }));
-    }
+    // Learning sets are kept short: one pick per word. Typing the word is added only for a word you missed or
+    // were slow on. Checkpoints keep their full length, and they bring back slow, tired and oldest words first,
+    // so long sittings get more mixed review there rather than longer learning sets.
+    const items = CP ? mix(s) : (W ? shuffle(work.slice()) : work).map(x => ({ x, steps: ['pick'], i: 0, misses: 0, slow: 0 }));
     const total = items.reduce((a, it) => a + it.steps.length, 0);
     let queue = items.slice(), cur = null, locked2 = false, t0 = 0, timer = 0, streak = 0, best = 0, clean = 0;
     const was = status(s).mastered;
-    const prog = () => { el.querySelector('[data-prog]').style.width = items.reduce((a, it) => a + it.i, 0) / total * 100 + '%'; };
+    const prog = () => { el.querySelector("[data-prog]").style.width = items.reduce((a, it) => a + it.i, 0) / items.reduce((a, it) => a + it.steps.length, 0) * 100 + "%"; };
     const later = k => queue.splice(Math.min(queue.length, k), 0, cur);
 
     function render() {
@@ -409,7 +404,9 @@
         later(3); Tone.wrong(); body.classList.remove('shake'); void body.offsetWidth; body.classList.add('shake');
       } else if (r === 'slow') { streak = 0; cur.slow++; later(2); Store.save(); Tone.almost(); }
       else {
-        streak++; best = Math.max(best, streak); cur.i++;
+        streak++; best = Math.max(best, streak);
+        if (W && !practice && pace === 'slow' && cur.steps.length === 1) cur.steps.push('type');   // hesitated: type it once to fix it
+        cur.i++;
         if (cur.i >= cur.steps.length) { if (!cur.misses && !cur.slow) clean++;
           // Sorting alone doesn't earn a tick; it only gives back one lost to a miss just now.
           if (!CP || cur.steps[0] === 'ssat' || cur.misses) { score(CP ? 'words' : s.kind, id, true); if (W || CP) Pages.markWord(id, true); } }
