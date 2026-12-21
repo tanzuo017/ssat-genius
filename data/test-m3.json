@@ -1,0 +1,4477 @@
+{
+ "id": "M3",
+ "title": "Test 5",
+ "date": "",
+ "full_sitting": true,
+ "maths_level": "top",
+ "sections": [
+  {
+   "id": "M3-W",
+   "order": 1,
+   "kind": "writing",
+   "title": "Writing Sample",
+   "minutes": 25,
+   "scored": false,
+   "option_a": "What do you hope to bring to a new school, and what do you hope to find there?",
+   "option_b": "Can one person really make a difference? Use examples to support your view."
+  },
+  {
+   "id": "M3-B1",
+   "order": null,
+   "kind": "break",
+   "title": "Scheduled break",
+   "minutes": 10
+  },
+  {
+   "id": "M3-Q1",
+   "order": 2,
+   "kind": "quantitative",
+   "title": "Quantitative 1",
+   "minutes": 30,
+   "scored": true,
+   "questions": [
+    {
+     "type": "maths",
+     "stem_html": "The average of −10, 6, 0, −3, and 22 is",
+     "figure_html": null,
+     "figure_note": null,
+     "choices_html": [
+      "4",
+      "3",
+      "2",
+      "−3",
+      "−6"
+     ],
+     "answer": "B",
+     "solution_html": "Sum: −10 + 6 + 0 − 3 + 22 = 15. Divide by 5: 3.",
+     "skill": "Mean, median, mode, range",
+     "area": "Data analysis",
+     "pattern": "E1",
+     "difficulty": 1,
+     "source": "Peterson's Master the SSAT & ISEE",
+     "srcref": "P2Q1-18",
+     "id": "M3-Q1-1",
+     "number": 1
+    },
+    {
+     "type": "maths",
+     "stem_html": "0.10101 ÷ 10 is equivalent to",
+     "figure_html": null,
+     "figure_note": null,
+     "choices_html": [
+      "0.0010101",
+      "0.0100",
+      "0.010101",
+      "0.1001",
+      "1.0101"
+     ],
+     "answer": "C",
+     "solution_html": "Dividing by 10 moves the decimal point one place left: 0.010101.",
+     "skill": "Arithmetic",
+     "area": "Numbers and operations",
+     "pattern": "H1",
+     "difficulty": 1,
+     "source": "Peterson's Master the SSAT & ISEE",
+     "srcref": "P2Q1-20",
+     "id": "M3-Q1-2",
+     "number": 2
+    },
+    {
+     "type": "maths",
+     "stem_html": "0.0515 × 100 is equivalent to",
+     "figure_html": null,
+     "figure_note": null,
+     "choices_html": [
+      "5150 ÷ 100",
+      "5.15 × 10",
+      "0.00515 × 1000",
+      "510,000 ÷ 10",
+      "5150 ÷ 10,000"
+     ],
+     "answer": "C",
+     "solution_html": "0.0515 × 100 = 5.15. Only 0.00515 × 1000 also equals 5.15.",
+     "skill": "Arithmetic",
+     "area": "Numbers and operations",
+     "pattern": "H1",
+     "difficulty": 2,
+     "source": "Peterson's Master the SSAT & ISEE",
+     "srcref": "P3Q1-19",
+     "id": "M3-Q1-3",
+     "number": 3
+    },
+    {
+     "type": "maths",
+     "stem_html": "45 is to _____ as 90 is to 0.45.",
+     "figure_html": null,
+     "figure_note": null,
+     "choices_html": [
+      "0.225",
+      "0.900",
+      "4.50",
+      "9.00",
+      "22.5"
+     ],
+     "answer": "A",
+     "solution_html": "The second number is 200 times smaller than the first (90 ÷ 0.45 = 200). 45 ÷ 200 = 0.225.",
+     "skill": "Rates, ratios and percentages",
+     "area": "Numbers and operations",
+     "pattern": "B4",
+     "difficulty": 2,
+     "source": "Peterson's Master the SSAT & ISEE",
+     "srcref": "P3Q1-21",
+     "id": "M3-Q1-4",
+     "number": 4
+    },
+    {
+     "id": "M3-Q1-5",
+     "number": 5,
+     "type": "maths",
+     "stem_html": "Points A, B, and C lie on the same line. If AB = 8 and BC = 5, what is the length of AC?",
+     "figure_html": null,
+     "figure_note": null,
+     "choices_html": [
+      "3",
+      "13",
+      "5",
+      "8",
+      "It cannot be determined from the information given."
+     ],
+     "answer": "E",
+     "solution_html": "C could be beyond B (AC = 13) or between A and B (AC = 3). No figure is given, so you can’t tell.",
+     "skill": "Logic puzzles",
+     "area": "Reasoning",
+     "pattern": "H5",
+     "difficulty": 2,
+     "src": "T9-Q1-12",
+     "source": "SSAT Genius"
+    },
+    {
+     "id": "M3-Q1-6",
+     "number": 6,
+     "type": "maths",
+     "stem_html": "What is the ratio of 3 hours to 40 minutes, in simplest form?",
+     "figure_html": null,
+     "figure_note": null,
+     "choices_html": [
+      "18:6",
+      "8:2",
+      "3:40",
+      "2:9",
+      "9:2"
+     ],
+     "answer": "E",
+     "solution_html": "Use the same unit: 180:40 = 9:2.",
+     "skill": "Rates, ratios and percentages",
+     "area": "Algebra",
+     "pattern": "B3",
+     "difficulty": 2,
+     "src": "T9-Q1-13",
+     "source": "SSAT Genius"
+    },
+    {
+     "id": "M3-Q1-7",
+     "number": 7,
+     "type": "maths",
+     "stem_html": "If 40% of a number is 36, what is 75% of the same number?",
+     "figure_html": null,
+     "figure_note": null,
+     "choices_html": [
+      "67.5",
+      "71",
+      "76.5",
+      "90",
+      "135"
+     ],
+     "answer": "A",
+     "solution_html": "Scale directly: 36 × <span class=\"f\"><span>75</span><span>40</span></span> = 67.5.",
+     "skill": "Rates, ratios and percentages",
+     "area": "Algebra",
+     "pattern": "B2",
+     "difficulty": 2,
+     "src": "T9-Q1-14",
+     "source": "SSAT Genius"
+    },
+    {
+     "type": "maths",
+     "stem_html": "Four games drew an average of 36,500 people per game. If the attendance at the first three games was 32,000, 35,500, and 38,000, how many people attended the fourth game?",
+     "figure_html": null,
+     "figure_note": null,
+     "choices_html": [
+      "36,500",
+      "37,000",
+      "39,000",
+      "40,500",
+      "43,000"
+     ],
+     "answer": "D",
+     "solution_html": "Total = 4 × 36,500 = 146,000. The first three add to 105,500, so the fourth is 40,500.",
+     "skill": "Mean, median, mode, range",
+     "area": "Data analysis",
+     "pattern": "A2",
+     "difficulty": 2,
+     "source": "Peterson's Master the SSAT & ISEE",
+     "srcref": "P3Q1-25",
+     "id": "M3-Q1-8",
+     "number": 8
+    },
+    {
+     "id": "M3-Q1-9",
+     "number": 9,
+     "type": "maths",
+     "stem_html": "Two fair number cubes, each with faces numbered 1 to 6, are rolled. What is the probability that the sum is 9?",
+     "figure_html": null,
+     "figure_note": null,
+     "choices_html": [
+      "<span class=\"f\"><span>1</span><span>36</span></span>",
+      "<span class=\"f\"><span>1</span><span>12</span></span>",
+      "<span class=\"f\"><span>1</span><span>9</span></span>",
+      "<span class=\"f\"><span>1</span><span>6</span></span>",
+      "<span class=\"f\"><span>1</span><span>4</span></span>"
+     ],
+     "answer": "C",
+     "solution_html": "4 of the 36 outcomes work: 3+6, 4+5, 5+4, 6+3. 4/36 = 1/9.",
+     "skill": "Probability",
+     "area": "Data analysis",
+     "pattern": "E5",
+     "difficulty": 2,
+     "src": "T9-Q1-16",
+     "source": "SSAT Genius"
+    },
+    {
+     "type": "maths",
+     "stem_html": "If a cubic inch of a metal weighs 2 pounds, a cubic foot of the same metal weighs",
+     "figure_html": null,
+     "figure_note": null,
+     "choices_html": [
+      "8 pounds.",
+      "24 pounds.",
+      "96 pounds.",
+      "288 pounds.",
+      "3456 pounds."
+     ],
+     "answer": "E",
+     "solution_html": "A cubic foot is 12 × 12 × 12 = 1728 cubic inches. 1728 × 2 = 3456 pounds.",
+     "skill": "Converting units",
+     "area": "Geometry and measurement",
+     "pattern": "F4",
+     "difficulty": 2,
+     "source": "Peterson's Master the SSAT & ISEE",
+     "srcref": "P2Q2-16",
+     "id": "M3-Q1-10",
+     "number": 10
+    },
+    {
+     "type": "maths",
+     "stem_html": "A micromillimeter is defined as one millionth of a millimeter. A length of 17 micromillimeters may be represented as",
+     "figure_html": null,
+     "figure_note": null,
+     "choices_html": [
+      "0.00017 mm.",
+      "0.000017 mm.",
+      "0.0000017 mm.",
+      "0.00000017 mm.",
+      "0.000000017 mm."
+     ],
+     "answer": "B",
+     "solution_html": "17 millionths = 17 ÷ 1,000,000 = 0.000017 mm.",
+     "skill": "Order of operations",
+     "area": "Numbers and operations",
+     "pattern": "G4",
+     "difficulty": 2,
+     "source": "Peterson's Master the SSAT & ISEE",
+     "srcref": "P2Q2-17",
+     "id": "M3-Q1-11",
+     "number": 11
+    },
+    {
+     "id": "M3-Q1-12",
+     "number": 12,
+     "type": "maths",
+     "stem_html": "Which of the following is equivalent to <i>x</i><sup>2</sup> + 4<i>x</i> − 12?",
+     "figure_html": null,
+     "figure_note": null,
+     "choices_html": [
+      "(<i>x</i> + 1)(<i>x</i> − 12)",
+      "(<i>x</i> − 1)(<i>x</i> + 12)",
+      "(<i>x</i> − 6)(<i>x</i> + 2)",
+      "(<i>x</i> + 6)(<i>x</i> − 2)",
+      "(<i>x</i> − 3)(<i>x</i> + 4)"
+     ],
+     "answer": "D",
+     "solution_html": "Find two numbers that multiply to −12 and add to 4: 6 and −2.",
+     "skill": "Factoring",
+     "area": "Algebra",
+     "pattern": "G6",
+     "difficulty": 2,
+     "src": "T9-Q1-22",
+     "source": "SSAT Genius"
+    },
+    {
+     "id": "M3-Q1-13",
+     "number": 13,
+     "type": "maths",
+     "stem_html": "The table shows the number of pets of each student in a class of 24. What is the median number of pets?",
+     "figure_html": "<table class=\"qt\"><tr><th>Number of pets</th><th>0</th><th>1</th><th>2</th><th>3</th><th>4</th></tr><tr><td>Students</td><td>3</td><td>6</td><td>8</td><td>5</td><td>2</td></tr></table>",
+     "figure_note": null,
+     "choices_html": [
+      "2",
+      "2.5",
+      "3",
+      "4.8",
+      "8"
+     ],
+     "answer": "A",
+     "solution_html": "24 students, so find the average of the 12th and 13th in order. Adding up the counts 3, 9, 17, … lands on 2.",
+     "skill": "Mean, median, mode, range",
+     "area": "Data analysis",
+     "pattern": "E1",
+     "difficulty": 2,
+     "src": "T9-Q1-23",
+     "source": "SSAT Genius"
+    },
+    {
+     "type": "maths",
+     "stem_html": "A carpenter needs four boards, each 2 feet 9 inches long. If wood is sold only by the foot, how many feet must he buy?",
+     "figure_html": null,
+     "figure_note": null,
+     "choices_html": [
+      "9",
+      "10",
+      "11",
+      "12",
+      "13"
+     ],
+     "answer": "C",
+     "solution_html": "4 × 2 ft 9 in = 8 ft 36 in = 11 feet.",
+     "skill": "Converting units",
+     "area": "Geometry and measurement",
+     "pattern": "F1",
+     "difficulty": 2,
+     "source": "Peterson's Master the SSAT & ISEE",
+     "srcref": "P2Q2-19",
+     "id": "M3-Q1-14",
+     "number": 14
+    },
+    {
+     "id": "M3-Q1-15",
+     "number": 15,
+     "type": "maths",
+     "stem_html": "A circle has its center at (0, 0) and passes through (6, 8). Which of the following points is also on the circle?",
+     "figure_html": null,
+     "figure_note": null,
+     "choices_html": [
+      "(10, 10)",
+      "(0, 14)",
+      "(8, 8)",
+      "(7, 7)",
+      "(−10, 0)"
+     ],
+     "answer": "E",
+     "solution_html": "The radius is 10. Only (−10, 0) is also 10 units from (0, 0).",
+     "skill": "Coordinate plane",
+     "area": "Geometry and measurement",
+     "pattern": "D8",
+     "difficulty": 3,
+     "src": "T10-Q2-17",
+     "source": "SSAT Genius"
+    },
+    {
+     "id": "M3-Q1-16",
+     "number": 16,
+     "type": "maths",
+     "stem_html": "If <i>x</i> + <i>y</i> = 11, <i>x</i> + <i>z</i> = 14, and <i>y</i> + <i>z</i> = 19, what is the value of <i>x</i> + <i>y</i> + <i>z</i>?",
+     "figure_html": null,
+     "figure_note": null,
+     "choices_html": [
+      "<span class=\"f\"><span>44</span><span>3</span></span>",
+      "20",
+      "22",
+      "25",
+      "44"
+     ],
+     "answer": "C",
+     "solution_html": "Add all three: 2<i>x</i> + 2<i>y</i> + 2<i>z</i> = 44. Half of that is 22.",
+     "skill": "Linear equations and systems",
+     "area": "Algebra",
+     "pattern": "C1",
+     "difficulty": 3,
+     "src": "T10-Q1-21",
+     "source": "SSAT Genius"
+    },
+    {
+     "id": "M3-Q1-17",
+     "number": 17,
+     "type": "maths",
+     "stem_html": "Two sides of a triangle have lengths 8 and 13. Which of the following could be the perimeter of the triangle?",
+     "figure_html": null,
+     "figure_note": null,
+     "choices_html": [
+      "21",
+      "26",
+      "30",
+      "42",
+      "45"
+     ],
+     "answer": "C",
+     "solution_html": "The third side is between 5 and 21, so the perimeter is between 26 and 42. Only 30 fits.",
+     "skill": "Length and perimeter",
+     "area": "Geometry and measurement",
+     "pattern": "D3",
+     "difficulty": 3,
+     "src": "T10-Q2-20",
+     "source": "SSAT Genius"
+    },
+    {
+     "id": "M3-Q1-18",
+     "number": 18,
+     "type": "maths",
+     "stem_html": "Four cubes, each with edges of 3 inches, are glued together in a row to form a rectangular solid. What is the surface area of the solid, in square inches?",
+     "figure_html": null,
+     "figure_note": null,
+     "choices_html": [
+      "54",
+      "108",
+      "162",
+      "189",
+      "216"
+     ],
+     "answer": "C",
+     "solution_html": "The solid measures 12 by 3 by 3. It shows 18 faces of 9 square inches: 162. Each glued joint hides two faces.",
+     "skill": "Volume and surface area",
+     "area": "Geometry and measurement",
+     "pattern": "D7",
+     "difficulty": 3,
+     "src": "T9-Q1-17",
+     "source": "SSAT Genius"
+    },
+    {
+     "id": "M3-Q1-19",
+     "number": 19,
+     "type": "maths",
+     "stem_html": "A bag holds 3 red marbles and 12 green marbles. How many red marbles must be added so that the probability of choosing a red marble at random becomes <span class=\"f\"><span>2</span><span>5</span></span>?",
+     "figure_html": null,
+     "figure_note": null,
+     "choices_html": [
+      "3",
+      "5",
+      "8",
+      "11",
+      "12"
+     ],
+     "answer": "B",
+     "solution_html": "The 12 green marbles must be <span class=\"f\"><span>3</span><span>5</span></span> of the bag, so the bag holds 20 and 8 are red. Add 8 − 3 = 5.",
+     "skill": "Probability",
+     "area": "Data analysis",
+     "pattern": "E5",
+     "difficulty": 3,
+     "src": "T9-Q1-19",
+     "source": "SSAT Genius"
+    },
+    {
+     "id": "M3-Q1-20",
+     "number": 20,
+     "type": "maths",
+     "stem_html": "If <span class=\"f\"><span>1</span><span><i>x</i></span></span> + <span class=\"f\"><span>1</span><span>3</span></span> = <span class=\"f\"><span>1</span><span>2</span></span>, what is the value of <i>x</i>?",
+     "figure_html": null,
+     "figure_note": null,
+     "choices_html": [
+      "<span class=\"f\"><span>1</span><span>6</span></span>",
+      "<span class=\"f\"><span>6</span><span>5</span></span>",
+      "3",
+      "5",
+      "6"
+     ],
+     "answer": "E",
+     "solution_html": "<span class=\"f\"><span>1</span><span><i>x</i></span></span> = <span class=\"f\"><span>1</span><span>2</span></span> − <span class=\"f\"><span>1</span><span>3</span></span> = <span class=\"f\"><span>1</span><span>6</span></span>, so <i>x</i> = 6.",
+     "skill": "Linear equations and systems",
+     "area": "Algebra",
+     "pattern": "C2",
+     "difficulty": 3,
+     "src": "T9-Q1-20",
+     "source": "SSAT Genius"
+    },
+    {
+     "id": "M3-Q1-21",
+     "number": 21,
+     "type": "maths",
+     "stem_html": "How many liters of water must be added to 20 liters of a 30% salt solution to make a solution that is 20% salt?",
+     "figure_html": null,
+     "figure_note": null,
+     "choices_html": [
+      "30",
+      "20",
+      "15",
+      "10",
+      "6"
+     ],
+     "answer": "D",
+     "solution_html": "Salt stays at 6 liters. 6 ÷ 0.2 = 30 liters in all, so add 10.",
+     "skill": "Rates, ratios and percentages",
+     "area": "Algebra",
+     "pattern": "G13",
+     "difficulty": 4,
+     "src": "T10-Q2-19",
+     "source": "SSAT Genius"
+    },
+    {
+     "id": "M3-Q1-22",
+     "number": 22,
+     "type": "maths",
+     "stem_html": "A club has 8 members. In how many ways can a committee of 3 members be chosen?",
+     "figure_html": null,
+     "figure_note": null,
+     "choices_html": [
+      "512",
+      "336",
+      "64",
+      "56",
+      "24"
+     ],
+     "answer": "D",
+     "solution_html": "8 × 7 × 6 = 336 ordered ways. Order doesn't matter, so divide by 6: 56.",
+     "skill": "Counting",
+     "area": "Data analysis",
+     "pattern": "E3",
+     "difficulty": 4,
+     "src": "T10-Q1-22",
+     "source": "SSAT Genius"
+    },
+    {
+     "id": "M3-Q1-23",
+     "number": 23,
+     "type": "maths",
+     "stem_html": "What is the least number of students in a room that guarantees that at least three of them were born in the same month?",
+     "figure_html": null,
+     "figure_note": null,
+     "choices_html": [
+      "25",
+      "24",
+      "14",
+      "13",
+      "7"
+     ],
+     "answer": "A",
+     "solution_html": "Worst case: 2 in every month, which is 24. One more forces a group of 3: 25.",
+     "skill": "Arithmetic",
+     "area": "Numbers and operations",
+     "pattern": "H4",
+     "difficulty": 4,
+     "src": "T12-Q1-24",
+     "source": "SSAT Genius"
+    },
+    {
+     "id": "M3-Q1-24",
+     "number": 24,
+     "type": "maths",
+     "stem_html": "An operation ▲ is called balanced if <i>a</i> ▲ <i>b</i> = <i>b</i> ▲ a for all numbers a and <i>b</i>. Which of the following is balanced?",
+     "figure_html": null,
+     "figure_note": null,
+     "choices_html": [
+      "<i>a</i> ▲ <i>b</i> = <span class=\"f\"><span>a</span><span><i>b</i></span></span>",
+      "<i>a</i> ▲ <i>b</i> = <i>a</i> − <i>b</i>",
+      "<i>a</i> ▲ <i>b</i> = <i>a</i>²<i>b</i>",
+      "<i>a</i> ▲ <i>b</i> = <i>a</i> + 2<i>b</i>",
+      "<i>a</i> ▲ <i>b</i> = <i>ab</i> + <i>a</i> + <i>b</i>"
+     ],
+     "answer": "E",
+     "solution_html": "Swap a and <i>b</i> in each rule. Only <i>ab</i> + <i>a</i> + <i>b</i> comes out the same.",
+     "skill": "Functions",
+     "area": "Algebra",
+     "pattern": "A6",
+     "difficulty": 4,
+     "src": "T10-Q2-23",
+     "source": "SSAT Genius"
+    },
+    {
+     "id": "M3-Q1-25",
+     "number": 25,
+     "type": "maths",
+     "stem_html": "Three faces of a rectangular box have areas of 6, 10, and 15 square inches. What is the volume of the box, in cubic inches?",
+     "figure_html": null,
+     "figure_note": null,
+     "choices_html": [
+      "25",
+      "30",
+      "31",
+      "62",
+      "900"
+     ],
+     "answer": "B",
+     "solution_html": "The product of the areas is (lwh)² = 900, so the volume is √900 = 30.",
+     "skill": "Volume and surface area",
+     "area": "Geometry and measurement",
+     "pattern": "D7",
+     "difficulty": 4,
+     "src": "T9-Q1-25",
+     "source": "SSAT Genius"
+    }
+   ]
+  },
+  {
+   "id": "M3-R",
+   "order": 3,
+   "kind": "reading",
+   "title": "Reading",
+   "minutes": 40,
+   "scored": true,
+   "passages": [
+    {
+     "id": "M3-R-P1",
+     "genre": "Literary fiction",
+     "credit": "From A Christmas Carol by Charles Dickens, 1843",
+     "is_poem": false,
+     "lines": [
+      {
+       "number": 1,
+       "text": "Oh! But he was a tight-fisted hand at the grind-stone, Scrooge!",
+       "indent": true
+      },
+      {
+       "number": 2,
+       "text": "a squeezing, wrenching, grasping, scraping, clutching, covetous,",
+       "indent": false
+      },
+      {
+       "number": 3,
+       "text": "old sinner! Hard and sharp as flint, from which no steel had",
+       "indent": false
+      },
+      {
+       "number": 4,
+       "text": "ever struck out generous fire; secret, and self-contained, and",
+       "indent": false
+      },
+      {
+       "number": 5,
+       "text": "solitary as an oyster. The cold within him froze his old",
+       "indent": false
+      },
+      {
+       "number": 6,
+       "text": "features, nipped his pointed nose, shrivelled his cheek,",
+       "indent": false
+      },
+      {
+       "number": 7,
+       "text": "stiffened his gait; made his eyes red, his thin lips blue; and",
+       "indent": false
+      },
+      {
+       "number": 8,
+       "text": "spoke out shrewdly in his grating voice. A frosty rime was on",
+       "indent": false
+      },
+      {
+       "number": 9,
+       "text": "his head, and on his eyebrows, and his wiry chin. He carried his",
+       "indent": false
+      },
+      {
+       "number": 10,
+       "text": "own low temperature always about with him; he iced his office in",
+       "indent": false
+      },
+      {
+       "number": 11,
+       "text": "the dog-days; and didn’t thaw it one degree at Christmas.",
+       "indent": false
+      },
+      {
+       "number": 12,
+       "text": "External heat and cold had little influence on Scrooge. No",
+       "indent": true
+      },
+      {
+       "number": 13,
+       "text": "warmth could warm, no wintry weather chill him. No wind that",
+       "indent": false
+      },
+      {
+       "number": 14,
+       "text": "blew was bitterer than he, no falling snow was more intent upon",
+       "indent": false
+      },
+      {
+       "number": 15,
+       "text": "its purpose, no pelting rain less open to entreaty. Foul weather",
+       "indent": false
+      },
+      {
+       "number": 16,
+       "text": "didn’t know where to have him. The heaviest rain, and snow, and",
+       "indent": false
+      },
+      {
+       "number": 17,
+       "text": "hail, and sleet, could boast of the advantage over him in only",
+       "indent": false
+      },
+      {
+       "number": 18,
+       "text": "one respect. They often “came down” handsomely, and Scrooge",
+       "indent": false
+      },
+      {
+       "number": 19,
+       "text": "never did.",
+       "indent": false
+      },
+      {
+       "number": 20,
+       "text": "Nobody ever stopped him in the street to say, with gladsome",
+       "indent": true
+      },
+      {
+       "number": 21,
+       "text": "looks, “My dear Scrooge, how are you? When will you come to see",
+       "indent": false
+      },
+      {
+       "number": 22,
+       "text": "me?” No beggars implored him to bestow a trifle, no children",
+       "indent": false
+      },
+      {
+       "number": 23,
+       "text": "asked him what it was o’clock, no man or woman ever once in all",
+       "indent": false
+      },
+      {
+       "number": 24,
+       "text": "his life inquired the way to such and such a place, of Scrooge.",
+       "indent": false
+      },
+      {
+       "number": 25,
+       "text": "Even the blind men’s dogs appeared to know him; and when they",
+       "indent": false
+      },
+      {
+       "number": 26,
+       "text": "saw him coming on, would tug their owners into doorways and up",
+       "indent": false
+      },
+      {
+       "number": 27,
+       "text": "courts; and then would wag their tails as though they said, “No",
+       "indent": false
+      },
+      {
+       "number": 28,
+       "text": "eye at all is better than an evil eye, dark master!”",
+       "indent": false
+      }
+     ],
+     "questions": [
+      {
+       "id": "M3-R-1",
+       "number": 1,
+       "type": "reading",
+       "stem_html": "The main purpose of the passage is to",
+       "choices_html": [
+        "compare Scrooge with his neighbors",
+        "describe a hard winter",
+        "explain how Scrooge became rich",
+        "praise Scrooge’s self-control",
+        "show how cold and selfish Scrooge is"
+       ],
+       "answer": "E",
+       "solution_html": "Every image, from flint to frost, points to his character.",
+       "skill": "Author's purpose and tone",
+       "src": "T9-R-1",
+       "source": "SSAT Genius"
+      },
+      {
+       "id": "M3-R-2",
+       "number": 2,
+       "type": "reading",
+       "stem_html": "In the context of the passage, “solitary as an oyster” (line 5) suggests that Scrooge",
+       "choices_html": [
+        "lives near the sea",
+        "is silent only at work",
+        "is easily broken",
+        "keeps himself shut away from others",
+        "has something valuable to share"
+       ],
+       "answer": "D",
+       "solution_html": "He is “secret, and self-contained.”",
+       "skill": "Language use",
+       "src": "T9-R-2",
+       "source": "SSAT Genius"
+      },
+      {
+       "id": "M3-R-3",
+       "number": 3,
+       "type": "reading",
+       "stem_html": "The joke that storms “came down” handsomely (line 18) while Scrooge never did means that Scrooge",
+       "choices_html": [
+        "disliked snow",
+        "lived on the ground floor",
+        "never gave generously",
+        "was never ill",
+        "never left his house"
+       ],
+       "answer": "C",
+       "solution_html": "To “come down handsomely” also means to give money freely.",
+       "skill": "Details",
+       "src": "T9-R-3",
+       "source": "SSAT Genius"
+      },
+      {
+       "id": "M3-R-4",
+       "number": 4,
+       "type": "reading",
+       "stem_html": "All of the following are things that nobody did with Scrooge EXCEPT",
+       "choices_html": [
+        "avoid him",
+        "invite him to visit",
+        "ask him the way",
+        "beg from him",
+        "ask him the time"
+       ],
+       "answer": "A",
+       "solution_html": "People and even dogs kept out of his way. The other four never happened.",
+       "skill": "Details",
+       "src": "T9-R-4",
+       "source": "SSAT Genius"
+      },
+      {
+       "id": "M3-R-5",
+       "number": 5,
+       "type": "reading",
+       "stem_html": "The author most likely mentions the blind men’s dogs in line 25 to",
+       "choices_html": [
+        "describe the streets of the city",
+        "show that even animals sensed his nature",
+        "show that Scrooge was losing his sight",
+        "prove that Scrooge feared animals",
+        "suggest that Scrooge was cruel to dogs"
+       ],
+       "answer": "B",
+       "solution_html": "They pulled their owners away as if an “evil eye” were worse than blindness.",
+       "skill": "Author's purpose and tone",
+       "src": "T9-R-5",
+       "source": "SSAT Genius"
+      }
+     ],
+     "src": "T9-R-P1"
+    },
+    {
+     "id": "M3-R-P2",
+     "genre": "Natural science",
+     "credit": "Written for these tests",
+     "is_poem": false,
+     "lines": [
+      {
+       "number": 1,
+       "text": "A hummingbird weighs about as much as a coin, yet for its size",
+       "indent": true
+      },
+      {
+       "number": 2,
+       "text": "it uses more energy than almost any other animal. Its heart may",
+       "indent": false
+      },
+      {
+       "number": 3,
+       "text": "beat more than a thousand times a minute in flight, and it must",
+       "indent": false
+      },
+      {
+       "number": 4,
+       "text": "feed every few minutes through the day to keep its small engine",
+       "indent": false
+      },
+      {
+       "number": 5,
+       "text": "running. If it went on burning fuel at that rate all night, it",
+       "indent": false
+      },
+      {
+       "number": 6,
+       "text": "would starve before morning.",
+       "indent": false
+      },
+      {
+       "number": 7,
+       "text": "Instead, on cold nights, it enters a state called torpor. Its",
+       "indent": true
+      },
+      {
+       "number": 8,
+       "text": "heartbeat slows to a fraction of its normal speed, its",
+       "indent": false
+      },
+      {
+       "number": 9,
+       "text": "temperature falls close to that of the air around it, and it",
+       "indent": false
+      },
+      {
+       "number": 10,
+       "text": "hangs so still that people have taken it for dead. In the high",
+       "indent": false
+      },
+      {
+       "number": 11,
+       "text": "mountains of Peru, scientists who measured sleeping hummingbirds",
+       "indent": false
+      },
+      {
+       "number": 12,
+       "text": "found one whose body had cooled to within a few degrees of",
+       "indent": false
+      },
+      {
+       "number": 13,
+       "text": "freezing, lower than anyone had thought a bird could survive.",
+       "indent": false
+      },
+      {
+       "number": 14,
+       "text": "Torpor is a bargain, and like most bargains it has a price. A",
+       "indent": true
+      },
+      {
+       "number": 15,
+       "text": "bird in this state cannot fly from an owl or a snake, and waking",
+       "indent": false
+      },
+      {
+       "number": 16,
+       "text": "is slow and costly. At dawn it shivers itself warm, which can",
+       "indent": false
+      },
+      {
+       "number": 17,
+       "text": "take twenty minutes or more, and only then can it set off to",
+       "indent": false
+      },
+      {
+       "number": 18,
+       "text": "find breakfast. For this reason many hummingbirds use torpor",
+       "indent": false
+      },
+      {
+       "number": 19,
+       "text": "only when they must. A bird that has fed well may simply sleep.",
+       "indent": false
+      },
+      {
+       "number": 20,
+       "text": "One that has gone to bed hungry shuts itself down, as a careful",
+       "indent": false
+      },
+      {
+       "number": 21,
+       "text": "householder turns off every lamp when the oil is running low.",
+       "indent": false
+      }
+     ],
+     "questions": [
+      {
+       "id": "M3-R-6",
+       "number": 6,
+       "type": "reading",
+       "stem_html": "The passage is mainly about how a hummingbird",
+       "choices_html": [
+        "finds its food",
+        "builds its nest",
+        "chooses its mate",
+        "saves energy at night",
+        "learns to fly"
+       ],
+       "answer": "D",
+       "solution_html": "Torpor is the answer to its high use of energy.",
+       "skill": "Main idea",
+       "src": "T9-R-6",
+       "source": "SSAT Genius"
+      },
+      {
+       "id": "M3-R-7",
+       "number": 7,
+       "type": "reading",
+       "stem_html": "In the context of the passage, “taken it for” (line 10) most nearly means",
+       "choices_html": [
+        "mistaken it for",
+        "cared for it as",
+        "given it to",
+        "carried it to",
+        "stolen it from"
+       ],
+       "answer": "A",
+       "solution_html": "People wrongly thought that the still bird was dead.",
+       "skill": "Language use",
+       "src": "T9-R-7",
+       "source": "SSAT Genius"
+      },
+      {
+       "id": "M3-R-8",
+       "number": 8,
+       "type": "reading",
+       "stem_html": "The author calls torpor “a bargain” (line 14) because it",
+       "choices_html": [
+        "is an agreement between birds",
+        "brings an advantage but also a cost",
+        "never fails",
+        "is cheap",
+        "happens only in markets"
+       ],
+       "answer": "B",
+       "solution_html": "The bird saves energy but “cannot fly from an owl or a snake.”",
+       "skill": "Author's purpose and tone",
+       "src": "T9-R-8",
+       "source": "SSAT Genius"
+      },
+      {
+       "id": "M3-R-9",
+       "number": 9,
+       "type": "reading",
+       "stem_html": "It can be inferred that a hummingbird that has fed well during the day",
+       "choices_html": [
+        "is more likely to be caught",
+        "will wake up more slowly",
+        "is less likely to enter torpor",
+        "will fly all night",
+        "must live in the mountains"
+       ],
+       "answer": "C",
+       "solution_html": "“A bird that has fed well may simply sleep.”",
+       "skill": "Inference",
+       "src": "T9-R-9",
+       "source": "SSAT Genius"
+      },
+      {
+       "id": "M3-R-10",
+       "number": 10,
+       "type": "reading",
+       "stem_html": "The comparison to a householder (line 21) suggests that a hungry hummingbird",
+       "choices_html": [
+        "uses its last energy with care",
+        "wakes others",
+        "lives inside houses",
+        "is afraid of the dark",
+        "collects oil"
+       ],
+       "answer": "A",
+       "solution_html": "Both turn things off when little fuel is left.",
+       "skill": "Language use",
+       "src": "T9-R-10",
+       "source": "SSAT Genius"
+      }
+     ],
+     "src": "T9-R-P2"
+    },
+    {
+     "genre": "Argument",
+     "credit": "Peterson's Master the SSAT & ISEE",
+     "is_poem": false,
+     "lines": [
+      {
+       "text": "The history of modern pollution problems shows that most have resulted from",
+       "indent": false,
+       "number": 1
+      },
+      {
+       "text": "negligence and ignorance. We have an appalling tendency to interfere with nature",
+       "indent": false,
+       "number": 2
+      },
+      {
+       "text": "before all of the possible consequences of our actions have been studied in-depth. We",
+       "indent": false,
+       "number": 3
+      },
+      {
+       "text": "produce and distribute radioactive substances, synthetic chemicals, and many other",
+       "indent": false,
+       "number": 4
+      },
+      {
+       "text": "potent compounds before fully comprehending their effects on living organisms.",
+       "indent": false,
+       "number": 5
+      },
+      {
+       "text": "Our education is dangerously incomplete.",
+       "indent": false,
+       "number": 6
+      },
+      {
+       "text": "It is often argued that the purpose of science is to move into unknown territory,",
+       "indent": true,
+       "number": 7
+      },
+      {
+       "text": "to explore, and to discover. It can be said that similar risks have been taken before,",
+       "indent": false,
+       "number": 8
+      },
+      {
+       "text": "and that these risks are necessary to technological progress.",
+       "indent": false,
+       "number": 9
+      },
+      {
+       "text": "These arguments overlook an important element. In the past, risks taken in the",
+       "indent": true,
+       "number": 10
+      },
+      {
+       "text": "name of scientific progress were restricted to a small place and a brief period of",
+       "indent": false,
+       "number": 11
+      },
+      {
+       "text": "time. The effects of the processes we now strive to master are neither localized nor",
+       "indent": false,
+       "number": 12
+      },
+      {
+       "text": "brief. Air pollution covers vast urban areas. Ocean pollutants have been discovered",
+       "indent": false,
+       "number": 13
+      },
+      {
+       "text": "in nearly every part of the world. Synthetic chemicals spread over huge stretches",
+       "indent": false,
+       "number": 14
+      },
+      {
+       "text": "of forest and farmland may remain in the soil for decades. Radioactive pollutants",
+       "indent": false,
+       "number": 15
+      },
+      {
+       "text": "will be found in the biosphere for generations. The size and persistence of these",
+       "indent": false,
+       "number": 16
+      },
+      {
+       "text": "problems have grown with the expanding power of modern science.",
+       "indent": false,
+       "number": 17
+      },
+      {
+       "text": "One might also argue that the hazards of modern pollutants are small compared",
+       "indent": true,
+       "number": 18
+      },
+      {
+       "text": "to the dangers associated with other human activity. No estimate of the actual",
+       "indent": false,
+       "number": 19
+      },
+      {
+       "text": "harm done by smog, fallout, or chemical residues can obscure the reality that the",
+       "indent": false,
+       "number": 20
+      },
+      {
+       "text": "risks are being taken before being fully understood.",
+       "indent": false,
+       "number": 21
+      },
+      {
+       "text": "The importance of these issues lies in the failure of science to predict and control",
+       "indent": true,
+       "number": 22
+      },
+      {
+       "text": "human intervention into natural processes. The true measure of the danger is rep-",
+       "indent": false,
+       "number": 23
+      },
+      {
+       "text": "resented by the hazards we will encounter if we enter the new age of technology",
+       "indent": false,
+       "number": 24
+      },
+      {
+       "text": "without first evaluating our responsibility to the environment.",
+       "indent": false,
+       "number": 25
+      }
+     ],
+     "questions": [
+      {
+       "type": "reading",
+       "stem_html": "According to the author, the major cause of pollution is the result of",
+       "choices_html": [
+        "designing synthetic chemicals to kill living organisms",
+        "a lack of understanding of the history of technology",
+        "scientists who are too willing to move into unknown territory",
+        "changing our environment before understanding the effects of these changes",
+        "not passing enough laws"
+       ],
+       "answer": "D",
+       "solution_html": "Read carefully the second sentence of the first paragraph.",
+       "skill": "Details",
+       "source": "Peterson's Master the SSAT & ISEE",
+       "id": "M3-R-11",
+       "number": 11
+      },
+      {
+       "type": "reading",
+       "stem_html": "The author believes that the risks taken by modern science are greater than those taken by earlier scientific efforts because",
+       "choices_html": [
+        "the effects may be felt by more people for a longer period of time",
+        "science is progressing faster than ever before",
+        "technology has produced more dangerous chemicals",
+        "the materials used are more dangerous to scientists",
+        "the problems are greater"
+       ],
+       "answer": "A",
+       "solution_html": "You can infer this answer from the third paragraph in which the author states that “The effects of the processes... are neither localized nor brief.”",
+       "skill": "Details",
+       "source": "Peterson's Master the SSAT & ISEE",
+       "id": "M3-R-12",
+       "number": 12
+      },
+      {
+       "type": "reading",
+       "stem_html": "The author apparently believes that the problem of finding solutions to pollution depends on",
+       "choices_html": [
+        "the removal of present hazards to the environment",
+        "the removal of all potential pollutants from their present uses",
+        "overcoming technical difficulties",
+        "the willingness of scientists to understand possible dangers before using new products in the environment",
+        "a new age of science that will repair the faults of our present technology"
+       ],
+       "answer": "D",
+       "solution_html": "This answer can be inferred from the whole tone of the selection. None of the other choices can be supported by the selection.",
+       "skill": "Details",
+       "source": "Peterson's Master the SSAT & ISEE",
+       "id": "M3-R-13",
+       "number": 13
+      },
+      {
+       "type": "reading",
+       "stem_html": "The author seems to feel that the attitude of scientists toward pollution has been",
+       "choices_html": [
+        "naïve",
+        "concerned",
+        "confused",
+        "ignorant",
+        "nonchalant"
+       ],
+       "answer": "E",
+       "solution_html": "Nonchalant means casually indifferent. Negligence and ignorance on the part of scientists certainly implies nonchalance.",
+       "skill": "Author's purpose and tone",
+       "source": "Peterson's Master the SSAT & ISEE",
+       "id": "M3-R-14",
+       "number": 14
+      },
+      {
+       "type": "reading",
+       "stem_html": "The word synthetic (line 4) means",
+       "choices_html": [
+        "new",
+        "unsafe",
+        "polluting",
+        "man-made",
+        "progressive"
+       ],
+       "answer": "D",
+       "solution_html": "Synthetic means not natural or man-made.",
+       "skill": "Language use",
+       "source": "Peterson's Master the SSAT & ISEE",
+       "id": "M3-R-15",
+       "number": 15
+      }
+     ],
+     "source": "Peterson's Master the SSAT & ISEE",
+     "id": "M3-R-P3"
+    },
+    {
+     "id": "M3-R-P4",
+     "genre": "Social studies",
+     "credit": "Written for these tests",
+     "is_poem": false,
+     "lines": [
+      {
+       "number": 1,
+       "text": "In 1854 cholera struck the Soho district of London, and within",
+       "indent": true
+      },
+      {
+       "number": 2,
+       "text": "ten days more than five hundred people were dead. Most doctors",
+       "indent": false
+      },
+      {
+       "number": 3,
+       "text": "blamed “miasma,” or bad air. The streets certainly smelled foul,",
+       "indent": false
+      },
+      {
+       "number": 4,
+       "text": "and the theory seemed sensible. Officials had even begun to",
+       "indent": false
+      },
+      {
+       "number": 5,
+       "text": "spread lime in the gutters to sweeten the air. A physician named",
+       "indent": false
+      },
+      {
+       "number": 6,
+       "text": "John Snow was skeptical. If the disease traveled through the",
+       "indent": false
+      },
+      {
+       "number": 7,
+       "text": "air, he asked, why did it attack the stomach and not the lungs?",
+       "indent": false
+      },
+      {
+       "number": 8,
+       "text": "And why did it strike one house and spare the next?",
+       "indent": false
+      },
+      {
+       "number": 9,
+       "text": "Snow suspected the water. He went from door to door, asking",
+       "indent": true
+      },
+      {
+       "number": 10,
+       "text": "where each victim had drunk, and marked every death on a map.",
+       "indent": false
+      },
+      {
+       "number": 11,
+       "text": "The marks clustered around a single public pump on Broad Street.",
+       "indent": false
+      },
+      {
+       "number": 12,
+       "text": "In houses nearer to another pump, hardly anyone had died. The",
+       "indent": false
+      },
+      {
+       "number": 13,
+       "text": "exceptions were even more persuasive. Workers at a nearby",
+       "indent": false
+      },
+      {
+       "number": 14,
+       "text": "brewery had escaped the illness; they drank beer and had their",
+       "indent": false
+      },
+      {
+       "number": 15,
+       "text": "own well. A woman who lived miles away had died; she had liked",
+       "indent": false
+      },
+      {
+       "number": 16,
+       "text": "the taste of Broad Street water and had a bottle brought to her",
+       "indent": false
+      },
+      {
+       "number": 17,
+       "text": "every day.",
+       "indent": false
+      },
+      {
+       "number": 18,
+       "text": "Snow persuaded local officials to remove the handle of the pump.",
+       "indent": true
+      },
+      {
+       "number": 19,
+       "text": "It was a small act, and by itself it may have saved few lives.",
+       "indent": false
+      },
+      {
+       "number": 20,
+       "text": "The outbreak was already fading by then, and many experts",
+       "indent": false
+      },
+      {
+       "number": 21,
+       "text": "remained unconvinced for years. Snow himself died in 1858,",
+       "indent": false
+      },
+      {
+       "number": 22,
+       "text": "before his idea was widely accepted. But his map had introduced",
+       "indent": false
+      },
+      {
+       "number": 23,
+       "text": "a new way of fighting disease: not by treating one patient at a",
+       "indent": false
+      },
+      {
+       "number": 24,
+       "text": "time, but by asking what all the patients had in common.",
+       "indent": false
+      }
+     ],
+     "questions": [
+      {
+       "id": "M3-R-16",
+       "number": 16,
+       "type": "reading",
+       "stem_html": "The passage is mainly about",
+       "choices_html": [
+        "the history of breweries",
+        "how to build a public pump",
+        "how careful evidence linked a disease to water",
+        "the life of a famous London doctor",
+        "why London’s streets smelled"
+       ],
+       "answer": "C",
+       "solution_html": "Snow’s map and interviews pointed to the pump.",
+       "skill": "Main idea",
+       "src": "T9-R-11",
+       "source": "SSAT Genius"
+      },
+      {
+       "id": "M3-R-17",
+       "number": 17,
+       "type": "reading",
+       "stem_html": "According to the passage, Snow did all of the following EXCEPT",
+       "choices_html": [
+        "question the theory of bad air",
+        "ask where the victims had drunk",
+        "persuade officials to act",
+        "find a cure for cholera",
+        "mark each death on a map"
+       ],
+       "answer": "D",
+       "solution_html": "The passage says he changed how disease is studied, not that he cured it.",
+       "skill": "Details",
+       "src": "T9-R-12",
+       "source": "SSAT Genius"
+      },
+      {
+       "id": "M3-R-18",
+       "number": 18,
+       "type": "reading",
+       "stem_html": "The author most likely mentions the brewery workers (line 14) and the woman who lived miles away because they",
+       "choices_html": [
+        "owned the pump",
+        "were the first to fall ill",
+        "seemed to be exceptions but supported Snow’s idea",
+        "helped Snow draw the map",
+        "proved Snow wrong"
+       ],
+       "answer": "C",
+       "solution_html": "Those who avoided the water lived; a distant woman who drank it died.",
+       "skill": "Author's purpose and tone",
+       "src": "T9-R-13",
+       "source": "SSAT Genius"
+      },
+      {
+       "id": "M3-R-19",
+       "number": 19,
+       "type": "reading",
+       "stem_html": "As used in line 6, “skeptical” most nearly means",
+       "choices_html": [
+        "frightened",
+        "doubtful",
+        "ignorant",
+        "certain",
+        "angry"
+       ],
+       "answer": "B",
+       "solution_html": "He questions the common theory.",
+       "skill": "Language use",
+       "src": "T9-R-14",
+       "source": "SSAT Genius"
+      },
+      {
+       "id": "M3-R-20",
+       "number": 20,
+       "type": "reading",
+       "stem_html": "The author suggests that Snow’s greatest contribution was",
+       "choices_html": [
+        "cleaning the streets",
+        "closing the brewery",
+        "curing cholera",
+        "inventing the water pump",
+        "a new method of studying disease"
+       ],
+       "answer": "E",
+       "solution_html": "The last sentence names “a new way of fighting disease.”",
+       "skill": "Inference",
+       "src": "T9-R-15",
+       "source": "SSAT Genius"
+      }
+     ],
+     "src": "T9-R-P3"
+    },
+    {
+     "id": "M3-R-P5",
+     "genre": "Personal essay",
+     "credit": "Written for these tests",
+     "is_poem": false,
+     "lines": [
+      {
+       "number": 1,
+       "text": "The first rule of beekeeping, according to my uncle, is to move",
+       "indent": true
+      },
+      {
+       "number": 2,
+       "text": "as though you have already forgiven everyone. Bees can read a",
+       "indent": false
+      },
+      {
+       "number": 3,
+       "text": "jerk of the elbow or a held breath. They do not care what you",
+       "indent": false
+      },
+      {
+       "number": 4,
+       "text": "meant.",
+       "indent": false
+      },
+      {
+       "number": 5,
+       "text": "I was not a natural. I was a hurrying sort of child, a slammer",
+       "indent": true
+      },
+      {
+       "number": 6,
+       "text": "of doors. On my first visit to the hives I was stung twice",
+       "indent": false
+      },
+      {
+       "number": 7,
+       "text": "before I had lifted a lid. My uncle, who was working beside me",
+       "indent": false
+      },
+      {
+       "number": 8,
+       "text": "with bare hands, had not been stung at all. He was sixty, and he",
+       "indent": false
+      },
+      {
+       "number": 9,
+       "text": "moved like a man carrying a full bowl of soup. “They’re not",
+       "indent": false
+      },
+      {
+       "number": 10,
+       "text": "angry with you,” he said. “They’re informed by you.”",
+       "indent": false
+      },
+      {
+       "number": 11,
+       "text": "So I learned to slow down: to breathe out before I reached, to",
+       "indent": true
+      },
+      {
+       "number": 12,
+       "text": "set each frame back as if it were asleep. I learned to wait when",
+       "indent": false
+      },
+      {
+       "number": 13,
+       "text": "the humming rose, and to go on when it fell. It took most of a",
+       "indent": false
+      },
+      {
+       "number": 14,
+       "text": "summer. I do not want to pretend that the bees taught me",
+       "indent": false
+      },
+      {
+       "number": 15,
+       "text": "patience in some grand sense, because I was still late, still",
+       "indent": false
+      },
+      {
+       "number": 16,
+       "text": "loud, and still the last to finish my homework. But I discovered",
+       "indent": false
+      },
+      {
+       "number": 17,
+       "text": "that calm was something I could do, like whistling, and not",
+       "indent": false
+      },
+      {
+       "number": 18,
+       "text": "merely something I either had or lacked.",
+       "indent": false
+      },
+      {
+       "number": 19,
+       "text": "I have used it since in dentists’ chairs, in traffic, and in one",
+       "indent": true
+      },
+      {
+       "number": 20,
+       "text": "very long interview. It has not made me a calm person. It has",
+       "indent": false
+      },
+      {
+       "number": 21,
+       "text": "only given me somewhere to stand. Nobody in those rooms knows",
+       "indent": false
+      },
+      {
+       "number": 22,
+       "text": "that I am thinking about bees.",
+       "indent": false
+      }
+     ],
+     "questions": [
+      {
+       "id": "M3-R-21",
+       "number": 21,
+       "type": "reading",
+       "stem_html": "The uncle’s statement “They’re informed by you” means that the bees",
+       "choices_html": [
+        "want to teach her",
+        "recognize her voice",
+        "are angry with her",
+        "know that she is a child",
+        "react to the signals she gives"
+       ],
+       "answer": "E",
+       "solution_html": "Bees respond to movement and breath, not to intentions.",
+       "skill": "Details",
+       "src": "T4-R-26",
+       "source": "SSAT Genius"
+      },
+      {
+       "id": "M3-R-22",
+       "number": 22,
+       "type": "reading",
+       "stem_html": "The narrator most likely calls herself “a slammer of doors” in lines 5–6 because she was",
+       "choices_html": [
+        "a careful worker",
+        "often angry with her uncle",
+        "strong",
+        "hasty and rough by nature",
+        "afraid of bees"
+       ],
+       "answer": "D",
+       "solution_html": "It sits beside “a hurrying sort of child.”",
+       "skill": "Author's purpose and tone",
+       "src": "T4-R-27",
+       "source": "SSAT Genius"
+      },
+      {
+       "id": "M3-R-23",
+       "number": 23,
+       "type": "reading",
+       "stem_html": "The narrator’s most important discovery is that calm",
+       "choices_html": [
+        "must be taught by bees",
+        "is impossible for her",
+        "can be practiced like a skill",
+        "comes only from nature",
+        "is not useful outside beekeeping"
+       ],
+       "answer": "C",
+       "solution_html": "Calm was “something I could do, like whistling.”",
+       "skill": "Inference",
+       "src": "T4-R-28",
+       "source": "SSAT Genius"
+      },
+      {
+       "id": "M3-R-24",
+       "number": 24,
+       "type": "reading",
+       "stem_html": "The tone of the passage is best described as",
+       "choices_html": [
+        "sorrowful",
+        "bitter",
+        "thoughtful and lightly humorous",
+        "boastful",
+        "formal and scientific"
+       ],
+       "answer": "C",
+       "solution_html": "She jokes about herself while making a serious point.",
+       "skill": "Author's purpose and tone",
+       "src": "T4-R-29",
+       "source": "SSAT Genius"
+      },
+      {
+       "id": "M3-R-25",
+       "number": 25,
+       "type": "reading",
+       "stem_html": "The last sentence suggests that the narrator",
+       "choices_html": [
+        "wishes she had become a beekeeper",
+        "has forgotten her uncle",
+        "is bored in interviews",
+        "is afraid that others will laugh",
+        "privately relies on what she learned from the hives"
+       ],
+       "answer": "E",
+       "solution_html": "She uses the calm in other places without telling anyone.",
+       "skill": "Inference",
+       "src": "T4-R-30",
+       "source": "SSAT Genius"
+      }
+     ],
+     "src": "T4-R-P6"
+    },
+    {
+     "id": "M3-R-P6",
+     "genre": "Poetry",
+     "credit": "“We Wear the Mask” by Paul Laurence Dunbar, 1895",
+     "is_poem": true,
+     "lines": [
+      {
+       "number": 1,
+       "text": "We wear the mask that grins and lies,",
+       "indent": false
+      },
+      {
+       "number": 2,
+       "text": "It hides our cheeks and shades our eyes,—",
+       "indent": false
+      },
+      {
+       "number": 3,
+       "text": "This debt we pay to human guile;",
+       "indent": false
+      },
+      {
+       "number": 4,
+       "text": "With torn and bleeding hearts we smile,",
+       "indent": false
+      },
+      {
+       "number": 5,
+       "text": "And mouth with myriad subtleties.",
+       "indent": false
+      },
+      {
+       "number": null,
+       "text": "",
+       "indent": false
+      },
+      {
+       "number": 6,
+       "text": "Why should the world be over-wise,",
+       "indent": false
+      },
+      {
+       "number": 7,
+       "text": "In counting all our tears and sighs?",
+       "indent": false
+      },
+      {
+       "number": 8,
+       "text": "Nay, let them only see us, while",
+       "indent": false
+      },
+      {
+       "number": 9,
+       "text": "We wear the mask.",
+       "indent": false
+      },
+      {
+       "number": null,
+       "text": "",
+       "indent": false
+      },
+      {
+       "number": 10,
+       "text": "We smile, but, O great Christ, our cries",
+       "indent": false
+      },
+      {
+       "number": 11,
+       "text": "To thee from tortured souls arise.",
+       "indent": false
+      },
+      {
+       "number": 12,
+       "text": "We sing, but oh the clay is vile",
+       "indent": false
+      },
+      {
+       "number": 13,
+       "text": "Beneath our feet, and long the mile;",
+       "indent": false
+      },
+      {
+       "number": 14,
+       "text": "But let the world dream otherwise,",
+       "indent": false
+      },
+      {
+       "number": 15,
+       "text": "We wear the mask!",
+       "indent": false
+      }
+     ],
+     "questions": [
+      {
+       "id": "M3-R-26",
+       "number": 26,
+       "type": "reading",
+       "stem_html": "The “mask” in the poem stands for",
+       "choices_html": [
+        "a child’s toy",
+        "a costume for a play",
+        "a way to keep warm",
+        "a thief’s disguise",
+        "a false show of happiness"
+       ],
+       "answer": "E",
+       "solution_html": "It “grins and lies” and hides the wearers’ real faces.",
+       "skill": "Language use",
+       "src": "T9-R-16",
+       "source": "SSAT Genius"
+      },
+      {
+       "id": "M3-R-27",
+       "number": 27,
+       "type": "reading",
+       "stem_html": "In the first stanza, the mask is worn to",
+       "choices_html": [
+        "entertain children",
+        "hide pain",
+        "win a prize",
+        "honor the dead",
+        "frighten enemies"
+       ],
+       "answer": "B",
+       "solution_html": "The wearers smile “with torn and bleeding hearts.”",
+       "skill": "Details",
+       "src": "T9-R-17",
+       "source": "SSAT Genius"
+      },
+      {
+       "id": "M3-R-28",
+       "number": 28,
+       "type": "reading",
+       "stem_html": "In the context of the poem, “guile” (line 3) most nearly means",
+       "choices_html": [
+        "wealth",
+        "anger",
+        "kindness",
+        "trickery",
+        "beauty"
+       ],
+       "answer": "D",
+       "solution_html": "The smile is a debt paid to “human guile,” a kind of deceit.",
+       "skill": "Language use",
+       "src": "T9-R-18",
+       "source": "SSAT Genius"
+      },
+      {
+       "id": "M3-R-29",
+       "number": 29,
+       "type": "reading",
+       "stem_html": "The speaker says the world should not be “over-wise” because",
+       "choices_html": [
+        "it is already kind",
+        "it has too many books",
+        "it will soon end",
+        "it does not deserve to know the truth",
+        "it is wearing a mask too"
+       ],
+       "answer": "D",
+       "solution_html": "“Nay, let them only see us, while we wear the mask.”",
+       "skill": "Author's purpose and tone",
+       "src": "T9-R-19",
+       "source": "SSAT Genius"
+      },
+      {
+       "id": "M3-R-30",
+       "number": 30,
+       "type": "reading",
+       "stem_html": "In the last stanza, the speakers tell the truth only to",
+       "choices_html": [
+        "Christ",
+        "the world",
+        "their children",
+        "the reader",
+        "each other’s enemies"
+       ],
+       "answer": "A",
+       "solution_html": "“We smile, but, O great Christ, our cries to thee from tortured souls arise.”",
+       "skill": "Details",
+       "src": "T9-R-20",
+       "source": "SSAT Genius"
+      }
+     ],
+     "src": "T9-R-P4"
+    },
+    {
+     "id": "M3-R-P7",
+     "genre": "Arts",
+     "credit": "Written for these tests",
+     "is_poem": false,
+     "lines": [
+      {
+       "number": 1,
+       "text": "For centuries nobody knew how the great bells of Europe would",
+       "indent": true
+      },
+      {
+       "number": 2,
+       "text": "sound until it was too late to change them. A bell was cast in a",
+       "indent": false
+      },
+      {
+       "number": 3,
+       "text": "pit, in a single pour of molten bronze, and then left to cool",
+       "indent": false
+      },
+      {
+       "number": 4,
+       "text": "for days. If the mixture was wrong, or the mold was damp, the",
+       "indent": false
+      },
+      {
+       "number": 5,
+       "text": "founders might dig up something that cracked at the first blow.",
+       "indent": false
+      },
+      {
+       "number": 6,
+       "text": "There was nothing to do then but break up the metal and begin",
+       "indent": false
+      },
+      {
+       "number": 7,
+       "text": "again.",
+       "indent": false
+      },
+      {
+       "number": 8,
+       "text": "What they could do was adjust. A bell does not produce one note",
+       "indent": true
+      },
+      {
+       "number": 9,
+       "text": "but several at once: a deep hum, a main tone, and higher ones",
+       "indent": false
+      },
+      {
+       "number": 10,
+       "text": "above. If these disagree, the bell sounds sour. The ear hears",
+       "indent": false
+      },
+      {
+       "number": 11,
+       "text": "the quarrel even when it cannot name it. Around 1640 two",
+       "indent": false
+      },
+      {
+       "number": 12,
+       "text": "brothers in the Netherlands, François and Pieter Hemony, working",
+       "indent": false
+      },
+      {
+       "number": 13,
+       "text": "with a musician named Jacob van Eyck, discovered that by shaving",
+       "indent": false
+      },
+      {
+       "number": 14,
+       "text": "thin rings of metal from the inside of the bell, each at a",
+       "indent": false
+      },
+      {
+       "number": 15,
+       "text": "certain height, they could tune those notes one by one. Their",
+       "indent": false
+      },
+      {
+       "number": 16,
+       "text": "sets of bells were so accurate that people began to play",
+       "indent": false
+      },
+      {
+       "number": 17,
+       "text": "melodies on them. Towns that had been content with a single bell",
+       "indent": false
+      },
+      {
+       "number": 18,
+       "text": "to strike the hours now wanted whole towers of them.",
+       "indent": false
+      },
+      {
+       "number": 19,
+       "text": "After the brothers died, the knowledge was lost. Later founders",
+       "indent": true
+      },
+      {
+       "number": 20,
+       "text": "knew that the Hemonys had tuned their bells but not how, and for",
+       "indent": false
+      },
+      {
+       "number": 21,
+       "text": "some two hundred years new bells were once again a matter of",
+       "indent": false
+      },
+      {
+       "number": 22,
+       "text": "luck. The secret was not recovered until the 1890s, when an",
+       "indent": false
+      },
+      {
+       "number": 23,
+       "text": "English clergyman and a family of founders worked it out again.",
+       "indent": false
+      }
+     ],
+     "questions": [
+      {
+       "id": "M3-R-31",
+       "number": 31,
+       "type": "reading",
+       "stem_html": "The passage is mainly about",
+       "choices_html": [
+        "the life of a Dutch musician",
+        "a method of tuning bells that was found, lost, and found again",
+        "the first melodies played in churches",
+        "how to mix bronze",
+        "why bells crack"
+       ],
+       "answer": "B",
+       "solution_html": "The paragraphs follow the discovery, the loss and the recovery.",
+       "skill": "Main idea",
+       "src": "T9-R-21",
+       "source": "SSAT Genius"
+      },
+      {
+       "id": "M3-R-32",
+       "number": 32,
+       "type": "reading",
+       "stem_html": "A bell sounds “sour” when",
+       "choices_html": [
+        "it is made of bronze",
+        "it is too large",
+        "it cools slowly",
+        "it is struck too hard",
+        "its several notes do not agree"
+       ],
+       "answer": "E",
+       "solution_html": "The passage says the notes “disagree.”",
+       "skill": "Language use",
+       "src": "T9-R-22",
+       "source": "SSAT Genius"
+      },
+      {
+       "id": "M3-R-33",
+       "number": 33,
+       "type": "reading",
+       "stem_html": "The Hemony brothers tuned a bell by",
+       "choices_html": [
+        "making a larger mold",
+        "heating it again",
+        "adding bronze to the rim",
+        "removing metal from the inside",
+        "striking it many times"
+       ],
+       "answer": "D",
+       "solution_html": "They shaved “thin rings of metal from the inside.”",
+       "skill": "Details",
+       "src": "T9-R-23",
+       "source": "SSAT Genius"
+      },
+      {
+       "id": "M3-R-34",
+       "number": 34,
+       "type": "reading",
+       "stem_html": "It can be inferred that the Hemonys",
+       "choices_html": [
+        "did not leave clear instructions for later founders",
+        "hated music",
+        "made only one bell",
+        "worked in the 1890s",
+        "sold their secret"
+       ],
+       "answer": "A",
+       "solution_html": "Later founders “knew that the Hemonys had tuned their bells but not how.”",
+       "skill": "Inference",
+       "src": "T9-R-24",
+       "source": "SSAT Genius"
+      },
+      {
+       "id": "M3-R-35",
+       "number": 35,
+       "type": "reading",
+       "stem_html": "As used in line 16, “accurate” most nearly means",
+       "choices_html": [
+        "loud",
+        "exactly in tune",
+        "honest",
+        "fast",
+        "expensive"
+       ],
+       "answer": "B",
+       "solution_html": "Accuracy here is about the notes of the bells.",
+       "skill": "Language use",
+       "src": "T9-R-25",
+       "source": "SSAT Genius"
+      }
+     ],
+     "src": "T9-R-P5"
+    },
+    {
+     "id": "M3-R-P8",
+     "genre": "Social studies",
+     "credit": "From Roughing It by Mark Twain, 1872",
+     "is_poem": false,
+     "lines": [
+      {
+       "number": 1,
+       "text": "In a little while all interest was taken up in stretching our",
+       "indent": true
+      },
+      {
+       "number": 2,
+       "text": "necks and watching for the “pony-rider”—the fleet messenger who",
+       "indent": false
+      },
+      {
+       "number": 3,
+       "text": "sped across the continent from St. Joe to Sacramento, carrying",
+       "indent": false
+      },
+      {
+       "number": 4,
+       "text": "letters nineteen hundred miles in eight days! Think of that for",
+       "indent": false
+      },
+      {
+       "number": 5,
+       "text": "perishable horse and human flesh and blood to do! The pony-rider",
+       "indent": false
+      },
+      {
+       "number": 6,
+       "text": "was usually a little bit of a man, brimful of spirit and",
+       "indent": false
+      },
+      {
+       "number": 7,
+       "text": "endurance. No matter what time of the day or night his watch",
+       "indent": false
+      },
+      {
+       "number": 8,
+       "text": "came on, and no matter whether it was winter or summer, raining,",
+       "indent": false
+      },
+      {
+       "number": 9,
+       "text": "snowing, hailing, or sleeting, or whether his “beat” was a level",
+       "indent": false
+      },
+      {
+       "number": 10,
+       "text": "straight road or a crazy trail over mountain crags and",
+       "indent": false
+      },
+      {
+       "number": 11,
+       "text": "precipices, he must be always ready to leap into the saddle and",
+       "indent": false
+      },
+      {
+       "number": 12,
+       "text": "be off like the wind! There was no idling-time for a pony-rider",
+       "indent": false
+      },
+      {
+       "number": 13,
+       "text": "on duty. He rode fifty miles without stopping, by daylight,",
+       "indent": false
+      },
+      {
+       "number": 14,
+       "text": "moonlight, starlight, or through the blackness of darkness—just",
+       "indent": false
+      },
+      {
+       "number": 15,
+       "text": "as it happened. He rode a splendid horse that was born for a",
+       "indent": false
+      },
+      {
+       "number": 16,
+       "text": "racer and fed and lodged like a gentleman; kept him at his",
+       "indent": false
+      },
+      {
+       "number": 17,
+       "text": "utmost speed for ten miles, and then, as he came crashing up to",
+       "indent": false
+      },
+      {
+       "number": 18,
+       "text": "the station where stood two men holding fast a fresh, impatient",
+       "indent": false
+      },
+      {
+       "number": 19,
+       "text": "steed, the transfer of rider and mail-bag was made in the",
+       "indent": false
+      },
+      {
+       "number": 20,
+       "text": "twinkling of an eye, and away flew the eager pair and were out",
+       "indent": false
+      },
+      {
+       "number": 21,
+       "text": "of sight before the spectator could get hardly the ghost of a",
+       "indent": false
+      },
+      {
+       "number": 22,
+       "text": "look. Both rider and horse went “flying light.” The rider’s",
+       "indent": false
+      },
+      {
+       "number": 23,
+       "text": "dress was thin, and fitted close; he wore a “round-about,” and a",
+       "indent": false
+      },
+      {
+       "number": 24,
+       "text": "skull-cap, and tucked his pantaloons into his boot-tops like a",
+       "indent": false
+      },
+      {
+       "number": 25,
+       "text": "race-rider.",
+       "indent": false
+      }
+     ],
+     "questions": [
+      {
+       "id": "M3-R-36",
+       "number": 36,
+       "type": "reading",
+       "stem_html": "The passage is mainly about",
+       "choices_html": [
+        "the dangers of crossing a river",
+        "how to train a racehorse",
+        "the speed and endurance of mail riders",
+        "the history of letter writing",
+        "the building of roads in the West"
+       ],
+       "answer": "C",
+       "solution_html": "Every detail describes how the rider kept the mail moving.",
+       "skill": "Main idea",
+       "src": "T8-R-11",
+       "source": "SSAT Genius"
+      },
+      {
+       "id": "M3-R-37",
+       "number": 37,
+       "type": "reading",
+       "stem_html": "The author says “Think of that for perishable horse and human flesh and blood to do!” (lines 4–5) to express",
+       "choices_html": [
+        "boredom",
+        "amazement",
+        "pity",
+        "doubt",
+        "anger"
+       ],
+       "answer": "B",
+       "solution_html": "Nineteen hundred miles in eight days seemed hardly possible.",
+       "skill": "Author's purpose and tone",
+       "src": "T8-R-12",
+       "source": "SSAT Genius"
+      },
+      {
+       "id": "M3-R-38",
+       "number": 38,
+       "type": "reading",
+       "stem_html": "According to the passage, a rider changed horses",
+       "choices_html": [
+        "about every ten miles",
+        "only at night",
+        "every fifty miles",
+        "when the weather was bad",
+        "once a day"
+       ],
+       "answer": "A",
+       "solution_html": "He kept the horse “at his utmost speed for ten miles,” then met a fresh one.",
+       "skill": "Details",
+       "src": "T8-R-13",
+       "source": "SSAT Genius"
+      },
+      {
+       "id": "M3-R-39",
+       "number": 39,
+       "type": "reading",
+       "stem_html": "In the context of the passage, “the twinkling of an eye” (lines 19–20) means",
+       "choices_html": [
+        "a secret sign",
+        "the light of the stars",
+        "a friendly look",
+        "a very short time",
+        "a clear view"
+       ],
+       "answer": "D",
+       "solution_html": "The exchange was finished before a spectator “could get hardly the ghost of a look.”",
+       "skill": "Language use",
+       "src": "T8-R-14",
+       "source": "SSAT Genius"
+      },
+      {
+       "id": "M3-R-40",
+       "number": 40,
+       "type": "reading",
+       "stem_html": "The author mentions the rider’s thin, close-fitting clothes to show that",
+       "choices_html": [
+        "the uniform was uncomfortable",
+        "the riders were poor",
+        "the riders wished to look like gentlemen",
+        "the weather was always warm",
+        "every bit of weight was avoided"
+       ],
+       "answer": "E",
+       "solution_html": "Both horse and rider “went ‘flying light.’”",
+       "skill": "Author's purpose and tone",
+       "src": "T8-R-15",
+       "source": "SSAT Genius"
+      }
+     ],
+     "src": "T8-R-P3"
+    }
+   ]
+  },
+  {
+   "id": "M3-B2",
+   "order": null,
+   "kind": "break",
+   "title": "Scheduled break",
+   "minutes": 10
+  },
+  {
+   "id": "M3-V",
+   "order": 4,
+   "kind": "verbal",
+   "title": "Verbal",
+   "minutes": 30,
+   "scored": true,
+   "questions": [
+    {
+     "id": "M3-V-1",
+     "number": 1,
+     "type": "synonym",
+     "stem_html": "BARREN",
+     "choices_html": [
+      "roomy",
+      "skillful",
+      "heartfelt",
+      "unable to grow crops",
+      "customary"
+     ],
+     "answer": "D",
+     "solution_html": "barren means unable to grow crops",
+     "skill": "Synonyms",
+     "src": "T9-V-1",
+     "source": "SSAT Genius"
+    },
+    {
+     "type": "synonym",
+     "stem_html": "BENIGN",
+     "choices_html": [
+      "gentle",
+      "blessed",
+      "initial",
+      "virulent",
+      "malignant"
+     ],
+     "answer": "A",
+     "solution_html": "BENIGN means good-natured, kindly, or harmless. When applied to a tumor, benign means harmless as opposed to malignant, which implies life-threatening. The Pope faced his audience with a benign smile.",
+     "skill": "Synonyms",
+     "source": "Peterson's Master the SSAT & ISEE",
+     "srcref": "P2-V-24",
+     "id": "M3-V-2",
+     "number": 2
+    },
+    {
+     "id": "M3-V-3",
+     "number": 3,
+     "type": "synonym",
+     "stem_html": "PARADOX",
+     "choices_html": [
+      "storyteller",
+      "contradiction",
+      "monotony",
+      "parallel",
+      "solution"
+     ],
+     "answer": "B",
+     "solution_html": "paradox: statement that seems to contradict itself",
+     "skill": "Synonyms",
+     "src": "T9-V-3",
+     "source": "SSAT Genius"
+    },
+    {
+     "id": "M3-V-4",
+     "number": 4,
+     "type": "synonym",
+     "stem_html": "SINGULAR",
+     "choices_html": [
+      "customary",
+      "wise",
+      "plain",
+      "nonstop",
+      "exceptional"
+     ],
+     "answer": "E",
+     "solution_html": "singular: remarkable, one of a kind",
+     "skill": "Synonyms",
+     "src": "T9-V-4",
+     "source": "SSAT Genius"
+    },
+    {
+     "type": "synonym",
+     "stem_html": "CAUCUS",
+     "choices_html": [
+      "dispersal",
+      "corpse",
+      "meeting",
+      "partnership",
+      "cosmetic"
+     ],
+     "answer": "C",
+     "solution_html": "A CAUCUS is a meeting of people with similar goals, usually a group of people within a larger group. The Congressional Black Caucus meets periodically to discuss minority issues.",
+     "skill": "Synonyms",
+     "source": "Peterson's Master the SSAT & ISEE",
+     "srcref": "P2-V-25",
+     "id": "M3-V-5",
+     "number": 5
+    },
+    {
+     "id": "M3-V-6",
+     "number": 6,
+     "type": "synonym",
+     "stem_html": "SUBSIDIZE",
+     "choices_html": [
+      "sink",
+      "crush",
+      "belittle",
+      "modify",
+      "finance"
+     ],
+     "answer": "E",
+     "solution_html": "subsidize: support with money",
+     "skill": "Synonyms",
+     "src": "T9-V-6",
+     "source": "SSAT Genius"
+    },
+    {
+     "id": "M3-V-7",
+     "number": 7,
+     "type": "synonym",
+     "stem_html": "MANIFEST",
+     "choices_html": [
+      "skillful",
+      "double-edged",
+      "skimpy",
+      "crowded",
+      "obvious"
+     ],
+     "answer": "E",
+     "solution_html": "manifest: clear to see or understand",
+     "skill": "Synonyms",
+     "src": "T9-V-7",
+     "source": "SSAT Genius"
+    },
+    {
+     "type": "synonym",
+     "stem_html": "CHAGRIN",
+     "choices_html": [
+      "delight",
+      "alter",
+      "embarrass",
+      "wreck",
+      "anger"
+     ],
+     "answer": "C",
+     "solution_html": "CHAGRIN is embarrassment or humiliation. The bettor was chagrined that the horse he had praised so loudly came in last.",
+     "skill": "Synonyms",
+     "source": "Peterson's Master the SSAT & ISEE",
+     "srcref": "P2-V-27",
+     "id": "M3-V-8",
+     "number": 8
+    },
+    {
+     "id": "M3-V-9",
+     "number": 9,
+     "type": "synonym",
+     "stem_html": "ARDENT",
+     "choices_html": [
+      "reckless",
+      "passionate",
+      "intimidated",
+      "tightfisted",
+      "sturdy"
+     ],
+     "answer": "B",
+     "solution_html": "ardent means passionate",
+     "skill": "Synonyms",
+     "src": "T9-V-9",
+     "source": "SSAT Genius"
+    },
+    {
+     "id": "M3-V-10",
+     "number": 10,
+     "type": "synonym",
+     "stem_html": "DILEMMA",
+     "choices_html": [
+      "holiday",
+      "predicament",
+      "answer",
+      "fanatic",
+      "aspect"
+     ],
+     "answer": "B",
+     "solution_html": "dilemma: choice between two bad things",
+     "skill": "Synonyms",
+     "src": "T9-V-10",
+     "source": "SSAT Genius"
+    },
+    {
+     "type": "synonym",
+     "stem_html": "VALOR",
+     "choices_html": [
+      "courage",
+      "disclosure",
+      "treason",
+      "hate",
+      "foreboding"
+     ],
+     "answer": "A",
+     "solution_html": "VALOR is high value, courage, or bravery. The soldiers defended the Alamo with valor.",
+     "skill": "Synonyms",
+     "source": "Peterson's Master the SSAT & ISEE",
+     "srcref": "P2-V-28",
+     "id": "M3-V-11",
+     "number": 11
+    },
+    {
+     "id": "M3-V-12",
+     "number": 12,
+     "type": "synonym",
+     "stem_html": "DECREPIT",
+     "choices_html": [
+      "vigorous",
+      "sympathetic",
+      "worn-out",
+      "peevish",
+      "secret"
+     ],
+     "answer": "C",
+     "solution_html": "decrepit: weak from old age",
+     "skill": "Synonyms",
+     "src": "T9-V-12",
+     "source": "SSAT Genius"
+    },
+    {
+     "id": "M3-V-13",
+     "number": 13,
+     "type": "synonym",
+     "stem_html": "CEASE",
+     "choices_html": [
+      "obstruct",
+      "install",
+      "enlarge",
+      "grab",
+      "stop"
+     ],
+     "answer": "E",
+     "solution_html": "cease: come to an end",
+     "skill": "Synonyms",
+     "src": "T9-V-13",
+     "source": "SSAT Genius"
+    },
+    {
+     "type": "synonym",
+     "stem_html": "LIAISON",
+     "choices_html": [
+      "permission",
+      "laziness",
+      "scarf",
+      "remedy",
+      "association"
+     ],
+     "answer": "E",
+     "solution_html": "A LIAISON is a linking up or a connection. The liaison of allies from a number of countries led to the defeat of enemy forces.",
+     "skill": "Synonyms",
+     "source": "Peterson's Master the SSAT & ISEE",
+     "srcref": "P2-V-30",
+     "id": "M3-V-14",
+     "number": 14
+    },
+    {
+     "id": "M3-V-15",
+     "number": 15,
+     "type": "synonym",
+     "stem_html": "CRITERION",
+     "choices_html": [
+      "example",
+      "criticism",
+      "standard",
+      "nonprofessional",
+      "intense joy"
+     ],
+     "answer": "C",
+     "solution_html": "criterion: rule used for judging",
+     "skill": "Synonyms",
+     "src": "T9-V-15",
+     "source": "SSAT Genius"
+    },
+    {
+     "id": "M3-V-16",
+     "number": 16,
+     "type": "synonym",
+     "stem_html": "HYPOTHESIS",
+     "choices_html": [
+      "proof",
+      "theory",
+      "equation",
+      "young genius",
+      "wistful longing"
+     ],
+     "answer": "B",
+     "solution_html": "hypothesis: idea to be tested",
+     "skill": "Synonyms",
+     "src": "T9-V-16",
+     "source": "SSAT Genius"
+    },
+    {
+     "type": "synonym",
+     "stem_html": "INDISPENSABLE",
+     "choices_html": [
+      "incontrovertible",
+      "essential",
+      "impetuous",
+      "ungovernable",
+      "confused"
+     ],
+     "answer": "B",
+     "solution_html": "That which is INDISPENSABLE cannot be dispensed with, that is, it is absolutely essential. The president of the company refused to take a vacation because he had the mistaken notion that his presence was indispensable.",
+     "skill": "Synonyms",
+     "source": "Peterson's Master the SSAT & ISEE",
+     "srcref": "P3-V-22",
+     "id": "M3-V-17",
+     "number": 17
+    },
+    {
+     "id": "M3-V-18",
+     "number": 18,
+     "type": "synonym",
+     "stem_html": "PREMISE",
+     "choices_html": [
+      "assumption",
+      "conclusion",
+      "expert",
+      "wistful longing",
+      "reward"
+     ],
+     "answer": "A",
+     "solution_html": "premise: idea an argument starts from",
+     "skill": "Synonyms",
+     "src": "T9-V-18",
+     "source": "SSAT Genius"
+    },
+    {
+     "id": "M3-V-19",
+     "number": 19,
+     "type": "synonym",
+     "stem_html": "VULNERABLE",
+     "choices_html": [
+      "jolly",
+      "fussy",
+      "tough",
+      "honored",
+      "defenseless"
+     ],
+     "answer": "E",
+     "solution_html": "vulnerable: easily hurt",
+     "skill": "Synonyms",
+     "src": "T9-V-19",
+     "source": "SSAT Genius"
+    },
+    {
+     "type": "synonym",
+     "stem_html": "WRITHE",
+     "choices_html": [
+      "strangle",
+      "topple",
+      "trouble",
+      "slide",
+      "twist"
+     ],
+     "answer": "E",
+     "solution_html": "To WRITHE is to twist, squirm, or contort, usually in discomfort. The skier writhed in pain when she broke her ankle.",
+     "skill": "Synonyms",
+     "source": "Peterson's Master the SSAT & ISEE",
+     "srcref": "P3-V-25",
+     "id": "M3-V-20",
+     "number": 20
+    },
+    {
+     "id": "M3-V-21",
+     "number": 21,
+     "type": "synonym",
+     "stem_html": "JUBILANT",
+     "choices_html": [
+      "overjoyed",
+      "deprived",
+      "enraged",
+      "unafraid",
+      "youthful"
+     ],
+     "answer": "A",
+     "solution_html": "jubilant: full of joy, celebrating",
+     "skill": "Synonyms",
+     "src": "T9-V-21",
+     "source": "SSAT Genius"
+    },
+    {
+     "id": "M3-V-22",
+     "number": 22,
+     "type": "synonym",
+     "stem_html": "EXOTIC",
+     "choices_html": [
+      "customary",
+      "foreign",
+      "outgoing",
+      "abundant",
+      "impulsive"
+     ],
+     "answer": "B",
+     "solution_html": "exotic: from a distant place",
+     "skill": "Synonyms",
+     "src": "T9-V-22",
+     "source": "SSAT Genius"
+    },
+    {
+     "type": "synonym",
+     "stem_html": "ENDORSEMENT",
+     "choices_html": [
+      "inscription",
+      "approval",
+      "standard",
+      "editorial",
+      "article"
+     ],
+     "answer": "B",
+     "solution_html": "An ENDORSEMENT is a statement of approval. The governor gave his endorsement to the candidate for mayor of the city.",
+     "skill": "Synonyms",
+     "source": "Peterson's Master the SSAT & ISEE",
+     "srcref": "P3-V-27",
+     "id": "M3-V-23",
+     "number": 23
+    },
+    {
+     "id": "M3-V-24",
+     "number": 24,
+     "type": "synonym",
+     "stem_html": "OSTENTATIOUS",
+     "choices_html": [
+      "talking freely",
+      "bony",
+      "good-natured",
+      "showy",
+      "slavish"
+     ],
+     "answer": "D",
+     "solution_html": "ostentatious: showing off wealth",
+     "skill": "Synonyms",
+     "src": "T9-V-24",
+     "source": "SSAT Genius"
+    },
+    {
+     "id": "M3-V-25",
+     "number": 25,
+     "type": "synonym",
+     "stem_html": "TEMPER",
+     "choices_html": [
+      "heat",
+      "moderate",
+      "expect",
+      "concoct",
+      "anger"
+     ],
+     "answer": "B",
+     "solution_html": "temper: make less strong",
+     "skill": "Synonyms",
+     "src": "T9-V-25",
+     "source": "SSAT Genius"
+    },
+    {
+     "type": "synonym",
+     "stem_html": "CONVERT",
+     "choices_html": [
+      "reform",
+      "predict",
+      "weave",
+      "transform",
+      "translate"
+     ],
+     "answer": "D",
+     "solution_html": "To CONVERT is to change from one form to another. Use a transformer to convert DC current to AC current.",
+     "skill": "Synonyms",
+     "source": "Peterson's Master the SSAT & ISEE",
+     "srcref": "P3-V-28",
+     "id": "M3-V-26",
+     "number": 26
+    },
+    {
+     "id": "M3-V-27",
+     "number": 27,
+     "type": "synonym",
+     "stem_html": "VINDICTIVE",
+     "choices_html": [
+      "ravenous",
+      "persistent",
+      "good-natured",
+      "vengeful",
+      "victorious"
+     ],
+     "answer": "D",
+     "solution_html": "vindictive: wanting revenge",
+     "skill": "Synonyms",
+     "src": "T2-V-19",
+     "source": "SSAT Genius"
+    },
+    {
+     "id": "M3-V-28",
+     "number": 28,
+     "type": "synonym",
+     "stem_html": "INSIPID",
+     "choices_html": [
+      "disdainful",
+      "meek",
+      "tasteless",
+      "obvious",
+      "rude"
+     ],
+     "answer": "C",
+     "solution_html": "insipid: lacking flavor or interest",
+     "skill": "Synonyms",
+     "src": "T9-V-28",
+     "source": "SSAT Genius"
+    },
+    {
+     "type": "synonym",
+     "stem_html": "ENDEAVOR",
+     "choices_html": [
+      "expectation",
+      "attempt",
+      "tack",
+      "necessity",
+      "ability"
+     ],
+     "answer": "B",
+     "solution_html": "To ENDEAVOR is to attempt or to try. The expedition endeavored to reach the mountaintop before the thunderstorm.",
+     "skill": "Synonyms",
+     "source": "Peterson's Master the SSAT & ISEE",
+     "srcref": "P3-V-30",
+     "id": "M3-V-29",
+     "number": 29
+    },
+    {
+     "id": "M3-V-30",
+     "number": 30,
+     "type": "synonym",
+     "stem_html": "VORACIOUS",
+     "choices_html": [
+      "ravenous",
+      "unspoiled",
+      "truthful",
+      "insufficient",
+      "peevish"
+     ],
+     "answer": "A",
+     "solution_html": "voracious: having a huge appetite",
+     "skill": "Synonyms",
+     "src": "T9-V-30",
+     "source": "SSAT Genius"
+    },
+    {
+     "id": "M3-V-31",
+     "number": 31,
+     "type": "analogy",
+     "stem_html": "Interested is to obsessed as",
+     "choices_html": [
+      "verbose is to concise",
+      "malleable is to shape",
+      "unhappy is to despondent",
+      "trivial is to important",
+      "mute is to speak"
+     ],
+     "answer": "C",
+     "solution_html": "Link: a mild form to a much stronger form. Interested : obsessed = unhappy : despondent.",
+     "skill": "Analogies",
+     "src": "T11-V-53",
+     "source": "SSAT Genius"
+    },
+    {
+     "type": "analogy",
+     "stem_html": "Celebrate is to birth as",
+     "choices_html": [
+      "grieve is to death",
+      "announce is to birthday",
+      "crime is to penalty",
+      "joy is to lament",
+      "party is to graduation"
+     ],
+     "answer": "A",
+     "solution_html": "You celebrate a birth; you grieve over a death. The analogy states the effect and its cause.",
+     "skill": "Analogies",
+     "source": "Peterson's Master the SSAT & ISEE",
+     "srcref": "P2-V-56",
+     "id": "M3-V-32",
+     "number": 32
+    },
+    {
+     "id": "M3-V-33",
+     "number": 33,
+     "type": "analogy",
+     "stem_html": "Candid is to frank as",
+     "choices_html": [
+      "commence is to conclude",
+      "blind is to see",
+      "docile is to tame",
+      "scarce is to abundant",
+      "edible is to eat"
+     ],
+     "answer": "C",
+     "solution_html": "Link: words that mean the same. Candid : frank = docile : tame.",
+     "skill": "Analogies",
+     "src": "T9-V-33",
+     "source": "SSAT Genius"
+    },
+    {
+     "id": "M3-V-34",
+     "number": 34,
+     "type": "analogy",
+     "stem_html": "Linguist is to language as",
+     "choices_html": [
+      "historian is to past",
+      "perfectionist is to precision",
+      "astronomer is to observatory",
+      "rocks is to geologist",
+      "admiral is to navy"
+     ],
+     "answer": "A",
+     "solution_html": "Link: an expert to what that expert studies. Linguist : language = historian : past.",
+     "skill": "Analogies",
+     "src": "T9-V-34",
+     "source": "SSAT Genius"
+    },
+    {
+     "type": "analogy",
+     "stem_html": "Recommend is to urge as",
+     "choices_html": [
+      "request is to plead",
+      "refuse is to deny",
+      "harass is to bother",
+      "cajole is to insult",
+      "apply is to receive"
+     ],
+     "answer": "A",
+     "solution_html": "This is an analogy of degree. To urge is to recommend strongly; to plead is to request strongly. Choice (B) offers synonyms of equal degree; choice (C) reverses the order.",
+     "skill": "Analogies",
+     "source": "Peterson's Master the SSAT & ISEE",
+     "srcref": "P2-V-57",
+     "id": "M3-V-35",
+     "number": 35
+    },
+    {
+     "id": "M3-V-36",
+     "number": 36,
+     "type": "analogy",
+     "stem_html": "Stingy is to share as",
+     "choices_html": [
+      "skim is to read",
+      "tangible is to touch",
+      "immortal is to die",
+      "tidy is to immaculate",
+      "vanquish is to defeat"
+     ],
+     "answer": "C",
+     "solution_html": "Link: a quality to what cannot or will not be done. Stingy : share = immortal : die.",
+     "skill": "Analogies",
+     "src": "T9-V-36",
+     "source": "SSAT Genius"
+    },
+    {
+     "id": "M3-V-37",
+     "number": 37,
+     "type": "analogy",
+     "stem_html": "Microscope is to small as",
+     "choices_html": [
+      "glasses is to broken",
+      "telescope is to distant",
+      "window is to open",
+      "mirror is to shiny",
+      "camera is to photo"
+     ],
+     "answer": "B",
+     "solution_html": "Link: helps see things that are. Microscope : small = telescope : distant.",
+     "skill": "Analogies",
+     "src": "T9-V-37",
+     "source": "SSAT Genius"
+    },
+    {
+     "type": "analogy",
+     "stem_html": "Weeping is to tears as breathing is to",
+     "choices_html": [
+      "air",
+      "lungs",
+      "nose",
+      "mouth",
+      "carbon dioxide"
+     ],
+     "answer": "E",
+     "solution_html": "This is a cause-and-effect relationship. When one weeps, one gives off tears; when one breathes, one gives off carbon dioxide.",
+     "skill": "Analogies",
+     "source": "Peterson's Master the SSAT & ISEE",
+     "srcref": "P2-V-58",
+     "id": "M3-V-38",
+     "number": 38
+    },
+    {
+     "id": "M3-V-39",
+     "number": 39,
+     "type": "analogy",
+     "stem_html": "Fox is to cunning as",
+     "choices_html": [
+      "needle is to sew",
+      "lens is to camera",
+      "chain is to bondage",
+      "armor is to wound",
+      "tanker is to ocean"
+     ],
+     "answer": "C",
+     "solution_html": "Link: a symbol to what it stands for. Fox : cunning = chain : bondage.",
+     "skill": "Analogies",
+     "src": "T6-V-50",
+     "source": "SSAT Genius"
+    },
+    {
+     "id": "M3-V-40",
+     "number": 40,
+     "type": "analogy",
+     "stem_html": "Ignorance is to knowledge as",
+     "choices_html": [
+      "laud is to praise",
+      "tragedy is to grief",
+      "famine is to food",
+      "portable is to carry",
+      "dislike is to loathe"
+     ],
+     "answer": "C",
+     "solution_html": "Link: a condition to what is missing from it. Ignorance : knowledge = famine : food.",
+     "skill": "Analogies",
+     "src": "T6-V-46",
+     "source": "SSAT Genius"
+    },
+    {
+     "type": "analogy",
+     "stem_html": "Plane is to air pocket as",
+     "choices_html": [
+      "vehicle is to rut",
+      "hangar is to airport",
+      "ground is to sky",
+      "safety is to danger",
+      "horse is to reins"
+     ],
+     "answer": "A",
+     "solution_html": "The relationship is hard to categorize but easy to spot. An air pocket makes a plane bounce; a rut has the same effect on a vehicle.",
+     "skill": "Analogies",
+     "source": "Peterson's Master the SSAT & ISEE",
+     "srcref": "P2-V-59",
+     "id": "M3-V-41",
+     "number": 41
+    },
+    {
+     "id": "M3-V-42",
+     "number": 42,
+     "type": "analogy",
+     "stem_html": "Frugal is to spend as taciturn is to",
+     "choices_html": [
+      "save",
+      "write",
+      "speak",
+      "listen",
+      "sleep"
+     ],
+     "answer": "C",
+     "solution_html": "Link: a person who avoids doing this. Frugal : spend = taciturn : speak.",
+     "skill": "Analogies",
+     "src": "T9-V-42",
+     "source": "SSAT Genius"
+    },
+    {
+     "id": "M3-V-43",
+     "number": 43,
+     "type": "analogy",
+     "stem_html": "Contagious is to spread as",
+     "choices_html": [
+      "empty is to full",
+      "buoyant is to float",
+      "noisy is to quiet",
+      "bitter is to lemon",
+      "sick is to doctor"
+     ],
+     "answer": "B",
+     "solution_html": "Link: quality to what the thing tends to do. Contagious : spread = buoyant : float.",
+     "skill": "Analogies",
+     "src": "T5-V-52",
+     "source": "SSAT Genius"
+    },
+    {
+     "type": "analogy",
+     "stem_html": "Arbitrate is to dispute as",
+     "choices_html": [
+      "solve is to mystery",
+      "regard is to problem",
+      "exacerbate is to problem",
+      "organize is to labor",
+      "management is to union"
+     ],
+     "answer": "A",
+     "solution_html": "This is a verb-to-noun relationship. Arbitrate is what one does to a dispute; solve is what must be done to a mystery.",
+     "skill": "Analogies",
+     "source": "Peterson's Master the SSAT & ISEE",
+     "srcref": "P2-V-60",
+     "id": "M3-V-44",
+     "number": 44
+    },
+    {
+     "id": "M3-V-45",
+     "number": 45,
+     "type": "analogy",
+     "stem_html": "Latitude is to parallel as",
+     "choices_html": [
+      "map is to legend",
+      "longitude is to meridian",
+      "north is to south",
+      "globe is to round",
+      "equator is to hot"
+     ],
+     "answer": "B",
+     "solution_html": "Link: measure to the line that shows it. Latitude : parallel = longitude : meridian.",
+     "skill": "Analogies",
+     "src": "T9-V-45",
+     "source": "SSAT Genius"
+    },
+    {
+     "id": "M3-V-46",
+     "number": 46,
+     "type": "analogy",
+     "stem_html": "Dislike is to loathe as",
+     "choices_html": [
+      "portable is to carry",
+      "enrage is to annoy",
+      "humble is to arrogant",
+      "inflexible is to bend",
+      "tidy is to immaculate"
+     ],
+     "answer": "E",
+     "solution_html": "Link: a mild form to a much stronger form. Dislike : loathe = tidy : immaculate.",
+     "skill": "Analogies",
+     "src": "T9-V-46",
+     "source": "SSAT Genius"
+    },
+    {
+     "type": "analogy",
+     "stem_html": "Superficial is to surface as",
+     "choices_html": [
+      "probing is to deep",
+      "subway is to subterranean",
+      "crust is to Earth",
+      "tepid is to warm",
+      "internal is to external"
+     ],
+     "answer": "A",
+     "solution_html": "On each side of the analogy, the first term is a characteristic of the second.",
+     "skill": "Analogies",
+     "source": "Peterson's Master the SSAT & ISEE",
+     "srcref": "P3-V-56",
+     "id": "M3-V-47",
+     "number": 47
+    },
+    {
+     "id": "M3-V-48",
+     "number": 48,
+     "type": "analogy",
+     "stem_html": "Negligence is to accident as",
+     "choices_html": [
+      "illiterate is to read",
+      "practice is to skill",
+      "wary is to cautious",
+      "soluble is to dissolve",
+      "famine is to food"
+     ],
+     "answer": "B",
+     "solution_html": "Link: a cause to its usual effect. Negligence : accident = practice : skill.",
+     "skill": "Analogies",
+     "src": "T9-V-48",
+     "source": "SSAT Genius"
+    },
+    {
+     "id": "M3-V-49",
+     "number": 49,
+     "type": "analogy",
+     "stem_html": "Inflexible is to bend as",
+     "choices_html": [
+      "sleep is to insomniac",
+      "warm is to scorching",
+      "edible is to eat",
+      "indelible is to erase",
+      "sob is to grief"
+     ],
+     "answer": "D",
+     "solution_html": "Link: a quality to what cannot or will not be done. Inflexible : bend = indelible : erase.",
+     "skill": "Analogies",
+     "src": "T4-V-32",
+     "source": "SSAT Genius"
+    },
+    {
+     "type": "analogy",
+     "stem_html": "Stagnant is to pond as",
+     "choices_html": [
+      "sandy is to river",
+      "noisy is to sheep",
+      "flowing is to stream",
+      "oceanic is to tide",
+      "tidal is to wave"
+     ],
+     "answer": "C",
+     "solution_html": "This analogy is based on characteristics of bodies of water. A pond may be stagnant; a stream is likely to flow. Sheep may be noisy but since there are two choices that involve characteristics, you must choose the one that is closest in other aspects to the first set of terms, that is, the one involving water.",
+     "skill": "Analogies",
+     "source": "Peterson's Master the SSAT & ISEE",
+     "srcref": "P3-V-57",
+     "id": "M3-V-50",
+     "number": 50
+    },
+    {
+     "id": "M3-V-51",
+     "number": 51,
+     "type": "analogy",
+     "stem_html": "Interrogate is to question as",
+     "choices_html": [
+      "whisper is to talk",
+      "answer is to reply",
+      "scrutinize is to look",
+      "run is to race",
+      "sleep is to dream"
+     ],
+     "answer": "C",
+     "solution_html": "Link: do intensely. Interrogate : question = scrutinize : look.",
+     "skill": "Analogies",
+     "src": "T1-V-31",
+     "source": "SSAT Genius"
+    },
+    {
+     "id": "M3-V-52",
+     "number": 52,
+     "type": "analogy",
+     "stem_html": "Cartographer is to map as",
+     "choices_html": [
+      "shoe is to cobbler",
+      "farmer is to field",
+      "tyrant is to mercy",
+      "tailor is to suit",
+      "philanthropist is to generosity"
+     ],
+     "answer": "D",
+     "solution_html": "Link: a person to what that person creates. Cartographer : map = tailor : suit.",
+     "skill": "Analogies",
+     "src": "T9-V-52",
+     "source": "SSAT Genius"
+    },
+    {
+     "type": "analogy",
+     "stem_html": "Sanctuary is to fortress as",
+     "choices_html": [
+      "sanctum is to inner",
+      "shelter is to house",
+      "violent is to peaceful",
+      "guns is to fort",
+      "sanction is to assassinate"
+     ],
+     "answer": "B",
+     "solution_html": "This is a purposeful or functional relationship. A fortress gives sanctuary; a house gives shelter.",
+     "skill": "Analogies",
+     "source": "Peterson's Master the SSAT & ISEE",
+     "srcref": "P3-V-58",
+     "id": "M3-V-53",
+     "number": 53
+    },
+    {
+     "id": "M3-V-54",
+     "number": 54,
+     "type": "analogy",
+     "stem_html": "Arbitrator is to decide as",
+     "choices_html": [
+      "clerk is to shop",
+      "glutton is to restraint",
+      "tumble is to acrobat",
+      "mayor is to city",
+      "guide is to lead"
+     ],
+     "answer": "E",
+     "solution_html": "Link: a person to what that person does. Arbitrator : decide = guide : lead.",
+     "skill": "Analogies",
+     "src": "T9-V-54",
+     "source": "SSAT Genius"
+    },
+    {
+     "id": "M3-V-55",
+     "number": 55,
+     "type": "analogy",
+     "stem_html": "Infancy is to adulthood as",
+     "choices_html": [
+      "elated is to joyful",
+      "curable is to heal",
+      "flammable is to burn",
+      "engagement is to wedding",
+      "doze is to sleep"
+     ],
+     "answer": "D",
+     "solution_html": "Link: what comes before to what comes after. Infancy : adulthood = engagement : wedding.",
+     "skill": "Analogies",
+     "src": "T9-V-55",
+     "source": "SSAT Genius"
+    },
+    {
+     "type": "analogy",
+     "stem_html": "Mentor is to professor as",
+     "choices_html": [
+      "advisor is to counselor",
+      "child is to parent",
+      "learning is to teacher",
+      "mental is to physical",
+      "tooth is to dentist"
+     ],
+     "answer": "A",
+     "solution_html": "The terms are synonyms.",
+     "skill": "Analogies",
+     "source": "Peterson's Master the SSAT & ISEE",
+     "srcref": "P3-V-59",
+     "id": "M3-V-56",
+     "number": 56
+    },
+    {
+     "id": "M3-V-57",
+     "number": 57,
+     "type": "analogy",
+     "stem_html": "Orator is to eloquent as",
+     "choices_html": [
+      "acrobat is to agile",
+      "soldier is to marching",
+      "giant is to small",
+      "clown is to sad",
+      "judge is to robed"
+     ],
+     "answer": "A",
+     "solution_html": "Link: person to expected quality. Orator : eloquent = acrobat : agile.",
+     "skill": "Analogies",
+     "src": "T9-V-57",
+     "source": "SSAT Genius"
+    },
+    {
+     "id": "M3-V-58",
+     "number": 58,
+     "type": "analogy",
+     "stem_html": "Glance is to stare as",
+     "choices_html": [
+      "sleep is to wake",
+      "look is to see",
+      "ask is to answer",
+      "sip is to gulp",
+      "walk is to shoe"
+     ],
+     "answer": "D",
+     "solution_html": "Link: brief action to a longer, stronger one. Glance : stare = sip : gulp.",
+     "skill": "Analogies",
+     "src": "T9-V-58",
+     "source": "SSAT Genius"
+    },
+    {
+     "type": "analogy",
+     "stem_html": "Lucid is to clear as",
+     "choices_html": [
+      "sullen is to gloomy",
+      "furtive is to clever",
+      "potent is to weak",
+      "droll is to serious",
+      "pensive is to hanging"
+     ],
+     "answer": "A",
+     "solution_html": "This analogy is also based on synonyms. Choice (E) is incorrect because pensive means thoughtful. If you made this choice, you were mistaking pensive for pendant, which does mean hanging.",
+     "skill": "Analogies",
+     "source": "Peterson's Master the SSAT & ISEE",
+     "srcref": "P3-V-60",
+     "id": "M3-V-59",
+     "number": 59
+    },
+    {
+     "id": "M3-V-60",
+     "number": 60,
+     "type": "analogy",
+     "stem_html": "Diligent is to lazy as",
+     "choices_html": [
+      "brave is to bold",
+      "smart is to wise",
+      "candid is to deceitful",
+      "tall is to high",
+      "kind is to gentle"
+     ],
+     "answer": "C",
+     "solution_html": "Link: opposites. Diligent : lazy = candid : deceitful.",
+     "skill": "Analogies",
+     "src": "T9-V-60",
+     "source": "SSAT Genius"
+    }
+   ]
+  },
+  {
+   "id": "M3-Q2",
+   "order": 5,
+   "kind": "quantitative",
+   "title": "Quantitative 2",
+   "minutes": 30,
+   "scored": true,
+   "questions": [
+    {
+     "type": "maths",
+     "stem_html": "The approximate distance, <i>S</i>, in feet that an object falls in <i>t</i> seconds when dropped from a height can be found by using the formula <i>S</i> = 16<i>t</i><sup>2</sup>. In 8 seconds the object will fall",
+     "figure_html": null,
+     "figure_note": null,
+     "choices_html": [
+      "256 feet.",
+      "1024 feet.",
+      "1084 feet.",
+      "2048 feet.",
+      "15,384 feet."
+     ],
+     "answer": "B",
+     "solution_html": "16 × 8<sup>2</sup> = 16 × 64 = 1024 feet.",
+     "skill": "Functions",
+     "area": "Algebra",
+     "pattern": "C7",
+     "difficulty": 1,
+     "source": "Peterson's Master the SSAT & ISEE",
+     "srcref": "P2Q2-20",
+     "id": "M3-Q2-1",
+     "number": 1
+    },
+    {
+     "type": "maths",
+     "stem_html": "Event A occurs every 4 minutes, event B every 6 minutes, and event C every 15 minutes. If they occur simultaneously at noon, when is the next time all three events will occur together again?",
+     "figure_html": null,
+     "figure_note": null,
+     "choices_html": [
+      "1 p.m.",
+      "1:30 p.m.",
+      "3 p.m.",
+      "6 p.m.",
+      "12 a.m."
+     ],
+     "answer": "A",
+     "solution_html": "They meet again after LCM(4, 6, 15) = 60 minutes: 1 p.m.",
+     "skill": "Number sense and number theory",
+     "area": "Numbers and operations",
+     "pattern": "A4",
+     "difficulty": 2,
+     "source": "Peterson's Master the SSAT & ISEE",
+     "srcref": "P2Q2-25",
+     "id": "M3-Q2-2",
+     "number": 2
+    },
+    {
+     "type": "maths",
+     "stem_html": "If the length and width of a rectangle are each doubled, by what percent is the area increased?",
+     "figure_html": null,
+     "figure_note": null,
+     "choices_html": [
+      "50%",
+      "75%",
+      "100%",
+      "300%",
+      "400%"
+     ],
+     "answer": "D",
+     "solution_html": "Doubling both sides makes the area 4 times as big: an increase of 3 times the old area, or 300%.",
+     "skill": "Area",
+     "area": "Geometry and measurement",
+     "pattern": "D6",
+     "difficulty": 2,
+     "source": "Peterson's Master the SSAT & ISEE",
+     "srcref": "P3Q2-20",
+     "id": "M3-Q2-3",
+     "number": 3
+    },
+    {
+     "id": "M3-Q2-4",
+     "number": 4,
+     "type": "maths",
+     "stem_html": "If <i>x</i> &gt; 0, then <span class=\"nw\">√<span class=\"o\">49<i>x</i><sup>6</sup></span></span> =",
+     "figure_html": null,
+     "figure_note": null,
+     "choices_html": [
+      "7<i>x</i><sup>3</sup>",
+      "7<i>x</i><sup>4</sup>",
+      "49<i>x</i><sup>3</sup>",
+      "7<i>x</i><sup>6</sup>",
+      "14<i>x</i><sup>3</sup>"
+     ],
+     "answer": "A",
+     "solution_html": "The square root of 49 is 7, and half of the power 6 is 3.",
+     "skill": "Radicals",
+     "area": "Algebra",
+     "pattern": "G7",
+     "difficulty": 2,
+     "src": "T9-Q2-11",
+     "source": "SSAT Genius"
+    },
+    {
+     "id": "M3-Q2-5",
+     "number": 5,
+     "type": "maths",
+     "stem_html": "In the <i>xy</i>-coordinate plane shown, what is the distance, in units, from point P to point Q?",
+     "figure_html": "<svg class=\"fig \" viewBox=\"0 0 182 164\" width=\"182\" height=\"164\" role=\"img\"><line class=\"g\" x1=\"16\" y1=\"148\" x2=\"16\" y2=\"16\"/><line class=\"g\" x1=\"28\" y1=\"148\" x2=\"28\" y2=\"16\"/><line class=\"g\" x1=\"40\" y1=\"148\" x2=\"40\" y2=\"16\"/><line class=\"g\" x1=\"52\" y1=\"148\" x2=\"52\" y2=\"16\"/><line class=\"g\" x1=\"64\" y1=\"148\" x2=\"64\" y2=\"16\"/><line class=\"g\" x1=\"76\" y1=\"148\" x2=\"76\" y2=\"16\"/><line class=\"g\" x1=\"88\" y1=\"148\" x2=\"88\" y2=\"16\"/><line class=\"g\" x1=\"100\" y1=\"148\" x2=\"100\" y2=\"16\"/><line class=\"g\" x1=\"112\" y1=\"148\" x2=\"112\" y2=\"16\"/><line class=\"g\" x1=\"124\" y1=\"148\" x2=\"124\" y2=\"16\"/><line class=\"g\" x1=\"136\" y1=\"148\" x2=\"136\" y2=\"16\"/><line class=\"g\" x1=\"148\" y1=\"148\" x2=\"148\" y2=\"16\"/><line class=\"g\" x1=\"160\" y1=\"148\" x2=\"160\" y2=\"16\"/><line class=\"g\" x1=\"16\" y1=\"148\" x2=\"160\" y2=\"148\"/><line class=\"g\" x1=\"16\" y1=\"136\" x2=\"160\" y2=\"136\"/><line class=\"g\" x1=\"16\" y1=\"124\" x2=\"160\" y2=\"124\"/><line class=\"g\" x1=\"16\" y1=\"112\" x2=\"160\" y2=\"112\"/><line class=\"g\" x1=\"16\" y1=\"100\" x2=\"160\" y2=\"100\"/><line class=\"g\" x1=\"16\" y1=\"88\" x2=\"160\" y2=\"88\"/><line class=\"g\" x1=\"16\" y1=\"76\" x2=\"160\" y2=\"76\"/><line class=\"g\" x1=\"16\" y1=\"64\" x2=\"160\" y2=\"64\"/><line class=\"g\" x1=\"16\" y1=\"52\" x2=\"160\" y2=\"52\"/><line class=\"g\" x1=\"16\" y1=\"40\" x2=\"160\" y2=\"40\"/><line class=\"g\" x1=\"16\" y1=\"28\" x2=\"160\" y2=\"28\"/><line class=\"g\" x1=\"16\" y1=\"16\" x2=\"160\" y2=\"16\"/><line class=\"s\" x1=\"11\" y1=\"88\" x2=\"165\" y2=\"88\"/><line class=\"s\" x1=\"88\" y1=\"153\" x2=\"88\" y2=\"11\"/><text class=\"t\" x=\"170\" y=\"83\" text-anchor=\"middle\"><tspan font-style=\"italic\">x</tspan></text><text class=\"t\" x=\"97\" y=\"12\" text-anchor=\"middle\"><tspan font-style=\"italic\">y</tspan></text><text class=\"tt\" x=\"16\" y=\"100\" text-anchor=\"middle\">−6</text><text class=\"tt\" x=\"40\" y=\"100\" text-anchor=\"middle\">−4</text><text class=\"tt\" x=\"64\" y=\"100\" text-anchor=\"middle\">−2</text><text class=\"tt\" x=\"112\" y=\"100\" text-anchor=\"middle\">2</text><text class=\"tt\" x=\"136\" y=\"100\" text-anchor=\"middle\">4</text><text class=\"tt\" x=\"160\" y=\"100\" text-anchor=\"middle\">6</text><text class=\"tt\" x=\"83\" y=\"140\" text-anchor=\"end\">−4</text><text class=\"tt\" x=\"83\" y=\"116\" text-anchor=\"end\">−2</text><text class=\"tt\" x=\"83\" y=\"68\" text-anchor=\"end\">2</text><text class=\"tt\" x=\"83\" y=\"44\" text-anchor=\"end\">4</text><text class=\"tt\" x=\"83\" y=\"20\" text-anchor=\"end\">6</text><circle class=\"dot\" cx=\"40\" cy=\"28\" r=\"2.8\"/><circle class=\"dot\" cx=\"136\" cy=\"100\" r=\"2.8\"/><text class=\"t\" x=\"32\" y=\"38\" text-anchor=\"middle\">P</text><text class=\"t\" x=\"145\" y=\"97\" text-anchor=\"middle\">Q</text></svg>",
+     "figure_note": null,
+     "choices_html": [
+      "10",
+      "<span class=\"nw\">√<span class=\"o\">28</span></span>",
+      "8",
+      "14",
+      "<span class=\"nw\">√<span class=\"o\">14</span></span>"
+     ],
+     "answer": "A",
+     "solution_html": "The points are 8 across and 6 up. 8² + 6² = 100, and its square root is 10.",
+     "skill": "Coordinate plane",
+     "area": "Geometry and measurement",
+     "pattern": "D8",
+     "difficulty": 2,
+     "src": "T9-Q2-12",
+     "source": "SSAT Genius"
+    },
+    {
+     "id": "M3-Q2-6",
+     "number": 6,
+     "type": "maths",
+     "stem_html": "Which of the following describes all values of <i>x</i> for which −4<i>x</i> − 3 ≤ −23?",
+     "figure_html": null,
+     "figure_note": null,
+     "choices_html": [
+      "<i>x</i> ≥ 5",
+      "<i>x</i> ≥ −5",
+      "<i>x</i> ≥ 8",
+      "<i>x</i> ≤ −5",
+      "<i>x</i> ≤ 5"
+     ],
+     "answer": "A",
+     "solution_html": "−4<i>x</i> ≤ −20. Dividing by −4 flips the sign: <i>x</i> ≥ 5.",
+     "skill": "Linear equations and systems",
+     "area": "Algebra",
+     "pattern": "C2",
+     "difficulty": 2,
+     "src": "T9-Q2-14",
+     "source": "SSAT Genius"
+    },
+    {
+     "id": "M3-Q2-7",
+     "number": 7,
+     "type": "maths",
+     "stem_html": "In the decimal form of <span class=\"f\"><span>1</span><span>7</span></span> = 0.142857142857…, the same six digits repeat forever. What is the 50th digit to the right of the decimal point?",
+     "figure_html": null,
+     "figure_note": null,
+     "choices_html": [
+      "8",
+      "7",
+      "5",
+      "4",
+      "1"
+     ],
+     "answer": "D",
+     "solution_html": "50 ÷ 6 leaves remainder 2, so it is digit number 2 of 142857: 4.",
+     "skill": "Sequences and patterns",
+     "area": "Reasoning",
+     "pattern": "A3",
+     "difficulty": 2,
+     "src": "T9-Q2-15",
+     "source": "SSAT Genius"
+    },
+    {
+     "id": "M3-Q2-8",
+     "number": 8,
+     "type": "maths",
+     "stem_html": "If 2(<i>a</i> + <i>b</i>) = <i>c</i>, then <i>a</i> =",
+     "figure_html": null,
+     "figure_note": null,
+     "choices_html": [
+      "2<i>c</i> − <i>b</i>",
+      "<i>c</i> − 2<i>b</i>",
+      "<span class=\"f\"><span><i>c</i> − <i>b</i></span><span>2</span></span>",
+      "<i>c</i> − 2 − <i>b</i>",
+      "<span class=\"f\"><span><i>c</i></span><span>2</span></span> − <i>b</i>"
+     ],
+     "answer": "E",
+     "solution_html": "Divide by 2 to get <i>a</i> + <i>b</i>, then subtract <i>b</i>.",
+     "skill": "Word problems into equations",
+     "area": "Algebra",
+     "pattern": "C5",
+     "difficulty": 2,
+     "src": "T9-Q2-16",
+     "source": "SSAT Genius"
+    },
+    {
+     "id": "M3-Q2-9",
+     "number": 9,
+     "type": "maths",
+     "stem_html": "Each of 12 chess players plays every other player exactly once. How many games are played?",
+     "figure_html": null,
+     "figure_note": null,
+     "choices_html": [
+      "144",
+      "132",
+      "78",
+      "66",
+      "54"
+     ],
+     "answer": "D",
+     "solution_html": "12 × 11 ÷ 2 = 66. Divide by 2 because each game involves two players.",
+     "skill": "Counting",
+     "area": "Data analysis",
+     "pattern": "E3",
+     "difficulty": 2,
+     "src": "T9-Q2-18",
+     "source": "SSAT Genius"
+    },
+    {
+     "id": "M3-Q2-10",
+     "number": 10,
+     "type": "maths",
+     "stem_html": "How many square tiles, each 8 inches on a side, are needed to cover a floor that is 10 feet by 12 feet?",
+     "figure_html": null,
+     "figure_note": null,
+     "choices_html": [
+      "135",
+      "180",
+      "270",
+      "390",
+      "2,160"
+     ],
+     "answer": "C",
+     "solution_html": "In inches the floor is 120 by 144. 120/8 × 144/8 = 15 × 18 = 270.",
+     "skill": "Converting units",
+     "area": "Geometry and measurement",
+     "pattern": "F4",
+     "difficulty": 3,
+     "src": "T10-Q2-24",
+     "source": "SSAT Genius"
+    },
+    {
+     "id": "M3-Q2-11",
+     "number": 11,
+     "type": "maths",
+     "stem_html": "The areas of two squares are in the ratio 16:49. What is the ratio of their perimeters?",
+     "figure_html": null,
+     "figure_note": null,
+     "choices_html": [
+      "64:49",
+      "256:2401",
+      "4:7",
+      "16:7",
+      "16:49"
+     ],
+     "answer": "C",
+     "solution_html": "Lengths scale by the square root of the area ratio: √16:√49 = 4:7.",
+     "skill": "Area",
+     "area": "Geometry and measurement",
+     "pattern": "D6",
+     "difficulty": 3,
+     "src": "T12-Q1-11",
+     "source": "SSAT Genius"
+    },
+    {
+     "id": "M3-Q2-12",
+     "number": 12,
+     "type": "maths",
+     "stem_html": "How many integers <i>x</i> satisfy −5 &lt; 2<i>x</i> + 1 ≤ 9?",
+     "figure_html": null,
+     "figure_note": null,
+     "choices_html": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "14"
+     ],
+     "answer": "B",
+     "solution_html": "Subtract 1 and divide by 2: −3 &lt; <i>x</i> ≤ 4. The integers are −2 to 4: 7 of them.",
+     "skill": "Linear equations and systems",
+     "area": "Algebra",
+     "pattern": "C2",
+     "difficulty": 3,
+     "src": "T10-Q1-24",
+     "source": "SSAT Genius"
+    },
+    {
+     "type": "maths",
+     "stem_html": "The number of telephones in Adelaide, Australia, is 48,000. If this represents 12.8 telephones per 100 people, the population of Adelaide to the nearest thousand is",
+     "figure_html": null,
+     "figure_note": null,
+     "choices_html": [
+      "128,000",
+      "375,000",
+      "378,000",
+      "556,000",
+      "575,000"
+     ],
+     "answer": "B",
+     "solution_html": "12.8 per 100 people means 48,000 ÷ 12.8 hundred = 3750 hundred = 375,000.",
+     "skill": "Rates, ratios and percentages",
+     "area": "Numbers and operations",
+     "pattern": "B4",
+     "difficulty": 3,
+     "source": "Peterson's Master the SSAT & ISEE",
+     "srcref": "P2Q2-23",
+     "id": "M3-Q2-13",
+     "number": 13
+    },
+    {
+     "type": "maths",
+     "stem_html": "One person can load a truck in 25 minutes, a second can load it in 50 minutes, and a third can load it in 10 minutes. How long would it take the three together to load the truck?",
+     "figure_html": null,
+     "figure_note": null,
+     "choices_html": [
+      "5 minutes",
+      "6<span class=\"f\"><span>1</span><span>4</span></span> minutes",
+      "8 minutes",
+      "10 minutes",
+      "28 minutes"
+     ],
+     "answer": "B",
+     "solution_html": "Per minute they load <span class=\"f\"><span>1</span><span>25</span></span> + <span class=\"f\"><span>1</span><span>50</span></span> + <span class=\"f\"><span>1</span><span>10</span></span> = <span class=\"f\"><span>2</span><span>50</span></span> + <span class=\"f\"><span>1</span><span>50</span></span> + <span class=\"f\"><span>5</span><span>50</span></span> = <span class=\"f\"><span>8</span><span>50</span></span> of the truck. Time = <span class=\"f\"><span>50</span><span>8</span></span> = 6<span class=\"f\"><span>1</span><span>4</span></span> minutes.",
+     "skill": "Rates, ratios and percentages",
+     "area": "Algebra",
+     "pattern": "B6",
+     "difficulty": 3,
+     "source": "Peterson's Master the SSAT & ISEE",
+     "srcref": "P2Q2-24",
+     "id": "M3-Q2-14",
+     "number": 14
+    },
+    {
+     "id": "M3-Q2-15",
+     "number": 15,
+     "type": "maths",
+     "stem_html": "In the figure, segment DE is parallel to segment BC. What is the length of BC?",
+     "figure_html": "<svg class=\"fig \" viewBox=\"0 0 220 152\" width=\"220\" height=\"152\" role=\"img\"><polygon class=\"s\" points=\"104,16 204,126 16,126\"/><line class=\"s\" x1=\"45.3\" y1=\"89.3\" x2=\"170.7\" y2=\"89.3\"/><text class=\"t\" x=\"104\" y=\"11\" text-anchor=\"middle\">A</text><text class=\"t\" x=\"8\" y=\"140\" text-anchor=\"middle\">B</text><text class=\"t\" x=\"212\" y=\"140\" text-anchor=\"middle\">C</text><text class=\"t\" x=\"35.3\" y=\"87.3\" text-anchor=\"middle\">D</text><text class=\"t\" x=\"180.7\" y=\"87.3\" text-anchor=\"middle\">E</text><text class=\"t\" x=\"63.7\" y=\"54.7\" text-anchor=\"middle\">8</text><text class=\"t\" x=\"19.7\" y=\"111.7\" text-anchor=\"middle\">4</text><text class=\"t\" x=\"106\" y=\"83.3\" text-anchor=\"middle\">14</text></svg>",
+     "figure_note": "Figure not drawn to scale.",
+     "choices_html": [
+      "28",
+      "21",
+      "19",
+      "18",
+      "7"
+     ],
+     "answer": "B",
+     "solution_html": "Triangle ADE is similar to triangle ABC. AB = 8 + 4 = 12, so BC = 14 × 12/8 = 21.",
+     "skill": "Rates, ratios and percentages",
+     "area": "Algebra",
+     "pattern": "G10",
+     "difficulty": 3,
+     "src": "T9-Q2-19",
+     "source": "SSAT Genius"
+    },
+    {
+     "type": "maths",
+     "stem_html": "A baseball team has won 50 games out of 75 played. It has 45 games still to play. How many of these must the team win to make its record for the season 60%?",
+     "figure_html": null,
+     "figure_note": null,
+     "choices_html": [
+      "20",
+      "22",
+      "25",
+      "30",
+      "35"
+     ],
+     "answer": "B",
+     "solution_html": "Season: 75 + 45 = 120 games. 60% of 120 = 72 wins. They have 50, so they need 22 more.",
+     "skill": "Rates, ratios and percentages",
+     "area": "Numbers and operations",
+     "pattern": "B2",
+     "difficulty": 3,
+     "source": "Peterson's Master the SSAT & ISEE",
+     "srcref": "P3Q2-22",
+     "id": "M3-Q2-16",
+     "number": 16
+    },
+    {
+     "id": "M3-Q2-17",
+     "number": 17,
+     "type": "maths",
+     "stem_html": "A boat leaves a dock at 12 miles per hour. Three hours later, a second one leaves the same place in the same direction at 18 miles per hour. How many hours does the second take to catch up with the first?",
+     "figure_html": null,
+     "figure_note": null,
+     "choices_html": [
+      "3",
+      "<span class=\"f\"><span>9</span><span>2</span></span>",
+      "5",
+      "6",
+      "9"
+     ],
+     "answer": "D",
+     "solution_html": "Head start: 36 miles. It gains 6 miles each hour: 36 ÷ 6 = 6 hours.",
+     "skill": "Rates, ratios and percentages",
+     "area": "Algebra",
+     "pattern": "B5",
+     "difficulty": 3,
+     "src": "T9-Q2-21",
+     "source": "SSAT Genius"
+    },
+    {
+     "id": "M3-Q2-18",
+     "number": 18,
+     "type": "maths",
+     "stem_html": "What is the area of an equilateral triangle with sides of length 8?",
+     "figure_html": null,
+     "figure_note": null,
+     "choices_html": [
+      "<span class=\"nw\">16√<span class=\"o\">3</span></span>",
+      "<span class=\"nw\">32√<span class=\"o\">3</span></span>",
+      "<span class=\"nw\">64√<span class=\"o\">3</span></span>",
+      "32",
+      "<span class=\"nw\">4√<span class=\"o\">3</span></span>"
+     ],
+     "answer": "A",
+     "solution_html": "The height splits it into right triangles with sides 4 and 8: height <span class=\"nw\">4√<span class=\"o\">3</span></span>. Area = ½ × 8 × <span class=\"nw\">4√<span class=\"o\">3</span></span> = <span class=\"nw\">16√<span class=\"o\">3</span></span>.",
+     "skill": "Pythagorean theorem",
+     "area": "Geometry and measurement",
+     "pattern": "D2",
+     "difficulty": 3,
+     "src": "T9-Q2-23",
+     "source": "SSAT Genius"
+    },
+    {
+     "type": "maths",
+     "stem_html": "A real estate investor buys a house and lot for $44,000. He pays $1250 to have it painted, $1750 to fix the plumbing, and $1000 for grading a driveway. At what price must he sell the property in order to make a 12% profit?",
+     "figure_html": null,
+     "figure_note": null,
+     "choices_html": [
+      "$53,760",
+      "$52,800",
+      "$52,000",
+      "$49,760",
+      "$44,480"
+     ],
+     "answer": "A",
+     "solution_html": "Cost: 44,000 + 1250 + 1750 + 1000 = $48,000. Add 12%: 48,000 × 1.12 = $53,760.",
+     "skill": "Rates, ratios and percentages",
+     "area": "Numbers and operations",
+     "pattern": "G1",
+     "difficulty": 3,
+     "source": "Peterson's Master the SSAT & ISEE",
+     "srcref": "P3Q2-24",
+     "id": "M3-Q2-19",
+     "number": 19
+    },
+    {
+     "id": "M3-Q2-20",
+     "number": 20,
+     "type": "maths",
+     "stem_html": "The ratio of red beads to blue beads in a box is 7:4. After 9 red beads are removed, the numbers of red and blue beads are equal. How many beads were in the box originally?",
+     "figure_html": null,
+     "figure_note": null,
+     "choices_html": [
+      "12",
+      "21",
+      "24",
+      "33",
+      "42"
+     ],
+     "answer": "D",
+     "solution_html": "3 parts = 9, so one part is 3. Originally 11 × 3 = 33.",
+     "skill": "Rates, ratios and percentages",
+     "area": "Algebra",
+     "pattern": "B3",
+     "difficulty": 4,
+     "src": "T10-Q2-25",
+     "source": "SSAT Genius"
+    },
+    {
+     "id": "M3-Q2-21",
+     "number": 21,
+     "type": "maths",
+     "stem_html": "If <i>x</i> + <span class=\"f\"><span>1</span><span><i>x</i></span></span> = 4, what is the value of <i>x</i>² + <span class=\"f\"><span>1</span><span><i>x</i>²</span></span>?",
+     "figure_html": null,
+     "figure_note": null,
+     "choices_html": [
+      "8",
+      "12",
+      "14",
+      "16",
+      "18"
+     ],
+     "answer": "C",
+     "solution_html": "Square both sides: <i>x</i>² + 2 + 1/<i>x</i>² = 16. Subtract 2: 14.",
+     "skill": "Polynomial and quadratic",
+     "area": "Algebra",
+     "pattern": "C6",
+     "difficulty": 4,
+     "src": "T12-Q1-25",
+     "source": "SSAT Genius"
+    },
+    {
+     "id": "M3-Q2-22",
+     "number": 22,
+     "type": "maths",
+     "stem_html": "The product 1 × 2 × 3 × … × 12 is divisible by 2<sup><i>n</i></sup>. What is the greatest possible integer value of <i>n</i>?",
+     "figure_html": null,
+     "figure_note": null,
+     "choices_html": [
+      "3",
+      "6",
+      "8",
+      "10",
+      "12"
+     ],
+     "answer": "D",
+     "solution_html": "Count multiples of 2, then of 4, then of 8…: 6 + 3 + 1 = 10.",
+     "skill": "Number sense and number theory",
+     "area": "Numbers and operations",
+     "pattern": "G3",
+     "difficulty": 4,
+     "src": "T12-Q2-21",
+     "source": "SSAT Genius"
+    },
+    {
+     "id": "M3-Q2-23",
+     "number": 23,
+     "type": "maths",
+     "stem_html": "What is the least number of people in a group that guarantees that at least four of them were born on the same day of the week?",
+     "figure_html": null,
+     "figure_note": null,
+     "choices_html": [
+      "22",
+      "21",
+      "10",
+      "9",
+      "8"
+     ],
+     "answer": "A",
+     "solution_html": "Worst case: 3 in every day, which is 21. One more forces a group of 4: 22.",
+     "skill": "Arithmetic",
+     "area": "Numbers and operations",
+     "pattern": "H4",
+     "difficulty": 4,
+     "src": "T5-Q2-24",
+     "source": "SSAT Genius"
+    },
+    {
+     "id": "M3-Q2-24",
+     "number": 24,
+     "type": "maths",
+     "stem_html": "If all the integers from 1 to 200 are written out, how many times is the digit 3 written?",
+     "figure_html": null,
+     "figure_note": null,
+     "choices_html": [
+      "20",
+      "39",
+      "40",
+      "41",
+      "49"
+     ],
+     "answer": "C",
+     "solution_html": "In each hundred, 3 appears 10 times as a units digit and 10 times as a tens digit. Total: 40.",
+     "skill": "Number sense and number theory",
+     "area": "Numbers and operations",
+     "pattern": "A9",
+     "difficulty": 4,
+     "src": "T9-Q2-22",
+     "source": "SSAT Genius"
+    },
+    {
+     "id": "M3-Q2-25",
+     "number": 25,
+     "type": "maths",
+     "stem_html": "The average of 10 scores is 80. When the highest and lowest scores are removed, the average of the remaining scores is 81. What is the average of the two scores that were removed?",
+     "figure_html": null,
+     "figure_note": null,
+     "choices_html": [
+      "152",
+      "151",
+      "80",
+      "79",
+      "76"
+     ],
+     "answer": "E",
+     "solution_html": "10 × 80 − 8 × 81 = 152. That is the total of two scores, so their average is 76.",
+     "skill": "Mean, median, mode, range",
+     "area": "Data analysis",
+     "pattern": "A2",
+     "difficulty": 4,
+     "src": "T9-Q2-25",
+     "source": "SSAT Genius"
+    }
+   ]
+  },
+  {
+   "id": "M3-X",
+   "order": 6,
+   "kind": "experimental",
+   "title": "Experimental",
+   "minutes": 15,
+   "scored": false,
+   "questions": [
+    {
+     "id": "M3-X-1",
+     "number": 1,
+     "type": "synonym",
+     "stem_html": "PRUDENT",
+     "choices_html": [
+      "wise and careful",
+      "proud",
+      "trembling",
+      "treacherous",
+      "weird"
+     ],
+     "answer": "A",
+     "solution_html": "prudent: careful and wise",
+     "skill": "Synonyms",
+     "src": "T9-X-1",
+     "source": "SSAT Genius"
+    },
+    {
+     "id": "M3-X-2",
+     "number": 2,
+     "type": "synonym",
+     "stem_html": "UNPRECEDENTED",
+     "choices_html": [
+      "tranquil",
+      "skillful",
+      "overused",
+      "unplanned",
+      "unheard-of"
+     ],
+     "answer": "E",
+     "solution_html": "unprecedented: never done before",
+     "skill": "Synonyms",
+     "src": "T9-X-2",
+     "source": "SSAT Genius"
+    },
+    {
+     "id": "M3-X-3",
+     "number": 3,
+     "type": "synonym",
+     "stem_html": "METICULOUS",
+     "choices_html": [
+      "nasty",
+      "spiritless",
+      "mythical",
+      "painstaking",
+      "humble"
+     ],
+     "answer": "D",
+     "solution_html": "meticulous: very careful about detail",
+     "skill": "Synonyms",
+     "src": "T9-X-3",
+     "source": "SSAT Genius"
+    },
+    {
+     "id": "M3-X-4",
+     "number": 4,
+     "type": "analogy",
+     "stem_html": "Crust is to pie as",
+     "choices_html": [
+      "brake is to stop",
+      "sofa is to upholstery",
+      "shell is to egg",
+      "compass is to navigator",
+      "calendar is to days"
+     ],
+     "answer": "C",
+     "solution_html": "Link: an outer covering to what it covers. Crust : pie = shell : egg.",
+     "skill": "Analogies",
+     "src": "T9-X-4",
+     "source": "SSAT Genius"
+    },
+    {
+     "id": "M3-X-5",
+     "number": 5,
+     "type": "analogy",
+     "stem_html": "Sandpaper is to smooth as",
+     "choices_html": [
+      "link is to chain",
+      "sponge is to absorb",
+      "umbrella is to rain",
+      "elevator is to shaft",
+      "album is to photographs"
+     ],
+     "answer": "B",
+     "solution_html": "Link: a tool to what it is used to do. Sandpaper : smooth = sponge : absorb.",
+     "skill": "Analogies",
+     "src": "T9-X-5",
+     "source": "SSAT Genius"
+    },
+    {
+     "id": "M3-X-6",
+     "number": 6,
+     "type": "analogy",
+     "stem_html": "Joke is to laughter as",
+     "choices_html": [
+      "fragile is to break",
+      "skill is to practice",
+      "motionless is to move",
+      "solitude is to company",
+      "spark is to fire"
+     ],
+     "answer": "E",
+     "solution_html": "Link: a cause to its usual effect. Joke : laughter = spark : fire.",
+     "skill": "Analogies",
+     "src": "T9-X-6",
+     "source": "SSAT Genius"
+    },
+    {
+     "id": "M3-X-7",
+     "number": 7,
+     "type": "maths",
+     "stem_html": "Which of the following fractions is least?",
+     "figure_html": null,
+     "figure_note": null,
+     "choices_html": [
+      "<span class=\"f\"><span>3</span><span>7</span></span>",
+      "<span class=\"f\"><span>5</span><span>12</span></span>",
+      "<span class=\"f\"><span>1</span><span>2</span></span>",
+      "<span class=\"f\"><span>4</span><span>9</span></span>",
+      "<span class=\"f\"><span>7</span><span>15</span></span>"
+     ],
+     "answer": "B",
+     "solution_html": "Compare with ½, or use decimals: 0.417, 0.444, 0.429, 0.5, 0.467.",
+     "skill": "Arithmetic",
+     "area": "Numbers and operations",
+     "pattern": "G2",
+     "difficulty": 1,
+     "src": "T9-X-7",
+     "source": "SSAT Genius"
+    },
+    {
+     "id": "M3-X-8",
+     "number": 8,
+     "type": "maths",
+     "stem_html": "The first term of a sequence is 5. Each term after the first is 3 less than twice the term before it. What is the fifth term?",
+     "figure_html": null,
+     "figure_note": null,
+     "choices_html": [
+      "80",
+      "67",
+      "38",
+      "35",
+      "19"
+     ],
+     "answer": "D",
+     "solution_html": "Write them out: 5, 7, 11, 19, 35.",
+     "skill": "Sequences and patterns",
+     "area": "Reasoning",
+     "pattern": "G5",
+     "difficulty": 2,
+     "src": "T9-X-8",
+     "source": "SSAT Genius"
+    },
+    {
+     "id": "M3-X-9",
+     "number": 9,
+     "type": "maths",
+     "stem_html": "The midpoint of segment AB is (7, 4). If point A is at (3, −2), what are the coordinates of point B?",
+     "figure_html": null,
+     "figure_note": null,
+     "choices_html": [
+      "(4, 6)",
+      "(10, 2)",
+      "(11, 8)",
+      "(11, 10)",
+      "(10, 11)"
+     ],
+     "answer": "D",
+     "solution_html": "Take the same step again from the midpoint: 4 in <i>x</i> and 6 in <i>y</i>, giving (11, 10).",
+     "skill": "Coordinate plane",
+     "area": "Geometry and measurement",
+     "pattern": "D8",
+     "difficulty": 2,
+     "src": "T9-X-9",
+     "source": "SSAT Genius"
+    },
+    {
+     "id": "M3-X-10",
+     "number": 10,
+     "type": "maths",
+     "stem_html": "If each edge of a cube is tripled, the volume of the new cube is how many times the volume of the original cube?",
+     "figure_html": null,
+     "figure_note": null,
+     "choices_html": [
+      "3",
+      "6",
+      "9",
+      "18",
+      "27"
+     ],
+     "answer": "E",
+     "solution_html": "Volume scales by 3³ = 27.",
+     "skill": "Area",
+     "area": "Geometry and measurement",
+     "pattern": "D6",
+     "difficulty": 2,
+     "src": "T9-X-10",
+     "source": "SSAT Genius"
+    },
+    {
+     "id": "M3-X-11",
+     "number": 11,
+     "type": "maths",
+     "stem_html": "The parallel sides of an isosceles trapezoid have lengths 10 and 22, and its height is 8. What is its perimeter?",
+     "figure_html": null,
+     "figure_note": null,
+     "choices_html": [
+      "128",
+      "52",
+      "48",
+      "42",
+      "40"
+     ],
+     "answer": "B",
+     "solution_html": "Each slanted side spans (22 − 10) ÷ 2 = 6 across and 8 up, so its length is 10. 10 + 22 + 10 + 10 = 52.",
+     "skill": "Area",
+     "area": "Geometry and measurement",
+     "pattern": "D4",
+     "difficulty": 3,
+     "src": "T9-X-11",
+     "source": "SSAT Genius"
+    }
+   ],
+   "passages": [
+    {
+     "id": "M3-X-P1",
+     "genre": "Social studies",
+     "credit": "Written for these tests",
+     "is_poem": false,
+     "lines": [
+      {
+       "number": 1,
+       "text": "Nearly every traveler today can find the time in another city in",
+       "indent": true
+      },
+      {
+       "number": 2,
+       "text": "a moment. In the early 1800s, there was no single answer to",
+       "indent": false
+      },
+      {
+       "number": 3,
+       "text": "find. Each town set its clocks by the sun, so that noon came",
+       "indent": false
+      },
+      {
+       "number": 4,
+       "text": "when the sun stood highest overhead. Two towns a hundred miles",
+       "indent": false
+      },
+      {
+       "number": 5,
+       "text": "apart might differ by seven or eight minutes, and nobody minded,",
+       "indent": false
+      },
+      {
+       "number": 6,
+       "text": "for it took a day or more to go from one to the other. A clock",
+       "indent": false
+      },
+      {
+       "number": 7,
+       "text": "that was right at home was right enough.",
+       "indent": false
+      },
+      {
+       "number": 8,
+       "text": "The railroad changed that. A train that left one town at noon by",
+       "indent": true
+      },
+      {
+       "number": 9,
+       "text": "local time would arrive in the next with its own clocks already",
+       "indent": false
+      },
+      {
+       "number": 10,
+       "text": "wrong. Timetables became a tangle. In the United States,",
+       "indent": false
+      },
+      {
+       "number": 11,
+       "text": "railroads used about fifty different times in the 1870s, and a",
+       "indent": false
+      },
+      {
+       "number": 12,
+       "text": "traveler might change his watch a dozen times on one long trip.",
+       "indent": false
+      },
+      {
+       "number": 13,
+       "text": "Some stations hung several clocks side by side, one for each",
+       "indent": false
+      },
+      {
+       "number": 14,
+       "text": "railroad that stopped there. Worse, two trains running on the",
+       "indent": false
+      },
+      {
+       "number": 15,
+       "text": "same track by different clocks could meet head-on.",
+       "indent": false
+      },
+      {
+       "number": 16,
+       "text": "On November 18, 1883, American railroad companies divided the",
+       "indent": true
+      },
+      {
+       "number": 17,
+       "text": "country into zones, and at noon telegraph signals told stations",
+       "indent": false
+      },
+      {
+       "number": 18,
+       "text": "across the land to reset their clocks. In some towns people",
+       "indent": false
+      },
+      {
+       "number": 19,
+       "text": "gathered in the street to watch the hands being moved. Some",
+       "indent": false
+      },
+      {
+       "number": 20,
+       "text": "citizens were indignant at being told by a railroad when to eat",
+       "indent": false
+      },
+      {
+       "number": 21,
+       "text": "lunch. One newspaper complained that the sun was “no longer to",
+       "indent": false
+      },
+      {
+       "number": 22,
+       "text": "boss the job.” Yet most cities changed within a year, although",
+       "indent": false
+      },
+      {
+       "number": 23,
+       "text": "Congress did not make the zones law until 1918.",
+       "indent": false
+      }
+     ],
+     "questions": [
+      {
+       "id": "M3-X-12",
+       "number": 12,
+       "type": "reading",
+       "stem_html": "The passage is mainly concerned with",
+       "choices_html": [
+        "the invention of the telegraph",
+        "the life of railroad workers",
+        "how clocks are made",
+        "why the sun rises at different times",
+        "why standard time zones were created"
+       ],
+       "answer": "E",
+       "solution_html": "Local time caused problems that railroads solved with zones.",
+       "skill": "Main idea",
+       "src": "T9-X-12"
+      },
+      {
+       "id": "M3-X-13",
+       "number": 13,
+       "type": "reading",
+       "stem_html": "Before the railroad, differences in local time did not matter because",
+       "choices_html": [
+        "trains ran only at noon",
+        "travel between towns was slow",
+        "clocks were not yet invented",
+        "towns agreed on one time",
+        "few people owned land"
+       ],
+       "answer": "B",
+       "solution_html": "It took a day or more to cover the distance.",
+       "skill": "Details",
+       "src": "T9-X-13"
+      },
+      {
+       "id": "M3-X-14",
+       "number": 14,
+       "type": "reading",
+       "stem_html": "According to the passage, the most serious danger of local time was",
+       "choices_html": [
+        "broken watches",
+        "late newspapers",
+        "higher ticket prices",
+        "collisions between trains",
+        "missed meals"
+       ],
+       "answer": "D",
+       "solution_html": "“Worse,” two trains on the same track “could meet head-on.”",
+       "skill": "Details",
+       "src": "T9-X-14"
+      },
+      {
+       "id": "M3-X-15",
+       "number": 15,
+       "type": "reading",
+       "stem_html": "The newspaper’s comment about the sun is best described as",
+       "choices_html": [
+        "humorous and complaining",
+        "formal",
+        "frightened",
+        "grateful",
+        "scientific"
+       ],
+       "answer": "A",
+       "solution_html": "Saying the sun no longer “bosses the job” is a joke that protests the change.",
+       "skill": "Author's purpose and tone",
+       "src": "T9-X-15"
+      },
+      {
+       "id": "M3-X-16",
+       "number": 16,
+       "type": "reading",
+       "stem_html": "It can be inferred that the new time zones were at first",
+       "choices_html": [
+        "limited to one state",
+        "used only by farmers",
+        "adopted without the force of law",
+        "rejected by most cities",
+        "ordered by Congress"
+       ],
+       "answer": "C",
+       "solution_html": "Railroads began them in 1883; Congress made them law in 1918.",
+       "skill": "Inference",
+       "src": "T9-X-16"
+      }
+     ],
+     "src": "T9-X-P1"
+    }
+   ]
+  }
+ ]
+}

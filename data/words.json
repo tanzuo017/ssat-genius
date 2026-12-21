@@ -2,18 +2,22 @@
  {
   "word": "laud",
   "part_of_speech": "verb",
-  "synonym": "commend",
+  "synonym": "praise",
   "meaning": "praise highly",
   "family": "praise",
-  "list": 1
+  "list": 1,
+  "src": "",
+  "root": "laud (praise)"
  },
  {
   "word": "extol",
   "part_of_speech": "verb",
-  "synonym": "glorify",
+  "synonym": "praise",
   "meaning": "praise with enthusiasm",
   "family": "praise",
-  "list": 1
+  "list": 1,
+  "src": "A",
+  "root": "ex (up) + tol (lift)"
  },
  {
   "word": "acclaim",
@@ -21,7 +25,9 @@
   "synonym": "applaud",
   "meaning": "welcome with public approval",
   "family": "praise",
-  "list": 1
+  "list": 1,
+  "src": "A",
+  "root": "ac (to) + claim (shout)"
  },
  {
   "word": "revere",
@@ -29,23 +35,29 @@
   "synonym": "admire",
   "meaning": "feel deep respect for",
   "family": "praise",
-  "list": 1
+  "list": 1,
+  "src": "A",
+  "root": "re (again) + ver (awe)"
  },
  {
   "word": "exalt",
   "part_of_speech": "verb",
-  "synonym": "elevate",
+  "synonym": "glorify",
   "meaning": "raise up in rank or honor",
   "family": "praise",
-  "list": 1
+  "list": 1,
+  "src": "T",
+  "root": "ex (up) + alt (high)"
  },
  {
   "word": "endorse",
   "part_of_speech": "verb",
-  "synonym": "back",
+  "synonym": "support",
   "meaning": "support publicly",
   "family": "praise",
-  "list": 1
+  "list": 1,
+  "src": "T",
+  "root": "en (on) + dors (back): signing on the back"
  },
  {
   "word": "esteem",
@@ -53,15 +65,19 @@
   "synonym": "respect",
   "meaning": "value highly",
   "family": "praise",
-  "list": 1
+  "list": 1,
+  "src": "",
+  "root": "aestim (value)"
  },
  {
   "word": "eulogize",
   "part_of_speech": "verb",
-  "synonym": "pay tribute to",
+  "synonym": "praise",
   "meaning": "speak well of, often at a funeral",
   "family": "praise",
-  "list": 1
+  "list": 1,
+  "src": "T",
+  "root": "eu (good) + log (speech)"
  },
  {
   "word": "rebuke",
@@ -69,15 +85,18 @@
   "synonym": "reprimand",
   "meaning": "scold sharply",
   "family": "criticize",
-  "list": 1
+  "list": 1,
+  "src": ""
  },
  {
   "word": "chastise",
   "part_of_speech": "verb",
-  "synonym": "discipline",
-  "meaning": "punish or scold severely",
+  "synonym": "punish",
+  "meaning": "punish or scold someone for doing wrong",
   "family": "criticize",
-  "list": 1
+  "list": 1,
+  "src": "T",
+  "root": "chast (pure): to correct"
  },
  {
   "word": "deride",
@@ -85,7 +104,9 @@
   "synonym": "ridicule",
   "meaning": "laugh at with contempt",
   "family": "criticize",
-  "list": 1
+  "list": 1,
+  "src": "T",
+  "root": "de (down) + rid (laugh)"
  },
  {
   "word": "disparage",
@@ -93,31 +114,38 @@
   "synonym": "belittle",
   "meaning": "speak of as unimportant",
   "family": "criticize",
-  "list": 1
+  "list": 1,
+  "src": "A",
+  "root": "dis (apart) + par (equal): treat as less"
  },
  {
   "word": "reproach",
   "part_of_speech": "verb",
-  "synonym": "accuse",
+  "synonym": "scold",
   "meaning": "express disapproval or blame",
   "family": "criticize",
-  "list": 1
+  "list": 1,
+  "src": "T"
  },
  {
   "word": "censure",
   "part_of_speech": "verb",
-  "synonym": "denounce",
+  "synonym": "condemn",
   "meaning": "condemn officially",
   "family": "criticize",
-  "list": 1
+  "list": 1,
+  "src": "T",
+  "root": "cens (judge)"
  },
  {
   "word": "berate",
   "part_of_speech": "verb",
-  "synonym": "yell at",
+  "synonym": "scold",
   "meaning": "scold angrily and at length",
   "family": "criticize",
-  "list": 1
+  "list": 1,
+  "src": "A",
+  "root": "be (thoroughly) + rate (scold)"
  },
  {
   "word": "malign",
@@ -125,23 +153,29 @@
   "synonym": "slander",
   "meaning": "say harmful untrue things about",
   "family": "criticize",
-  "list": 1
+  "list": 1,
+  "src": "T",
+  "root": "mal (bad)"
  },
  {
   "word": "loquacious",
   "part_of_speech": "adjective",
-  "synonym": "chatty",
+  "synonym": "talkative",
   "meaning": "very talkative",
   "family": "talkative",
-  "list": 1
+  "list": 1,
+  "src": "A",
+  "root": "loq (speak)"
  },
  {
   "word": "garrulous",
   "part_of_speech": "adjective",
-  "synonym": "long-winded",
+  "synonym": "chatty",
   "meaning": "talking too much about small things",
   "family": "talkative",
-  "list": 1
+  "list": 1,
+  "src": "",
+  "root": "garr (chatter)"
  },
  {
   "word": "verbose",
@@ -149,23 +183,29 @@
   "synonym": "wordy",
   "meaning": "using too many words",
   "family": "talkative",
-  "list": 1
+  "list": 1,
+  "src": "P",
+  "root": "verb (word)"
  },
  {
   "word": "eloquent",
   "part_of_speech": "adjective",
-  "synonym": "well-spoken",
+  "synonym": "expressive",
   "meaning": "speaking in a moving, skilful way",
   "family": "talkative",
-  "list": 1
+  "list": 1,
+  "src": "T",
+  "root": "e (out) + loq (speak)"
  },
  {
   "word": "articulate",
   "part_of_speech": "adjective",
-  "synonym": "clear-spoken",
+  "synonym": "fluent",
   "meaning": "able to express ideas clearly",
   "family": "talkative",
-  "list": 1
+  "list": 1,
+  "src": "T",
+  "root": "articul (joint): words cleanly joined"
  },
  {
   "word": "glib",
@@ -173,31 +213,38 @@
   "synonym": "slick",
   "meaning": "smooth but insincere",
   "family": "talkative",
-  "list": 1
+  "list": 1,
+  "src": ""
  },
  {
   "word": "vociferous",
   "part_of_speech": "adjective",
-  "synonym": "outspoken",
+  "synonym": "noisy",
   "meaning": "loud and forceful in speech",
   "family": "talkative",
-  "list": 1
+  "list": 1,
+  "src": "T",
+  "root": "voc (voice) + fer (carry)"
  },
  {
   "word": "voluble",
   "part_of_speech": "adjective",
-  "synonym": "talking freely",
+  "synonym": "talkative",
   "meaning": "speaking easily and at length",
   "family": "talkative",
-  "list": 1
+  "list": 1,
+  "src": "T",
+  "root": "volu (roll): words roll out"
  },
  {
   "word": "taciturn",
   "part_of_speech": "adjective",
-  "synonym": "untalkative",
+  "synonym": "quiet",
   "meaning": "saying little",
   "family": "quiet",
-  "list": 1
+  "list": 1,
+  "src": "T",
+  "root": "tac (silent)"
  },
  {
   "word": "reticent",
@@ -205,7 +252,9 @@
   "synonym": "reserved",
   "meaning": "unwilling to share thoughts",
   "family": "quiet",
-  "list": 1
+  "list": 1,
+  "src": "T",
+  "root": "re (back) + tic (silent)"
  },
  {
   "word": "laconic",
@@ -213,15 +262,19 @@
   "synonym": "brief",
   "meaning": "using very few words",
   "family": "quiet",
-  "list": 1
+  "list": 1,
+  "src": "T",
+  "root": "Laconia: Spartans, famous for few words"
  },
  {
   "word": "terse",
   "part_of_speech": "adjective",
-  "synonym": "curt",
+  "synonym": "concise",
   "meaning": "short and abrupt",
   "family": "quiet",
-  "list": 1
+  "list": 1,
+  "src": "A",
+  "root": "ters (wiped clean)"
  },
  {
   "word": "succinct",
@@ -229,7 +282,9 @@
   "synonym": "concise",
   "meaning": "clearly said in few words",
   "family": "quiet",
-  "list": 1
+  "list": 1,
+  "src": "P",
+  "root": "suc (under) + cinct (tied): tucked in"
  },
  {
   "word": "diffident",
@@ -237,7 +292,9 @@
   "synonym": "shy",
   "meaning": "lacking confidence",
   "family": "quiet",
-  "list": 1
+  "list": 1,
+  "src": "T",
+  "root": "dif (not) + fid (trust)"
  },
  {
   "word": "mute",
@@ -245,15 +302,19 @@
   "synonym": "silent",
   "meaning": "unable or unwilling to speak",
   "family": "quiet",
-  "list": 1
+  "list": 1,
+  "src": "T",
+  "root": "mut (silent)"
  },
  {
   "word": "pithy",
   "part_of_speech": "adjective",
-  "synonym": "compact",
+  "synonym": "concise",
   "meaning": "short and full of meaning",
   "family": "quiet",
-  "list": 1
+  "list": 1,
+  "src": "",
+  "root": "pith (core)"
  },
  {
   "word": "abate",
@@ -261,7 +322,9 @@
   "synonym": "subside",
   "meaning": "become less strong",
   "family": "reduce",
-  "list": 1
+  "list": 1,
+  "src": "T",
+  "root": "a (to) + bat (beat): beat down"
  },
  {
   "word": "diminish",
@@ -269,7 +332,9 @@
   "synonym": "decrease",
   "meaning": "make or become smaller",
   "family": "reduce",
-  "list": 1
+  "list": 1,
+  "src": "A",
+  "root": "di (apart) + min (lessen)"
  },
  {
   "word": "curtail",
@@ -277,7 +342,9 @@
   "synonym": "shorten",
   "meaning": "cut short",
   "family": "reduce",
-  "list": 1
+  "list": 1,
+  "src": "A",
+  "root": "curt (short)"
  },
  {
   "word": "wane",
@@ -285,7 +352,8 @@
   "synonym": "fade",
   "meaning": "grow smaller, like the moon",
   "family": "reduce",
-  "list": 1
+  "list": 1,
+  "src": "A"
  },
  {
   "word": "alleviate",
@@ -293,23 +361,28 @@
   "synonym": "relieve",
   "meaning": "make pain easier to bear",
   "family": "reduce",
-  "list": 1
+  "list": 1,
+  "src": "T",
+  "root": "al (to) + lev (light)"
  },
  {
   "word": "mitigate",
   "part_of_speech": "verb",
-  "synonym": "soften",
+  "synonym": "lessen",
   "meaning": "make less severe",
   "family": "reduce",
-  "list": 1
+  "list": 1,
+  "src": "A",
+  "root": "mitig (soft)"
  },
  {
   "word": "dwindle",
   "part_of_speech": "verb",
-  "synonym": "shrivel",
-  "meaning": "shrink little by little",
+  "synonym": "shrink",
+  "meaning": "become smaller bit by bit",
   "family": "reduce",
-  "list": 1
+  "list": 1,
+  "src": "T"
  },
  {
   "word": "deplete",
@@ -317,15 +390,19 @@
   "synonym": "exhaust",
   "meaning": "use up",
   "family": "reduce",
-  "list": 1
+  "list": 1,
+  "src": "P",
+  "root": "de (from) + plet (fill): un-fill"
  },
  {
   "word": "obstinate",
   "part_of_speech": "adjective",
-  "synonym": "headstrong",
+  "synonym": "stubborn",
   "meaning": "refusing to change one’s mind",
   "family": "stubborn",
-  "list": 1
+  "list": 1,
+  "src": "A",
+  "root": "ob (against) + stin (stand)"
  },
  {
   "word": "tenacious",
@@ -333,7 +410,9 @@
   "synonym": "persistent",
   "meaning": "holding on firmly",
   "family": "stubborn",
-  "list": 1
+  "list": 1,
+  "src": "A",
+  "root": "ten (hold)"
  },
  {
   "word": "intractable",
@@ -341,7 +420,9 @@
   "synonym": "unmanageable",
   "meaning": "hard to manage or control",
   "family": "stubborn",
-  "list": 1
+  "list": 1,
+  "src": "T",
+  "root": "in (not) + tract (draw, drag)"
  },
  {
   "word": "adamant",
@@ -349,7 +430,9 @@
   "synonym": "unyielding",
   "meaning": "refusing to be persuaded",
   "family": "stubborn",
-  "list": 1
+  "list": 1,
+  "src": "T",
+  "root": "a (not) + damant (tame)"
  },
  {
   "word": "dogged",
@@ -357,15 +440,18 @@
   "synonym": "determined",
   "meaning": "continuing in spite of difficulty",
   "family": "stubborn",
-  "list": 1
+  "list": 1,
+  "src": "T"
  },
  {
   "word": "resolute",
   "part_of_speech": "adjective",
-  "synonym": "steadfast",
+  "synonym": "determined",
   "meaning": "firm in purpose",
   "family": "stubborn",
-  "list": 1
+  "list": 1,
+  "src": "",
+  "root": "re + solu (loosen): settled"
  },
  {
   "word": "recalcitrant",
@@ -373,15 +459,19 @@
   "synonym": "disobedient",
   "meaning": "resisting authority",
   "family": "stubborn",
-  "list": 1
+  "list": 1,
+  "src": "T",
+  "root": "re (back) + calc (heel): kicking back"
  },
  {
   "word": "implacable",
   "part_of_speech": "adjective",
-  "synonym": "merciless",
-  "meaning": "impossible to calm or satisfy",
+  "synonym": "relentless",
+  "meaning": "cannot be calmed, pleased or stopped",
   "family": "stubborn",
-  "list": 1
+  "list": 1,
+  "src": "",
+  "root": "im (not) + plac (please) + able (capable of)"
  },
  {
   "word": "amenable",
@@ -389,7 +479,9 @@
   "synonym": "agreeable",
   "meaning": "willing to agree or be led",
   "family": "flexible",
-  "list": 2
+  "list": 2,
+  "src": "T",
+  "root": "a (to) + men (lead)"
  },
  {
   "word": "docile",
@@ -397,31 +489,38 @@
   "synonym": "obedient",
   "meaning": "easily taught or controlled",
   "family": "flexible",
-  "list": 2
+  "list": 2,
+  "src": "T",
+  "root": "doc (teach)"
  },
  {
   "word": "compliant",
   "part_of_speech": "adjective",
-  "synonym": "yielding",
+  "synonym": "submissive",
   "meaning": "ready to do what is asked",
   "family": "flexible",
-  "list": 2
+  "list": 2,
+  "src": "T"
  },
  {
   "word": "pliable",
   "part_of_speech": "adjective",
-  "synonym": "bendable",
+  "synonym": "flexible",
   "meaning": "easily bent or influenced",
   "family": "flexible",
-  "list": 2
+  "list": 2,
+  "src": "T",
+  "root": "pli (fold, bend) + able (capable of)"
  },
  {
   "word": "malleable",
   "part_of_speech": "adjective",
-  "synonym": "moldable",
+  "synonym": "pliable",
   "meaning": "able to be shaped",
   "family": "flexible",
-  "list": 2
+  "list": 2,
+  "src": "A",
+  "root": "malle (hammer) + able (capable of)"
  },
  {
   "word": "supple",
@@ -429,7 +528,8 @@
   "synonym": "limber",
   "meaning": "bending easily",
   "family": "flexible",
-  "list": 2
+  "list": 2,
+  "src": "T"
  },
  {
   "word": "versatile",
@@ -437,47 +537,59 @@
   "synonym": "adaptable",
   "meaning": "able to do many things",
   "family": "flexible",
-  "list": 2
+  "list": 2,
+  "src": "A",
+  "root": "vers (turn)"
  },
  {
   "word": "submissive",
   "part_of_speech": "adjective",
-  "synonym": "meek",
+  "synonym": "obedient",
   "meaning": "giving in to others",
   "family": "flexible",
-  "list": 2
+  "list": 2,
+  "src": "A",
+  "root": "sub (under) + miss (send)"
  },
  {
   "word": "augment",
   "part_of_speech": "verb",
-  "synonym": "enlarge",
+  "synonym": "increase",
   "meaning": "make larger",
   "family": "increase",
-  "list": 2
+  "list": 2,
+  "src": "",
+  "root": "aug (increase)"
  },
  {
   "word": "amplify",
   "part_of_speech": "verb",
-  "synonym": "intensify",
+  "synonym": "heighten",
   "meaning": "make louder or stronger",
   "family": "increase",
-  "list": 2
+  "list": 2,
+  "src": "A",
+  "root": "ampl (large) + ify (to make)"
  },
  {
   "word": "escalate",
   "part_of_speech": "verb",
-  "synonym": "heighten",
+  "synonym": "intensify",
   "meaning": "increase rapidly",
   "family": "increase",
-  "list": 2
+  "list": 2,
+  "src": "",
+  "root": "scala (ladder)"
  },
  {
   "word": "proliferate",
   "part_of_speech": "verb",
-  "synonym": "spread",
+  "synonym": "multiply",
   "meaning": "multiply quickly",
   "family": "increase",
-  "list": 2
+  "list": 2,
+  "src": "T",
+  "root": "proli (offspring) + fer (carry)"
  },
  {
   "word": "accrue",
@@ -485,15 +597,18 @@
   "synonym": "accumulate",
   "meaning": "build up over time",
   "family": "increase",
-  "list": 2
+  "list": 2,
+  "src": "P",
+  "root": "ac (to) + cru (grow)"
  },
  {
   "word": "bolster",
   "part_of_speech": "verb",
-  "synonym": "reinforce",
+  "synonym": "strengthen",
   "meaning": "support or strengthen",
   "family": "increase",
-  "list": 2
+  "list": 2,
+  "src": "T"
  },
  {
   "word": "enhance",
@@ -501,15 +616,18 @@
   "synonym": "improve",
   "meaning": "improve the quality of",
   "family": "increase",
-  "list": 2
+  "list": 2,
+  "src": "A"
  },
  {
   "word": "expand",
   "part_of_speech": "verb",
-  "synonym": "widen",
+  "synonym": "enlarge",
   "meaning": "grow outward",
   "family": "increase",
-  "list": 2
+  "list": 2,
+  "src": "A",
+  "root": "ex (out) + pand (spread)"
  },
  {
   "word": "valiant",
@@ -517,15 +635,19 @@
   "synonym": "heroic",
   "meaning": "showing courage",
   "family": "brave",
-  "list": 2
+  "list": 2,
+  "src": "T",
+  "root": "val (strong)"
  },
  {
   "word": "intrepid",
   "part_of_speech": "adjective",
-  "synonym": "dauntless",
+  "synonym": "fearless",
   "meaning": "fearless, adventurous",
   "family": "brave",
-  "list": 2
+  "list": 2,
+  "src": "P",
+  "root": "in (not) + trepid (trembling)"
  },
  {
   "word": "audacious",
@@ -533,23 +655,28 @@
   "synonym": "daring",
   "meaning": "boldly daring",
   "family": "brave",
-  "list": 2
+  "list": 2,
+  "src": "A",
+  "root": "audac (bold)"
  },
  {
   "word": "undaunted",
   "part_of_speech": "adjective",
-  "synonym": "unafraid",
+  "synonym": "fearless",
   "meaning": "not discouraged by danger",
   "family": "brave",
-  "list": 2
+  "list": 2,
+  "src": "T",
+  "root": "un (not) + daunt (tame)"
  },
  {
   "word": "stalwart",
   "part_of_speech": "adjective",
-  "synonym": "sturdy",
+  "synonym": "steadfast",
   "meaning": "loyal, strong and reliable",
   "family": "brave",
-  "list": 2
+  "list": 2,
+  "src": ""
  },
  {
   "word": "brazen",
@@ -557,31 +684,37 @@
   "synonym": "shameless",
   "meaning": "bold without shame",
   "family": "brave",
-  "list": 2
+  "list": 2,
+  "src": "",
+  "root": "braz (brass)"
  },
  {
   "word": "plucky",
   "part_of_speech": "adjective",
-  "synonym": "spirited",
+  "synonym": "courageous",
   "meaning": "showing spirit under pressure",
   "family": "brave",
-  "list": 2
+  "list": 2,
+  "src": ""
  },
  {
   "word": "gallant",
   "part_of_speech": "adjective",
-  "synonym": "chivalrous",
+  "synonym": "brave",
   "meaning": "brave and polite",
   "family": "brave",
-  "list": 2
+  "list": 2,
+  "src": "T"
  },
  {
   "word": "timid",
   "part_of_speech": "adjective",
-  "synonym": "mousy",
+  "synonym": "shy",
   "meaning": "easily frightened",
   "family": "fearful",
-  "list": 2
+  "list": 2,
+  "src": "",
+  "root": "tim (fear)"
  },
  {
   "word": "apprehensive",
@@ -589,7 +722,9 @@
   "synonym": "uneasy",
   "meaning": "worried about what may happen",
   "family": "fearful",
-  "list": 2
+  "list": 2,
+  "src": "T",
+  "root": "ap (to) + prehend (grasp)"
  },
  {
   "word": "craven",
@@ -597,7 +732,8 @@
   "synonym": "cowardly",
   "meaning": "very cowardly",
   "family": "fearful",
-  "list": 2
+  "list": 2,
+  "src": "T"
  },
  {
   "word": "skittish",
@@ -605,15 +741,18 @@
   "synonym": "jumpy",
   "meaning": "easily startled",
   "family": "fearful",
-  "list": 2
+  "list": 2,
+  "src": ""
  },
  {
   "word": "timorous",
   "part_of_speech": "adjective",
-  "synonym": "trembling",
+  "synonym": "fearful",
   "meaning": "full of fear",
   "family": "fearful",
-  "list": 2
+  "list": 2,
+  "src": "",
+  "root": "tim (fear) + ous (full of)"
  },
  {
   "word": "wary",
@@ -621,7 +760,8 @@
   "synonym": "cautious",
   "meaning": "on guard against danger",
   "family": "fearful",
-  "list": 2
+  "list": 2,
+  "src": "T"
  },
  {
   "word": "daunted",
@@ -629,7 +769,8 @@
   "synonym": "intimidated",
   "meaning": "made less confident",
   "family": "fearful",
-  "list": 2
+  "list": 2,
+  "src": "T"
  },
  {
   "word": "aghast",
@@ -637,23 +778,28 @@
   "synonym": "horrified",
   "meaning": "filled with horror",
   "family": "fearful",
-  "list": 2
+  "list": 2,
+  "src": "T"
  },
  {
   "word": "benevolent",
   "part_of_speech": "adjective",
-  "synonym": "charitable",
+  "synonym": "kind",
   "meaning": "wishing to do good",
   "family": "kind",
-  "list": 2
+  "list": 2,
+  "src": "A",
+  "root": "bene (well) + vol (wish)"
  },
  {
   "word": "amiable",
   "part_of_speech": "adjective",
-  "synonym": "good-natured",
+  "synonym": "friendly",
   "meaning": "friendly and pleasant",
   "family": "kind",
-  "list": 2
+  "list": 2,
+  "src": "P",
+  "root": "ami (friend)"
  },
  {
   "word": "compassionate",
@@ -661,15 +807,19 @@
   "synonym": "sympathetic",
   "meaning": "feeling for others’ suffering",
   "family": "kind",
-  "list": 2
+  "list": 2,
+  "src": "",
+  "root": "com (with) + pass (suffer)"
  },
  {
   "word": "magnanimous",
   "part_of_speech": "adjective",
-  "synonym": "big-hearted",
+  "synonym": "generous",
   "meaning": "generous, especially to a rival",
   "family": "kind",
-  "list": 2
+  "list": 2,
+  "src": "",
+  "root": "magn (great) + anim (spirit)"
  },
  {
   "word": "altruistic",
@@ -677,39 +827,49 @@
   "synonym": "unselfish",
   "meaning": "putting others first",
   "family": "kind",
-  "list": 2
+  "list": 2,
+  "src": "T",
+  "root": "alter (other)"
  },
  {
   "word": "cordial",
   "part_of_speech": "adjective",
-  "synonym": "gracious",
+  "synonym": "warm",
   "meaning": "warm and polite",
   "family": "kind",
-  "list": 2
+  "list": 2,
+  "src": "T",
+  "root": "cord (heart)"
  },
  {
   "word": "congenial",
   "part_of_speech": "adjective",
-  "synonym": "likable",
+  "synonym": "pleasant",
   "meaning": "pleasant to be with",
   "family": "kind",
-  "list": 2
+  "list": 2,
+  "src": "T",
+  "root": "con (with) + gen (spirit)"
  },
  {
   "word": "humane",
   "part_of_speech": "adjective",
-  "synonym": "tenderhearted",
+  "synonym": "merciful",
   "meaning": "showing mercy",
   "family": "kind",
-  "list": 2
+  "list": 2,
+  "src": "",
+  "root": "hum (human)"
  },
  {
   "word": "malevolent",
   "part_of_speech": "adjective",
-  "synonym": "hateful",
+  "synonym": "malicious",
   "meaning": "wishing evil on others",
   "family": "cruel",
-  "list": 2
+  "list": 2,
+  "src": "T",
+  "root": "male (bad) + vol (wish)"
  },
  {
   "word": "callous",
@@ -717,15 +877,19 @@
   "synonym": "unfeeling",
   "meaning": "not caring about others’ pain",
   "family": "cruel",
-  "list": 2
+  "list": 2,
+  "src": "",
+  "root": "call (hard skin)"
  },
  {
   "word": "ruthless",
   "part_of_speech": "adjective",
-  "synonym": "pitiless",
+  "synonym": "merciless",
   "meaning": "without pity",
   "family": "cruel",
-  "list": 2
+  "list": 2,
+  "src": "",
+  "root": "ruth (pity) + less"
  },
  {
   "word": "vindictive",
@@ -733,7 +897,9 @@
   "synonym": "vengeful",
   "meaning": "wanting revenge",
   "family": "cruel",
-  "list": 2
+  "list": 2,
+  "src": "T",
+  "root": "vindic (avenge)"
  },
  {
   "word": "sinister",
@@ -741,15 +907,19 @@
   "synonym": "menacing",
   "meaning": "suggesting evil",
   "family": "cruel",
-  "list": 2
+  "list": 2,
+  "src": "T",
+  "root": "sinister (left, unlucky)"
  },
  {
   "word": "hostile",
   "part_of_speech": "adjective",
-  "synonym": "antagonistic",
+  "synonym": "unfriendly",
   "meaning": "unfriendly, like an enemy",
   "family": "cruel",
-  "list": 2
+  "list": 2,
+  "src": "P",
+  "root": "host (enemy)"
  },
  {
   "word": "brutal",
@@ -757,15 +927,18 @@
   "synonym": "savage",
   "meaning": "savagely violent",
   "family": "cruel",
-  "list": 2
+  "list": 2,
+  "src": "",
+  "root": "brut (beast)"
  },
  {
   "word": "spiteful",
   "part_of_speech": "adjective",
-  "synonym": "nasty",
+  "synonym": "malicious",
   "meaning": "wanting to hurt or annoy",
   "family": "cruel",
-  "list": 2
+  "list": 2,
+  "src": "T"
  },
  {
   "word": "candid",
@@ -773,7 +946,9 @@
   "synonym": "frank",
   "meaning": "open and honest",
   "family": "honest",
-  "list": 3
+  "list": 3,
+  "src": "P",
+  "root": "cand (white, bright)"
  },
  {
   "word": "veracious",
@@ -781,7 +956,9 @@
   "synonym": "truthful",
   "meaning": "always telling the truth",
   "family": "honest",
-  "list": 3
+  "list": 3,
+  "src": "T",
+  "root": "ver (true)"
  },
  {
   "word": "sincere",
@@ -789,23 +966,27 @@
   "synonym": "genuine",
   "meaning": "meaning what one says",
   "family": "honest",
-  "list": 3
+  "list": 3,
+  "src": "T"
  },
  {
   "word": "forthright",
   "part_of_speech": "adjective",
-  "synonym": "straightforward",
+  "synonym": "candid",
   "meaning": "direct and outspoken",
   "family": "honest",
-  "list": 3
+  "list": 3,
+  "src": "A"
  },
  {
   "word": "scrupulous",
   "part_of_speech": "adjective",
-  "synonym": "principled",
+  "synonym": "conscientious",
   "meaning": "careful to do right",
   "family": "honest",
-  "list": 3
+  "list": 3,
+  "src": "P",
+  "root": "scrupul (sharp pebble): a worry"
  },
  {
   "word": "upright",
@@ -813,7 +994,8 @@
   "synonym": "honorable",
   "meaning": "honest and moral",
   "family": "honest",
-  "list": 3
+  "list": 3,
+  "src": "T"
  },
  {
   "word": "guileless",
@@ -821,71 +1003,86 @@
   "synonym": "innocent",
   "meaning": "without trickery",
   "family": "honest",
-  "list": 3
+  "list": 3,
+  "src": "T",
+  "root": "guile (trickery) + less"
  },
  {
   "word": "earnest",
   "part_of_speech": "adjective",
-  "synonym": "heartfelt",
+  "synonym": "serious",
   "meaning": "serious and sincere",
   "family": "honest",
-  "list": 3
+  "list": 3,
+  "src": ""
  },
  {
   "word": "beguile",
   "part_of_speech": "verb",
-  "synonym": "lure",
+  "synonym": "charm",
   "meaning": "charm in order to trick",
   "family": "deceive",
-  "list": 3
+  "list": 3,
+  "src": "",
+  "root": "be + guile (trickery)"
  },
  {
   "word": "feign",
   "part_of_speech": "verb",
-  "synonym": "fake",
-  "meaning": "pretend",
+  "synonym": "pretend",
+  "meaning": "put on a false show of",
   "family": "deceive",
-  "list": 3
+  "list": 3,
+  "src": "T",
+  "root": "fing (shape, invent)"
  },
  {
   "word": "fabricate",
   "part_of_speech": "verb",
-  "synonym": "concoct",
+  "synonym": "invent",
   "meaning": "invent, make up",
   "family": "deceive",
-  "list": 3
+  "list": 3,
+  "src": "T",
+  "root": "fabr (make)"
  },
  {
   "word": "dupe",
   "part_of_speech": "verb",
-  "synonym": "fool",
+  "synonym": "trick",
   "meaning": "trick someone",
   "family": "deceive",
-  "list": 3
+  "list": 3,
+  "src": ""
  },
  {
   "word": "distort",
   "part_of_speech": "verb",
-  "synonym": "misrepresent",
+  "synonym": "twist",
   "meaning": "twist out of true shape",
   "family": "deceive",
-  "list": 3
+  "list": 3,
+  "src": "T",
+  "root": "dis (apart) + tort (twist)"
  },
  {
   "word": "swindle",
   "part_of_speech": "verb",
-  "synonym": "defraud",
+  "synonym": "cheat",
   "meaning": "cheat out of money",
   "family": "deceive",
-  "list": 3
+  "list": 3,
+  "src": "T"
  },
  {
   "word": "delude",
   "part_of_speech": "verb",
-  "synonym": "mislead",
+  "synonym": "deceive",
   "meaning": "cause to believe what is false",
   "family": "deceive",
-  "list": 3
+  "list": 3,
+  "src": "T",
+  "root": "de (down) + lude (play)"
  },
  {
   "word": "forge",
@@ -893,7 +1090,8 @@
   "synonym": "counterfeit",
   "meaning": "make a false copy of",
   "family": "deceive",
-  "list": 3
+  "list": 3,
+  "src": "T"
  },
  {
   "word": "astute",
@@ -901,7 +1099,9 @@
   "synonym": "shrewd",
   "meaning": "quick to notice advantages",
   "family": "clever",
-  "list": 3
+  "list": 3,
+  "src": "",
+  "root": "astu (craft)"
  },
  {
   "word": "ingenious",
@@ -909,7 +1109,9 @@
   "synonym": "inventive",
   "meaning": "clever and inventive",
   "family": "clever",
-  "list": 3
+  "list": 3,
+  "src": "T",
+  "root": "in + gen (birth, talent)"
  },
  {
   "word": "sagacious",
@@ -917,15 +1119,19 @@
   "synonym": "wise",
   "meaning": "wise and far-seeing",
   "family": "clever",
-  "list": 3
+  "list": 3,
+  "src": "A",
+  "root": "sag (keen sense)"
  },
  {
   "word": "erudite",
   "part_of_speech": "adjective",
-  "synonym": "learned",
+  "synonym": "knowledgeable",
   "meaning": "having great knowledge from study",
   "family": "clever",
-  "list": 3
+  "list": 3,
+  "src": "P",
+  "root": "e (out) + rud (rough, untaught)"
  },
  {
   "word": "perceptive",
@@ -933,15 +1139,19 @@
   "synonym": "insightful",
   "meaning": "good at noticing",
   "family": "clever",
-  "list": 3
+  "list": 3,
+  "src": "A",
+  "root": "per (through) + cept (take)"
  },
  {
   "word": "judicious",
   "part_of_speech": "adjective",
-  "synonym": "sensible",
+  "synonym": "wise",
   "meaning": "showing good judgment",
   "family": "clever",
-  "list": 3
+  "list": 3,
+  "src": "T",
+  "root": "jud (right, judge)"
  },
  {
   "word": "adroit",
@@ -949,7 +1159,9 @@
   "synonym": "skillful",
   "meaning": "skilful with hands or mind",
   "family": "clever",
-  "list": 3
+  "list": 3,
+  "src": "",
+  "root": "a (to) + droit (right)"
  },
  {
   "word": "cunning",
@@ -957,31 +1169,38 @@
   "synonym": "crafty",
   "meaning": "clever in a sly way",
   "family": "clever",
-  "list": 3
+  "list": 3,
+  "src": "T"
  },
  {
   "word": "inane",
   "part_of_speech": "adjective",
-  "synonym": "senseless",
+  "synonym": "silly",
   "meaning": "silly, without sense",
   "family": "foolish",
-  "list": 3
+  "list": 3,
+  "src": "T",
+  "root": "inan (empty)"
  },
  {
   "word": "obtuse",
   "part_of_speech": "adjective",
-  "synonym": "dim-witted",
+  "synonym": "stupid",
   "meaning": "slow to understand",
   "family": "foolish",
-  "list": 3
+  "list": 3,
+  "src": "T",
+  "root": "ob + tus (beaten): blunt"
  },
  {
   "word": "naive",
   "part_of_speech": "adjective",
-  "synonym": "unworldly",
+  "synonym": "inexperienced",
   "meaning": "lacking experience of the world",
   "family": "foolish",
-  "list": 3
+  "list": 3,
+  "src": "T",
+  "root": "nat (born)"
  },
  {
   "word": "gullible",
@@ -989,7 +1208,8 @@
   "synonym": "trusting",
   "meaning": "easily tricked",
   "family": "foolish",
-  "list": 3
+  "list": 3,
+  "src": ""
  },
  {
   "word": "absurd",
@@ -997,7 +1217,9 @@
   "synonym": "ridiculous",
   "meaning": "completely ridiculous",
   "family": "foolish",
-  "list": 3
+  "list": 3,
+  "src": "T",
+  "root": "ab + surd (deaf, harsh)"
  },
  {
   "word": "frivolous",
@@ -1005,15 +1227,18 @@
   "synonym": "trivial",
   "meaning": "not serious or important",
   "family": "foolish",
-  "list": 3
+  "list": 3,
+  "src": "T"
  },
  {
   "word": "fatuous",
   "part_of_speech": "adjective",
-  "synonym": "idiotic",
+  "synonym": "foolish",
   "meaning": "foolish in a self-satisfied way",
   "family": "foolish",
-  "list": 3
+  "list": 3,
+  "src": "T",
+  "root": "fatu (foolish)"
  },
  {
   "word": "ludicrous",
@@ -1021,7 +1246,9 @@
   "synonym": "laughable",
   "meaning": "so foolish it is funny",
   "family": "foolish",
-  "list": 3
+  "list": 3,
+  "src": "",
+  "root": "lud (play)"
  },
  {
   "word": "diligent",
@@ -1029,7 +1256,9 @@
   "synonym": "industrious",
   "meaning": "working carefully and steadily",
   "family": "hardworking",
-  "list": 3
+  "list": 3,
+  "src": "P",
+  "root": "dilig (value, love)"
  },
  {
   "word": "assiduous",
@@ -1037,7 +1266,9 @@
   "synonym": "hardworking",
   "meaning": "constant in effort",
   "family": "hardworking",
-  "list": 3
+  "list": 3,
+  "src": "T",
+  "root": "as (to) + sid (sit)"
  },
  {
   "word": "meticulous",
@@ -1045,7 +1276,9 @@
   "synonym": "painstaking",
   "meaning": "very careful about detail",
   "family": "hardworking",
-  "list": 3
+  "list": 3,
+  "src": "T",
+  "root": "metic (fear): afraid of mistakes"
  },
  {
   "word": "conscientious",
@@ -1053,7 +1286,9 @@
   "synonym": "dutiful",
   "meaning": "wanting to do work well",
   "family": "hardworking",
-  "list": 3
+  "list": 3,
+  "src": "",
+  "root": "con (with) + sci (know)"
  },
  {
   "word": "indefatigable",
@@ -1061,23 +1296,29 @@
   "synonym": "tireless",
   "meaning": "never getting tired",
   "family": "hardworking",
-  "list": 3
+  "list": 3,
+  "src": "",
+  "root": "in (not) + de + fatig (tire) + able"
  },
  {
   "word": "arduous",
   "part_of_speech": "adjective",
-  "synonym": "strenuous",
+  "synonym": "difficult",
   "meaning": "needing much effort",
   "family": "hardworking",
-  "list": 3
+  "list": 3,
+  "src": "",
+  "root": "ardu (steep)"
  },
  {
   "word": "zealous",
   "part_of_speech": "adjective",
-  "synonym": "fervent",
+  "synonym": "eager",
   "meaning": "full of eager energy",
   "family": "hardworking",
-  "list": 3
+  "list": 3,
+  "src": "A",
+  "root": "zel (eagerness) + ous (full of)"
  },
  {
   "word": "studious",
@@ -1085,15 +1326,19 @@
   "synonym": "bookish",
   "meaning": "spending time on study",
   "family": "hardworking",
-  "list": 3
+  "list": 3,
+  "src": "T",
+  "root": "stud (eagerness) + ious (full of)"
  },
  {
   "word": "indolent",
   "part_of_speech": "adjective",
-  "synonym": "idle",
+  "synonym": "lazy",
   "meaning": "avoiding work",
   "family": "lazy",
-  "list": 3
+  "list": 3,
+  "src": "T",
+  "root": "in (not) + dol (pain): avoiding effort"
  },
  {
   "word": "lethargic",
@@ -1101,15 +1346,19 @@
   "synonym": "sluggish",
   "meaning": "lacking energy",
   "family": "lazy",
-  "list": 3
+  "list": 3,
+  "src": "A",
+  "root": "leth (forgetfulness)"
  },
  {
   "word": "listless",
   "part_of_speech": "adjective",
-  "synonym": "spiritless",
+  "synonym": "lethargic",
   "meaning": "without interest or energy",
   "family": "lazy",
-  "list": 3
+  "list": 3,
+  "src": "T",
+  "root": "list (desire) + less"
  },
  {
   "word": "apathetic",
@@ -1117,31 +1366,39 @@
   "synonym": "indifferent",
   "meaning": "showing no interest",
   "family": "lazy",
-  "list": 3
+  "list": 3,
+  "src": "",
+  "root": "a (without) + path (feeling)"
  },
  {
   "word": "languid",
   "part_of_speech": "adjective",
-  "synonym": "unhurried",
+  "synonym": "slow",
   "meaning": "slow and relaxed",
   "family": "lazy",
-  "list": 3
+  "list": 3,
+  "src": "A",
+  "root": "langu (faint, weak)"
  },
  {
   "word": "negligent",
   "part_of_speech": "adjective",
-  "synonym": "neglectful",
+  "synonym": "careless",
   "meaning": "failing to take care",
   "family": "lazy",
-  "list": 3
+  "list": 3,
+  "src": "T",
+  "root": "neg (not) + lig (choose)"
  },
  {
   "word": "lax",
   "part_of_speech": "adjective",
-  "synonym": "slack",
+  "synonym": "lenient",
   "meaning": "not strict enough",
   "family": "lazy",
-  "list": 3
+  "list": 3,
+  "src": "A",
+  "root": "lax (loose)"
  },
  {
   "word": "dormant",
@@ -1149,31 +1406,38 @@
   "synonym": "inactive",
   "meaning": "asleep or inactive",
   "family": "lazy",
-  "list": 3
+  "list": 3,
+  "src": "T",
+  "root": "dorm (sleep)"
  },
  {
   "word": "commence",
   "part_of_speech": "verb",
-  "synonym": "start",
-  "meaning": "begin",
+  "synonym": "begin",
+  "meaning": "get something going",
   "family": "begin",
-  "list": 4
+  "list": 4,
+  "src": "T"
  },
  {
   "word": "initiate",
   "part_of_speech": "verb",
-  "synonym": "launch",
+  "synonym": "start",
   "meaning": "cause to begin",
   "family": "begin",
-  "list": 4
+  "list": 4,
+  "src": "A",
+  "root": "init (beginning)"
  },
  {
   "word": "embark",
   "part_of_speech": "verb",
-  "synonym": "set out",
+  "synonym": "start",
   "meaning": "start a journey or project",
   "family": "begin",
-  "list": 4
+  "list": 4,
+  "src": "",
+  "root": "em (in) + bark (boat)"
  },
  {
   "word": "instigate",
@@ -1181,15 +1445,19 @@
   "synonym": "provoke",
   "meaning": "urge on, stir up trouble",
   "family": "begin",
-  "list": 4
+  "list": 4,
+  "src": "",
+  "root": "in + stig (prick, goad)"
  },
  {
   "word": "inaugurate",
   "part_of_speech": "verb",
-  "synonym": "install",
+  "synonym": "launch",
   "meaning": "begin with ceremony",
   "family": "begin",
-  "list": 4
+  "list": 4,
+  "src": "",
+  "root": "augur (read the omens)"
  },
  {
   "word": "kindle",
@@ -1197,23 +1465,28 @@
   "synonym": "ignite",
   "meaning": "set alight or arouse",
   "family": "begin",
-  "list": 4
+  "list": 4,
+  "src": ""
  },
  {
   "word": "induce",
   "part_of_speech": "verb",
-  "synonym": "prompt",
+  "synonym": "persuade",
   "meaning": "bring about, persuade",
   "family": "begin",
-  "list": 4
+  "list": 4,
+  "src": "T",
+  "root": "in (into) + duce (lead)"
  },
  {
   "word": "originate",
   "part_of_speech": "verb",
-  "synonym": "arise",
+  "synonym": "begin",
   "meaning": "come from, begin",
   "family": "begin",
-  "list": 4
+  "list": 4,
+  "src": "T",
+  "root": "ori (rise)"
  },
  {
   "word": "cease",
@@ -1221,15 +1494,19 @@
   "synonym": "stop",
   "meaning": "come to an end",
   "family": "end",
-  "list": 4
+  "list": 4,
+  "src": "T",
+  "root": "cess (go)"
  },
  {
   "word": "terminate",
   "part_of_speech": "verb",
-  "synonym": "conclude",
-  "meaning": "bring to an end",
+  "synonym": "end",
+  "meaning": "bring to a close",
   "family": "end",
-  "list": 4
+  "list": 4,
+  "src": "P",
+  "root": "term (end) + ate (an action of)"
  },
  {
   "word": "relinquish",
@@ -1237,15 +1514,18 @@
   "synonym": "surrender",
   "meaning": "give up, let go",
   "family": "end",
-  "list": 4
+  "list": 4,
+  "src": "",
+  "root": "re (back) + linqu (leave)"
  },
  {
   "word": "abolish",
   "part_of_speech": "verb",
-  "synonym": "do away with",
+  "synonym": "eliminate",
   "meaning": "end a law or custom",
   "family": "end",
-  "list": 4
+  "list": 4,
+  "src": "T"
  },
  {
   "word": "forsake",
@@ -1253,7 +1533,8 @@
   "synonym": "abandon",
   "meaning": "leave someone who needs you",
   "family": "end",
-  "list": 4
+  "list": 4,
+  "src": ""
  },
  {
   "word": "culminate",
@@ -1261,7 +1542,9 @@
   "synonym": "climax",
   "meaning": "reach the highest or final point",
   "family": "end",
-  "list": 4
+  "list": 4,
+  "src": "T",
+  "root": "culmin (peak)"
  },
  {
   "word": "extinguish",
@@ -1269,7 +1552,9 @@
   "synonym": "quench",
   "meaning": "put out a fire",
   "family": "end",
-  "list": 4
+  "list": 4,
+  "src": "T",
+  "root": "ex (out) + sting (quench)"
  },
  {
   "word": "annul",
@@ -1277,15 +1562,19 @@
   "synonym": "cancel",
   "meaning": "declare no longer valid",
   "family": "end",
-  "list": 4
+  "list": 4,
+  "src": "T",
+  "root": "an (to) + nul (nothing)"
  },
  {
   "word": "colossal",
   "part_of_speech": "adjective",
-  "synonym": "gigantic",
+  "synonym": "huge",
   "meaning": "extremely big",
   "family": "large",
-  "list": 4
+  "list": 4,
+  "src": "",
+  "root": "colossus (giant statue)"
  },
  {
   "word": "immense",
@@ -1293,7 +1582,9 @@
   "synonym": "vast",
   "meaning": "very great in size",
   "family": "large",
-  "list": 4
+  "list": 4,
+  "src": "T",
+  "root": "im (not) + mens (measured)"
  },
  {
   "word": "copious",
@@ -1301,7 +1592,9 @@
   "synonym": "abundant",
   "meaning": "large in amount",
   "family": "large",
-  "list": 4
+  "list": 4,
+  "src": "",
+  "root": "copi (plenty) + ous (full of)"
  },
  {
   "word": "ample",
@@ -1309,15 +1602,18 @@
   "synonym": "plentiful",
   "meaning": "more than enough",
   "family": "large",
-  "list": 4
+  "list": 4,
+  "src": "P"
  },
  {
   "word": "prodigious",
   "part_of_speech": "adjective",
-  "synonym": "extraordinary",
+  "synonym": "enormous",
   "meaning": "amazingly great",
   "family": "large",
-  "list": 4
+  "list": 4,
+  "src": "",
+  "root": "prodig (wonder)"
  },
  {
   "word": "capacious",
@@ -1325,15 +1621,19 @@
   "synonym": "roomy",
   "meaning": "able to hold much",
   "family": "large",
-  "list": 4
+  "list": 4,
+  "src": "",
+  "root": "cap (take) + ious (full of)"
  },
  {
   "word": "profuse",
   "part_of_speech": "adjective",
-  "synonym": "lavish",
+  "synonym": "abundant",
   "meaning": "poured out in great amount",
   "family": "large",
-  "list": 4
+  "list": 4,
+  "src": "T",
+  "root": "pro (forth) + fus (pour)"
  },
  {
   "word": "voluminous",
@@ -1341,7 +1641,9 @@
   "synonym": "bulky",
   "meaning": "of great volume",
   "family": "large",
-  "list": 4
+  "list": 4,
+  "src": "T",
+  "root": "volu (roll): scrolls"
  },
  {
   "word": "minute",
@@ -1349,31 +1651,38 @@
   "synonym": "tiny",
   "meaning": "extremely small",
   "family": "small",
-  "list": 4
+  "list": 4,
+  "src": "T",
+  "root": "min (lessen)"
  },
  {
   "word": "scant",
   "part_of_speech": "adjective",
-  "synonym": "insufficient",
+  "synonym": "scarce",
   "meaning": "barely enough",
   "family": "small",
-  "list": 4
+  "list": 4,
+  "src": ""
  },
  {
   "word": "meager",
   "part_of_speech": "adjective",
-  "synonym": "skimpy",
+  "synonym": "scanty",
   "meaning": "lacking in amount",
   "family": "small",
-  "list": 4
+  "list": 4,
+  "src": "",
+  "root": "macer (thin)"
  },
  {
   "word": "diminutive",
   "part_of_speech": "adjective",
-  "synonym": "miniature",
+  "synonym": "small",
   "meaning": "very small in size",
   "family": "small",
-  "list": 4
+  "list": 4,
+  "src": "A",
+  "root": "di + min (lessen)"
  },
  {
   "word": "negligible",
@@ -1381,47 +1690,57 @@
   "synonym": "insignificant",
   "meaning": "too small to matter",
   "family": "small",
-  "list": 4
+  "list": 4,
+  "src": "",
+  "root": "neg (not) + lig (choose) + ible"
  },
  {
   "word": "sparse",
   "part_of_speech": "adjective",
-  "synonym": "thin",
+  "synonym": "scarce",
   "meaning": "thinly scattered",
   "family": "small",
-  "list": 4
+  "list": 4,
+  "src": "A",
+  "root": "spars (scattered)"
  },
  {
   "word": "paltry",
   "part_of_speech": "adjective",
-  "synonym": "measly",
+  "synonym": "meager",
   "meaning": "so small it is worthless",
   "family": "small",
-  "list": 4
+  "list": 4,
+  "src": "P"
  },
  {
   "word": "puny",
   "part_of_speech": "adjective",
-  "synonym": "feeble",
+  "synonym": "weak",
   "meaning": "small and weak",
   "family": "small",
-  "list": 4
+  "list": 4,
+  "src": ""
  },
  {
   "word": "jubilant",
   "part_of_speech": "adjective",
-  "synonym": "overjoyed",
+  "synonym": "joyful",
   "meaning": "full of joy, celebrating",
   "family": "happy",
-  "list": 4
+  "list": 4,
+  "src": "T",
+  "root": "jubil (shout for joy)"
  },
  {
   "word": "exuberant",
   "part_of_speech": "adjective",
-  "synonym": "high-spirited",
+  "synonym": "cheerful",
   "meaning": "full of energy and joy",
   "family": "happy",
-  "list": 4
+  "list": 4,
+  "src": "A",
+  "root": "ex + uber (rich, plentiful)"
  },
  {
   "word": "jovial",
@@ -1429,7 +1748,9 @@
   "synonym": "jolly",
   "meaning": "cheerful and friendly",
   "family": "happy",
-  "list": 4
+  "list": 4,
+  "src": "",
+  "root": "Jove (Jupiter, the planet of good cheer)"
  },
  {
   "word": "buoyant",
@@ -1437,7 +1758,8 @@
   "synonym": "cheerful",
   "meaning": "lighthearted, able to float",
   "family": "happy",
-  "list": 4
+  "list": 4,
+  "src": ""
  },
  {
   "word": "ecstatic",
@@ -1445,7 +1767,9 @@
   "synonym": "thrilled",
   "meaning": "feeling great delight",
   "family": "happy",
-  "list": 4
+  "list": 4,
+  "src": "",
+  "root": "ec (out) + stat (stand): beside yourself"
  },
  {
   "word": "blithe",
@@ -1453,23 +1777,28 @@
   "synonym": "carefree",
   "meaning": "happy and carefree",
   "family": "happy",
-  "list": 4
+  "list": 4,
+  "src": ""
  },
  {
   "word": "elated",
   "part_of_speech": "adjective",
-  "synonym": "delighted",
+  "synonym": "thrilled",
   "meaning": "very happy and proud",
   "family": "happy",
-  "list": 4
+  "list": 4,
+  "src": "A",
+  "root": "e (out) + late (carry): carried away"
  },
  {
   "word": "convivial",
   "part_of_speech": "adjective",
-  "synonym": "sociable",
+  "synonym": "jovial",
   "meaning": "friendly, enjoying company",
   "family": "happy",
-  "list": 4
+  "list": 4,
+  "src": "T",
+  "root": "con (with) + viv (live)"
  },
  {
   "word": "melancholy",
@@ -1477,47 +1806,58 @@
   "synonym": "gloomy",
   "meaning": "sad, often without reason",
   "family": "sad",
-  "list": 4
+  "list": 4,
+  "src": "",
+  "root": "melan (black) + chol (bile)"
  },
  {
   "word": "despondent",
   "part_of_speech": "adjective",
-  "synonym": "hopeless",
+  "synonym": "dejected",
   "meaning": "without hope",
   "family": "sad",
-  "list": 4
+  "list": 4,
+  "src": "T",
+  "root": "de (away) + spond (promise): giving up"
  },
  {
   "word": "morose",
   "part_of_speech": "adjective",
-  "synonym": "sulky",
+  "synonym": "sullen",
   "meaning": "sullen and ill-tempered",
   "family": "sad",
-  "list": 4
+  "list": 4,
+  "src": "A",
+  "root": "mor (mood, habit)"
  },
  {
   "word": "somber",
   "part_of_speech": "adjective",
-  "synonym": "solemn",
+  "synonym": "gloomy",
   "meaning": "dark and serious",
   "family": "sad",
-  "list": 4
+  "list": 4,
+  "src": "T",
+  "root": "sub (under) + umbr (shade)"
  },
  {
   "word": "forlorn",
   "part_of_speech": "adjective",
-  "synonym": "deserted",
+  "synonym": "lonely",
   "meaning": "lonely and unhappy",
   "family": "sad",
-  "list": 4
+  "list": 4,
+  "src": "T"
  },
  {
   "word": "dismal",
   "part_of_speech": "adjective",
-  "synonym": "dreary",
+  "synonym": "bleak",
   "meaning": "causing gloom",
   "family": "sad",
-  "list": 4
+  "list": 4,
+  "src": "A",
+  "root": "dies mali (bad days)"
  },
  {
   "word": "woeful",
@@ -1525,7 +1865,8 @@
   "synonym": "sorrowful",
   "meaning": "full of sorrow",
   "family": "sad",
-  "list": 4
+  "list": 4,
+  "src": ""
  },
  {
   "word": "bereft",
@@ -1533,15 +1874,19 @@
   "synonym": "deprived",
   "meaning": "robbed of something loved",
   "family": "sad",
-  "list": 4
+  "list": 4,
+  "src": "T",
+  "root": "be + reave (rob)"
  },
  {
   "word": "impede",
   "part_of_speech": "verb",
-  "synonym": "obstruct",
+  "synonym": "block",
   "meaning": "slow the progress of",
   "family": "hinder",
-  "list": 5
+  "list": 5,
+  "src": "A",
+  "root": "im (in) + ped (foot)"
  },
  {
   "word": "thwart",
@@ -1549,15 +1894,17 @@
   "synonym": "frustrate",
   "meaning": "prevent from succeeding",
   "family": "hinder",
-  "list": 5
+  "list": 5,
+  "src": ""
  },
  {
   "word": "hamper",
   "part_of_speech": "verb",
-  "synonym": "restrict",
+  "synonym": "hinder",
   "meaning": "make movement difficult",
   "family": "hinder",
-  "list": 5
+  "list": 5,
+  "src": "T"
  },
  {
   "word": "stifle",
@@ -1565,15 +1912,18 @@
   "synonym": "suppress",
   "meaning": "hold back, smother",
   "family": "hinder",
-  "list": 5
+  "list": 5,
+  "src": "T"
  },
  {
   "word": "deter",
   "part_of_speech": "verb",
-  "synonym": "dissuade",
+  "synonym": "discourage",
   "meaning": "discourage by fear",
   "family": "hinder",
-  "list": 5
+  "list": 5,
+  "src": "T",
+  "root": "de (away) + ter (frighten)"
  },
  {
   "word": "inhibit",
@@ -1581,15 +1931,18 @@
   "synonym": "restrain",
   "meaning": "hold back an action",
   "family": "hinder",
-  "list": 5
+  "list": 5,
+  "src": "A",
+  "root": "in + hib (hold)"
  },
  {
   "word": "foil",
   "part_of_speech": "verb",
-  "synonym": "defeat",
+  "synonym": "thwart",
   "meaning": "prevent a plan",
   "family": "hinder",
-  "list": 5
+  "list": 5,
+  "src": "T"
  },
  {
   "word": "quell",
@@ -1597,15 +1950,18 @@
   "synonym": "crush",
   "meaning": "put an end to by force",
   "family": "hinder",
-  "list": 5
+  "list": 5,
+  "src": "A"
  },
  {
   "word": "irate",
   "part_of_speech": "adjective",
-  "synonym": "furious",
+  "synonym": "angry",
   "meaning": "very angry",
   "family": "anger",
-  "list": 5
+  "list": 5,
+  "src": "A",
+  "root": "ir (anger)"
  },
  {
   "word": "indignant",
@@ -1613,15 +1969,19 @@
   "synonym": "outraged",
   "meaning": "angry at something unfair",
   "family": "anger",
-  "list": 5
+  "list": 5,
+  "src": "T",
+  "root": "in (not) + dign (worthy)"
  },
  {
   "word": "irascible",
   "part_of_speech": "adjective",
-  "synonym": "hot-tempered",
+  "synonym": "irritable",
   "meaning": "easily made angry",
   "family": "anger",
-  "list": 5
+  "list": 5,
+  "src": "T",
+  "root": "ir (anger) + ible"
  },
  {
   "word": "belligerent",
@@ -1629,47 +1989,58 @@
   "synonym": "warlike",
   "meaning": "eager to fight",
   "family": "anger",
-  "list": 5
+  "list": 5,
+  "src": "P",
+  "root": "belli (war) + ger (wage)"
  },
  {
   "word": "petulant",
   "part_of_speech": "adjective",
-  "synonym": "peevish",
+  "synonym": "cranky",
   "meaning": "childishly bad-tempered",
   "family": "anger",
-  "list": 5
+  "list": 5,
+  "src": "",
+  "root": "pet (attack)"
  },
  {
   "word": "livid",
   "part_of_speech": "adjective",
-  "synonym": "enraged",
+  "synonym": "furious",
   "meaning": "extremely angry",
   "family": "anger",
-  "list": 5
+  "list": 5,
+  "src": "A",
+  "root": "liv (bluish)"
  },
  {
   "word": "truculent",
   "part_of_speech": "adjective",
-  "synonym": "combative",
+  "synonym": "aggressive",
   "meaning": "aggressively defiant",
   "family": "anger",
-  "list": 5
+  "list": 5,
+  "src": "",
+  "root": "truc (fierce)"
  },
  {
   "word": "surly",
   "part_of_speech": "adjective",
-  "synonym": "gruff",
+  "synonym": "unfriendly",
   "meaning": "rude and unfriendly",
   "family": "anger",
-  "list": 5
+  "list": 5,
+  "src": "P"
  },
  {
   "word": "placid",
   "part_of_speech": "adjective",
-  "synonym": "tranquil",
+  "synonym": "calm",
   "meaning": "calm and peaceful",
   "family": "calm",
-  "list": 5
+  "list": 5,
+  "src": "A",
+  "root": "plac (please, calm)"
  },
  {
   "word": "serene",
@@ -1677,15 +2048,19 @@
   "synonym": "peaceful",
   "meaning": "peaceful and untroubled",
   "family": "calm",
-  "list": 5
+  "list": 5,
+  "src": "A",
+  "root": "seren (clear sky)"
  },
  {
   "word": "composed",
   "part_of_speech": "adjective",
-  "synonym": "self-possessed",
+  "synonym": "calm",
   "meaning": "in control of one’s feelings",
   "family": "calm",
-  "list": 5
+  "list": 5,
+  "src": "T",
+  "root": "com (together) + pose (put, place)"
  },
  {
   "word": "stoic",
@@ -1693,39 +2068,49 @@
   "synonym": "unemotional",
   "meaning": "not showing pain or feeling",
   "family": "calm",
-  "list": 5
+  "list": 5,
+  "src": "",
+  "root": "Stoa (the porch where Stoics taught)"
  },
  {
   "word": "nonchalant",
   "part_of_speech": "adjective",
-  "synonym": "casual",
-  "meaning": "coolly unconcerned",
+  "synonym": "unconcerned",
+  "meaning": "calm and casual, not worried",
   "family": "calm",
-  "list": 5
+  "list": 5,
+  "src": "",
+  "root": "non (not) + chal (heat)"
  },
  {
   "word": "imperturbable",
   "part_of_speech": "adjective",
-  "synonym": "unshakable",
+  "synonym": "calm",
   "meaning": "not easily upset",
   "family": "calm",
-  "list": 5
+  "list": 5,
+  "src": "T",
+  "root": "im (not) + per + turb (disturb) + able"
  },
  {
   "word": "sedate",
   "part_of_speech": "adjective",
-  "synonym": "dignified",
+  "synonym": "calm",
   "meaning": "quiet and dignified",
   "family": "calm",
-  "list": 5
+  "list": 5,
+  "src": "T",
+  "root": "sed (remain, settle)"
  },
  {
   "word": "equable",
   "part_of_speech": "adjective",
-  "synonym": "steady",
-  "meaning": "even-tempered",
+  "synonym": "even-tempered",
+  "meaning": "calm and steady, rarely upset",
   "family": "calm",
-  "list": 5
+  "list": 5,
+  "src": "",
+  "root": "equ (even) + able"
  },
  {
   "word": "facilitate",
@@ -1733,15 +2118,19 @@
   "synonym": "ease",
   "meaning": "make easier",
   "family": "help",
-  "list": 5
+  "list": 5,
+  "src": "",
+  "root": "facil (easy)"
  },
  {
   "word": "expedite",
   "part_of_speech": "verb",
-  "synonym": "speed up",
+  "synonym": "hasten",
   "meaning": "make happen faster",
   "family": "help",
-  "list": 5
+  "list": 5,
+  "src": "P",
+  "root": "ex (out) + ped (foot): free the feet"
  },
  {
   "word": "foster",
@@ -1749,7 +2138,8 @@
   "synonym": "nurture",
   "meaning": "help to grow",
   "family": "help",
-  "list": 5
+  "list": 5,
+  "src": "A"
  },
  {
   "word": "advocate",
@@ -1757,15 +2147,19 @@
   "synonym": "recommend",
   "meaning": "speak in favor of",
   "family": "help",
-  "list": 5
+  "list": 5,
+  "src": "T",
+  "root": "ad (to) + voc (call)"
  },
  {
   "word": "subsidize",
   "part_of_speech": "verb",
-  "synonym": "finance",
+  "synonym": "fund",
   "meaning": "support with money",
   "family": "help",
-  "list": 5
+  "list": 5,
+  "src": "T",
+  "root": "sub (under) + sid (sit): help held in reserve"
  },
  {
   "word": "abet",
@@ -1773,7 +2167,8 @@
   "synonym": "assist",
   "meaning": "help someone do wrong",
   "family": "help",
-  "list": 5
+  "list": 5,
+  "src": ""
  },
  {
   "word": "rectify",
@@ -1781,31 +2176,38 @@
   "synonym": "correct",
   "meaning": "put right",
   "family": "help",
-  "list": 5
+  "list": 5,
+  "src": "T",
+  "root": "rect (rule, right) + ify (to make)"
  },
  {
   "word": "ameliorate",
   "part_of_speech": "verb",
-  "synonym": "better",
+  "synonym": "improve",
   "meaning": "make better",
   "family": "help",
-  "list": 5
+  "list": 5,
+  "src": "",
+  "root": "melior (better)"
  },
  {
   "word": "mar",
   "part_of_speech": "verb",
-  "synonym": "damage",
+  "synonym": "spoil",
   "meaning": "spoil the look of",
   "family": "harm",
-  "list": 5
+  "list": 5,
+  "src": "T"
  },
  {
   "word": "impair",
   "part_of_speech": "verb",
-  "synonym": "weaken",
+  "synonym": "damage",
   "meaning": "make weaker or worse",
   "family": "harm",
-  "list": 5
+  "list": 5,
+  "src": "",
+  "root": "im + pair (worse)"
  },
  {
   "word": "sabotage",
@@ -1813,7 +2215,9 @@
   "synonym": "undermine",
   "meaning": "damage on purpose",
   "family": "harm",
-  "list": 5
+  "list": 5,
+  "src": "T",
+  "root": "sabot (wooden shoe)"
  },
  {
   "word": "desecrate",
@@ -1821,15 +2225,18 @@
   "synonym": "defile",
   "meaning": "treat a sacred thing with disrespect",
   "family": "harm",
-  "list": 5
+  "list": 5,
+  "src": "T",
+  "root": "de (from) + secr (sacred)"
  },
  {
   "word": "ravage",
   "part_of_speech": "verb",
-  "synonym": "devastate",
+  "synonym": "destroy",
   "meaning": "destroy over a wide area",
   "family": "harm",
-  "list": 5
+  "list": 5,
+  "src": "T"
  },
  {
   "word": "afflict",
@@ -1837,7 +2244,9 @@
   "synonym": "torment",
   "meaning": "cause pain or trouble",
   "family": "harm",
-  "list": 5
+  "list": 5,
+  "src": "T",
+  "root": "af (to) + flict (strike)"
  },
  {
   "word": "plunder",
@@ -1845,7 +2254,8 @@
   "synonym": "loot",
   "meaning": "steal goods by force",
   "family": "harm",
-  "list": 5
+  "list": 5,
+  "src": "T"
  },
  {
   "word": "contaminate",
@@ -1853,15 +2263,19 @@
   "synonym": "pollute",
   "meaning": "make impure",
   "family": "harm",
-  "list": 5
+  "list": 5,
+  "src": "A",
+  "root": "con + tamin (touch)"
  },
  {
   "word": "lucid",
   "part_of_speech": "adjective",
-  "synonym": "understandable",
+  "synonym": "clear",
   "meaning": "easy to understand",
   "family": "clear",
-  "list": 5
+  "list": 5,
+  "src": "A",
+  "root": "luc (light)"
  },
  {
   "word": "explicit",
@@ -1869,7 +2283,9 @@
   "synonym": "specific",
   "meaning": "stated fully and clearly",
   "family": "clear",
-  "list": 5
+  "list": 5,
+  "src": "",
+  "root": "ex (out) + plic (fold): unfolded"
  },
  {
   "word": "conspicuous",
@@ -1877,23 +2293,28 @@
   "synonym": "noticeable",
   "meaning": "easily seen",
   "family": "clear",
-  "list": 5
+  "list": 5,
+  "src": "T",
+  "root": "con + spic (look)"
  },
  {
   "word": "transparent",
   "part_of_speech": "adjective",
-  "synonym": "see-through",
+  "synonym": "clear",
   "meaning": "easily seen through",
   "family": "clear",
-  "list": 5
+  "list": 5,
+  "src": "",
+  "root": "trans (across) + par (appear)"
  },
  {
   "word": "blatant",
   "part_of_speech": "adjective",
-  "synonym": "glaring",
+  "synonym": "obvious",
   "meaning": "very obvious and shameless",
   "family": "clear",
-  "list": 5
+  "list": 5,
+  "src": "P"
  },
  {
   "word": "manifest",
@@ -1901,7 +2322,9 @@
   "synonym": "obvious",
   "meaning": "clear to see or understand",
   "family": "clear",
-  "list": 5
+  "list": 5,
+  "src": "T",
+  "root": "mani (hand): plain as in your hand"
  },
  {
   "word": "evident",
@@ -1909,7 +2332,9 @@
   "synonym": "apparent",
   "meaning": "plain to see",
   "family": "clear",
-  "list": 5
+  "list": 5,
+  "src": "",
+  "root": "e (out) + vid (see)"
  },
  {
   "word": "legible",
@@ -1917,7 +2342,9 @@
   "synonym": "readable",
   "meaning": "able to be read",
   "family": "clear",
-  "list": 5
+  "list": 5,
+  "src": "T",
+  "root": "leg (read) + ible (capable of)"
  },
  {
   "word": "obscure",
@@ -1925,15 +2352,19 @@
   "synonym": "unclear",
   "meaning": "hard to see or understand",
   "family": "confusing",
-  "list": 6
+  "list": 6,
+  "src": "T",
+  "root": "obscur (dark)"
  },
  {
   "word": "ambiguous",
   "part_of_speech": "adjective",
-  "synonym": "double-edged",
+  "synonym": "unclear",
   "meaning": "having more than one meaning",
   "family": "confusing",
-  "list": 6
+  "list": 6,
+  "src": "P",
+  "root": "ambi (both) + ig (drive)"
  },
  {
   "word": "cryptic",
@@ -1941,23 +2372,29 @@
   "synonym": "mysterious",
   "meaning": "having a hidden meaning",
   "family": "confusing",
-  "list": 6
+  "list": 6,
+  "src": "",
+  "root": "crypt (hidden)"
  },
  {
   "word": "enigmatic",
   "part_of_speech": "adjective",
-  "synonym": "baffling",
-  "meaning": "puzzling",
+  "synonym": "puzzling",
+  "meaning": "mysterious and hard to figure out",
   "family": "confusing",
-  "list": 6
+  "list": 6,
+  "src": "",
+  "root": "enigma (riddle)"
  },
  {
   "word": "convoluted",
   "part_of_speech": "adjective",
-  "synonym": "complicated",
+  "synonym": "complex",
   "meaning": "very complicated and twisted",
   "family": "confusing",
-  "list": 6
+  "list": 6,
+  "src": "A",
+  "root": "con (together) + volu (roll, turn)"
  },
  {
   "word": "nebulous",
@@ -1965,7 +2402,9 @@
   "synonym": "vague",
   "meaning": "hazy, not clear",
   "family": "confusing",
-  "list": 6
+  "list": 6,
+  "src": "A",
+  "root": "nebul (cloud)"
  },
  {
   "word": "esoteric",
@@ -1973,23 +2412,29 @@
   "synonym": "specialized",
   "meaning": "understood by only a few",
   "family": "confusing",
-  "list": 6
+  "list": 6,
+  "src": "",
+  "root": "eso (inner)"
  },
  {
   "word": "abstruse",
   "part_of_speech": "adjective",
-  "synonym": "hard to grasp",
+  "synonym": "difficult",
   "meaning": "very hard to understand",
   "family": "confusing",
-  "list": 6
+  "list": 6,
+  "src": "",
+  "root": "abs (away) + trus (push): pushed out of sight"
  },
  {
   "word": "avaricious",
   "part_of_speech": "adjective",
-  "synonym": "money-grubbing",
+  "synonym": "greedy",
   "meaning": "greedy for money",
   "family": "greedy",
-  "list": 6
+  "list": 6,
+  "src": "",
+  "root": "avar (greedy)"
  },
  {
   "word": "covetous",
@@ -1997,7 +2442,9 @@
   "synonym": "envious",
   "meaning": "wanting what others have",
   "family": "greedy",
-  "list": 6
+  "list": 6,
+  "src": "T",
+  "root": "cupid (desire)"
  },
  {
   "word": "rapacious",
@@ -2005,7 +2452,9 @@
   "synonym": "grasping",
   "meaning": "taking all one can grab",
   "family": "greedy",
-  "list": 6
+  "list": 6,
+  "src": "T",
+  "root": "rap (seize)"
  },
  {
   "word": "voracious",
@@ -2013,15 +2462,19 @@
   "synonym": "ravenous",
   "meaning": "having a huge appetite",
   "family": "greedy",
-  "list": 6
+  "list": 6,
+  "src": "T",
+  "root": "vor (devour)"
  },
  {
   "word": "gluttonous",
   "part_of_speech": "adjective",
-  "synonym": "piggish",
+  "synonym": "greedy",
   "meaning": "eating too much",
   "family": "greedy",
-  "list": 6
+  "list": 6,
+  "src": "",
+  "root": "glut (swallow)"
  },
  {
   "word": "insatiable",
@@ -2029,7 +2482,9 @@
   "synonym": "unquenchable",
   "meaning": "impossible to satisfy",
   "family": "greedy",
-  "list": 6
+  "list": 6,
+  "src": "",
+  "root": "in (not) + sat (enough) + able"
  },
  {
   "word": "miserly",
@@ -2037,15 +2492,19 @@
   "synonym": "stingy",
   "meaning": "hating to spend",
   "family": "greedy",
-  "list": 6
+  "list": 6,
+  "src": "",
+  "root": "miser (wretched)"
  },
  {
   "word": "mercenary",
   "part_of_speech": "adjective",
-  "synonym": "profit-seeking",
+  "synonym": "greedy",
   "meaning": "interested only in money",
   "family": "greedy",
-  "list": 6
+  "list": 6,
+  "src": "T",
+  "root": "merc (wages)"
  },
  {
   "word": "frugal",
@@ -2053,23 +2512,29 @@
   "synonym": "economical",
   "meaning": "careful with money",
   "family": "thrifty",
-  "list": 6
+  "list": 6,
+  "src": "P",
+  "root": "frug (fruit, value)"
  },
  {
   "word": "austere",
   "part_of_speech": "adjective",
-  "synonym": "severe",
+  "synonym": "plain",
   "meaning": "severely simple",
   "family": "thrifty",
-  "list": 6
+  "list": 6,
+  "src": "",
+  "root": "auster (harsh, dry)"
  },
  {
   "word": "parsimonious",
   "part_of_speech": "adjective",
-  "synonym": "tightfisted",
+  "synonym": "stingy",
   "meaning": "too careful with money",
   "family": "thrifty",
-  "list": 6
+  "list": 6,
+  "src": "T",
+  "root": "parsi (spare)"
  },
  {
   "word": "ascetic",
@@ -2077,15 +2542,19 @@
   "synonym": "self-denying",
   "meaning": "avoiding comfort and pleasure",
   "family": "thrifty",
-  "list": 6
+  "list": 6,
+  "src": "",
+  "root": "ascet (training)"
  },
  {
   "word": "provident",
   "part_of_speech": "adjective",
-  "synonym": "foresighted",
+  "synonym": "prudent",
   "meaning": "preparing for the future",
   "family": "thrifty",
-  "list": 6
+  "list": 6,
+  "src": "",
+  "root": "pro (ahead) + vid (see)"
  },
  {
   "word": "temperate",
@@ -2093,23 +2562,29 @@
   "synonym": "moderate",
   "meaning": "not extreme, self-controlled",
   "family": "thrifty",
-  "list": 6
+  "list": 6,
+  "src": "A",
+  "root": "temper (mix, moderate)"
  },
  {
   "word": "abstemious",
   "part_of_speech": "adjective",
-  "synonym": "sparing",
+  "synonym": "moderate",
   "meaning": "not eating or drinking too much",
   "family": "thrifty",
-  "list": 6
+  "list": 6,
+  "src": "",
+  "root": "abs (from) + tem (strong drink)"
  },
  {
   "word": "prudent",
   "part_of_speech": "adjective",
-  "synonym": "wise and careful",
+  "synonym": "sensible",
   "meaning": "careful and wise",
   "family": "thrifty",
-  "list": 6
+  "list": 6,
+  "src": "T",
+  "root": "prud (foresee)"
  },
  {
   "word": "affluent",
@@ -2117,7 +2592,9 @@
   "synonym": "wealthy",
   "meaning": "having plenty of money",
   "family": "wealthy",
-  "list": 6
+  "list": 6,
+  "src": "T",
+  "root": "af (to) + flu (flow)"
  },
  {
   "word": "opulent",
@@ -2125,15 +2602,19 @@
   "synonym": "luxurious",
   "meaning": "rich and luxurious",
   "family": "wealthy",
-  "list": 6
+  "list": 6,
+  "src": "A",
+  "root": "opul (wealth)"
  },
  {
   "word": "prosperous",
   "part_of_speech": "adjective",
-  "synonym": "thriving",
+  "synonym": "wealthy",
   "meaning": "doing well financially",
   "family": "wealthy",
-  "list": 6
+  "list": 6,
+  "src": "A",
+  "root": "pro + sper (hope)"
  },
  {
   "word": "lucrative",
@@ -2141,15 +2622,19 @@
   "synonym": "profitable",
   "meaning": "making a lot of money",
   "family": "wealthy",
-  "list": 6
+  "list": 6,
+  "src": "",
+  "root": "lucr (profit)"
  },
  {
   "word": "sumptuous",
   "part_of_speech": "adjective",
-  "synonym": "splendid",
+  "synonym": "lavish",
   "meaning": "expensive and splendid",
   "family": "wealthy",
-  "list": 6
+  "list": 6,
+  "src": "T",
+  "root": "sumpt (spend)"
  },
  {
   "word": "extravagant",
@@ -2157,31 +2642,38 @@
   "synonym": "wasteful",
   "meaning": "spending too much",
   "family": "wealthy",
-  "list": 6
+  "list": 6,
+  "src": "T",
+  "root": "extra (beyond) + vag (wander)"
  },
  {
   "word": "posh",
   "part_of_speech": "adjective",
-  "synonym": "high-class",
+  "synonym": "luxurious",
   "meaning": "elegant and expensive",
   "family": "wealthy",
-  "list": 6
+  "list": 6,
+  "src": "T"
  },
  {
   "word": "solvent",
   "part_of_speech": "adjective",
-  "synonym": "able to pay",
+  "synonym": "creditworthy",
   "meaning": "able to pay all debts",
   "family": "wealthy",
-  "list": 6
+  "list": 6,
+  "src": "T",
+  "root": "solv (loosen, pay)"
  },
  {
   "word": "destitute",
   "part_of_speech": "adjective",
-  "synonym": "penniless",
+  "synonym": "poor",
   "meaning": "without money or food",
   "family": "poor",
-  "list": 6
+  "list": 6,
+  "src": "A",
+  "root": "de (away) + stit (stand): left alone"
  },
  {
   "word": "indigent",
@@ -2189,15 +2681,19 @@
   "synonym": "needy",
   "meaning": "very poor",
   "family": "poor",
-  "list": 6
+  "list": 6,
+  "src": "",
+  "root": "indig (in need)"
  },
  {
   "word": "impoverished",
   "part_of_speech": "adjective",
-  "synonym": "poverty-stricken",
+  "synonym": "poor",
   "meaning": "made poor",
   "family": "poor",
-  "list": 6
+  "list": 6,
+  "src": "T",
+  "root": "im + pover (poor)"
  },
  {
   "word": "squalid",
@@ -2205,7 +2701,9 @@
   "synonym": "filthy",
   "meaning": "dirty from neglect",
   "family": "poor",
-  "list": 6
+  "list": 6,
+  "src": "T",
+  "root": "squal (filth)"
  },
  {
   "word": "dilapidated",
@@ -2213,7 +2711,9 @@
   "synonym": "run-down",
   "meaning": "falling apart",
   "family": "poor",
-  "list": 6
+  "list": 6,
+  "src": "",
+  "root": "di (apart) + lapid (stone)"
  },
  {
   "word": "threadbare",
@@ -2221,7 +2721,8 @@
   "synonym": "shabby",
   "meaning": "worn thin",
   "family": "poor",
-  "list": 6
+  "list": 6,
+  "src": "T"
  },
  {
   "word": "insolvent",
@@ -2229,7 +2730,9 @@
   "synonym": "bankrupt",
   "meaning": "unable to pay debts",
   "family": "poor",
-  "list": 6
+  "list": 6,
+  "src": "P",
+  "root": "in (not) + solv (pay)"
  },
  {
   "word": "deprived",
@@ -2237,15 +2740,19 @@
   "synonym": "disadvantaged",
   "meaning": "lacking what is needed",
   "family": "poor",
-  "list": 6
+  "list": 6,
+  "src": "",
+  "root": "de + priv (take away)"
  },
  {
   "word": "conceal",
   "part_of_speech": "verb",
-  "synonym": "cover up",
+  "synonym": "hide",
   "meaning": "keep from being seen",
   "family": "hide",
-  "list": 6
+  "list": 6,
+  "src": "",
+  "root": "con + cel (hide)"
  },
  {
   "word": "shroud",
@@ -2253,15 +2760,18 @@
   "synonym": "veil",
   "meaning": "wrap so as to hide",
   "family": "hide",
-  "list": 6
+  "list": 6,
+  "src": "P"
  },
  {
   "word": "secrete",
   "part_of_speech": "verb",
-  "synonym": "stash",
-  "meaning": "put in a hidden place",
+  "synonym": "hide away",
+  "meaning": "put somewhere hidden",
   "family": "hide",
-  "list": 6
+  "list": 6,
+  "src": "",
+  "root": "se (apart) + cret (separate)"
  },
  {
   "word": "camouflage",
@@ -2269,7 +2779,8 @@
   "synonym": "disguise",
   "meaning": "disguise to blend in",
   "family": "hide",
-  "list": 6
+  "list": 6,
+  "src": ""
  },
  {
   "word": "seclude",
@@ -2277,31 +2788,38 @@
   "synonym": "isolate",
   "meaning": "keep away from others",
   "family": "hide",
-  "list": 6
+  "list": 6,
+  "src": "",
+  "root": "se (apart) + clude (close)"
  },
  {
   "word": "cloister",
   "part_of_speech": "verb",
-  "synonym": "confine",
+  "synonym": "seclude",
   "meaning": "shut away from the world",
   "family": "hide",
-  "list": 6
+  "list": 6,
+  "src": "T",
+  "root": "claus (closed)"
  },
  {
   "word": "obliterate",
   "part_of_speech": "verb",
-  "synonym": "wipe out",
+  "synonym": "erase",
   "meaning": "remove all signs of",
   "family": "hide",
-  "list": 6
+  "list": 6,
+  "src": "P",
+  "root": "ob (against) + liter (letter): strike out"
  },
  {
   "word": "withhold",
   "part_of_speech": "verb",
-  "synonym": "keep back",
+  "synonym": "hold back",
   "meaning": "refuse to give",
   "family": "hide",
-  "list": 6
+  "list": 6,
+  "src": ""
  },
  {
   "word": "divulge",
@@ -2309,15 +2827,19 @@
   "synonym": "disclose",
   "meaning": "make known a secret",
   "family": "reveal",
-  "list": 7
+  "list": 7,
+  "src": "T",
+  "root": "di + vulg (the public)"
  },
  {
   "word": "expose",
   "part_of_speech": "verb",
-  "synonym": "uncover",
+  "synonym": "reveal",
   "meaning": "take the cover off, make public",
   "family": "reveal",
-  "list": 7
+  "list": 7,
+  "src": "",
+  "root": "ex (out) + pose (place)"
  },
  {
   "word": "exhibit",
@@ -2325,31 +2847,38 @@
   "synonym": "display",
   "meaning": "show publicly",
   "family": "reveal",
-  "list": 7
+  "list": 7,
+  "src": "T",
+  "root": "ex (out) + hib (hold)"
  },
  {
   "word": "unveil",
   "part_of_speech": "verb",
-  "synonym": "introduce",
+  "synonym": "reveal",
   "meaning": "show for the first time",
   "family": "reveal",
-  "list": 7
+  "list": 7,
+  "src": "T"
  },
  {
   "word": "impart",
   "part_of_speech": "verb",
-  "synonym": "tell",
+  "synonym": "convey",
   "meaning": "pass on knowledge",
   "family": "reveal",
-  "list": 7
+  "list": 7,
+  "src": "",
+  "root": "im + part (share)"
  },
  {
   "word": "elucidate",
   "part_of_speech": "verb",
-  "synonym": "explain",
+  "synonym": "clarify",
   "meaning": "make clear",
   "family": "reveal",
-  "list": 7
+  "list": 7,
+  "src": "T",
+  "root": "e (out) + luc (light)"
  },
  {
   "word": "proclaim",
@@ -2357,39 +2886,48 @@
   "synonym": "announce",
   "meaning": "make known publicly",
   "family": "reveal",
-  "list": 7
+  "list": 7,
+  "src": "T",
+  "root": "pro (forth) + claim (shout)"
  },
  {
   "word": "disseminate",
   "part_of_speech": "verb",
-  "synonym": "distribute",
+  "synonym": "spread",
   "meaning": "spread widely",
   "family": "reveal",
-  "list": 7
+  "list": 7,
+  "src": "P",
+  "root": "dis (apart) + semin (seed)"
  },
  {
   "word": "transient",
   "part_of_speech": "adjective",
-  "synonym": "passing",
+  "synonym": "temporary",
   "meaning": "lasting a short time",
   "family": "temporary",
-  "list": 7
+  "list": 7,
+  "src": "A",
+  "root": "trans (across) + it (go)"
  },
  {
   "word": "ephemeral",
   "part_of_speech": "adjective",
-  "synonym": "short-lived",
+  "synonym": "fleeting",
   "meaning": "very short-lived",
   "family": "temporary",
-  "list": 7
+  "list": 7,
+  "src": "T",
+  "root": "epi (on) + hemer (day): lasting a day"
  },
  {
   "word": "fleeting",
   "part_of_speech": "adjective",
-  "synonym": "brief and passing",
+  "synonym": "brief",
   "meaning": "passing quickly",
   "family": "temporary",
-  "list": 7
+  "list": 7,
+  "src": ""
  },
  {
   "word": "provisional",
@@ -2397,7 +2935,9 @@
   "synonym": "temporary",
   "meaning": "for now, may be changed",
   "family": "temporary",
-  "list": 7
+  "list": 7,
+  "src": "T",
+  "root": "pro (ahead) + vis (see)"
  },
  {
   "word": "sporadic",
@@ -2405,7 +2945,9 @@
   "synonym": "occasional",
   "meaning": "happening now and then",
   "family": "temporary",
-  "list": 7
+  "list": 7,
+  "src": "T",
+  "root": "spora (seed, scattered)"
  },
  {
   "word": "erratic",
@@ -2413,15 +2955,19 @@
   "synonym": "unpredictable",
   "meaning": "not regular or predictable",
   "family": "temporary",
-  "list": 7
+  "list": 7,
+  "src": "A",
+  "root": "err (wander)"
  },
  {
   "word": "capricious",
   "part_of_speech": "adjective",
-  "synonym": "whimsical",
+  "synonym": "fickle",
   "meaning": "changing mood suddenly",
   "family": "temporary",
-  "list": 7
+  "list": 7,
+  "src": "T",
+  "root": "capr (goat): jumping about"
  },
  {
   "word": "volatile",
@@ -2429,15 +2975,19 @@
   "synonym": "explosive",
   "meaning": "likely to change or explode",
   "family": "temporary",
-  "list": 7
+  "list": 7,
+  "src": "A",
+  "root": "vol (fly)"
  },
  {
   "word": "perennial",
   "part_of_speech": "adjective",
-  "synonym": "recurring",
+  "synonym": "enduring",
   "meaning": "lasting through many years",
   "family": "lasting",
-  "list": 7
+  "list": 7,
+  "src": "T",
+  "root": "per (through) + enn (year)"
  },
  {
   "word": "perpetual",
@@ -2445,15 +2995,19 @@
   "synonym": "endless",
   "meaning": "never stopping",
   "family": "lasting",
-  "list": 7
+  "list": 7,
+  "src": "",
+  "root": "per (through) + pet (seek, go)"
  },
  {
   "word": "enduring",
   "part_of_speech": "adjective",
-  "synonym": "long-lasting",
+  "synonym": "lasting",
   "meaning": "lasting a long time",
   "family": "lasting",
-  "list": 7
+  "list": 7,
+  "src": "",
+  "root": "dur (hard, lasting)"
  },
  {
   "word": "immutable",
@@ -2461,23 +3015,29 @@
   "synonym": "unchangeable",
   "meaning": "unable to be changed",
   "family": "lasting",
-  "list": 7
+  "list": 7,
+  "src": "",
+  "root": "im (not) + mute (change) + able"
  },
  {
   "word": "incessant",
   "part_of_speech": "adjective",
-  "synonym": "nonstop",
+  "synonym": "constant",
   "meaning": "continuing without pause",
   "family": "lasting",
-  "list": 7
+  "list": 7,
+  "src": "",
+  "root": "in (not) + cess (go, stop)"
  },
  {
   "word": "chronic",
   "part_of_speech": "adjective",
-  "synonym": "continual",
+  "synonym": "persistent",
   "meaning": "continuing for a long time",
   "family": "lasting",
-  "list": 7
+  "list": 7,
+  "src": "",
+  "root": "chron (time)"
  },
  {
   "word": "inveterate",
@@ -2485,31 +3045,39 @@
   "synonym": "habitual",
   "meaning": "fixed by long habit",
   "family": "lasting",
-  "list": 7
+  "list": 7,
+  "src": "",
+  "root": "veter (old)"
  },
  {
   "word": "indelible",
   "part_of_speech": "adjective",
-  "synonym": "unerasable",
+  "synonym": "permanent",
   "meaning": "impossible to remove",
   "family": "lasting",
-  "list": 7
+  "list": 7,
+  "src": "",
+  "root": "in (not) + del (destroy) + ible"
  },
  {
   "word": "arrogant",
   "part_of_speech": "adjective",
-  "synonym": "conceited",
+  "synonym": "haughty",
   "meaning": "thinking oneself better than others",
   "family": "proud",
-  "list": 7
+  "list": 7,
+  "src": "T",
+  "root": "ar (to) + rog (ask, claim)"
  },
  {
   "word": "haughty",
   "part_of_speech": "adjective",
-  "synonym": "snobbish",
+  "synonym": "arrogant",
   "meaning": "proud and looking down on others",
   "family": "proud",
-  "list": 7
+  "list": 7,
+  "src": "A",
+  "root": "haut (high)"
  },
  {
   "word": "pompous",
@@ -2517,15 +3085,19 @@
   "synonym": "self-important",
   "meaning": "acting too important",
   "family": "proud",
-  "list": 7
+  "list": 7,
+  "src": "",
+  "root": "pomp (grand procession)"
  },
  {
   "word": "vain",
   "part_of_speech": "adjective",
-  "synonym": "self-admiring",
+  "synonym": "conceited",
   "meaning": "too proud of one’s looks",
   "family": "proud",
-  "list": 7
+  "list": 7,
+  "src": "T",
+  "root": "van (empty)"
  },
  {
   "word": "supercilious",
@@ -2533,7 +3105,9 @@
   "synonym": "disdainful",
   "meaning": "coolly looking down on others",
   "family": "proud",
-  "list": 7
+  "list": 7,
+  "src": "",
+  "root": "super (above) + cili (eyebrow): raised eyebrow"
  },
  {
   "word": "imperious",
@@ -2541,7 +3115,9 @@
   "synonym": "domineering",
   "meaning": "expecting to be obeyed",
   "family": "proud",
-  "list": 7
+  "list": 7,
+  "src": "T",
+  "root": "imper (command)"
  },
  {
   "word": "ostentatious",
@@ -2549,15 +3125,19 @@
   "synonym": "showy",
   "meaning": "showing off wealth",
   "family": "proud",
-  "list": 7
+  "list": 7,
+  "src": "T",
+  "root": "ostent (display)"
  },
  {
   "word": "presumptuous",
   "part_of_speech": "adjective",
-  "synonym": "forward",
+  "synonym": "overconfident",
   "meaning": "too confident, overstepping limits",
   "family": "proud",
-  "list": 7
+  "list": 7,
+  "src": "",
+  "root": "pre (before) + sum (take)"
  },
  {
   "word": "unassuming",
@@ -2565,15 +3145,19 @@
   "synonym": "modest",
   "meaning": "not claiming attention",
   "family": "humble",
-  "list": 7
+  "list": 7,
+  "src": "T",
+  "root": "un (not) + as + sum (take)"
  },
  {
   "word": "unpretentious",
   "part_of_speech": "adjective",
-  "synonym": "unaffected",
+  "synonym": "modest",
   "meaning": "simple and natural",
   "family": "humble",
-  "list": 7
+  "list": 7,
+  "src": "T",
+  "root": "un (not) + pre + tend (stretch)"
  },
  {
   "word": "servile",
@@ -2581,7 +3165,9 @@
   "synonym": "slavish",
   "meaning": "too eager to obey",
   "family": "humble",
-  "list": 7
+  "list": 7,
+  "src": "",
+  "root": "serv (slave)"
  },
  {
   "word": "deferential",
@@ -2589,39 +3175,46 @@
   "synonym": "respectful",
   "meaning": "showing respect",
   "family": "humble",
-  "list": 7
+  "list": 7,
+  "src": "",
+  "root": "de + fer (carry)"
  },
  {
   "word": "obsequious",
   "part_of_speech": "adjective",
-  "synonym": "fawning",
+  "synonym": "servile",
   "meaning": "too eager to please",
   "family": "humble",
-  "list": 7
+  "list": 7,
+  "src": "T",
+  "root": "ob + sequ (follow)"
  },
  {
   "word": "lowly",
   "part_of_speech": "adjective",
   "synonym": "humble",
-  "meaning": "low in rank",
+  "meaning": "low in rank or importance",
   "family": "humble",
-  "list": 7
+  "list": 7,
+  "src": ""
  },
  {
   "word": "bashful",
   "part_of_speech": "adjective",
-  "synonym": "self-conscious",
+  "synonym": "shy",
   "meaning": "easily embarrassed",
   "family": "humble",
-  "list": 7
+  "list": 7,
+  "src": ""
  },
  {
   "word": "demure",
   "part_of_speech": "adjective",
-  "synonym": "proper",
+  "synonym": "modest",
   "meaning": "quiet and modest",
   "family": "humble",
-  "list": 7
+  "list": 7,
+  "src": "T"
  },
  {
   "word": "vigilant",
@@ -2629,15 +3222,19 @@
   "synonym": "watchful",
   "meaning": "watching closely for danger",
   "family": "careful",
-  "list": 7
+  "list": 7,
+  "src": "",
+  "root": "vigil (awake)"
  },
  {
   "word": "circumspect",
   "part_of_speech": "adjective",
-  "synonym": "guarded",
+  "synonym": "cautious",
   "meaning": "thinking before acting",
   "family": "careful",
-  "list": 7
+  "list": 7,
+  "src": "T",
+  "root": "circum (around) + spect (look)"
  },
  {
   "word": "discreet",
@@ -2645,7 +3242,9 @@
   "synonym": "tactful",
   "meaning": "careful not to attract notice",
   "family": "careful",
-  "list": 7
+  "list": 7,
+  "src": "",
+  "root": "dis (apart) + cret (separate, judge)"
  },
  {
   "word": "attentive",
@@ -2653,7 +3252,9 @@
   "synonym": "observant",
   "meaning": "paying close attention",
   "family": "careful",
-  "list": 7
+  "list": 7,
+  "src": "A",
+  "root": "at (to) + tent (stretch)"
  },
  {
   "word": "fastidious",
@@ -2661,23 +3262,28 @@
   "synonym": "fussy",
   "meaning": "very hard to please about detail",
   "family": "careful",
-  "list": 7
+  "list": 7,
+  "src": "T",
+  "root": "fastid (disgust)"
  },
  {
   "word": "methodical",
   "part_of_speech": "adjective",
-  "synonym": "systematic",
+  "synonym": "orderly",
   "meaning": "done in an orderly way",
   "family": "careful",
-  "list": 7
+  "list": 7,
+  "src": "T",
+  "root": "meta + hod (way, road)"
  },
  {
   "word": "thorough",
   "part_of_speech": "adjective",
-  "synonym": "exhaustive",
+  "synonym": "complete",
   "meaning": "complete in every detail",
   "family": "careful",
-  "list": 7
+  "list": 7,
+  "src": ""
  },
  {
   "word": "deliberate",
@@ -2685,15 +3291,19 @@
   "synonym": "intentional",
   "meaning": "done on purpose and slowly",
   "family": "careful",
-  "list": 7
+  "list": 7,
+  "src": "",
+  "root": "de + liber (weigh)"
  },
  {
   "word": "impetuous",
   "part_of_speech": "adjective",
-  "synonym": "impulsive",
+  "synonym": "hasty",
   "meaning": "acting without thinking",
   "family": "careless",
-  "list": 8
+  "list": 8,
+  "src": "A",
+  "root": "im (in) + pet (rush)"
  },
  {
   "word": "haphazard",
@@ -2701,15 +3311,17 @@
   "synonym": "random",
   "meaning": "without plan or order",
   "family": "careless",
-  "list": 8
+  "list": 8,
+  "src": ""
  },
  {
   "word": "heedless",
   "part_of_speech": "adjective",
-  "synonym": "inattentive",
+  "synonym": "careless",
   "meaning": "paying no attention",
   "family": "careless",
-  "list": 8
+  "list": 8,
+  "src": "T"
  },
  {
   "word": "slovenly",
@@ -2717,7 +3329,8 @@
   "synonym": "untidy",
   "meaning": "messy and careless",
   "family": "careless",
-  "list": 8
+  "list": 8,
+  "src": "T"
  },
  {
   "word": "cursory",
@@ -2725,7 +3338,9 @@
   "synonym": "hasty",
   "meaning": "quick and not thorough",
   "family": "careless",
-  "list": 8
+  "list": 8,
+  "src": "",
+  "root": "curs (run)"
  },
  {
   "word": "rash",
@@ -2733,15 +3348,18 @@
   "synonym": "reckless",
   "meaning": "too quick, without care",
   "family": "careless",
-  "list": 8
+  "list": 8,
+  "src": ""
  },
  {
   "word": "remiss",
   "part_of_speech": "adjective",
   "synonym": "careless",
-  "meaning": "failing in duty",
+  "meaning": "failing to do your duty",
   "family": "careless",
-  "list": 8
+  "list": 8,
+  "src": "",
+  "root": "re (back) + miss (send, let go)"
  },
  {
   "word": "slipshod",
@@ -2749,7 +3367,8 @@
   "synonym": "sloppy",
   "meaning": "done without care",
   "family": "careless",
-  "list": 8
+  "list": 8,
+  "src": "T"
  },
  {
   "word": "abhor",
@@ -2757,7 +3376,9 @@
   "synonym": "detest",
   "meaning": "hate strongly",
   "family": "hate",
-  "list": 8
+  "list": 8,
+  "src": "",
+  "root": "ab (away) + hor (shudder)"
  },
  {
   "word": "loathe",
@@ -2765,15 +3386,17 @@
   "synonym": "despise",
   "meaning": "feel disgust for",
   "family": "hate",
-  "list": 8
+  "list": 8,
+  "src": "T"
  },
  {
   "word": "scorn",
   "part_of_speech": "verb",
-  "synonym": "look down on",
+  "synonym": "despise",
   "meaning": "treat as worthless",
   "family": "hate",
-  "list": 8
+  "list": 8,
+  "src": "T"
  },
  {
   "word": "spurn",
@@ -2781,7 +3404,8 @@
   "synonym": "reject",
   "meaning": "reject with contempt",
   "family": "hate",
-  "list": 8
+  "list": 8,
+  "src": ""
  },
  {
   "word": "resent",
@@ -2789,7 +3413,9 @@
   "synonym": "begrudge",
   "meaning": "feel bitter about",
   "family": "hate",
-  "list": 8
+  "list": 8,
+  "src": "",
+  "root": "re (again) + sent (feel)"
  },
  {
   "word": "shun",
@@ -2797,7 +3423,8 @@
   "synonym": "avoid",
   "meaning": "keep away from",
   "family": "hate",
-  "list": 8
+  "list": 8,
+  "src": ""
  },
  {
   "word": "ostracize",
@@ -2805,15 +3432,19 @@
   "synonym": "exclude",
   "meaning": "shut out of a group",
   "family": "hate",
-  "list": 8
+  "list": 8,
+  "src": "P",
+  "root": "ostrakon (shell used to vote someone out)"
  },
  {
   "word": "abominate",
   "part_of_speech": "verb",
-  "synonym": "hate",
+  "synonym": "loathe",
   "meaning": "hate intensely",
   "family": "hate",
-  "list": 8
+  "list": 8,
+  "src": "",
+  "root": "ab (away) + omin (bad omen)"
  },
  {
   "word": "concur",
@@ -2821,23 +3452,29 @@
   "synonym": "agree",
   "meaning": "have the same opinion",
   "family": "agree",
-  "list": 8
+  "list": 8,
+  "src": "T",
+  "root": "con (together) + cur (run)"
  },
  {
   "word": "acquiesce",
   "part_of_speech": "verb",
-  "synonym": "give in",
+  "synonym": "agree",
   "meaning": "accept without protest",
   "family": "agree",
-  "list": 8
+  "list": 8,
+  "src": "P",
+  "root": "ac (to) + quies (rest, quiet)"
  },
  {
   "word": "concede",
   "part_of_speech": "verb",
-  "synonym": "acknowledge",
+  "synonym": "admit",
   "meaning": "admit something is true",
   "family": "agree",
-  "list": 8
+  "list": 8,
+  "src": "T",
+  "root": "con + cede (go, yield)"
  },
  {
   "word": "comply",
@@ -2845,39 +3482,48 @@
   "synonym": "obey",
   "meaning": "do as asked",
   "family": "agree",
-  "list": 8
+  "list": 8,
+  "src": "A"
  },
  {
   "word": "reconcile",
   "part_of_speech": "verb",
-  "synonym": "make up",
+  "synonym": "reunite",
   "meaning": "become friendly again",
   "family": "agree",
-  "list": 8
+  "list": 8,
+  "src": "A",
+  "root": "re (again) + concil (bring together)"
  },
  {
   "word": "consent",
   "part_of_speech": "verb",
-  "synonym": "allow",
+  "synonym": "agree",
   "meaning": "give permission",
   "family": "agree",
-  "list": 8
+  "list": 8,
+  "src": "",
+  "root": "con (with) + sent (feel)"
  },
  {
   "word": "ratify",
   "part_of_speech": "verb",
-  "synonym": "confirm",
+  "synonym": "approve",
   "meaning": "approve formally",
   "family": "agree",
-  "list": 8
+  "list": 8,
+  "src": "P",
+  "root": "rat (fixed) + ify (to make)"
  },
  {
   "word": "corroborate",
   "part_of_speech": "verb",
-  "synonym": "verify",
+  "synonym": "confirm",
   "meaning": "support with evidence",
   "family": "agree",
-  "list": 8
+  "list": 8,
+  "src": "P",
+  "root": "cor + robor (strength)"
  },
  {
   "word": "contradict",
@@ -2885,7 +3531,9 @@
   "synonym": "deny",
   "meaning": "say the opposite of",
   "family": "disagree",
-  "list": 8
+  "list": 8,
+  "src": "T",
+  "root": "contra (against) + dict (say)"
  },
  {
   "word": "refute",
@@ -2893,23 +3541,29 @@
   "synonym": "disprove",
   "meaning": "prove to be wrong",
   "family": "disagree",
-  "list": 8
+  "list": 8,
+  "src": "P",
+  "root": "re (back) + fut (beat)"
  },
  {
   "word": "repudiate",
   "part_of_speech": "verb",
-  "synonym": "disown",
+  "synonym": "reject",
   "meaning": "refuse to accept",
   "family": "disagree",
-  "list": 8
+  "list": 8,
+  "src": "T",
+  "root": "re + pud (shame)"
  },
  {
   "word": "dispute",
   "part_of_speech": "verb",
-  "synonym": "challenge",
+  "synonym": "argue",
   "meaning": "argue about",
   "family": "disagree",
-  "list": 8
+  "list": 8,
+  "src": "A",
+  "root": "dis (apart) + put (think)"
  },
  {
   "word": "protest",
@@ -2917,23 +3571,29 @@
   "synonym": "object",
   "meaning": "say firmly that one is against",
   "family": "disagree",
-  "list": 8
+  "list": 8,
+  "src": "",
+  "root": "pro (forth) + test (witness)"
  },
  {
   "word": "rebut",
   "part_of_speech": "verb",
-  "synonym": "counter",
+  "synonym": "disprove",
   "meaning": "answer an argument against",
   "family": "disagree",
-  "list": 8
+  "list": 8,
+  "src": "A",
+  "root": "re (back) + but (push)"
  },
  {
   "word": "dissent",
   "part_of_speech": "verb",
-  "synonym": "differ",
+  "synonym": "disagree",
   "meaning": "hold a different opinion",
   "family": "disagree",
-  "list": 8
+  "list": 8,
+  "src": "",
+  "root": "dis (apart) + sent (feel)"
  },
  {
   "word": "quibble",
@@ -2941,7 +3601,8 @@
   "synonym": "nitpick",
   "meaning": "argue about small points",
   "family": "disagree",
-  "list": 8
+  "list": 8,
+  "src": ""
  },
  {
   "word": "novice",
@@ -2949,15 +3610,19 @@
   "synonym": "beginner",
   "meaning": "person new to something",
   "family": "beginner",
-  "list": 8
+  "list": 8,
+  "src": "A",
+  "root": "nov (new)"
  },
  {
   "word": "neophyte",
   "part_of_speech": "noun",
-  "synonym": "newcomer",
+  "synonym": "novice",
   "meaning": "new convert or beginner",
   "family": "beginner",
-  "list": 8
+  "list": 8,
+  "src": "P",
+  "root": "neo (new) + phyte (plant)"
  },
  {
   "word": "apprentice",
@@ -2965,15 +3630,19 @@
   "synonym": "trainee",
   "meaning": "person learning a trade",
   "family": "beginner",
-  "list": 8
+  "list": 8,
+  "src": "T",
+  "root": "apprend (learn)"
  },
  {
   "word": "prodigy",
   "part_of_speech": "noun",
-  "synonym": "young genius",
+  "synonym": "genius",
   "meaning": "very talented young person",
   "family": "beginner",
-  "list": 8
+  "list": 8,
+  "src": "T",
+  "root": "prodig (wonder)"
  },
  {
   "word": "virtuoso",
@@ -2981,7 +3650,9 @@
   "synonym": "expert",
   "meaning": "highly skilled performer",
   "family": "beginner",
-  "list": 8
+  "list": 8,
+  "src": "A",
+  "root": "virt (excellence)"
  },
  {
   "word": "mentor",
@@ -2989,55 +3660,69 @@
   "synonym": "adviser",
   "meaning": "wise adviser",
   "family": "beginner",
-  "list": 8
+  "list": 8,
+  "src": "T",
+  "root": "Mentor, the guide in the Odyssey"
  },
  {
   "word": "pundit",
   "part_of_speech": "noun",
-  "synonym": "authority",
+  "synonym": "expert",
   "meaning": "person who gives expert opinions",
   "family": "beginner",
-  "list": 8
+  "list": 8,
+  "src": "T",
+  "root": "pandit (learned man, in Sanskrit)"
  },
  {
   "word": "amateur",
   "part_of_speech": "noun",
-  "synonym": "nonprofessional",
+  "synonym": "hobbyist",
   "meaning": "person who does it for love, not pay",
   "family": "beginner",
-  "list": 8
+  "list": 8,
+  "src": "T",
+  "root": "amat (love)"
  },
  {
   "word": "benefactor",
   "part_of_speech": "noun",
-  "synonym": "patron",
+  "synonym": "donor",
   "meaning": "person who gives help or money",
   "family": "people",
-  "list": 8
+  "list": 8,
+  "src": "T",
+  "root": "bene (well) + fact (do) + or (one who)"
  },
  {
   "word": "adversary",
   "part_of_speech": "noun",
   "synonym": "opponent",
-  "meaning": "opponent",
+  "meaning": "someone you compete or fight against",
   "family": "people",
-  "list": 8
+  "list": 8,
+  "src": "A",
+  "root": "ad (to) + vers (turn): turned against"
  },
  {
   "word": "confidant",
   "part_of_speech": "noun",
-  "synonym": "trusted friend",
-  "meaning": "person trusted with secrets",
+  "synonym": "friend",
+  "meaning": "a person you trust with secrets",
   "family": "people",
-  "list": 8
+  "list": 8,
+  "src": "T",
+  "root": "con + fid (trust)"
  },
  {
   "word": "charlatan",
   "part_of_speech": "noun",
-  "synonym": "fraud",
+  "synonym": "impostor",
   "meaning": "person pretending to have skill",
   "family": "people",
-  "list": 8
+  "list": 8,
+  "src": "T",
+  "root": "ciarlatano (chatterer)"
  },
  {
   "word": "recluse",
@@ -3045,7 +3730,9 @@
   "synonym": "hermit",
   "meaning": "person who lives alone",
   "family": "people",
-  "list": 8
+  "list": 8,
+  "src": "T",
+  "root": "re (back) + clus (close)"
  },
  {
   "word": "renegade",
@@ -3053,7 +3740,9 @@
   "synonym": "traitor",
   "meaning": "person who deserts a cause",
   "family": "people",
-  "list": 8
+  "list": 8,
+  "src": "",
+  "root": "re (again) + neg (deny)"
  },
  {
   "word": "tyrant",
@@ -3061,47 +3750,57 @@
   "synonym": "dictator",
   "meaning": "cruel ruler",
   "family": "people",
-  "list": 8
+  "list": 8,
+  "src": "T"
  },
  {
   "word": "pacifist",
   "part_of_speech": "noun",
-  "synonym": "peace lover",
+  "synonym": "peacemaker",
   "meaning": "person against war",
   "family": "people",
-  "list": 8
+  "list": 8,
+  "src": "T",
+  "root": "pac (peace)"
  },
  {
   "word": "mundane",
   "part_of_speech": "adjective",
-  "synonym": "everyday",
+  "synonym": "ordinary",
   "meaning": "ordinary, part of daily life",
   "family": "common",
-  "list": 9
+  "list": 9,
+  "src": "A",
+  "root": "mund (world)"
  },
  {
   "word": "banal",
   "part_of_speech": "adjective",
-  "synonym": "unoriginal",
+  "synonym": "commonplace",
   "meaning": "lacking originality",
   "family": "common",
-  "list": 9
+  "list": 9,
+  "src": "T"
  },
  {
   "word": "trite",
   "part_of_speech": "adjective",
-  "synonym": "overused",
+  "synonym": "common",
   "meaning": "used too often to be interesting",
   "family": "common",
-  "list": 9
+  "list": 9,
+  "src": "P",
+  "root": "trit (rubbed, worn)"
  },
  {
   "word": "prosaic",
   "part_of_speech": "adjective",
-  "synonym": "commonplace",
+  "synonym": "dull",
   "meaning": "dull and factual",
   "family": "common",
-  "list": 9
+  "list": 9,
+  "src": "A",
+  "root": "prose (plain writing)"
  },
  {
   "word": "ubiquitous",
@@ -3109,39 +3808,48 @@
   "synonym": "widespread",
   "meaning": "found everywhere",
   "family": "common",
-  "list": 9
+  "list": 9,
+  "src": "",
+  "root": "ubique (everywhere)"
  },
  {
   "word": "rampant",
   "part_of_speech": "adjective",
-  "synonym": "unchecked",
+  "synonym": "widespread",
   "meaning": "spreading without control",
   "family": "common",
-  "list": 9
+  "list": 9,
+  "src": "T"
  },
  {
   "word": "conventional",
   "part_of_speech": "adjective",
-  "synonym": "customary",
+  "synonym": "usual",
   "meaning": "following usual ways",
   "family": "common",
-  "list": 9
+  "list": 9,
+  "src": "A",
+  "root": "con (together) + vent (come)"
  },
  {
   "word": "mediocre",
   "part_of_speech": "adjective",
-  "synonym": "so-so",
+  "synonym": "average",
   "meaning": "only average",
   "family": "common",
-  "list": 9
+  "list": 9,
+  "src": "A",
+  "root": "medi (middle)"
  },
  {
   "word": "novel",
   "part_of_speech": "adjective",
-  "synonym": "original",
+  "synonym": "new",
   "meaning": "new and different",
   "family": "rare",
-  "list": 9
+  "list": 9,
+  "src": "A",
+  "root": "nov (new)"
  },
  {
   "word": "eccentric",
@@ -3149,31 +3857,38 @@
   "synonym": "odd",
   "meaning": "strange in behavior",
   "family": "rare",
-  "list": 9
+  "list": 9,
+  "src": "",
+  "root": "ec (out) + centr (center)"
  },
  {
   "word": "unprecedented",
   "part_of_speech": "adjective",
-  "synonym": "unheard-of",
+  "synonym": "unparalleled",
   "meaning": "never done before",
   "family": "rare",
-  "list": 9
+  "list": 9,
+  "src": "T",
+  "root": "un (not) + pre (before) + cede (go)"
  },
  {
   "word": "anomalous",
   "part_of_speech": "adjective",
-  "synonym": "abnormal",
+  "synonym": "odd",
   "meaning": "not fitting the pattern",
   "family": "rare",
-  "list": 9
+  "list": 9,
+  "src": "A",
+  "root": "a (not) + nomal (even)"
  },
  {
   "word": "quaint",
   "part_of_speech": "adjective",
-  "synonym": "charmingly odd",
+  "synonym": "picturesque",
   "meaning": "old-fashioned in a charming way",
   "family": "rare",
-  "list": 9
+  "list": 9,
+  "src": "T"
  },
  {
   "word": "exotic",
@@ -3181,15 +3896,19 @@
   "synonym": "foreign",
   "meaning": "from a distant place",
   "family": "rare",
-  "list": 9
+  "list": 9,
+  "src": "T",
+  "root": "exo (outside)"
  },
  {
   "word": "singular",
   "part_of_speech": "adjective",
-  "synonym": "exceptional",
+  "synonym": "unique",
   "meaning": "remarkable, one of a kind",
   "family": "rare",
-  "list": 9
+  "list": 9,
+  "src": "T",
+  "root": "singul (one)"
  },
  {
   "word": "bizarre",
@@ -3197,15 +3916,18 @@
   "synonym": "weird",
   "meaning": "very strange",
   "family": "rare",
-  "list": 9
+  "list": 9,
+  "src": ""
  },
  {
   "word": "robust",
   "part_of_speech": "adjective",
-  "synonym": "vigorous",
+  "synonym": "strong",
   "meaning": "strong and healthy",
   "family": "strong",
-  "list": 9
+  "list": 9,
+  "src": "A",
+  "root": "robur (oak, strength)"
  },
  {
   "word": "formidable",
@@ -3213,7 +3935,9 @@
   "synonym": "intimidating",
   "meaning": "causing fear or respect",
   "family": "strong",
-  "list": 9
+  "list": 9,
+  "src": "",
+  "root": "formid (fear) + able"
  },
  {
   "word": "potent",
@@ -3221,7 +3945,9 @@
   "synonym": "powerful",
   "meaning": "having great power",
   "family": "strong",
-  "list": 9
+  "list": 9,
+  "src": "A",
+  "root": "pot (power)"
  },
  {
   "word": "impregnable",
@@ -3229,7 +3955,9 @@
   "synonym": "unconquerable",
   "meaning": "unable to be broken into",
   "family": "strong",
-  "list": 9
+  "list": 9,
+  "src": "",
+  "root": "im (not) + pren (take) + able"
  },
  {
   "word": "durable",
@@ -3237,7 +3965,9 @@
   "synonym": "tough",
   "meaning": "lasting in use",
   "family": "strong",
-  "list": 9
+  "list": 9,
+  "src": "A",
+  "root": "dur (lasting) + able"
  },
  {
   "word": "virulent",
@@ -3245,7 +3975,9 @@
   "synonym": "poisonous",
   "meaning": "extremely poisonous or bitter",
   "family": "strong",
-  "list": 9
+  "list": 9,
+  "src": "",
+  "root": "vir (poison)"
  },
  {
   "word": "compelling",
@@ -3253,15 +3985,18 @@
   "synonym": "convincing",
   "meaning": "very convincing",
   "family": "strong",
-  "list": 9
+  "list": 9,
+  "src": "",
+  "root": "com + pel (drive, push)"
  },
  {
   "word": "burly",
   "part_of_speech": "adjective",
-  "synonym": "brawny",
+  "synonym": "muscular",
   "meaning": "large and strong",
   "family": "strong",
-  "list": 9
+  "list": 9,
+  "src": ""
  },
  {
   "word": "frail",
@@ -3269,55 +4004,67 @@
   "synonym": "delicate",
   "meaning": "weak and easily broken",
   "family": "weak",
-  "list": 9
+  "list": 9,
+  "src": "",
+  "root": "frag (break)"
  },
  {
   "word": "brittle",
   "part_of_speech": "adjective",
-  "synonym": "breakable",
+  "synonym": "fragile",
   "meaning": "hard but easily broken",
   "family": "weak",
-  "list": 9
+  "list": 9,
+  "src": ""
  },
  {
   "word": "decrepit",
   "part_of_speech": "adjective",
-  "synonym": "worn-out",
+  "synonym": "feeble",
   "meaning": "weak from old age",
   "family": "weak",
-  "list": 9
+  "list": 9,
+  "src": "T",
+  "root": "de + crep (creak)"
  },
  {
   "word": "vulnerable",
   "part_of_speech": "adjective",
-  "synonym": "defenseless",
+  "synonym": "unprotected",
   "meaning": "easily hurt",
   "family": "weak",
-  "list": 9
+  "list": 9,
+  "src": "A",
+  "root": "vulner (wound) + able"
  },
  {
   "word": "flimsy",
   "part_of_speech": "adjective",
-  "synonym": "unsubstantial",
+  "synonym": "weak",
   "meaning": "thin and easily damaged",
   "family": "weak",
-  "list": 9
+  "list": 9,
+  "src": "T"
  },
  {
   "word": "emaciated",
   "part_of_speech": "adjective",
-  "synonym": "skeletal",
+  "synonym": "skinny",
   "meaning": "very thin from hunger",
   "family": "weak",
-  "list": 9
+  "list": 9,
+  "src": "",
+  "root": "e + mac (thin)"
  },
  {
   "word": "tenuous",
   "part_of_speech": "adjective",
-  "synonym": "shaky",
+  "synonym": "flimsy",
   "meaning": "thin, weak in connection",
   "family": "weak",
-  "list": 9
+  "list": 9,
+  "src": "P",
+  "root": "tenu (thin)"
  },
  {
   "word": "infirm",
@@ -3325,63 +4072,78 @@
   "synonym": "sickly",
   "meaning": "weak in body from age or illness",
   "family": "weak",
-  "list": 9
+  "list": 9,
+  "src": "",
+  "root": "in (not) + firm (strong)"
  },
  {
   "word": "monotonous",
   "part_of_speech": "adjective",
-  "synonym": "unvarying",
+  "synonym": "repetitive",
   "meaning": "dull because never changing",
   "family": "boring",
-  "list": 9
+  "list": 9,
+  "src": "",
+  "root": "mono (one) + ton (tone)"
  },
  {
   "word": "tedious",
   "part_of_speech": "adjective",
-  "synonym": "tiresome",
+  "synonym": "boring",
   "meaning": "long and tiring",
   "family": "boring",
-  "list": 9
+  "list": 9,
+  "src": "A",
+  "root": "tedi (weariness) + ous"
  },
  {
   "word": "insipid",
   "part_of_speech": "adjective",
-  "synonym": "tasteless",
+  "synonym": "bland",
   "meaning": "lacking flavor or interest",
   "family": "boring",
-  "list": 9
+  "list": 9,
+  "src": "T",
+  "root": "in (not) + sip (taste)"
  },
  {
   "word": "arid",
   "part_of_speech": "adjective",
-  "synonym": "parched",
+  "synonym": "dry",
   "meaning": "very dry, lifeless",
   "family": "boring",
-  "list": 9
+  "list": 9,
+  "src": "A",
+  "root": "ar (dry)"
  },
  {
   "word": "drab",
   "part_of_speech": "adjective",
-  "synonym": "colorless",
+  "synonym": "dull",
   "meaning": "dull in color",
   "family": "boring",
-  "list": 9
+  "list": 9,
+  "src": ""
  },
  {
   "word": "stagnant",
   "part_of_speech": "adjective",
-  "synonym": "motionless",
+  "synonym": "still",
   "meaning": "not moving or growing",
   "family": "boring",
-  "list": 9
+  "list": 9,
+  "src": "A",
+  "root": "stagn (pool of still water)"
  },
  {
   "word": "vapid",
   "part_of_speech": "adjective",
-  "synonym": "lifeless",
+  "synonym": "dull",
   "meaning": "without liveliness",
   "family": "boring",
-  "list": 9
+  "list": 9,
+  "src": "T",
+  "root": "vap (vapor, flat)"
  },
  {
   "word": "pedestrian",
@@ -3389,7 +4151,9 @@
   "synonym": "unimaginative",
   "meaning": "without imagination",
   "family": "boring",
-  "list": 9
+  "list": 9,
+  "src": "",
+  "root": "ped (foot)"
  },
  {
   "word": "resplendent",
@@ -3397,23 +4161,29 @@
   "synonym": "dazzling",
   "meaning": "shining brilliantly",
   "family": "beauty",
-  "list": 9
+  "list": 9,
+  "src": "A",
+  "root": "re + splend (shine)"
  },
  {
   "word": "ornate",
   "part_of_speech": "adjective",
-  "synonym": "decorated",
+  "synonym": "elaborate",
   "meaning": "heavily decorated",
   "family": "beauty",
-  "list": 9
+  "list": 9,
+  "src": "",
+  "root": "orn (decorate)"
  },
  {
   "word": "exquisite",
   "part_of_speech": "adjective",
-  "synonym": "lovely",
+  "synonym": "beautiful",
   "meaning": "extremely beautiful and delicate",
   "family": "beauty",
-  "list": 9
+  "list": 9,
+  "src": "",
+  "root": "ex (out) + quisit (seek): sought out"
  },
  {
   "word": "luminous",
@@ -3421,7 +4191,9 @@
   "synonym": "glowing",
   "meaning": "giving off light",
   "family": "beauty",
-  "list": 9
+  "list": 9,
+  "src": "T",
+  "root": "lum (light)"
  },
  {
   "word": "immaculate",
@@ -3429,7 +4201,9 @@
   "synonym": "spotless",
   "meaning": "perfectly clean",
   "family": "beauty",
-  "list": 9
+  "list": 9,
+  "src": "",
+  "root": "im (not) + macul (spot)"
  },
  {
   "word": "pristine",
@@ -3437,7 +4211,9 @@
   "synonym": "unspoiled",
   "meaning": "in original, fresh condition",
   "family": "beauty",
-  "list": 9
+  "list": 9,
+  "src": "T",
+  "root": "prist (former, original)"
  },
  {
   "word": "picturesque",
@@ -3445,15 +4221,19 @@
   "synonym": "scenic",
   "meaning": "pretty like a picture",
   "family": "beauty",
-  "list": 9
+  "list": 9,
+  "src": "",
+  "root": "pict (paint)"
  },
  {
   "word": "radiant",
   "part_of_speech": "adjective",
-  "synonym": "beaming",
+  "synonym": "glowing",
   "meaning": "shining with light or joy",
   "family": "beauty",
-  "list": 9
+  "list": 9,
+  "src": "",
+  "root": "radi (ray)"
  },
  {
   "word": "detrimental",
@@ -3461,7 +4241,9 @@
   "synonym": "harmful",
   "meaning": "causing damage",
   "family": "harmful",
-  "list": 10
+  "list": 10,
+  "src": "A",
+  "root": "de + tri (rub, wear away)"
  },
  {
   "word": "pernicious",
@@ -3469,15 +4251,19 @@
   "synonym": "destructive",
   "meaning": "harmful in a hidden way",
   "family": "harmful",
-  "list": 10
+  "list": 10,
+  "src": "T",
+  "root": "per + nic (death)"
  },
  {
   "word": "noxious",
   "part_of_speech": "adjective",
-  "synonym": "toxic",
+  "synonym": "harmful",
   "meaning": "poisonous or very unpleasant",
   "family": "harmful",
-  "list": 10
+  "list": 10,
+  "src": "P",
+  "root": "nox (harm)"
  },
  {
   "word": "lethal",
@@ -3485,7 +4271,9 @@
   "synonym": "deadly",
   "meaning": "causing death",
   "family": "harmful",
-  "list": 10
+  "list": 10,
+  "src": "T",
+  "root": "leth (death)"
  },
  {
   "word": "caustic",
@@ -3493,15 +4281,19 @@
   "synonym": "biting",
   "meaning": "burning, bitterly sarcastic",
   "family": "harmful",
-  "list": 10
+  "list": 10,
+  "src": "T",
+  "root": "caus (burn)"
  },
  {
   "word": "acrid",
   "part_of_speech": "adjective",
-  "synonym": "pungent",
+  "synonym": "bitter",
   "meaning": "sharp in taste or smell",
   "family": "harmful",
-  "list": 10
+  "list": 10,
+  "src": "P",
+  "root": "acr (sharp)"
  },
  {
   "word": "ominous",
@@ -3509,23 +4301,29 @@
   "synonym": "threatening",
   "meaning": "warning of something bad",
   "family": "harmful",
-  "list": 10
+  "list": 10,
+  "src": "",
+  "root": "omin (omen) + ous (full of)"
  },
  {
   "word": "insidious",
   "part_of_speech": "adjective",
-  "synonym": "treacherous",
+  "synonym": "sneaky",
   "meaning": "spreading harm secretly",
   "family": "harmful",
-  "list": 10
+  "list": 10,
+  "src": "",
+  "root": "in + sid (sit): lying in wait"
  },
  {
   "word": "meander",
   "part_of_speech": "verb",
-  "synonym": "ramble",
+  "synonym": "wander",
   "meaning": "wander without hurry",
   "family": "movement",
-  "list": 10
+  "list": 10,
+  "src": "T",
+  "root": "Maeander, a winding river in Turkey"
  },
  {
   "word": "traverse",
@@ -3533,7 +4331,9 @@
   "synonym": "cross",
   "meaning": "travel across",
   "family": "movement",
-  "list": 10
+  "list": 10,
+  "src": "",
+  "root": "trans (across) + vers (turn)"
  },
  {
   "word": "plummet",
@@ -3541,7 +4341,9 @@
   "synonym": "plunge",
   "meaning": "fall suddenly",
   "family": "movement",
-  "list": 10
+  "list": 10,
+  "src": "T",
+  "root": "plumb (lead weight)"
  },
  {
   "word": "recede",
@@ -3549,7 +4351,9 @@
   "synonym": "withdraw",
   "meaning": "move back",
   "family": "movement",
-  "list": 10
+  "list": 10,
+  "src": "",
+  "root": "re (back) + cede (go)"
  },
  {
   "word": "converge",
@@ -3557,7 +4361,9 @@
   "synonym": "meet",
   "meaning": "come together at a point",
   "family": "movement",
-  "list": 10
+  "list": 10,
+  "src": "A",
+  "root": "con (together) + verg (turn)"
  },
  {
   "word": "disperse",
@@ -3565,7 +4371,9 @@
   "synonym": "scatter",
   "meaning": "break up and go different ways",
   "family": "movement",
-  "list": 10
+  "list": 10,
+  "src": "T",
+  "root": "dis (apart) + spers (scatter)"
  },
  {
   "word": "hover",
@@ -3573,7 +4381,8 @@
   "synonym": "float",
   "meaning": "stay in the air in one place",
   "family": "movement",
-  "list": 10
+  "list": 10,
+  "src": "T"
  },
  {
   "word": "loiter",
@@ -3581,7 +4390,8 @@
   "synonym": "linger",
   "meaning": "stand around without purpose",
   "family": "movement",
-  "list": 10
+  "list": 10,
+  "src": ""
  },
  {
   "word": "alter",
@@ -3589,7 +4399,9 @@
   "synonym": "modify",
   "meaning": "make different",
   "family": "change",
-  "list": 10
+  "list": 10,
+  "src": "T",
+  "root": "alter (other)"
  },
  {
   "word": "fluctuate",
@@ -3597,23 +4409,29 @@
   "synonym": "vary",
   "meaning": "go up and down",
   "family": "change",
-  "list": 10
+  "list": 10,
+  "src": "",
+  "root": "fluct (wave)"
  },
  {
   "word": "transform",
   "part_of_speech": "verb",
-  "synonym": "convert",
+  "synonym": "change",
   "meaning": "change completely",
   "family": "change",
-  "list": 10
+  "list": 10,
+  "src": "T",
+  "root": "trans (across) + form (shape)"
  },
  {
   "word": "revoke",
   "part_of_speech": "verb",
-  "synonym": "withdraw officially",
+  "synonym": "cancel",
   "meaning": "take back officially",
   "family": "change",
-  "list": 10
+  "list": 10,
+  "src": "T",
+  "root": "re (back) + voke (call)"
  },
  {
   "word": "vacillate",
@@ -3621,7 +4439,9 @@
   "synonym": "waver",
   "meaning": "be unable to decide",
   "family": "change",
-  "list": 10
+  "list": 10,
+  "src": "T",
+  "root": "vacill (sway)"
  },
  {
   "word": "adapt",
@@ -3629,7 +4449,9 @@
   "synonym": "adjust",
   "meaning": "change to suit conditions",
   "family": "change",
-  "list": 10
+  "list": 10,
+  "src": "T",
+  "root": "ad (to) + apt (fit)"
  },
  {
   "word": "evolve",
@@ -3637,15 +4459,19 @@
   "synonym": "develop",
   "meaning": "develop gradually",
   "family": "change",
-  "list": 10
+  "list": 10,
+  "src": "",
+  "root": "e (out) + volve (roll)"
  },
  {
   "word": "dilute",
   "part_of_speech": "verb",
-  "synonym": "water down",
+  "synonym": "weaken",
   "meaning": "make thinner or weaker",
   "family": "change",
-  "list": 10
+  "list": 10,
+  "src": "",
+  "root": "di (apart) + lut (wash)"
  },
  {
   "word": "ponder",
@@ -3653,15 +4479,19 @@
   "synonym": "consider",
   "meaning": "think about carefully",
   "family": "think",
-  "list": 10
+  "list": 10,
+  "src": "P",
+  "root": "pond (weigh)"
  },
  {
   "word": "contemplate",
   "part_of_speech": "verb",
-  "synonym": "meditate on",
+  "synonym": "ponder",
   "meaning": "look at or think about deeply",
   "family": "think",
-  "list": 10
+  "list": 10,
+  "src": "",
+  "root": "con + templ (space marked out for watching)"
  },
  {
   "word": "speculate",
@@ -3669,7 +4499,9 @@
   "synonym": "guess",
   "meaning": "guess without firm facts",
   "family": "think",
-  "list": 10
+  "list": 10,
+  "src": "",
+  "root": "spec (look)"
  },
  {
   "word": "deduce",
@@ -3677,39 +4509,49 @@
   "synonym": "infer",
   "meaning": "work out from evidence",
   "family": "think",
-  "list": 10
+  "list": 10,
+  "src": "T",
+  "root": "de (from) + duce (lead)"
  },
  {
   "word": "discern",
   "part_of_speech": "verb",
-  "synonym": "detect",
+  "synonym": "perceive",
   "meaning": "see or understand with effort",
   "family": "think",
-  "list": 10
+  "list": 10,
+  "src": "A",
+  "root": "dis (apart) + cern (sift)"
  },
  {
   "word": "scrutinize",
   "part_of_speech": "verb",
-  "synonym": "inspect",
+  "synonym": "examine",
   "meaning": "examine very closely",
   "family": "think",
-  "list": 10
+  "list": 10,
+  "src": "A",
+  "root": "scrut (search)"
  },
  {
   "word": "surmise",
   "part_of_speech": "verb",
-  "synonym": "suppose",
+  "synonym": "guess",
   "meaning": "suppose from little evidence",
   "family": "think",
-  "list": 10
+  "list": 10,
+  "src": "T",
+  "root": "sur (upon) + mise (send, put)"
  },
  {
   "word": "anticipate",
   "part_of_speech": "verb",
-  "synonym": "expect",
+  "synonym": "foresee",
   "meaning": "expect and prepare for",
   "family": "think",
-  "list": 10
+  "list": 10,
+  "src": "P",
+  "root": "ante (before) + cip (take)"
  },
  {
   "word": "chaos",
@@ -3717,7 +4559,9 @@
   "synonym": "disorder",
   "meaning": "complete disorder",
   "family": "order",
-  "list": 10
+  "list": 10,
+  "src": "A",
+  "root": "chaos (empty space)"
  },
  {
   "word": "turmoil",
@@ -3725,7 +4569,8 @@
   "synonym": "upheaval",
   "meaning": "state of great disturbance",
   "family": "order",
-  "list": 10
+  "list": 10,
+  "src": ""
  },
  {
   "word": "tumult",
@@ -3733,23 +4578,29 @@
   "synonym": "uproar",
   "meaning": "noise and confusion of a crowd",
   "family": "order",
-  "list": 10
+  "list": 10,
+  "src": "T",
+  "root": "tum (swell)"
  },
  {
   "word": "discord",
   "part_of_speech": "noun",
-  "synonym": "conflict",
+  "synonym": "disharmony",
   "meaning": "lack of agreement",
   "family": "order",
-  "list": 10
+  "list": 10,
+  "src": "A",
+  "root": "dis (apart) + cord (heart)"
  },
  {
   "word": "harmony",
   "part_of_speech": "noun",
-  "synonym": "accord",
+  "synonym": "agreement",
   "meaning": "state of agreement",
   "family": "order",
-  "list": 10
+  "list": 10,
+  "src": "T",
+  "root": "harmon (fit together)"
  },
  {
   "word": "hierarchy",
@@ -3757,31 +4608,38 @@
   "synonym": "ranking",
   "meaning": "system of ranks",
   "family": "order",
-  "list": 10
+  "list": 10,
+  "src": "T",
+  "root": "hier (sacred) + arch (rule)"
  },
  {
   "word": "clamor",
   "part_of_speech": "noun",
-  "synonym": "racket",
+  "synonym": "noise",
   "meaning": "loud continuous noise",
   "family": "order",
-  "list": 10
+  "list": 10,
+  "src": "P",
+  "root": "clam (shout)"
  },
  {
   "word": "havoc",
   "part_of_speech": "noun",
-  "synonym": "devastation",
+  "synonym": "destruction",
   "meaning": "great destruction",
   "family": "order",
-  "list": 10
+  "list": 10,
+  "src": "T"
  },
  {
   "word": "candor",
   "part_of_speech": "noun",
-  "synonym": "frankness",
+  "synonym": "honesty",
   "meaning": "honest openness",
   "family": "qualities",
-  "list": 10
+  "list": 10,
+  "src": "A",
+  "root": "cand (white, bright)"
  },
  {
   "word": "zeal",
@@ -3789,7 +4647,9 @@
   "synonym": "enthusiasm",
   "meaning": "great energy for a cause",
   "family": "qualities",
-  "list": 10
+  "list": 10,
+  "src": "A",
+  "root": "zel (eagerness)"
  },
  {
   "word": "apathy",
@@ -3797,7 +4657,9 @@
   "synonym": "indifference",
   "meaning": "lack of interest",
   "family": "qualities",
-  "list": 10
+  "list": 10,
+  "src": "A",
+  "root": "a (without) + path (feeling)"
  },
  {
   "word": "integrity",
@@ -3805,7 +4667,9 @@
   "synonym": "honor",
   "meaning": "honesty and strong principles",
   "family": "qualities",
-  "list": 10
+  "list": 10,
+  "src": "",
+  "root": "integ (whole)"
  },
  {
   "word": "tact",
@@ -3813,15 +4677,19 @@
   "synonym": "diplomacy",
   "meaning": "skill in not offending",
   "family": "qualities",
-  "list": 10
+  "list": 10,
+  "src": "",
+  "root": "tact (touch)"
  },
  {
   "word": "vigor",
   "part_of_speech": "noun",
-  "synonym": "vitality",
+  "synonym": "energy",
   "meaning": "strength and energy",
   "family": "qualities",
-  "list": 10
+  "list": 10,
+  "src": "",
+  "root": "vig (lively)"
  },
  {
   "word": "empathy",
@@ -3829,39 +4697,48 @@
   "synonym": "understanding",
   "meaning": "sharing another’s feelings",
   "family": "qualities",
-  "list": 10
+  "list": 10,
+  "src": "",
+  "root": "em (in) + path (feeling)"
  },
  {
   "word": "audacity",
   "part_of_speech": "noun",
-  "synonym": "nerve",
+  "synonym": "boldness",
   "meaning": "bold, daring nerve",
   "family": "qualities",
-  "list": 10
+  "list": 10,
+  "src": "",
+  "root": "audac (bold)"
  },
  {
   "word": "jargon",
   "part_of_speech": "noun",
-  "synonym": "vocabulary",
+  "synonym": "terminology",
   "meaning": "special words used by one group",
   "family": "speech",
-  "list": 1
+  "list": 1,
+  "src": "T"
  },
  {
   "word": "dialect",
   "part_of_speech": "noun",
-  "synonym": "regional speech",
+  "synonym": "vernacular",
   "meaning": "form of a language used in one region",
   "family": "speech",
-  "list": 1
+  "list": 1,
+  "src": "T",
+  "root": "dia (across) + lect (speak)"
  },
  {
   "word": "anecdote",
   "part_of_speech": "noun",
-  "synonym": "brief story",
+  "synonym": "story",
   "meaning": "short, amusing true story",
   "family": "speech",
-  "list": 1
+  "list": 1,
+  "src": "",
+  "root": "an (not) + ekdot (published): untold stories"
  },
  {
   "word": "adage",
@@ -3869,39 +4746,47 @@
   "synonym": "proverb",
   "meaning": "old, wise saying",
   "family": "speech",
-  "list": 1
+  "list": 1,
+  "src": "T"
  },
  {
   "word": "rhetoric",
   "part_of_speech": "noun",
-  "synonym": "persuasive speech",
-  "meaning": "skilful or persuasive speaking",
+  "synonym": "oratory",
+  "meaning": "the art of persuasive speaking or writing",
   "family": "speech",
-  "list": 1
+  "list": 1,
+  "src": "T",
+  "root": "rhetor (public speaker)"
  },
  {
   "word": "banter",
   "part_of_speech": "noun",
-  "synonym": "playful talk",
+  "synonym": "teasing",
   "meaning": "friendly, teasing talk",
   "family": "speech",
-  "list": 1
+  "list": 1,
+  "src": "T"
  },
  {
   "word": "tirade",
   "part_of_speech": "noun",
-  "synonym": "angry outburst",
+  "synonym": "rant",
   "meaning": "long, angry speech",
   "family": "speech",
-  "list": 1
+  "list": 1,
+  "src": "T",
+  "root": "tirare (pull, fire a volley)"
  },
  {
   "word": "epithet",
   "part_of_speech": "noun",
-  "synonym": "descriptive name",
+  "synonym": "nickname",
   "meaning": "word or phrase that describes a person",
   "family": "speech",
-  "list": 1
+  "list": 1,
+  "src": "T",
+  "root": "epi (on) + thet (put)"
  },
  {
   "word": "plebeian",
@@ -3909,7 +4794,9 @@
   "synonym": "ordinary",
   "meaning": "of the common people",
   "family": "social rank",
-  "list": 2
+  "list": 2,
+  "src": "T",
+  "root": "pleb (common people)"
  },
  {
   "word": "patrician",
@@ -3917,7 +4804,9 @@
   "synonym": "noble",
   "meaning": "of the highest social class",
   "family": "social rank",
-  "list": 2
+  "list": 2,
+  "src": "T",
+  "root": "pater (father)"
  },
  {
   "word": "genteel",
@@ -3925,7 +4814,9 @@
   "synonym": "refined",
   "meaning": "polite and well bred",
   "family": "social rank",
-  "list": 2
+  "list": 2,
+  "src": "T",
+  "root": "gen (birth, family)"
  },
  {
   "word": "urbane",
@@ -3933,31 +4824,39 @@
   "synonym": "sophisticated",
   "meaning": "smooth and confident in society",
   "family": "social rank",
-  "list": 2
+  "list": 2,
+  "src": "T",
+  "root": "urb (city)"
  },
  {
   "word": "illustrious",
   "part_of_speech": "adjective",
-  "synonym": "renowned",
+  "synonym": "famous",
   "meaning": "famous for great achievements",
   "family": "social rank",
-  "list": 2
+  "list": 2,
+  "src": "",
+  "root": "il (in) + lustr (light)"
  },
  {
   "word": "ignoble",
   "part_of_speech": "adjective",
-  "synonym": "shameful",
+  "synonym": "dishonorable",
   "meaning": "not honorable",
   "family": "social rank",
-  "list": 2
+  "list": 2,
+  "src": "T",
+  "root": "ig (not) + noble"
  },
  {
   "word": "boorish",
   "part_of_speech": "adjective",
-  "synonym": "ill-mannered",
+  "synonym": "rude",
   "meaning": "rude and rough",
   "family": "social rank",
-  "list": 2
+  "list": 2,
+  "src": "T",
+  "root": "boor (peasant)"
  },
  {
   "word": "provincial",
@@ -3965,7 +4864,9 @@
   "synonym": "narrow-minded",
   "meaning": "limited in outlook",
   "family": "social rank",
-  "list": 2
+  "list": 2,
+  "src": "",
+  "root": "province (land outside Rome)"
  },
  {
   "word": "connoisseur",
@@ -3973,7 +4874,9 @@
   "synonym": "expert",
   "meaning": "expert judge of art, food or taste",
   "family": "experts",
-  "list": 3
+  "list": 3,
+  "src": "T",
+  "root": "cogn (knowledge of)"
  },
  {
   "word": "artisan",
@@ -3981,7 +4884,9 @@
   "synonym": "craftsman",
   "meaning": "skilled worker with the hands",
   "family": "experts",
-  "list": 3
+  "list": 3,
+  "src": "T",
+  "root": "art (skill)"
  },
  {
   "word": "disciple",
@@ -3989,7 +4894,9 @@
   "synonym": "follower",
   "meaning": "person who follows a teacher",
   "family": "experts",
-  "list": 3
+  "list": 3,
+  "src": "",
+  "root": "discip (learn)"
  },
  {
   "word": "sentinel",
@@ -3997,7 +4904,9 @@
   "synonym": "guard",
   "meaning": "person who keeps watch",
   "family": "experts",
-  "list": 3
+  "list": 3,
+  "src": "T",
+  "root": "sent (sense, watch)"
  },
  {
   "word": "skeptic",
@@ -4005,7 +4914,9 @@
   "synonym": "doubter",
   "meaning": "person who doubts",
   "family": "experts",
-  "list": 3
+  "list": 3,
+  "src": "P",
+  "root": "skept (examine)"
  },
  {
   "word": "zealot",
@@ -4013,7 +4924,9 @@
   "synonym": "fanatic",
   "meaning": "person with extreme devotion",
   "family": "experts",
-  "list": 3
+  "list": 3,
+  "src": "",
+  "root": "zel (eagerness)"
  },
  {
   "word": "nomad",
@@ -4021,7 +4934,9 @@
   "synonym": "wanderer",
   "meaning": "person with no fixed home",
   "family": "experts",
-  "list": 3
+  "list": 3,
+  "src": "T",
+  "root": "nom (pasture)"
  },
  {
   "word": "raconteur",
@@ -4029,7 +4944,9 @@
   "synonym": "storyteller",
   "meaning": "person who tells stories well",
   "family": "experts",
-  "list": 3
+  "list": 3,
+  "src": "",
+  "root": "raconter (to tell)"
  },
  {
   "word": "exacerbate",
@@ -4037,7 +4954,9 @@
   "synonym": "worsen",
   "meaning": "make worse",
   "family": "better or worse",
-  "list": 4
+  "list": 4,
+  "src": "T",
+  "root": "ex + acerb (harsh, bitter)"
  },
  {
   "word": "fortify",
@@ -4045,7 +4964,9 @@
   "synonym": "strengthen",
   "meaning": "make stronger",
   "family": "better or worse",
-  "list": 4
+  "list": 4,
+  "src": "T",
+  "root": "fort (strong) + ify (to make)"
  },
  {
   "word": "embellish",
@@ -4053,15 +4974,19 @@
   "synonym": "decorate",
   "meaning": "add details or decoration",
   "family": "better or worse",
-  "list": 4
+  "list": 4,
+  "src": "T",
+  "root": "em + bel (beautiful)"
  },
  {
   "word": "debase",
   "part_of_speech": "verb",
-  "synonym": "cheapen",
+  "synonym": "degrade",
   "meaning": "lower in quality or value",
   "family": "better or worse",
-  "list": 4
+  "list": 4,
+  "src": "T",
+  "root": "de (down) + base (low)"
  },
  {
   "word": "hone",
@@ -4069,7 +4994,8 @@
   "synonym": "sharpen",
   "meaning": "make sharp or perfect",
   "family": "better or worse",
-  "list": 4
+  "list": 4,
+  "src": ""
  },
  {
   "word": "temper",
@@ -4077,7 +5003,9 @@
   "synonym": "moderate",
   "meaning": "make less strong",
   "family": "better or worse",
-  "list": 4
+  "list": 4,
+  "src": "T",
+  "root": "temper (mix)"
  },
  {
   "word": "enrich",
@@ -4085,23 +5013,29 @@
   "synonym": "improve",
   "meaning": "make fuller or better",
   "family": "better or worse",
-  "list": 4
+  "list": 4,
+  "src": "A",
+  "root": "en (make) + rich"
  },
  {
   "word": "vitiate",
   "part_of_speech": "verb",
-  "synonym": "impair",
+  "synonym": "spoil",
   "meaning": "spoil or weaken",
   "family": "better or worse",
-  "list": 4
+  "list": 4,
+  "src": "",
+  "root": "viti (fault)"
  },
  {
   "word": "demolish",
   "part_of_speech": "verb",
-  "synonym": "tear down",
+  "synonym": "destroy",
   "meaning": "destroy completely",
   "family": "building and breaking",
-  "list": 5
+  "list": 5,
+  "src": "T",
+  "root": "de (down) + mol (build)"
  },
  {
   "word": "erect",
@@ -4109,39 +5043,49 @@
   "synonym": "construct",
   "meaning": "put up",
   "family": "building and breaking",
-  "list": 5
+  "list": 5,
+  "src": "P",
+  "root": "e (up) + rect (straight)"
  },
  {
   "word": "raze",
   "part_of_speech": "verb",
-  "synonym": "flatten",
+  "synonym": "destroy",
   "meaning": "destroy to the ground",
   "family": "building and breaking",
-  "list": 5
+  "list": 5,
+  "src": "P",
+  "root": "ras (scrape)"
  },
  {
   "word": "fracture",
   "part_of_speech": "verb",
-  "synonym": "break",
+  "synonym": "crack",
   "meaning": "crack or break",
   "family": "building and breaking",
-  "list": 5
+  "list": 5,
+  "src": "",
+  "root": "fract (break)"
  },
  {
   "word": "salvage",
   "part_of_speech": "verb",
-  "synonym": "rescue",
+  "synonym": "save",
   "meaning": "save from ruin",
   "family": "building and breaking",
-  "list": 5
+  "list": 5,
+  "src": "",
+  "root": "salv (save)"
  },
  {
   "word": "dismantle",
   "part_of_speech": "verb",
-  "synonym": "take apart",
+  "synonym": "disassemble",
   "meaning": "take to pieces",
   "family": "building and breaking",
-  "list": 5
+  "list": 5,
+  "src": "T",
+  "root": "dis (apart) + mantle (cloak)"
  },
  {
   "word": "refurbish",
@@ -4149,15 +5093,18 @@
   "synonym": "renovate",
   "meaning": "make clean and new again",
   "family": "building and breaking",
-  "list": 5
+  "list": 5,
+  "src": "T"
  },
  {
   "word": "fuse",
   "part_of_speech": "verb",
-  "synonym": "unite",
+  "synonym": "merge",
   "meaning": "join by melting",
   "family": "building and breaking",
-  "list": 5
+  "list": 5,
+  "src": "T",
+  "root": "fus (pour, melt)"
  },
  {
   "word": "edifice",
@@ -4165,7 +5112,9 @@
   "synonym": "building",
   "meaning": "large building",
   "family": "places",
-  "list": 6
+  "list": 6,
+  "src": "",
+  "root": "edi (building) + fic (make)"
  },
  {
   "word": "sanctuary",
@@ -4173,15 +5122,19 @@
   "synonym": "refuge",
   "meaning": "safe place",
   "family": "places",
-  "list": 6
+  "list": 6,
+  "src": "T",
+  "root": "sanct (holy)"
  },
  {
   "word": "abyss",
   "part_of_speech": "noun",
-  "synonym": "bottomless pit",
+  "synonym": "chasm",
   "meaning": "very deep hole",
   "family": "places",
-  "list": 6
+  "list": 6,
+  "src": "",
+  "root": "a (without) + byss (bottom)"
  },
  {
   "word": "labyrinth",
@@ -4189,15 +5142,17 @@
   "synonym": "maze",
   "meaning": "place with confusing paths",
   "family": "places",
-  "list": 6
+  "list": 6,
+  "src": "T"
  },
  {
   "word": "threshold",
   "part_of_speech": "noun",
-  "synonym": "entrance",
+  "synonym": "doorway",
   "meaning": "doorway or starting point",
   "family": "places",
-  "list": 6
+  "list": 6,
+  "src": ""
  },
  {
   "word": "terrain",
@@ -4205,15 +5160,18 @@
   "synonym": "landscape",
   "meaning": "area of land and its features",
   "family": "places",
-  "list": 6
+  "list": 6,
+  "src": "T",
+  "root": "terr (earth)"
  },
  {
   "word": "outpost",
   "part_of_speech": "noun",
-  "synonym": "remote station",
+  "synonym": "settlement",
   "meaning": "small, distant station",
   "family": "places",
-  "list": 6
+  "list": 6,
+  "src": "T"
  },
  {
   "word": "pinnacle",
@@ -4221,31 +5179,37 @@
   "synonym": "peak",
   "meaning": "highest point",
   "family": "places",
-  "list": 6
+  "list": 6,
+  "src": "",
+  "root": "pinn (peak)"
  },
  {
   "word": "brawl",
   "part_of_speech": "noun",
-  "synonym": "scuffle",
+  "synonym": "fight",
   "meaning": "rough, noisy fight",
   "family": "conflict",
-  "list": 7
+  "list": 7,
+  "src": ""
  },
  {
   "word": "feud",
   "part_of_speech": "noun",
-  "synonym": "lasting quarrel",
+  "synonym": "quarrel",
   "meaning": "long and bitter quarrel",
   "family": "conflict",
-  "list": 7
+  "list": 7,
+  "src": "T"
  },
  {
   "word": "altercation",
   "part_of_speech": "noun",
-  "synonym": "dispute",
+  "synonym": "argument",
   "meaning": "noisy argument",
   "family": "conflict",
-  "list": 7
+  "list": 7,
+  "src": "",
+  "root": "alter (other)"
  },
  {
   "word": "truce",
@@ -4253,15 +5217,18 @@
   "synonym": "ceasefire",
   "meaning": "agreement to stop fighting",
   "family": "conflict",
-  "list": 7
+  "list": 7,
+  "src": ""
  },
  {
   "word": "insurrection",
   "part_of_speech": "noun",
-  "synonym": "revolt",
+  "synonym": "rebellion",
   "meaning": "rising against authority",
   "family": "conflict",
-  "list": 7
+  "list": 7,
+  "src": "T",
+  "root": "in + surrect (rise)"
  },
  {
   "word": "siege",
@@ -4269,15 +5236,18 @@
   "synonym": "blockade",
   "meaning": "surrounding a place to force it to give in",
   "family": "conflict",
-  "list": 7
+  "list": 7,
+  "src": "T",
+  "root": "sed (sit)"
  },
  {
   "word": "skirmish",
   "part_of_speech": "noun",
-  "synonym": "minor battle",
+  "synonym": "clash",
   "meaning": "small, short battle",
   "family": "conflict",
-  "list": 7
+  "list": 7,
+  "src": "T"
  },
  {
   "word": "antagonist",
@@ -4285,15 +5255,19 @@
   "synonym": "opponent",
   "meaning": "person who opposes another",
   "family": "conflict",
-  "list": 7
+  "list": 7,
+  "src": "T",
+  "root": "ant (against) + agon (struggle)"
  },
  {
   "word": "nostalgia",
   "part_of_speech": "noun",
-  "synonym": "wistful longing",
+  "synonym": "longing",
   "meaning": "longing for the past",
   "family": "feelings",
-  "list": 8
+  "list": 8,
+  "src": "T",
+  "root": "nost (return home) + alg (pain)"
  },
  {
   "word": "remorse",
@@ -4301,7 +5275,9 @@
   "synonym": "guilt",
   "meaning": "deep regret",
   "family": "feelings",
-  "list": 8
+  "list": 8,
+  "src": "A",
+  "root": "re (again) + mors (bite)"
  },
  {
   "word": "animosity",
@@ -4309,23 +5285,29 @@
   "synonym": "hostility",
   "meaning": "strong dislike",
   "family": "feelings",
-  "list": 8
+  "list": 8,
+  "src": "A",
+  "root": "anim (spirit)"
  },
  {
   "word": "euphoria",
   "part_of_speech": "noun",
-  "synonym": "intense joy",
+  "synonym": "bliss",
   "meaning": "very great happiness",
   "family": "feelings",
-  "list": 8
+  "list": 8,
+  "src": "",
+  "root": "eu (good) + phor (carry)"
  },
  {
   "word": "contempt",
   "part_of_speech": "noun",
-  "synonym": "disdain",
+  "synonym": "scorn",
   "meaning": "feeling that someone is worthless",
   "family": "feelings",
-  "list": 8
+  "list": 8,
+  "src": "T",
+  "root": "con + tempt (scorn)"
  },
  {
   "word": "fervor",
@@ -4333,23 +5315,29 @@
   "synonym": "passion",
   "meaning": "strong, warm feeling",
   "family": "feelings",
-  "list": 8
+  "list": 8,
+  "src": "T",
+  "root": "ferv (boil)"
  },
  {
   "word": "tedium",
   "part_of_speech": "noun",
-  "synonym": "monotony",
+  "synonym": "boredom",
   "meaning": "state of being bored",
   "family": "feelings",
-  "list": 8
+  "list": 8,
+  "src": "",
+  "root": "tedi (weariness)"
  },
  {
   "word": "composure",
   "part_of_speech": "noun",
-  "synonym": "calmness",
+  "synonym": "poise",
   "meaning": "control of one’s feelings",
   "family": "feelings",
-  "list": 8
+  "list": 8,
+  "src": "T",
+  "root": "com (together) + pos (put, place)"
  },
  {
   "word": "hypothesis",
@@ -4357,7 +5345,9 @@
   "synonym": "theory",
   "meaning": "idea to be tested",
   "family": "ideas",
-  "list": 9
+  "list": 9,
+  "src": "T",
+  "root": "hypo (under) + thesis (placing)"
  },
  {
   "word": "paradox",
@@ -4365,7 +5355,9 @@
   "synonym": "contradiction",
   "meaning": "statement that seems to contradict itself",
   "family": "ideas",
-  "list": 9
+  "list": 9,
+  "src": "T",
+  "root": "para (beyond) + dox (opinion)"
  },
  {
   "word": "premise",
@@ -4373,23 +5365,29 @@
   "synonym": "assumption",
   "meaning": "idea an argument starts from",
   "family": "ideas",
-  "list": 9
+  "list": 9,
+  "src": "T",
+  "root": "pre (before) + mis (send, put)"
  },
  {
   "word": "fallacy",
   "part_of_speech": "noun",
-  "synonym": "mistaken belief",
+  "synonym": "misconception",
   "meaning": "false idea or bad reasoning",
   "family": "ideas",
-  "list": 9
+  "list": 9,
+  "src": "T",
+  "root": "fall (deceive)"
  },
  {
   "word": "consensus",
   "part_of_speech": "noun",
-  "synonym": "general agreement",
+  "synonym": "agreement",
   "meaning": "agreement by a whole group",
   "family": "ideas",
-  "list": 9
+  "list": 9,
+  "src": "A",
+  "root": "con (together) + sens (feel)"
  },
  {
   "word": "conjecture",
@@ -4397,7 +5395,9 @@
   "synonym": "guess",
   "meaning": "opinion formed without proof",
   "family": "ideas",
-  "list": 9
+  "list": 9,
+  "src": "",
+  "root": "con (together) + ject (throw)"
  },
  {
   "word": "criterion",
@@ -4405,7 +5405,9 @@
   "synonym": "standard",
   "meaning": "rule used for judging",
   "family": "ideas",
-  "list": 9
+  "list": 9,
+  "src": "T",
+  "root": "crit (judge)"
  },
  {
   "word": "dilemma",
@@ -4413,7 +5415,9 @@
   "synonym": "predicament",
   "meaning": "choice between two bad things",
   "family": "ideas",
-  "list": 9
+  "list": 9,
+  "src": "T",
+  "root": "di (two) + lemma (premise)"
  },
  {
   "word": "surplus",
@@ -4421,55 +5425,68 @@
   "synonym": "excess",
   "meaning": "more than is needed",
   "family": "amounts",
-  "list": 10
+  "list": 10,
+  "src": "T",
+  "root": "sur (on, over) + plus (more)"
  },
  {
   "word": "dearth",
   "part_of_speech": "noun",
-  "synonym": "shortage",
+  "synonym": "scarcity",
   "meaning": "too little of something",
   "family": "amounts",
-  "list": 10
+  "list": 10,
+  "src": "T"
  },
  {
   "word": "plethora",
   "part_of_speech": "noun",
-  "synonym": "overabundance",
+  "synonym": "excess",
   "meaning": "very large amount",
   "family": "amounts",
-  "list": 10
+  "list": 10,
+  "src": "T",
+  "root": "pleth (full)"
  },
  {
   "word": "iota",
   "part_of_speech": "noun",
-  "synonym": "tiny bit",
+  "synonym": "speck",
   "meaning": "very small amount",
   "family": "amounts",
-  "list": 10
+  "list": 10,
+  "src": "T",
+  "root": "iota (smallest Greek letter)"
  },
  {
   "word": "increment",
   "part_of_speech": "noun",
-  "synonym": "small increase",
+  "synonym": "increase",
   "meaning": "small regular increase",
   "family": "amounts",
-  "list": 10
+  "list": 10,
+  "src": "T",
+  "root": "in + cre (grow) + ment (the result of)"
  },
  {
   "word": "multitude",
   "part_of_speech": "noun",
-  "synonym": "great number",
+  "synonym": "crowd",
   "meaning": "very large number",
   "family": "amounts",
-  "list": 10
+  "list": 10,
+  "src": "T",
+  "root": "multi (many)"
  },
  {
   "word": "quota",
   "part_of_speech": "noun",
-  "synonym": "set share",
+  "synonym": "allotment",
   "meaning": "fixed share of something",
   "family": "amounts",
-  "list": 10
+  "list": 10,
+  "src": "T",
+  "root": "quot (how many)"
  },
  {
   "word": "facet",
@@ -4477,6 +5494,1999 @@
   "synonym": "aspect",
   "meaning": "one side of something",
   "family": "amounts",
-  "list": 10
+  "list": 10,
+  "src": "T",
+  "root": "fac (face)"
+ },
+ {
+  "word": "clandestine",
+  "part_of_speech": "adjective",
+  "synonym": "secret",
+  "meaning": "done in secret, often against the rules",
+  "family": "secret",
+  "list": 11,
+  "src": "A",
+  "root": "clam (secretly)"
+ },
+ {
+  "word": "covert",
+  "part_of_speech": "adjective",
+  "synonym": "hidden",
+  "meaning": "not openly shown",
+  "family": "secret",
+  "list": 11,
+  "src": "A",
+  "root": "cooperire (to cover)"
+ },
+ {
+  "word": "furtive",
+  "part_of_speech": "adjective",
+  "synonym": "stealthy",
+  "meaning": "sly and sneaky, as if hiding something",
+  "family": "secret",
+  "list": 11,
+  "src": "A",
+  "root": "fur (thief)"
+ },
+ {
+  "word": "surreptitious",
+  "part_of_speech": "adjective",
+  "synonym": "sneaky",
+  "meaning": "done secretly, by stealth",
+  "family": "secret",
+  "list": 11,
+  "src": "A",
+  "root": "sub + rapere (to snatch from under)"
+ },
+ {
+  "word": "latent",
+  "part_of_speech": "adjective",
+  "synonym": "undeveloped",
+  "meaning": "present but not yet active or seen",
+  "family": "secret",
+  "list": 11,
+  "src": "A",
+  "root": "latere (to lie hidden)"
+ },
+ {
+  "word": "anonymous",
+  "part_of_speech": "adjective",
+  "synonym": "nameless",
+  "meaning": "with no name known",
+  "family": "secret",
+  "list": 11,
+  "src": "A",
+  "root": "an + onyma (without a name)"
+ },
+ {
+  "word": "elusive",
+  "part_of_speech": "adjective",
+  "synonym": "slippery",
+  "meaning": "hard to catch, find or pin down",
+  "family": "secret",
+  "list": 11,
+  "src": "A",
+  "root": "e + ludere (to play away)"
+ },
+ {
+  "word": "reclusive",
+  "part_of_speech": "adjective",
+  "synonym": "solitary",
+  "meaning": "living shut away from others",
+  "family": "secret",
+  "list": 11,
+  "src": "A",
+  "root": "re + claudere (to shut away)"
+ },
+ {
+  "word": "overt",
+  "part_of_speech": "adjective",
+  "synonym": "open",
+  "meaning": "done openly, not hidden",
+  "family": "open and convincing",
+  "list": 11,
+  "src": "A",
+  "root": "ouvrir (to open)"
+ },
+ {
+  "word": "flagrant",
+  "part_of_speech": "adjective",
+  "synonym": "shameless",
+  "meaning": "openly and shockingly bad",
+  "family": "open and convincing",
+  "list": 11,
+  "src": "A",
+  "root": "flagrare (to blaze)"
+ },
+ {
+  "word": "obtrusive",
+  "part_of_speech": "adjective",
+  "synonym": "noticeable",
+  "meaning": "sticking out in an unwelcome way",
+  "family": "open and convincing",
+  "list": 11,
+  "src": "A",
+  "root": "ob + trudere (to thrust against)"
+ },
+ {
+  "word": "audible",
+  "part_of_speech": "adjective",
+  "synonym": "perceptible",
+  "meaning": "loud enough to be heard",
+  "family": "open and convincing",
+  "list": 11,
+  "src": "A",
+  "root": "audire (to hear)"
+ },
+ {
+  "word": "coherent",
+  "part_of_speech": "adjective",
+  "synonym": "logical",
+  "meaning": "clear and holding together",
+  "family": "open and convincing",
+  "list": 11,
+  "src": "A",
+  "root": "co + haerere (to stick together)"
+ },
+ {
+  "word": "translucent",
+  "part_of_speech": "adjective",
+  "synonym": "see-through",
+  "meaning": "letting light pass through",
+  "family": "open and convincing",
+  "list": 11,
+  "src": "A",
+  "root": "trans + lucere (to shine through)"
+ },
+ {
+  "word": "cogent",
+  "part_of_speech": "adjective",
+  "synonym": "convincing",
+  "meaning": "clear, logical and persuasive",
+  "family": "open and convincing",
+  "list": 11,
+  "src": "A",
+  "root": "cogere (to drive together)"
+ },
+ {
+  "word": "plausible",
+  "part_of_speech": "adjective",
+  "synonym": "believable",
+  "meaning": "seeming likely to be true",
+  "family": "open and convincing",
+  "list": 11,
+  "src": "A",
+  "root": "plaudere (to applaud)"
+ },
+ {
+  "word": "duplicitous",
+  "part_of_speech": "adjective",
+  "synonym": "two-faced",
+  "meaning": "deceitful, playing both sides",
+  "family": "wrongdoing",
+  "list": 11,
+  "src": "A",
+  "root": "duplex (double)"
+ },
+ {
+  "word": "devious",
+  "part_of_speech": "adjective",
+  "synonym": "scheming",
+  "meaning": "sly and dishonest",
+  "family": "wrongdoing",
+  "list": 11,
+  "src": "A",
+  "root": "de + via (off the road)"
+ },
+ {
+  "word": "hypocrisy",
+  "part_of_speech": "noun",
+  "synonym": "phoniness",
+  "meaning": "claiming beliefs you do not live by",
+  "family": "wrongdoing",
+  "list": 11,
+  "src": "A",
+  "root": "hypokrisis (acting a part)"
+ },
+ {
+  "word": "debased",
+  "part_of_speech": "adjective",
+  "synonym": "corrupted",
+  "meaning": "lowered in quality or morals",
+  "family": "wrongdoing",
+  "list": 11,
+  "src": "A",
+  "root": "de + bas (made low)"
+ },
+ {
+  "word": "heinous",
+  "part_of_speech": "adjective",
+  "synonym": "atrocious",
+  "meaning": "shockingly evil",
+  "family": "wrongdoing",
+  "list": 11,
+  "src": "A",
+  "root": "haine (hatred)"
+ },
+ {
+  "word": "reprehensible",
+  "part_of_speech": "adjective",
+  "synonym": "disgraceful",
+  "meaning": "deserving strong blame",
+  "family": "wrongdoing",
+  "list": 11,
+  "src": "A",
+  "root": "reprehendere (to rebuke)"
+ },
+ {
+  "word": "infamous",
+  "part_of_speech": "adjective",
+  "synonym": "notorious",
+  "meaning": "well known for something bad",
+  "family": "wrongdoing",
+  "list": 11,
+  "src": "A",
+  "root": "in + fama (without good name)"
+ },
+ {
+  "word": "transgression",
+  "part_of_speech": "noun",
+  "synonym": "offense",
+  "meaning": "the breaking of a rule or law",
+  "family": "wrongdoing",
+  "list": 11,
+  "src": "A",
+  "root": "trans + gradi (to step across)"
+ },
+ {
+  "word": "incriminate",
+  "part_of_speech": "verb",
+  "synonym": "accuse",
+  "meaning": "make someone look guilty",
+  "family": "blame",
+  "list": 11,
+  "src": "A",
+  "root": "in + crimen (crime)"
+ },
+ {
+  "word": "indict",
+  "part_of_speech": "verb",
+  "synonym": "charge",
+  "meaning": "formally accuse of a crime",
+  "family": "blame",
+  "list": 11,
+  "src": "A",
+  "root": "in + dictare (to declare)"
+ },
+ {
+  "word": "decry",
+  "part_of_speech": "verb",
+  "synonym": "denounce",
+  "meaning": "speak out strongly against",
+  "family": "blame",
+  "list": 11,
+  "src": "A",
+  "root": "de + crier (to cry down)"
+ },
+ {
+  "word": "denigrate",
+  "part_of_speech": "verb",
+  "synonym": "belittle",
+  "meaning": "unfairly put down",
+  "family": "blame",
+  "list": 11,
+  "src": "A",
+  "root": "de + niger (to blacken)"
+ },
+ {
+  "word": "deprecate",
+  "part_of_speech": "verb",
+  "synonym": "disapprove",
+  "meaning": "express disapproval of",
+  "family": "blame",
+  "list": 11,
+  "src": "A",
+  "root": "de + precari (to pray against)"
+ },
+ {
+  "word": "deplore",
+  "part_of_speech": "verb",
+  "synonym": "condemn",
+  "meaning": "strongly disapprove of; regret",
+  "family": "blame",
+  "list": 11,
+  "src": "A",
+  "root": "de + plorare (to weep)"
+ },
+ {
+  "word": "culpable",
+  "part_of_speech": "adjective",
+  "synonym": "guilty",
+  "meaning": "deserving blame",
+  "family": "blame",
+  "list": 11,
+  "src": "A",
+  "root": "culpa (fault)"
+ },
+ {
+  "word": "detractor",
+  "part_of_speech": "noun",
+  "synonym": "critic",
+  "meaning": "someone who runs a thing down",
+  "family": "blame",
+  "list": 11,
+  "src": "A",
+  "root": "de + trahere (to draw away)"
+ },
+ {
+  "word": "exonerate",
+  "part_of_speech": "verb",
+  "synonym": "vindicate",
+  "meaning": "clear of blame",
+  "family": "escape and excuse",
+  "list": 11,
+  "src": "A",
+  "root": "ex + onus (a burden taken off)"
+ },
+ {
+  "word": "exculpate",
+  "part_of_speech": "verb",
+  "synonym": "acquit",
+  "meaning": "free from guilt",
+  "family": "escape and excuse",
+  "list": 11,
+  "src": "A",
+  "root": "ex + culpa (out of fault)"
+ },
+ {
+  "word": "extenuate",
+  "part_of_speech": "verb",
+  "synonym": "lessen",
+  "meaning": "make a wrong seem less serious",
+  "family": "escape and excuse",
+  "list": 11,
+  "src": "A",
+  "root": "ex + tenuis (to thin out)"
+ },
+ {
+  "word": "extricate",
+  "part_of_speech": "verb",
+  "synonym": "free",
+  "meaning": "get out of a difficulty",
+  "family": "escape and excuse",
+  "list": 11,
+  "src": "A",
+  "root": "ex + tricae (out of tangles)"
+ },
+ {
+  "word": "exempt",
+  "part_of_speech": "adjective",
+  "synonym": "immune",
+  "meaning": "free from a duty others have",
+  "family": "escape and excuse",
+  "list": 11,
+  "src": "A",
+  "root": "ex + emere (to take out)"
+ },
+ {
+  "word": "circumvent",
+  "part_of_speech": "verb",
+  "synonym": "bypass",
+  "meaning": "find a way around",
+  "family": "escape and excuse",
+  "list": 11,
+  "src": "A",
+  "root": "circum + venire (to come around)"
+ },
+ {
+  "word": "abstain",
+  "part_of_speech": "verb",
+  "synonym": "refrain",
+  "meaning": "choose not to do something",
+  "family": "escape and excuse",
+  "list": 11,
+  "src": "A",
+  "root": "abs + tenere (to hold away)"
+ },
+ {
+  "word": "renounce",
+  "part_of_speech": "verb",
+  "synonym": "reject",
+  "meaning": "formally give up",
+  "family": "escape and excuse",
+  "list": 11,
+  "src": "A",
+  "root": "re + nuntiare (to announce back)"
+ },
+ {
+  "word": "agitate",
+  "part_of_speech": "verb",
+  "synonym": "disturb",
+  "meaning": "stir up or make anxious",
+  "family": "irritate",
+  "list": 11,
+  "src": "A",
+  "root": "agitare (to drive)"
+ },
+ {
+  "word": "antagonize",
+  "part_of_speech": "verb",
+  "synonym": "provoke",
+  "meaning": "make hostile",
+  "family": "irritate",
+  "list": 11,
+  "src": "A",
+  "root": "anti + agon (struggle against)"
+ },
+ {
+  "word": "exasperate",
+  "part_of_speech": "verb",
+  "synonym": "infuriate",
+  "meaning": "irritate intensely",
+  "family": "irritate",
+  "list": 11,
+  "src": "A",
+  "root": "ex + asper (rough)"
+ },
+ {
+  "word": "perturb",
+  "part_of_speech": "verb",
+  "synonym": "unsettle",
+  "meaning": "make anxious or upset",
+  "family": "irritate",
+  "list": 11,
+  "src": "A",
+  "root": "per + turbare (to throw into disorder)"
+ },
+ {
+  "word": "vex",
+  "part_of_speech": "verb",
+  "synonym": "annoy",
+  "meaning": "irritate or puzzle",
+  "family": "irritate",
+  "list": 11,
+  "src": "A",
+  "root": "vexare (to shake)"
+ },
+ {
+  "word": "abrasive",
+  "part_of_speech": "adjective",
+  "synonym": "harsh",
+  "meaning": "rough; rudely irritating",
+  "family": "irritate",
+  "list": 11,
+  "src": "A",
+  "root": "ab + radere (to scrape off)"
+ },
+ {
+  "word": "querulous",
+  "part_of_speech": "adjective",
+  "synonym": "complaining",
+  "meaning": "peevish and whining",
+  "family": "irritate",
+  "list": 11,
+  "src": "A",
+  "root": "queri (to complain)"
+ },
+ {
+  "word": "sullen",
+  "part_of_speech": "adjective",
+  "synonym": "sulky",
+  "meaning": "silently bad-tempered",
+  "family": "irritate",
+  "list": 11,
+  "src": "A",
+  "root": "solus (alone)"
+ },
+ {
+  "word": "mollify",
+  "part_of_speech": "verb",
+  "synonym": "pacify",
+  "meaning": "soften someone's anger",
+  "family": "soothe and mild",
+  "list": 11,
+  "src": "A",
+  "root": "mollis (soft)"
+ },
+ {
+  "word": "placate",
+  "part_of_speech": "verb",
+  "synonym": "appease",
+  "meaning": "calm someone by giving them something",
+  "family": "soothe and mild",
+  "list": 11,
+  "src": "A",
+  "root": "placare (to calm)"
+ },
+ {
+  "word": "solace",
+  "part_of_speech": "noun",
+  "synonym": "comfort",
+  "meaning": "comfort in sorrow",
+  "family": "soothe and mild",
+  "list": 11,
+  "src": "A",
+  "root": "solari (to console)"
+ },
+ {
+  "word": "tranquil",
+  "part_of_speech": "adjective",
+  "synonym": "peaceful",
+  "meaning": "calm and quiet",
+  "family": "soothe and mild",
+  "list": 11,
+  "src": "A",
+  "root": "tranquillus (calm)"
+ },
+ {
+  "word": "quiescent",
+  "part_of_speech": "adjective",
+  "synonym": "inactive",
+  "meaning": "quiet and at rest",
+  "family": "soothe and mild",
+  "list": 11,
+  "src": "A",
+  "root": "quiescere (to rest)"
+ },
+ {
+  "word": "tolerant",
+  "part_of_speech": "adjective",
+  "synonym": "patient",
+  "meaning": "accepting of others and their views",
+  "family": "soothe and mild",
+  "list": 11,
+  "src": "A",
+  "root": "tolerare (to bear)"
+ },
+ {
+  "word": "innocuous",
+  "part_of_speech": "adjective",
+  "synonym": "inoffensive",
+  "meaning": "harmless",
+  "family": "soothe and mild",
+  "list": 11,
+  "src": "A",
+  "root": "in + nocere (not to harm)"
+ },
+ {
+  "word": "genial",
+  "part_of_speech": "adjective",
+  "synonym": "friendly",
+  "meaning": "warm and cheerful",
+  "family": "soothe and mild",
+  "list": 11,
+  "src": "A",
+  "root": "genialis (festive)"
+ },
+ {
+  "word": "animated",
+  "part_of_speech": "adjective",
+  "synonym": "spirited",
+  "meaning": "full of life",
+  "family": "lively",
+  "list": 11,
+  "src": "A",
+  "root": "anima (breath, spirit)"
+ },
+ {
+  "word": "vivacious",
+  "part_of_speech": "adjective",
+  "synonym": "bubbly",
+  "meaning": "lively and bright",
+  "family": "lively",
+  "list": 11,
+  "src": "A",
+  "root": "vivax (lively)"
+ },
+ {
+  "word": "frenetic",
+  "part_of_speech": "adjective",
+  "synonym": "frantic",
+  "meaning": "wild with activity",
+  "family": "lively",
+  "list": 11,
+  "src": "A",
+  "root": "phren (mind), as in frenzy"
+ },
+ {
+  "word": "effusive",
+  "part_of_speech": "adjective",
+  "synonym": "gushing",
+  "meaning": "pouring out feeling",
+  "family": "lively",
+  "list": 11,
+  "src": "A",
+  "root": "ex + fundere (to pour out)"
+ },
+ {
+  "word": "gregarious",
+  "part_of_speech": "adjective",
+  "synonym": "sociable",
+  "meaning": "fond of company",
+  "family": "lively",
+  "list": 11,
+  "src": "A",
+  "root": "grex (flock)"
+ },
+ {
+  "word": "vitality",
+  "part_of_speech": "noun",
+  "synonym": "energy",
+  "meaning": "liveliness and strength",
+  "family": "lively",
+  "list": 11,
+  "src": "A",
+  "root": "vita (life)"
+ },
+ {
+  "word": "invigorate",
+  "part_of_speech": "verb",
+  "synonym": "energize",
+  "meaning": "fill with energy",
+  "family": "lively",
+  "list": 11,
+  "src": "A",
+  "root": "in + vigor (liveliness)"
+ },
+ {
+  "word": "stimulate",
+  "part_of_speech": "verb",
+  "synonym": "rouse",
+  "meaning": "excite into activity",
+  "family": "lively",
+  "list": 11,
+  "src": "A",
+  "root": "stimulus (a goad)"
+ },
+ {
+  "word": "enervate",
+  "part_of_speech": "verb",
+  "synonym": "weaken",
+  "meaning": "drain of energy",
+  "family": "sluggish and fading",
+  "list": 11,
+  "src": "A",
+  "root": "e + nervus (out of sinew)"
+ },
+ {
+  "word": "languish",
+  "part_of_speech": "verb",
+  "synonym": "wilt",
+  "meaning": "lose strength; suffer",
+  "family": "sluggish and fading",
+  "list": 11,
+  "src": "A",
+  "root": "languere (to be faint)"
+ },
+ {
+  "word": "moribund",
+  "part_of_speech": "adjective",
+  "synonym": "dying",
+  "meaning": "near death or near its end",
+  "family": "sluggish and fading",
+  "list": 11,
+  "src": "A",
+  "root": "mori (to die)"
+ },
+ {
+  "word": "sedentary",
+  "part_of_speech": "adjective",
+  "synonym": "inactive",
+  "meaning": "spending much time sitting",
+  "family": "sluggish and fading",
+  "list": 11,
+  "src": "A",
+  "root": "sedere (to sit)"
+ },
+ {
+  "word": "passive",
+  "part_of_speech": "adjective",
+  "synonym": "inert",
+  "meaning": "accepting, not acting",
+  "family": "sluggish and fading",
+  "list": 11,
+  "src": "A",
+  "root": "pati (to suffer)"
+ },
+ {
+  "word": "lackluster",
+  "part_of_speech": "adjective",
+  "synonym": "dull",
+  "meaning": "lacking shine or energy",
+  "family": "sluggish and fading",
+  "list": 11,
+  "src": "A",
+  "root": "lack + luster (shine)"
+ },
+ {
+  "word": "soporific",
+  "part_of_speech": "adjective",
+  "synonym": "sleep-inducing",
+  "meaning": "causing sleep; very dull",
+  "family": "sluggish and fading",
+  "list": 11,
+  "src": "A",
+  "root": "sopor (deep sleep)"
+ },
+ {
+  "word": "malingering",
+  "part_of_speech": "noun",
+  "synonym": "shirking",
+  "meaning": "pretending to be ill to avoid work",
+  "family": "sluggish and fading",
+  "list": 11,
+  "src": "A",
+  "root": "malingre (sickly)"
+ },
+ {
+  "word": "gargantuan",
+  "part_of_speech": "adjective",
+  "synonym": "enormous",
+  "meaning": "gigantic",
+  "family": "abundant",
+  "list": 11,
+  "src": "A",
+  "root": "Gargantua (a giant in a 1500s French tale)"
+ },
+ {
+  "word": "substantial",
+  "part_of_speech": "adjective",
+  "synonym": "considerable",
+  "meaning": "large in size or importance",
+  "family": "abundant",
+  "list": 11,
+  "src": "A",
+  "root": "substantia (substance)"
+ },
+ {
+  "word": "replete",
+  "part_of_speech": "adjective",
+  "synonym": "full",
+  "meaning": "filled; well supplied",
+  "family": "abundant",
+  "list": 11,
+  "src": "A",
+  "root": "re + plere (to fill again)"
+ },
+ {
+  "word": "lavish",
+  "part_of_speech": "adjective",
+  "synonym": "plentiful",
+  "meaning": "generous; more than enough",
+  "family": "abundant",
+  "list": 11,
+  "src": "A",
+  "root": "lavasse (a downpour)"
+ },
+ {
+  "word": "munificent",
+  "part_of_speech": "adjective",
+  "synonym": "generous",
+  "meaning": "very generous",
+  "family": "abundant",
+  "list": 11,
+  "src": "A",
+  "root": "munus (gift) + facere (to make)"
+ },
+ {
+  "word": "unstinting",
+  "part_of_speech": "adjective",
+  "synonym": "unsparing",
+  "meaning": "giving freely",
+  "family": "abundant",
+  "list": 11,
+  "src": "A",
+  "root": "un + stint (to limit)"
+ },
+ {
+  "word": "expansive",
+  "part_of_speech": "adjective",
+  "synonym": "broad",
+  "meaning": "wide-ranging; open and talkative",
+  "family": "abundant",
+  "list": 11,
+  "src": "A",
+  "root": "ex + pandere (to spread out)"
+ },
+ {
+  "word": "pervasive",
+  "part_of_speech": "adjective",
+  "synonym": "widespread",
+  "meaning": "spread throughout",
+  "family": "abundant",
+  "list": 11,
+  "src": "A",
+  "root": "per + vadere (to go through)"
+ },
+ {
+  "word": "deficient",
+  "part_of_speech": "adjective",
+  "synonym": "lacking",
+  "meaning": "not having enough",
+  "family": "empty and lacking",
+  "list": 11,
+  "src": "A",
+  "root": "de + facere (to fail)"
+ },
+ {
+  "word": "modicum",
+  "part_of_speech": "noun",
+  "synonym": "bit",
+  "meaning": "a small amount",
+  "family": "empty and lacking",
+  "list": 11,
+  "src": "A",
+  "root": "modicus (moderate)"
+ },
+ {
+  "word": "deprive",
+  "part_of_speech": "verb",
+  "synonym": "deny",
+  "meaning": "take away something needed",
+  "family": "empty and lacking",
+  "list": 11,
+  "src": "A",
+  "root": "de + privare (to rob)"
+ },
+ {
+  "word": "parched",
+  "part_of_speech": "adjective",
+  "synonym": "dry",
+  "meaning": "very dry; very thirsty",
+  "family": "empty and lacking",
+  "list": 11,
+  "src": "A"
+ },
+ {
+  "word": "desolate",
+  "part_of_speech": "adjective",
+  "synonym": "deserted",
+  "meaning": "empty and bleak",
+  "family": "empty and lacking",
+  "list": 11,
+  "src": "A",
+  "root": "de + solus (left alone)"
+ },
+ {
+  "word": "bleak",
+  "part_of_speech": "adjective",
+  "synonym": "grim",
+  "meaning": "bare and hopeless",
+  "family": "empty and lacking",
+  "list": 11,
+  "src": "A"
+ },
+ {
+  "word": "sterile",
+  "part_of_speech": "adjective",
+  "synonym": "germ-free",
+  "meaning": "free of germs; unable to produce",
+  "family": "empty and lacking",
+  "list": 11,
+  "src": "A",
+  "root": "sterilis (unfruitful)"
+ },
+ {
+  "word": "deficit",
+  "part_of_speech": "noun",
+  "synonym": "shortfall",
+  "meaning": "the amount by which something is too small",
+  "family": "empty and lacking",
+  "list": 11,
+  "src": "A",
+  "root": "deficere (to fail)"
+ },
+ {
+  "word": "superfluous",
+  "part_of_speech": "adjective",
+  "synonym": "excess",
+  "meaning": "more than is needed",
+  "family": "unneeded and pointless",
+  "list": 11,
+  "src": "A",
+  "root": "super + fluere (to overflow)"
+ },
+ {
+  "word": "extraneous",
+  "part_of_speech": "adjective",
+  "synonym": "irrelevant",
+  "meaning": "not belonging; unnecessary",
+  "family": "unneeded and pointless",
+  "list": 11,
+  "src": "A",
+  "root": "extra (outside)"
+ },
+ {
+  "word": "gratuitous",
+  "part_of_speech": "adjective",
+  "synonym": "uncalled-for",
+  "meaning": "done without good reason",
+  "family": "unneeded and pointless",
+  "list": 11,
+  "src": "A",
+  "root": "gratis (free)"
+ },
+ {
+  "word": "trivial",
+  "part_of_speech": "adjective",
+  "synonym": "petty",
+  "meaning": "of little importance",
+  "family": "unneeded and pointless",
+  "list": 11,
+  "src": "A",
+  "root": "trivium (a crossroads, so commonplace)"
+ },
+ {
+  "word": "superficial",
+  "part_of_speech": "adjective",
+  "synonym": "shallow",
+  "meaning": "only on the surface",
+  "family": "unneeded and pointless",
+  "list": 11,
+  "src": "A",
+  "root": "super + facies (upon the face)"
+ },
+ {
+  "word": "futile",
+  "part_of_speech": "adjective",
+  "synonym": "pointless",
+  "meaning": "having no effect",
+  "family": "unneeded and pointless",
+  "list": 11,
+  "src": "A",
+  "root": "futilis (leaky)"
+ },
+ {
+  "word": "hackneyed",
+  "part_of_speech": "adjective",
+  "synonym": "overused",
+  "meaning": "stale from being repeated too often",
+  "family": "unneeded and pointless",
+  "list": 11,
+  "src": "A",
+  "root": "Hackney (a hired horse, used by everyone)"
+ },
+ {
+  "word": "arbitrary",
+  "part_of_speech": "adjective",
+  "synonym": "random",
+  "meaning": "based on whim, not reason",
+  "family": "unneeded and pointless",
+  "list": 11,
+  "src": "A",
+  "root": "arbiter (judge)"
+ },
+ {
+  "word": "bombastic",
+  "part_of_speech": "adjective",
+  "synonym": "boastful",
+  "meaning": "puffed-up and showy in speech",
+  "family": "self-important",
+  "list": 11,
+  "src": "A",
+  "root": "bombax (cotton padding)"
+ },
+ {
+  "word": "grandiose",
+  "part_of_speech": "adjective",
+  "synonym": "overblown",
+  "meaning": "too grand; exaggerated",
+  "family": "self-important",
+  "list": 11,
+  "src": "A",
+  "root": "grandis (great)"
+ },
+ {
+  "word": "pretentious",
+  "part_of_speech": "adjective",
+  "synonym": "affected",
+  "meaning": "pretending to be more important than you are",
+  "family": "self-important",
+  "list": 11,
+  "src": "A",
+  "root": "prae + tendere (to stretch in front)"
+ },
+ {
+  "word": "lofty",
+  "part_of_speech": "adjective",
+  "synonym": "high",
+  "meaning": "very high; proud or noble",
+  "family": "self-important",
+  "list": 11,
+  "src": "A"
+ },
+ {
+  "word": "egotism",
+  "part_of_speech": "noun",
+  "synonym": "conceit",
+  "meaning": "thinking too much of yourself",
+  "family": "self-important",
+  "list": 11,
+  "src": "A",
+  "root": "ego (I)"
+ },
+ {
+  "word": "narcissistic",
+  "part_of_speech": "adjective",
+  "synonym": "self-absorbed",
+  "meaning": "in love with yourself",
+  "family": "self-important",
+  "list": 11,
+  "src": "A",
+  "root": "Narcissus (a youth who loved his own reflection)"
+ },
+ {
+  "word": "condescending",
+  "part_of_speech": "adjective",
+  "synonym": "patronizing",
+  "meaning": "acting superior to others",
+  "family": "self-important",
+  "list": 11,
+  "src": "A",
+  "root": "con + descendere (to come down to)"
+ },
+ {
+  "word": "complacent",
+  "part_of_speech": "adjective",
+  "synonym": "smug",
+  "meaning": "too pleased with yourself to try harder",
+  "family": "self-important",
+  "list": 11,
+  "src": "A",
+  "root": "com + placere (to please)"
+ },
+ {
+  "word": "decorous",
+  "part_of_speech": "adjective",
+  "synonym": "proper",
+  "meaning": "polite and fitting",
+  "family": "proper and respected",
+  "list": 11,
+  "src": "A",
+  "root": "decor (fitness, beauty)"
+ },
+ {
+  "word": "propriety",
+  "part_of_speech": "noun",
+  "synonym": "politeness",
+  "meaning": "correct behavior",
+  "family": "proper and respected",
+  "list": 11,
+  "src": "A",
+  "root": "proprius (one's own, fitting)"
+ },
+ {
+  "word": "reputable",
+  "part_of_speech": "adjective",
+  "synonym": "respectable",
+  "meaning": "well thought of",
+  "family": "proper and respected",
+  "list": 11,
+  "src": "A",
+  "root": "re + putare (to think)"
+ },
+ {
+  "word": "refined",
+  "part_of_speech": "adjective",
+  "synonym": "polished",
+  "meaning": "elegant and cultured",
+  "family": "proper and respected",
+  "list": 11,
+  "src": "A",
+  "root": "re + fine (made fine again)"
+ },
+ {
+  "word": "orthodox",
+  "part_of_speech": "adjective",
+  "synonym": "mainstream",
+  "meaning": "following accepted beliefs",
+  "family": "proper and respected",
+  "list": 11,
+  "src": "A",
+  "root": "orthos + doxa (right opinion)"
+ },
+ {
+  "word": "eminent",
+  "part_of_speech": "adjective",
+  "synonym": "prominent",
+  "meaning": "famous and respected",
+  "family": "proper and respected",
+  "list": 11,
+  "src": "A",
+  "root": "eminere (to stand out)"
+ },
+ {
+  "word": "legitimate",
+  "part_of_speech": "adjective",
+  "synonym": "lawful",
+  "meaning": "allowed by law; genuine",
+  "family": "proper and respected",
+  "list": 11,
+  "src": "A",
+  "root": "lex (law)"
+ },
+ {
+  "word": "authentic",
+  "part_of_speech": "adjective",
+  "synonym": "genuine",
+  "meaning": "real, not a copy",
+  "family": "proper and respected",
+  "list": 11,
+  "src": "A",
+  "root": "authentes (one who acts for himself)"
+ },
+ {
+  "word": "feral",
+  "part_of_speech": "adjective",
+  "synonym": "untamed",
+  "meaning": "wild, especially after being tame",
+  "family": "wild and unpredictable",
+  "list": 11,
+  "src": "A",
+  "root": "fera (wild beast)"
+ },
+ {
+  "word": "predatory",
+  "part_of_speech": "adjective",
+  "synonym": "hunting",
+  "meaning": "living by preying on others",
+  "family": "wild and unpredictable",
+  "list": 11,
+  "src": "A",
+  "root": "praeda (prey)"
+ },
+ {
+  "word": "fanatic",
+  "part_of_speech": "noun",
+  "synonym": "extremist",
+  "meaning": "someone wildly devoted to a cause",
+  "family": "wild and unpredictable",
+  "list": 11,
+  "src": "A",
+  "root": "fanum (temple)"
+ },
+ {
+  "word": "spontaneous",
+  "part_of_speech": "adjective",
+  "synonym": "unplanned",
+  "meaning": "done on a sudden impulse",
+  "family": "wild and unpredictable",
+  "list": 11,
+  "src": "A",
+  "root": "sponte (of one's own accord)"
+ },
+ {
+  "word": "impulsive",
+  "part_of_speech": "adjective",
+  "synonym": "hasty",
+  "meaning": "acting without thinking first",
+  "family": "wild and unpredictable",
+  "list": 11,
+  "src": "A",
+  "root": "in + pellere (to drive on)"
+ },
+ {
+  "word": "mercurial",
+  "part_of_speech": "adjective",
+  "synonym": "fickle",
+  "meaning": "changing mood quickly",
+  "family": "wild and unpredictable",
+  "list": 11,
+  "src": "A",
+  "root": "Mercury (the quick messenger god)"
+ },
+ {
+  "word": "temperamental",
+  "part_of_speech": "adjective",
+  "synonym": "moody",
+  "meaning": "easily upset; unpredictable",
+  "family": "wild and unpredictable",
+  "list": 11,
+  "src": "A",
+  "root": "temperare (to mix)"
+ },
+ {
+  "word": "whimsical",
+  "part_of_speech": "adjective",
+  "synonym": "fanciful",
+  "meaning": "playfully odd",
+  "family": "wild and unpredictable",
+  "list": 11,
+  "src": "A",
+  "root": "whim (a sudden wish)"
+ },
+ {
+  "word": "espouse",
+  "part_of_speech": "verb",
+  "synonym": "champion",
+  "meaning": "take up and support a cause",
+  "family": "support and back",
+  "list": 11,
+  "src": "A",
+  "root": "sponsus (promised)"
+ },
+ {
+  "word": "proponent",
+  "part_of_speech": "noun",
+  "synonym": "supporter",
+  "meaning": "someone who argues for something",
+  "family": "support and back",
+  "list": 11,
+  "src": "A",
+  "root": "pro + ponere (to put forward)"
+ },
+ {
+  "word": "buttress",
+  "part_of_speech": "verb",
+  "synonym": "reinforce",
+  "meaning": "support or strengthen",
+  "family": "support and back",
+  "list": 11,
+  "src": "A"
+ },
+ {
+  "word": "nurture",
+  "part_of_speech": "verb",
+  "synonym": "nourish",
+  "meaning": "care for and help to grow",
+  "family": "support and back",
+  "list": 11,
+  "src": "A",
+  "root": "nutrire (to feed)"
+ },
+ {
+  "word": "commend",
+  "part_of_speech": "verb",
+  "synonym": "applaud",
+  "meaning": "praise formally",
+  "family": "support and back",
+  "list": 11,
+  "src": "A",
+  "root": "com + mandare (to entrust)"
+ },
+ {
+  "word": "validate",
+  "part_of_speech": "verb",
+  "synonym": "confirm",
+  "meaning": "show to be true or approved",
+  "family": "support and back",
+  "list": 11,
+  "src": "A",
+  "root": "validus (strong)"
+ },
+ {
+  "word": "substantiate",
+  "part_of_speech": "verb",
+  "synonym": "verify",
+  "meaning": "prove with evidence",
+  "family": "support and back",
+  "list": 11,
+  "src": "A",
+  "root": "substantia (substance)"
+ },
+ {
+  "word": "adhere",
+  "part_of_speech": "verb",
+  "synonym": "stick",
+  "meaning": "stick to; follow faithfully",
+  "family": "support and back",
+  "list": 11,
+  "src": "A",
+  "root": "ad + haerere (to stick to)"
+ },
+ {
+  "word": "coerce",
+  "part_of_speech": "verb",
+  "synonym": "force",
+  "meaning": "make someone act by threats",
+  "family": "force and burden",
+  "list": 11,
+  "src": "A",
+  "root": "co + arcere (to shut in)"
+ },
+ {
+  "word": "compel",
+  "part_of_speech": "verb",
+  "synonym": "oblige",
+  "meaning": "force to do",
+  "family": "force and burden",
+  "list": 11,
+  "src": "A",
+  "root": "com + pellere (to drive together)"
+ },
+ {
+  "word": "duress",
+  "part_of_speech": "noun",
+  "synonym": "pressure",
+  "meaning": "force or threats",
+  "family": "force and burden",
+  "list": 11,
+  "src": "A",
+  "root": "durus (hard)"
+ },
+ {
+  "word": "intimidating",
+  "part_of_speech": "adjective",
+  "synonym": "threatening",
+  "meaning": "making others afraid",
+  "family": "force and burden",
+  "list": 11,
+  "src": "A",
+  "root": "in + timidus (afraid)"
+ },
+ {
+  "word": "onerous",
+  "part_of_speech": "adjective",
+  "synonym": "burdensome",
+  "meaning": "heavy and troublesome",
+  "family": "force and burden",
+  "list": 11,
+  "src": "A",
+  "root": "onus (burden)"
+ },
+ {
+  "word": "strenuous",
+  "part_of_speech": "adjective",
+  "synonym": "taxing",
+  "meaning": "needing great effort",
+  "family": "force and burden",
+  "list": 11,
+  "src": "A",
+  "root": "strenuus (vigorous)"
+ },
+ {
+  "word": "laborious",
+  "part_of_speech": "adjective",
+  "synonym": "demanding",
+  "meaning": "slow and hard to do",
+  "family": "force and burden",
+  "list": 11,
+  "src": "A",
+  "root": "labor (work)"
+ },
+ {
+  "word": "inundate",
+  "part_of_speech": "verb",
+  "synonym": "flood",
+  "meaning": "overwhelm with too much",
+  "family": "force and burden",
+  "list": 11,
+  "src": "A",
+  "root": "in + unda (a wave)"
+ },
+ {
+  "word": "captivate",
+  "part_of_speech": "verb",
+  "synonym": "fascinate",
+  "meaning": "hold attention by charm",
+  "family": "charm and harmony",
+  "list": 11,
+  "src": "A",
+  "root": "captivus (caught)"
+ },
+ {
+  "word": "enthrall",
+  "part_of_speech": "verb",
+  "synonym": "mesmerize",
+  "meaning": "hold spellbound",
+  "family": "charm and harmony",
+  "list": 11,
+  "src": "A",
+  "root": "en + thrall (a slave)"
+ },
+ {
+  "word": "cajole",
+  "part_of_speech": "verb",
+  "synonym": "coax",
+  "meaning": "persuade with flattery",
+  "family": "charm and harmony",
+  "list": 11,
+  "src": "A"
+ },
+ {
+  "word": "camaraderie",
+  "part_of_speech": "noun",
+  "synonym": "friendship",
+  "meaning": "trust and fun among friends",
+  "family": "charm and harmony",
+  "list": 11,
+  "src": "A",
+  "root": "camera (a shared room)"
+ },
+ {
+  "word": "compatible",
+  "part_of_speech": "adjective",
+  "synonym": "well-suited",
+  "meaning": "able to get along or work together",
+  "family": "charm and harmony",
+  "list": 11,
+  "src": "A",
+  "root": "com + pati (to suffer with)"
+ },
+ {
+  "word": "congruent",
+  "part_of_speech": "adjective",
+  "synonym": "matching",
+  "meaning": "in agreement or harmony",
+  "family": "charm and harmony",
+  "list": 11,
+  "src": "A",
+  "root": "congruere (to come together)"
+ },
+ {
+  "word": "cohesive",
+  "part_of_speech": "adjective",
+  "synonym": "unified",
+  "meaning": "sticking together well",
+  "family": "charm and harmony",
+  "list": 11,
+  "src": "A",
+  "root": "co + haerere (to stick together)"
+ },
+ {
+  "word": "felicitous",
+  "part_of_speech": "adjective",
+  "synonym": "apt",
+  "meaning": "well chosen; fitting",
+  "family": "charm and harmony",
+  "list": 11,
+  "src": "A",
+  "root": "felix (happy)"
+ },
+ {
+  "word": "constrain",
+  "part_of_speech": "verb",
+  "synonym": "restrict",
+  "meaning": "limit; hold back",
+  "family": "hold back",
+  "list": 11,
+  "src": "A",
+  "root": "con + stringere (to bind together)"
+ },
+ {
+  "word": "restrain",
+  "part_of_speech": "verb",
+  "synonym": "control",
+  "meaning": "keep in check",
+  "family": "hold back",
+  "list": 11,
+  "src": "A",
+  "root": "re + stringere (to bind back)"
+ },
+ {
+  "word": "repress",
+  "part_of_speech": "verb",
+  "synonym": "hold down",
+  "meaning": "keep feelings or people down",
+  "family": "hold back",
+  "list": 11,
+  "src": "A",
+  "root": "re + premere (to press back)"
+ },
+ {
+  "word": "suppress",
+  "part_of_speech": "verb",
+  "synonym": "quash",
+  "meaning": "put an end to by force",
+  "family": "hold back",
+  "list": 11,
+  "src": "A",
+  "root": "sub + premere (to press under)"
+ },
+ {
+  "word": "occlude",
+  "part_of_speech": "verb",
+  "synonym": "block",
+  "meaning": "close off; obstruct",
+  "family": "hold back",
+  "list": 11,
+  "src": "A",
+  "root": "ob + claudere (to shut against)"
+ },
+ {
+  "word": "inhibited",
+  "part_of_speech": "adjective",
+  "synonym": "reserved",
+  "meaning": "held back; self-conscious",
+  "family": "hold back",
+  "list": 11,
+  "src": "A",
+  "root": "in + habere (to hold in)"
+ },
+ {
+  "word": "procrastinate",
+  "part_of_speech": "verb",
+  "synonym": "postpone",
+  "meaning": "put off doing something",
+  "family": "hold back",
+  "list": 11,
+  "src": "A",
+  "root": "pro + cras (until tomorrow)"
+ },
+ {
+  "word": "belated",
+  "part_of_speech": "adjective",
+  "synonym": "overdue",
+  "meaning": "coming late",
+  "family": "hold back",
+  "list": 11,
+  "src": "A"
+ },
+ {
+  "word": "disparate",
+  "part_of_speech": "adjective",
+  "synonym": "dissimilar",
+  "meaning": "completely different",
+  "family": "differ and stray",
+  "list": 11,
+  "src": "A",
+  "root": "dis + par (unequal)"
+ },
+ {
+  "word": "disparity",
+  "part_of_speech": "noun",
+  "synonym": "gap",
+  "meaning": "an unfair difference",
+  "family": "differ and stray",
+  "list": 11,
+  "src": "A",
+  "root": "dis + par (unequal)"
+ },
+ {
+  "word": "discrepancy",
+  "part_of_speech": "noun",
+  "synonym": "inconsistency",
+  "meaning": "a difference that should not be there",
+  "family": "differ and stray",
+  "list": 11,
+  "src": "A",
+  "root": "dis + crepare (to sound differently)"
+ },
+ {
+  "word": "incongruent",
+  "part_of_speech": "adjective",
+  "synonym": "mismatched",
+  "meaning": "not in agreement",
+  "family": "differ and stray",
+  "list": 11,
+  "src": "A",
+  "root": "in + congruere (not to come together)"
+ },
+ {
+  "word": "diverge",
+  "part_of_speech": "verb",
+  "synonym": "separate",
+  "meaning": "go different ways",
+  "family": "differ and stray",
+  "list": 11,
+  "src": "A",
+  "root": "dis + vergere (to turn apart)"
+ },
+ {
+  "word": "atypical",
+  "part_of_speech": "adjective",
+  "synonym": "unusual",
+  "meaning": "not typical",
+  "family": "differ and stray",
+  "list": 11,
+  "src": "A",
+  "root": "a + typical (not typical)"
+ },
+ {
+  "word": "digress",
+  "part_of_speech": "verb",
+  "synonym": "stray",
+  "meaning": "wander from the main topic",
+  "family": "differ and stray",
+  "list": 11,
+  "src": "A",
+  "root": "di + gradi (to step aside)"
+ },
+ {
+  "word": "distorted",
+  "part_of_speech": "adjective",
+  "synonym": "warped",
+  "meaning": "twisted out of shape or truth",
+  "family": "differ and stray",
+  "list": 11,
+  "src": "A",
+  "root": "dis + torquere (to twist apart)"
+ },
+ {
+  "word": "adept",
+  "part_of_speech": "adjective",
+  "synonym": "skillful",
+  "meaning": "very skilled",
+  "family": "skilled or not",
+  "list": 11,
+  "src": "A",
+  "root": "adeptus (having attained)"
+ },
+ {
+  "word": "incisive",
+  "part_of_speech": "adjective",
+  "synonym": "sharp",
+  "meaning": "clear and to the point",
+  "family": "skilled or not",
+  "list": 11,
+  "src": "A",
+  "root": "in + caedere (to cut into)"
+ },
+ {
+  "word": "consummate",
+  "part_of_speech": "adjective",
+  "synonym": "perfect",
+  "meaning": "showing great skill; complete",
+  "family": "skilled or not",
+  "list": 11,
+  "src": "A",
+  "root": "con + summa (the sum, the highest)"
+ },
+ {
+  "word": "unparalleled",
+  "part_of_speech": "adjective",
+  "synonym": "matchless",
+  "meaning": "having no equal",
+  "family": "skilled or not",
+  "list": 11,
+  "src": "A",
+  "root": "un + parallel (without an equal)"
+ },
+ {
+  "word": "invincible",
+  "part_of_speech": "adjective",
+  "synonym": "unbeatable",
+  "meaning": "too strong to be beaten",
+  "family": "skilled or not",
+  "list": 11,
+  "src": "A",
+  "root": "in + vincere (not to conquer)"
+ },
+ {
+  "word": "omnipotent",
+  "part_of_speech": "adjective",
+  "synonym": "all-powerful",
+  "meaning": "having unlimited power",
+  "family": "skilled or not",
+  "list": 11,
+  "src": "A",
+  "root": "omnis + potens (all-powerful)"
+ },
+ {
+  "word": "inept",
+  "part_of_speech": "adjective",
+  "synonym": "clumsy",
+  "meaning": "having no skill",
+  "family": "skilled or not",
+  "list": 11,
+  "src": "A",
+  "root": "in + aptus (not fit)"
+ },
+ {
+  "word": "inarticulate",
+  "part_of_speech": "adjective",
+  "synonym": "tongue-tied",
+  "meaning": "unable to speak clearly",
+  "family": "skilled or not",
+  "list": 11,
+  "src": "A",
+  "root": "in + articulus (not jointed)"
+ },
+ {
+  "word": "ambivalent",
+  "part_of_speech": "adjective",
+  "synonym": "torn",
+  "meaning": "having mixed feelings",
+  "family": "unsure",
+  "list": 11,
+  "src": "A",
+  "root": "ambi + valere (strong both ways)"
+ },
+ {
+  "word": "irresolute",
+  "part_of_speech": "adjective",
+  "synonym": "indecisive",
+  "meaning": "unable to decide",
+  "family": "unsure",
+  "list": 11,
+  "src": "A",
+  "root": "in + resolutus (not settled)"
+ },
+ {
+  "word": "waver",
+  "part_of_speech": "verb",
+  "synonym": "hesitate",
+  "meaning": "be unsteady or undecided",
+  "family": "unsure",
+  "list": 11,
+  "src": "A"
+ },
+ {
+  "word": "indeterminate",
+  "part_of_speech": "adjective",
+  "synonym": "uncertain",
+  "meaning": "not fixed or known exactly",
+  "family": "unsure",
+  "list": 11,
+  "src": "A",
+  "root": "in + terminus (no boundary)"
+ },
+ {
+  "word": "hypothetical",
+  "part_of_speech": "adjective",
+  "synonym": "supposed",
+  "meaning": "imagined as a possibility",
+  "family": "unsure",
+  "list": 11,
+  "src": "A",
+  "root": "hypo + thesis (placed under)"
+ },
+ {
+  "word": "perplexing",
+  "part_of_speech": "adjective",
+  "synonym": "puzzling",
+  "meaning": "hard to understand",
+  "family": "unsure",
+  "list": 11,
+  "src": "A",
+  "root": "per + plexus (tangled through)"
+ },
+ {
+  "word": "baffle",
+  "part_of_speech": "verb",
+  "synonym": "bewilder",
+  "meaning": "confuse completely",
+  "family": "unsure",
+  "list": 11,
+  "src": "A"
+ },
+ {
+  "word": "misconception",
+  "part_of_speech": "noun",
+  "synonym": "misunderstanding",
+  "meaning": "a mistaken belief",
+  "family": "unsure",
+  "list": 11,
+  "src": "A",
+  "root": "mis + concipere (to take in wrongly)"
+ },
+ {
+  "word": "deleterious",
+  "part_of_speech": "adjective",
+  "synonym": "damaging",
+  "meaning": "causing harm",
+  "family": "damaging",
+  "list": 11,
+  "src": "A",
+  "root": "deleterius (destructive)"
+ },
+ {
+  "word": "malignant",
+  "part_of_speech": "adjective",
+  "synonym": "dangerous",
+  "meaning": "harmful; spreading, of a disease",
+  "family": "damaging",
+  "list": 11,
+  "src": "A",
+  "root": "male + genus (evil-born)"
+ },
+ {
+  "word": "toxic",
+  "part_of_speech": "adjective",
+  "synonym": "poisonous",
+  "meaning": "containing poison",
+  "family": "damaging",
+  "list": 11,
+  "src": "A",
+  "root": "toxikon (arrow poison)"
+ },
+ {
+  "word": "adverse",
+  "part_of_speech": "adjective",
+  "synonym": "unfavorable",
+  "meaning": "working against you",
+  "family": "damaging",
+  "list": 11,
+  "src": "A",
+  "root": "ad + vertere (turned against)"
+ },
+ {
+  "word": "dire",
+  "part_of_speech": "adjective",
+  "synonym": "grave",
+  "meaning": "extremely serious",
+  "family": "damaging",
+  "list": 11,
+  "src": "A",
+  "root": "dirus (fearful)"
+ },
+ {
+  "word": "treacherous",
+  "part_of_speech": "adjective",
+  "synonym": "hazardous",
+  "meaning": "dangerous; also disloyal",
+  "family": "damaging",
+  "list": 11,
+  "src": "A",
+  "root": "trichier (to cheat)"
+ },
+ {
+  "word": "devastate",
+  "part_of_speech": "verb",
+  "synonym": "wreck",
+  "meaning": "destroy completely",
+  "family": "damaging",
+  "list": 11,
+  "src": "A",
+  "root": "de + vastare (to lay waste)"
+ },
+ {
+  "word": "disconcerting",
+  "part_of_speech": "adjective",
+  "synonym": "unsettling",
+  "meaning": "upsetting and confusing",
+  "family": "damaging",
+  "list": 11,
+  "src": "A",
+  "root": "dis + concert (out of agreement)"
+ },
+ {
+  "word": "inevitable",
+  "part_of_speech": "adjective",
+  "synonym": "unavoidable",
+  "meaning": "certain to happen",
+  "family": "fixed and lasting",
+  "list": 11,
+  "src": "A",
+  "root": "in + evitare (not avoidable)"
+ },
+ {
+  "word": "invariable",
+  "part_of_speech": "adjective",
+  "synonym": "unchanging",
+  "meaning": "never changing",
+  "family": "fixed and lasting",
+  "list": 11,
+  "src": "A",
+  "root": "in + variare (not to vary)"
+ },
+ {
+  "word": "inherent",
+  "part_of_speech": "adjective",
+  "synonym": "innate",
+  "meaning": "built in; natural",
+  "family": "fixed and lasting",
+  "list": 11,
+  "src": "A",
+  "root": "in + haerere (to stick in)"
+ },
+ {
+  "word": "incontrovertible",
+  "part_of_speech": "adjective",
+  "synonym": "indisputable",
+  "meaning": "impossible to deny",
+  "family": "fixed and lasting",
+  "list": 11,
+  "src": "A",
+  "root": "in + contra + vertere (not to be turned against)"
+ },
+ {
+  "word": "sequential",
+  "part_of_speech": "adjective",
+  "synonym": "ordered",
+  "meaning": "following one after another",
+  "family": "fixed and lasting",
+  "list": 11,
+  "src": "A",
+  "root": "sequi (to follow)"
+ },
+ {
+  "word": "resilient",
+  "part_of_speech": "adjective",
+  "synonym": "tough",
+  "meaning": "able to recover quickly",
+  "family": "fixed and lasting",
+  "list": 11,
+  "src": "A",
+  "root": "re + salire (to leap back)"
+ },
+ {
+  "word": "persevere",
+  "part_of_speech": "verb",
+  "synonym": "persist",
+  "meaning": "keep going despite difficulty",
+  "family": "fixed and lasting",
+  "list": 11,
+  "src": "A",
+  "root": "per + severus (very strict)"
+ },
+ {
+  "word": "fortitude",
+  "part_of_speech": "noun",
+  "synonym": "courage",
+  "meaning": "strength of mind in hard times",
+  "family": "fixed and lasting",
+  "list": 11,
+  "src": "A",
+  "root": "fortis (strong)"
+ },
+ {
+  "word": "diffuse",
+  "part_of_speech": "verb",
+  "synonym": "scatter",
+  "meaning": "spread out widely",
+  "family": "spread and merge",
+  "list": 11,
+  "src": "A",
+  "root": "dis + fundere (to pour apart)"
+ },
+ {
+  "word": "propagate",
+  "part_of_speech": "verb",
+  "synonym": "spread",
+  "meaning": "spread an idea, or breed",
+  "family": "spread and merge",
+  "list": 11,
+  "src": "A",
+  "root": "propagare (to plant cuttings)"
+ },
+ {
+  "word": "integrate",
+  "part_of_speech": "verb",
+  "synonym": "combine",
+  "meaning": "bring parts together into a whole",
+  "family": "spread and merge",
+  "list": 11,
+  "src": "A",
+  "root": "integer (whole)"
+ },
+ {
+  "word": "incorporate",
+  "part_of_speech": "verb",
+  "synonym": "include",
+  "meaning": "make part of a whole",
+  "family": "spread and merge",
+  "list": 11,
+  "src": "A",
+  "root": "in + corpus (into a body)"
+ },
+ {
+  "word": "encompass",
+  "part_of_speech": "verb",
+  "synonym": "surround",
+  "meaning": "contain or surround",
+  "family": "spread and merge",
+  "list": 11,
+  "src": "A",
+  "root": "en + compass (in a circle)"
+ },
+ {
+  "word": "dissipate",
+  "part_of_speech": "verb",
+  "synonym": "vanish",
+  "meaning": "fade away; waste",
+  "family": "spread and merge",
+  "list": 11,
+  "src": "A",
+  "root": "dis + supare (to throw apart)"
+ },
+ {
+  "word": "squander",
+  "part_of_speech": "verb",
+  "synonym": "waste",
+  "meaning": "spend wastefully",
+  "family": "spread and merge",
+  "list": 11,
+  "src": "A"
+ },
+ {
+  "word": "saturate",
+  "part_of_speech": "verb",
+  "synonym": "soak",
+  "meaning": "fill completely",
+  "family": "spread and merge",
+  "list": 11,
+  "src": "A",
+  "root": "satur (full)"
  }
 ]

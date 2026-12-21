@@ -24,6 +24,16 @@
     if (miss) out.miss = miss;
     const first = [x, y].filter(r => r.first != null); // synonyms: was the first try right? Two first tries: count the miss
     if (first.length) out.first = Math.min(...first.map(r => r.first));
+    // Hidden study signals (see verbal.js and patterns.js): latest time stamps win, counts take the larger.
+    ['slow', 'quick', 'tired', 'mxat'].forEach(k => { const v = Math.max(x[k] || 0, y[k] || 0); if (v) out[k] = v; });
+    ['mxn', 'mxr'].forEach(k => { const v = Math.max(x[k] || 0, y[k] || 0); if (v) out[k] = v; });
+    return out;
+  }
+  // The learner's recent answer times and how well older items held up in mixed practice: keep the longer record.
+  const longer = (a, b) => ((a || []).length >= (b || []).length ? a : b) || [];
+  function mergeStats(x, y) {
+    const out = {};
+    Object.keys(Object.assign({}, x, y)).forEach(k => { out[k] = longer((x || {})[k], (y || {})[k]); });
     return out;
   }
   function mergeQ(x, y) {
@@ -33,9 +43,12 @@
     return out;
   }
   const each = (a, b, f) => { const out = {}; Object.keys(Object.assign({}, a, b)).forEach(k => { out[k] = f((a || {})[k], (b || {})[k]); }); return out; };
-  function mergeVerbal(x, y) { return { words: each(x && x.words, y && y.words, mergeForm), syn: each(x && x.syn, y && y.syn, mergeForm), cps: each(x && x.cps, y && y.cps, mergeForm) }; }
+  function mergeVerbal(x, y) {
+    return { words: each(x && x.words, y && y.words, mergeForm), syn: each(x && x.syn, y && y.syn, mergeForm), cps: each(x && x.cps, y && y.cps, mergeForm),
+      pace: mergeStats(x && x.pace, y && y.pace), ret: longer(x && x.ret, y && y.ret) };
+  }
   function mergePatterns(x, y) {
-    return { forms: each(x && x.forms, y && y.forms, mergeForm), qs: each(x && x.qs, y && y.qs, mergeQ) };
+    return { forms: each(x && x.forms, y && y.forms, mergeForm), qs: each(x && x.qs, y && y.qs, mergeQ), pace: longer(x && x.pace, y && y.pace), ret: longer(x && x.ret, y && y.ret) };
   }
 
   // Vocabulary: days known on either side add up, unless the newer side has just missed the word.

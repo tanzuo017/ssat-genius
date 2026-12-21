@@ -1,6 +1,6 @@
 # SSAT Genius: Upper Level SSAT practice (unofficial)
 
-A static website: a landing page, a dashboard, 12 full practice tests on a test-centre style exam screen, and a diagnostic report after every test or section.
+A static website: a landing page, a dashboard, 5 full practice tests on a test-centre style exam screen, and a diagnostic report after every test or section.
 
 ## Open it
 
@@ -37,7 +37,7 @@ Add `?speed=60` to the address (for example `index.html?speed=60#home`). Every c
 | `js/analysis.js`, `js/report.js`, `js/charts.js` | Scoring, timing analysis and the report. |
 | `js/pages.js` | Landing page, dashboard, progress, mistakes, vocabulary, worksheets, paper marking. |
 | `js/scoring.js`, `js/clock.js` | Pure scoring and clock logic (tested). |
-| `data/*.json` | The 12 tests, scoring tables, words, ideas, maths patterns. **Do not edit the test files.** |
+| `data/*.json` | The tests (5 shown in index.json; the 12 bank tests are kept hidden for practice), scoring tables, words, ideas, maths patterns. **Do not edit the test files.** |
 | `data/bundle.js` | Generated from `data/*.json` so the site opens without a server. |
 | `worksheets/` | Printable synonym worksheets (PDF). |
 

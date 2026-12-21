@@ -1,5 +1,5 @@
 // Vocabulary and synonyms, practised like the maths patterns: one small set at a time until it's mastered.
-//   Words:    70 groups of 8 words that share a meaning. See all eight, then choose each synonym and type each word.
+//   Words:    95 groups of 8 words that share a meaning. See all eight, then choose each synonym and type each word.
 //             After every three contrasting groups, a checkpoint mixes them with every earlier group: which group, and test-style questions.
 //   Synonyms: 396 test-style questions (5 choices), in sets of 11 that get harder from test to test.
 // Two ticks each, as in maths: right now, then right again at least two days later. A miss clears the ticks.
@@ -12,19 +12,29 @@
   const LET = ['A', 'B', 'C', 'D', 'E'];
   const LIMIT = 30;                      // seconds per synonym: 60 verbal questions in 30 minutes
   const GAP = 2 * 864e5;
-  const FULL = ['T4', 'T7', 'T9', 'T11'];
   const PER_SET = 11;
 
   // ------------------------------------------------------------ progress
-  // { words: { word: rec }, syn: { questionId: rec }, cps: { checkpoint: rec } }, rec = { lvl, at, t1, miss, seen, first } (see mergeForm in cloud.js)
-  function st() { const s = Store.state; if (!s.verbal) s.verbal = { words: {}, syn: {} }; if (!s.verbal.cps) s.verbal.cps = {}; return s.verbal; }
+  // { words: { word: rec }, syn: { questionId: rec }, cps: { checkpoint: rec }, pace: { step: [ms…] }, ret: [1|0…] }
+  // rec = { lvl, at, t1, miss, seen, first } (see mergeForm in cloud.js), plus hidden signals on words:
+  //   slow / quick: when it was last answered right but slowly / quickly (for this learner); slow wins while it's the later one
+  //   tired: learned late in a long sitting; mxat / mxn / mxr: last time right in a mixed checkpoint, tries and rights there
+  function st() {
+    const s = Store.state; if (!s.verbal) s.verbal = { words: {}, syn: {} };
+    if (!s.verbal.cps) s.verbal.cps = {}; if (!s.verbal.pace) s.verbal.pace = {}; if (!s.verbal.ret) s.verbal.ret = [];
+    return s.verbal;
+  }
+  const Study = () => window.Vocab && window.Vocab.Study;
+  // Answer time is never shown. Per step: starting guess, slowest that still counts as normal, fastest that counts as quick (ms).
+  const PACE = { sort: [3500, 9000, 4000], pick: [4500, 12000, 5000], ssat: [6000, 15000, 6500] };
+  const flagged = k => (k.slow || 0) > (k.quick || 0) || (k.tired || 0) > (k.mxat || 0);
   const due = r => r.lvl === 1 && Date.now() - (r.at || 0) >= GAP;
   const rec = (kind, id) => (st()[kind][id]) || { lvl: 0 };
   function score(kind, id, ok) {
     const S = st()[kind], r = S[id] || (S[id] = { lvl: 0 }), now = Date.now();
     r.seen = 1;
     if (!ok) { r.lvl = 0; r.at = 0; r.miss = now; delete r.t1; }
-    else if (r.lvl === 0) { r.lvl = 1; r.at = r.t1 = now; }
+    else if (r.lvl === 0) { r.lvl = 1; r.at = r.t1 = now; if (kind === 'words' && Study() && Study().sitting(true).long) r.tired = now; }
     else if (due(r)) { r.lvl = 2; r.at = now; }
     Store.save();
   }
@@ -37,7 +47,12 @@
     ['better or worse', 'hinder', 'begin'], ['calm', 'anger', 'building and breaking'], ['clear', 'confusing', 'small'], ['help', 'harm', 'hide'],
     ['thrifty', 'greedy', 'places'], ['wealthy', 'poor', 'feelings'], ['humble', 'proud', 'temporary'], ['lasting', 'conflict', 'ideas'],
     ['experts', 'order', 'amounts'], ['reveal', 'hate', 'beginner'], ['careful', 'careless', 'common'], ['agree', 'disagree', 'think'],
-    ['beauty', 'boring', 'rare', 'people'], ['strong', 'weak', 'change'], ['qualities', 'harmful', 'movement']
+    ['beauty', 'boring', 'rare', 'people'], ['strong', 'weak', 'change'], ['qualities', 'harmful', 'movement'],
+    // List 11: harder words from Peterson's synonym list (Appendix A)
+    ['secret', 'open and convincing', 'wrongdoing'], ['blame', 'escape and excuse', 'irritate'], ['soothe and mild', 'lively', 'sluggish and fading'],
+    ['abundant', 'empty and lacking', 'unneeded and pointless'], ['self-important', 'proper and respected', 'wild and unpredictable'],
+    ['support and back', 'force and burden', 'charm and harmony'], ['hold back', 'differ and stray', 'skilled or not'],
+    ['unsure', 'damaging', 'fixed and lasting', 'spread and merge']
   ];
   const PASS = .8;                       // a checkpoint needs 80% right first time
   let wordSets = null, path = null, synSets = null;
@@ -58,28 +73,34 @@
   const wordPath = () => { words(); return path; };
   function load(cb) {
     const ready = () => {
-      const by = {};
-      window.VERBAL_PRACTICE.synonyms.forEach(q => { const t = q.id.split('-')[0]; (by[t] = by[t] || []).push({ id: q.id, q }); });
+      // Bank questions no test uses are always open. Each test's synonyms (bank copies, SSATB and Peterson's) open once its verbal is done.
+      const by = {}, free = [];
+      window.VERBAL_PRACTICE.synonyms.forEach(q => { const o = Data.owner(q.id); (o ? (by[o] = by[o] || []) : free).push({ id: q.id, q }); });
+      Data.D.index.forEach(ix => Data.test(ix.id).sections.forEach(sec => (sec.questions || []).forEach(q => {
+        if (q.type === 'synonym' && !q.src) (by[ix.id] = by[ix.id] || []).push({ id: q.id, q: { id: q.id, w: q.stem_html.toLowerCase(), c: q.choices_html, a: q.answer, og: /SSATB/.test(q.source || '') } });
+      })));
       synSets = [];
-      Object.keys(by).forEach(t => { for (let i = 0; i < by[t].length; i += PER_SET) synSets.push({ kind: 'syn', test: t, group: 'Test ' + t.slice(1), items: by[t].slice(i, i + PER_SET) }); });
+      const add = (list, test, group, n) => { for (let i = 0; i < list.length; i += PER_SET) synSets.push({ kind: 'syn', test, group, n, items: list.slice(i, i + PER_SET) }); };
+      add(free, null, 'Question bank', '★');
+      Data.D.index.forEach(ix => add(by[ix.id] || [], ix.id, ix.title + (/SSATB/.test(ix.source || '') ? ' · SSATB' : ''), ix.title.replace('Test ', '')));
       synSets.forEach((s, i) => { s.key = 's' + (i + 1); s.code = 'Set ' + (i + 1); s.name = s.items.slice(0, 2).map(x => cap(x.q.w)).join(', ') + '…'; });
       cb();
     };
     if (synSets) return cb();
     if (window.VERBAL_PRACTICE) return ready();
-    const s = document.createElement('script'); s.src = 'data/verbal-practice.js?v=1';
+    const s = document.createElement('script'); s.src = 'data/verbal-practice.js?v=2';
     s.onload = ready; s.onerror = () => cb(new Error('load'));
     document.head.appendChild(s);
   }
   const verbalDone = t => { try { return !!Analysis.testMarks(t).verbal; } catch (e) { return false; } };
   const learned = g => g.items.every(x => rec('words', x.id).lvl >= 1);
-  const locked = s => s.kind === 'cps' ? !rec('cps', s.items[0].id).lvl && !s.groups.every(learned) : s.kind === 'syn' && FULL.includes(s.test) && !verbalDone(s.test);
+  const locked = s => s.kind === 'cps' ? !rec('cps', s.items[0].id).lvl && !s.groups.every(learned) : s.kind === 'syn' && !!s.test && !verbalDone(s.test);
   function status(s) {
     const R = s.items.map(x => rec(s.kind, x.id)), n = R.length;
     const pct = Math.round(R.reduce((a, r) => a + r.lvl, 0) / (2 * n) * 100), one = R.filter(r => r.lvl >= 1).length;
     const what = s.kind === 'words' ? 'words' : 'questions';
     let cls, label;
-    if (locked(s)) { cls = 'new shut'; label = s.kind === 'cps' ? 'Learn the groups first' : 'After Test ' + s.test.slice(1); }
+    if (locked(s)) { cls = 'new shut'; label = s.kind === 'cps' ? 'Learn the groups first' : 'After ' + Data.indexEntry(s.test).title; }
     else if (R.every(r => r.lvl === 2)) { cls = 'gold'; label = 'Locked in'; }
     else if (one === n) { cls = R.some(due) ? 'due' : 'done'; label = R.some(due) ? 'Review due' : s.kind === 'cps' ? 'Passed' : 'Mastered'; }
     else if (s.kind === 'cps') { cls = 'learn ready'; label = R[0].seen ? 'Try again' : 'Ready'; }
@@ -127,13 +148,13 @@
     const mastered = G.filter(x => x.t.mastered).length, gold = G.filter(x => x.t.cls === 'gold').length, dueN = all.filter(x => x.t.cls === 'due').length;
     const nx = nextUp(sets), started = mastered || all.some(x => x.t.cls === 'learn');
     const groups = [];
-    all.forEach(x => { let g = groups.find(g => g.k === x.s.group); if (!g) groups.push(g = { k: x.s.group, n: x.s.unit || x.s.test.slice(1), items: [] }); g.items.push(x); });
+    all.forEach(x => { let g = groups.find(g => g.k === x.s.group); if (!g) groups.push(g = { k: x.s.group, n: x.s.unit || x.s.n, items: [] }); g.items.push(x); });
     let est = '';
     if (W) { const e = wordEstimate(); est = e.learned >= 8 ? `<b>${e.pct}%</b><span>Estimated mastery. You'd know about ${e.known} of the ${e.total} words today.</span>` : `<b>—</b><span>Learn ${8 - e.learned} more word${e.learned === 7 ? '' : 's'} to see your estimated mastery.</span>`; }
     else { const e = synEstimate(); est = e.tried >= 20 ? `<b>${e.pct}%</b><span>Right first time on new questions. That's about ${e.of30} of the 30 synonyms on a test (estimated).</span>` : `<b>—</b><span>Try ${20 - e.tried} more question${e.tried === 19 ? '' : 's'} to see your estimated mark out of 30.</span>`; }
     root.innerHTML = `<div class="plain"><div class="wrap pt">
       <h1>Vocabulary</h1>${tabs(W ? '' : 'synonyms')}${Pages.saveBar()}
-      <p class="lead-in">${W ? '560 words in 70 groups, eight words with a shared meaning in each. See the group first, then answer on it. After every three groups, a checkpoint mixes them with everything before, SSAT style. Get it all right again two days later and it\'s locked in.'
+      <p class="lead-in">${W ? '760 words in 95 groups, eight words with a shared meaning in each. See the group first, then answer on it. After every three groups, a checkpoint mixes them with everything before, SSAT style. Get it all right again two days later and it\'s locked in.'
         : `Synonym questions the way the test asks them: one word, five choices. Answer each one right in ${LIMIT} seconds or less, then again two days later to lock it in.`}</p>
       <div class="vb-est">${est}</div>
       <div class="pt-head">
@@ -144,7 +165,7 @@
       ${groups.map(g => `<section class="pt-group"><h2><span>${esc(g.n)}</span>${esc(g.k)}</h2><div class="pt-grid">
         ${g.items.map(({ s, t }) => `<button class="pt-tile ${t.cls}${s.kind === 'cps' ? ' cp' : ''}" data-go="${s.key}"${locked(s) ? ' disabled' : ''}>${Patterns._ring(t.pct, t.cls)}<span class="pt-code">${esc(s.code)}</span><span class="pt-name">${esc(s.name)}</span><span class="pt-lab">${t.cls === 'done' || t.cls === 'gold' ? '✓ ' : ''}${esc(t.label)}</span></button>`).join('')}
       </div></section>`).join('')}
-      ${W ? '' : '<p class="muted pt-note">Questions for Tests 4, 7, 9 and 11 stay shut until you\'ve done that test\'s verbal section, so the full tests stay fresh. The wrong answers here differ from the ones in the tests.</p>'}
+      ${W ? '' : '<p class="muted pt-note">Each test\'s synonyms stay shut until you\'ve done that test\'s verbal section, so the tests stay fresh. Question bank sets are always open.</p>'}
     </div></div>`;
     root.querySelectorAll('[data-go]').forEach(b => b.onclick = () => intro(sets.find(s => s.key === b.dataset.go), root));
   }
@@ -160,7 +181,7 @@
     let mid;
     // A group opens with all eight words on show. Once they've been met the meanings are covered, so going back is a real test.
     if (W) mid = `<p class="vb-lead">${unseen ? 'Eight words that share a meaning. Read them through, then answer on them.' : 'You\'ve met these. Try them before you look.'}</p>
-      <ul class="vb-list${unseen ? '' : ' hid'}" data-list>${s.items.map(x => li(rec('words', x.id), `<b>${esc(x.w.word)}</b><span><em>${esc(x.w.synonym)}</em>${esc(x.w.meaning)}</span>`)).join('')}</ul>${unseen ? '' : '<button class="linkbtn" data-show>Show the meanings</button>'}`;
+      <ul class="vb-list${unseen ? '' : ' hid'}" data-list>${s.items.map(x => li(rec('words', x.id), `<b>${esc(x.w.word)}</b><span><em>${esc(x.w.synonym)}</em>${esc(x.w.meaning)}${x.w.root ? `<small class="vb-root">${esc(x.w.root)}</small>` : ''}</span>`)).join('')}</ul>${unseen ? '' : '<button class="linkbtn" data-show>Show the meanings</button>'}`;
     else if (CP) mid = `<p class="vb-lead">${earlier(s).length ? `These groups, mixed with words from ${earlier(s).length === 1 ? 'the earlier group' : `all ${earlier(s).length} earlier groups`} you\'ve met.` : 'Can you tell these groups apart?'} Quick sorts first, then SSAT-style questions. Get ${Math.round(PASS * 100)}% right first time to pass.</p>
       <ul class="pt-forms">${s.groups.map(g => `<li class="${learned(g) ? 'l1' : ''}"><span class="ticks">${learned(g) ? '✓' : '○'}</span>${esc(g.name)}</li>`).join('')}</ul>`;
     // A synonym set shows its words only once they've been met, so the first try stays a real one.
@@ -198,7 +219,23 @@
     ['people', 'social rank', 'experts', 'beginner', 'wealthy', 'proud'], ['speech', 'talkative', 'criticize', 'praise', 'clear'],
     ['end', 'change', 'disagree', 'hate', 'hide', 'reduce'], ['boring', 'common', 'foolish'], ['boring', 'lasting'], ['harmful', 'strong'],
     ['hide', 'reduce', 'hinder'], ['reveal', 'praise'], ['confusing', 'foolish'], ['temporary', 'change'], ['help', 'reduce'], ['lazy', 'quiet', 'calm', 'boring'],
-    ['hinder', 'end', 'harm', 'stubborn', 'conflict', 'reduce', 'disagree', 'building and breaking', 'weak'], ['places', 'order', 'large', 'building and breaking']
+    ['hinder', 'end', 'harm', 'stubborn', 'conflict', 'reduce', 'disagree', 'building and breaking', 'weak'], ['places', 'order', 'large', 'building and breaking'],
+    ['secret', 'hide', 'deceive', 'wrongdoing', 'quiet'], ['open and convincing', 'clear', 'reveal', 'honest'],
+    ['wrongdoing', 'cruel', 'deceive', 'blame', 'harmful', 'damaging', 'hate'], ['blame', 'criticize', 'escape and excuse', 'disagree', 'hate', 'anger'],
+    ['escape and excuse', 'end', 'hide', 'hold back', 'disagree'], ['irritate', 'anger', 'harm', 'force and burden', 'sad', 'conflict', 'criticize'],
+    ['soothe and mild', 'calm', 'kind', 'quiet', 'help', 'humble', 'happy'], ['lively', 'happy', 'talkative', 'strong', 'begin', 'hardworking', 'feelings'],
+    ['sluggish and fading', 'lazy', 'weak', 'boring', 'end', 'calm', 'quiet', 'sad', 'reduce'],
+    ['abundant', 'large', 'wealthy', 'amounts', 'increase', 'kind', 'spread and merge'], ['empty and lacking', 'small', 'poor', 'sad', 'weak', 'boring', 'reduce', 'amounts'],
+    ['unneeded and pointless', 'foolish', 'common', 'boring', 'small', 'careless'], ['self-important', 'proud', 'social rank', 'people'],
+    ['proper and respected', 'social rank', 'honest', 'common', 'experts', 'careful', 'humble', 'beauty'],
+    ['wild and unpredictable', 'temporary', 'change', 'careless', 'anger', 'cruel', 'rare', 'people', 'brave'],
+    ['support and back', 'help', 'praise', 'agree', 'increase', 'strong', 'kind'], ['force and burden', 'hinder', 'harm', 'hardworking', 'strong', 'cruel'],
+    ['charm and harmony', 'agree', 'kind', 'beauty', 'people', 'happy', 'praise'], ['hold back', 'hinder', 'hide', 'quiet', 'end', 'reduce', 'lazy', 'humble', 'fearful'],
+    ['differ and stray', 'rare', 'disagree', 'change', 'movement', 'confusing', 'conflict'],
+    ['skilled or not', 'clever', 'experts', 'strong', 'foolish', 'speech', 'beginner', 'weak', 'qualities'],
+    ['unsure', 'confusing', 'change', 'think', 'fearful', 'ideas', 'temporary'], ['damaging', 'harmful', 'harm', 'cruel', 'sad', 'building and breaking', 'weak'],
+    ['fixed and lasting', 'lasting', 'stubborn', 'strong', 'order', 'brave', 'qualities', 'hardworking'],
+    ['spread and merge', 'movement', 'increase', 'reduce', 'change', 'building and breaking', 'large']
   ];
   const near = (a, b) => a === b || NEAR.some(g => g.includes(a) && g.includes(b));
   // Wrong answers of the same kind of word, taken from the groups in `from` first.
@@ -216,27 +253,44 @@
   const earlier = s => words().filter(g => g.unit < s.unit && g.items.some(x => rec('words', x.id).seen));
   // A checkpoint: words from its own groups plus a spread from every earlier one, first to sort, then as five-choice test questions.
   const OLD = 10;                        // how many of the questions come from earlier groups
+  // More of them late in a long sitting (the last words learned stick less), and when older words have been slipping.
+  function oldCount() {
+    const S = Study(); if (!S) return OLD;
+    const sit = S.sitNow(); let n = OLD;
+    if (sit.long) n += 4; if (sit.veryLong) n += 4; if (S.heldUp(st().ret) < .8) n += 4;
+    return Math.min(n, 20);
+  }
   function mix(s) {
     const sort = [], ask = [], old = earlier(s), pool = [...s.groups, ...old];
     const apart = g => pool.filter(o => o !== g && (g.mates.includes(o) || !near(o.family, g.family)));
-    const real = x => ((window.VERBAL_PRACTICE || {}).synonyms || []).find(q => q.w === x.id && !(FULL.includes(q.id.split('-')[0]) && !verbalDone(q.id.split('-')[0])));
+    // A real question beats a made-up one: the SSATB guide first, then Peterson's (both editor-checked), then the question bank.
+    // A question used in one of the five tests only counts once that test's verbal is done.
+    const VP = window.VERBAL_PRACTICE || {};
+    const open = id => { const o = Data.owner(id); return !o || verbalDone(o); };
+    const ogq = x => { for (const s of synSets || []) for (const it of s.items) if (it.q.og && it.q.w === x.id && open(it.id)) return it.q; return null; };
+    const real = x => ogq(x) || (VP.book || []).find(q => q.w === x.id) || (VP.synonyms || []).find(q => q.w === x.id && open(q.id));
     const addSort = (x, g) => {
       const o = apart(g), m = shuffle(o.filter(k => g.mates.includes(k))), rest = shuffle(o.filter(k => !g.mates.includes(k)));
       sort.push({ x: { id: x.id, w: x.w, g, o: shuffle([g, ...shuffle([...m.slice(0, rest.length ? 2 : 3), ...rest]).slice(0, 3)]) }, steps: ['sort'] });
     };
     const addAsk = (x, g) => {
-      const q = real(x), c = q ? q.c : shuffle([x.w.synonym, ...wrongs(x.w, 'synonym', 4, apart(g).map(o => o.family))]);
-      ask.push({ x: { id: x.id, w: x.w, g, c, a: q ? q.c[LET.indexOf(q.a)] : x.w.synonym, m: x.w.meaning }, steps: ['ssat'] });
+      const q = real(x), more = wrongs(x.w, 'synonym', 4, apart(g).map(o => o.family));
+      let c = q ? q.c.slice() : shuffle([x.w.synonym, ...more]);
+      // Some book questions have four choices (the ISEE's format). The SSAT has five, so add one wrong one in a random place.
+      if (q && c.length < 5) { const has = new Set(c.map(v => v.toLowerCase())); more.filter(v => !has.has(v.toLowerCase())).slice(0, 5 - c.length).forEach(v => c.splice(Math.floor(Math.random() * (c.length + 1)), 0, v)); }
+      ask.push({ x: { id: x.id, w: x.w, g, c, a: q ? q.c[LET.indexOf(q.a)] : x.w.synonym, m: x.w.meaning, book: !!(q && q.id[0] === 'P') }, steps: ['ssat'] });
     };
     const n = old.length ? 2 : 3;
     s.groups.forEach(g => { const it = shuffle(g.items.slice()); it.slice(0, n).forEach(x => addSort(x, g)); it.slice(n, 2 * n).forEach(x => addAsk(x, g)); });
     // Earlier words: lost or due ones first, then the ones not asked for longest, spread over as many groups as possible.
-    const rank = x => { const k = rec('words', x.id); return k.lvl === 0 || due(k) ? 0 : k.at || 1; };
+    // then words answered slowly or learned late in a long sitting, then the oldest: longest since learned or last right in a mix.
+    const rank = x => { const k = rec('words', x.id); return (k.lvl === 0 || due(k) ? 0 : 2) + (flagged(k) ? 0 : 1) + (k.mxat || k.t1 || k.at || 0) / 1e13; };
     const lines = shuffle(old.slice()).map(g => ({ g, it: shuffle(g.items.filter(x => rec('words', x.id).seen)).sort((a, b) => rank(a) - rank(b)) })).sort((a, b) => rank(a.it[0]) - rank(b.it[0]));
     const picks = [];
-    for (let k = 0; picks.length < OLD && lines.some(l => l.it[k]); k++) lines.forEach(l => { if (l.it[k] && picks.length < OLD) picks.push([l.it[k], l.g]); });
+    const many = oldCount();
+    for (let k = 0; picks.length < many && lines.some(l => l.it[k]); k++) lines.forEach(l => { if (l.it[k] && picks.length < many) picks.push([l.it[k], l.g]); });
     picks.forEach(([x, g], k) => (k % 2 ? addSort : addAsk)(x, g));
-    return [...shuffle(sort), ...shuffle(ask)].map(o => Object.assign(o, { i: 0, misses: 0, slow: 0 }));
+    return [...shuffle(sort), ...shuffle(ask)].map(o => Object.assign(o, { i: 0, misses: 0, slow: 0, old: o.x.g.unit < s.unit }));
   }
   function lev(a, b) {
     const d = Array.from({ length: a.length + 1 }, (_, i) => [i]);
@@ -255,6 +309,13 @@
     if (practice) work = s.items.slice();
     // Learning a word: pick, then type. A review: pick only.
     const items = CP ? mix(s) : (W ? shuffle(work.slice()) : work).map(x => { const r = rec(s.kind, x.id); return { x, steps: !W || practice || due(r) ? ['pick'] : ['pick', 'type'], i: 0, misses: 0, slow: 0 }; });
+    // Late in a long sitting, a group also brings back a few words learned earlier in it, before they fade.
+    const S = Study(), sit = S ? S.sitNow() : {};
+    if (W && !practice && sit.long) {
+      const since = Date.now() - sit.mins * 60e3, mine = new Set(s.items.map(x => x.id));
+      const back = shuffle(words().flatMap(g => g.items).filter(x => { const r = rec('words', x.id); return !mine.has(x.id) && r.lvl >= 1 && (r.t1 || 0) >= since && (r.mxat || 0) < (r.t1 || 0); }));
+      back.slice(0, sit.veryLong ? 4 : 2).forEach((x, k) => items.splice(Math.min(items.length, 3 + k * 3), 0, { x, steps: ['pick'], i: 0, misses: 0, slow: 0, back: true }));
+    }
     const total = items.reduce((a, it) => a + it.steps.length, 0);
     let queue = items.slice(), cur = null, locked2 = false, t0 = 0, timer = 0, streak = 0, best = 0, clean = 0;
     const was = status(s).mastered;
@@ -312,18 +373,33 @@
       body.querySelectorAll('[data-opt]').forEach(x => { x.disabled = true; if (x.dataset.opt === cur.ans) x.classList.add('good'); });
       if (!ok) b.classList.add('bad');
       if (!W && !CP && !practice) { const S = st().syn, id = cur.x.id; if (!S[id]) S[id] = { lvl: 0, seen: 1, first: ok ? 1 : 0 }; }
-      result(!ok ? 'wrong' : !W && !CP && secs > LIMIT ? 'slow' : 'right', secs, b.dataset.opt);
+      // Words and checkpoints: how quick a right answer was, for this learner. Never shown; a minute or more means they stepped away.
+      let pace = 'ok';
+      const step = cur.steps[cur.i], P = PACE[step], ms = performance.now() - t0;
+      if (Study()) Study().sitting(false);   // every answer keeps the sitting going
+      if ((W || CP) && ok && P && ms < 60000 && Study()) { const log = st().pace[step] || (st().pace[step] = []); pace = Study().pace(log, ms, P[0], P[1], P[2]); Study().keep(log, ms); }
+      result(!ok ? 'wrong' : !W && !CP && secs > LIMIT ? 'slow' : 'right', secs, b.dataset.opt, pace);
     }
     function typed(v) {
-      if (locked2) return; locked2 = true;
+      if (locked2) return; locked2 = true; if (Study()) Study().sitting(false);
       const a = v.trim().toLowerCase(), t = cur.ans.toLowerCase();
       const r = a === t ? 'right' : a && t.length > 4 && lev(a, t) === 1 ? 'almost' : 'wrong';
       const inp = body.querySelector('[data-in]'); inp.disabled = true; inp.classList.add(r === 'wrong' ? 'bad' : 'good');
       body.querySelector('[data-skip]').disabled = true;
       result(r, 0, a);
     }
-    function result(r, secs, chose) {
-      const id = cur.x.id;
+    function result(r, secs, chose, pace) {
+      const id = cur.x.id, quick = r === 'right' && pace === 'fast';
+      if (W || CP) {
+        const wr = st().words[id] || (st().words[id] = { lvl: 0 }), now = Date.now();
+        if (pace === 'slow') wr.slow = now; else if (quick) wr.quick = now;
+        // A word's first answer in a mix (or brought back late in a sitting) shows whether it held up.
+        if ((CP || cur.back) && !cur.tried) {
+          cur.tried = 1; wr.mxn = (wr.mxn || 0) + 1;
+          if (r !== 'wrong') { wr.mxr = (wr.mxr || 0) + 1; wr.mxat = now; }
+          if (cur.old && Study()) Study().remember(st().ret, r !== 'wrong');
+        }
+      }
       if (r === 'wrong') {
         streak = 0; cur.misses++; score(CP ? 'words' : s.kind, id, false);
         // A missed word also goes on the weak pile under Cards and lists.
@@ -338,21 +414,25 @@
           // Sorting alone doesn't earn a tick; it only gives back one lost to a miss just now.
           if (!CP || cur.steps[0] === 'ssat' || cur.misses) { score(CP ? 'words' : s.kind, id, true); if (W || CP) Pages.markWord(id, true); } }
         else later(3);
-        if (r === 'almost') Tone.almost(); else Tone.right();
+        if (r === 'almost') Tone.almost(); else if (quick && Tone.great) Tone.great(); else Tone.right();
         if (streak % 5 === 0) setTimeout(Tone.streak, 200);
       }
       V.setStreak(el, streak);
-      const praise = ['Nice!', 'Great!', 'Correct!', 'You got it!', 'Spot on!'];
+      const praise = quick ? ['Brilliant!', 'Superb!', 'Outstanding!', 'Nailed it!', 'Excellent!'] : ['Nice!', 'Great!', 'Correct!', 'You got it!', 'Spot on!'];
       const head = r === 'right' ? praise[Math.floor(Math.random() * praise.length)] + (streak >= 5 && streak % 5 === 0 ? ` ${streak} in a row!` : '')
         : r === 'almost' ? 'Almost! Check the spelling.' : r === 'slow' ? `Right, but it took ${secs} s. Once more, inside ${LIMIT}.` : 'Not quite.';
       let line;
-      if (CP) { const w = cur.x.w; line = `${esc(w.word)} = ${esc(w.synonym)}${r === 'right' ? '' : ' · ' + esc(w.meaning)}. Group: <b>${esc(cur.x.g.name)}</b>`; }
-      else if (W) { const w = cur.x.w; line = `${esc(w.word)} = ${esc(w.synonym)}${r === 'right' ? '' : ' · ' + esc(w.meaning)}`; }
+      let wd;
+      if (CP) { const w = wd = cur.x.w, a = cur.steps[0] === 'ssat' ? cur.x.a : w.synonym; line = `${esc(w.word)} = ${esc(a)}${r === 'right' ? '' : ' · ' + esc(w.meaning)}. Group: <b>${esc(cur.x.g.name)}</b>`; }
+      else if (W) { const w = wd = cur.x.w; line = `${esc(w.word)} = ${esc(w.synonym)}${r === 'right' ? '' : ' · ' + esc(w.meaning)}`; }
       else {
-        const q = cur.x.q;
+        const q = cur.x.q; wd = Data.D.words.find(o => o.word === q.w);
         line = `${esc(q.w)} = ${esc(cur.ans)}${q.m ? ` (${esc(q.m)})` : ''}`;
         if (r === 'wrong') line += chose === q.o ? `. <b>${esc(cap(chose))}</b> is the opposite.` : alike(chose, q.w) ? `. <b>${esc(cap(chose))}</b> only looks like it.` : '';
       }
+      // The word's root, so the meaning can be worked out next time. And credit for a question taken from a book.
+      if (wd && wd.root && cur.steps[cur.i - (r === 'wrong' ? 0 : 1)] !== 'sort') line += `<span class="vx-root">Root: ${esc(wd.root)}</span>`;
+      if (CP && cur.x.book) line += `<span class="vx-src">Question from Peterson's Master the SSAT &amp; ISEE</span>`;
       sheet.className = 'vx-sheet ' + (r === 'wrong' ? 'bad' : 'good');
       sheet.innerHTML = `<div class="vx-sheet-in"><div><b>${head}</b><p>${line}</p></div><button class="vx-btn ${r === 'wrong' ? 'miss' : 'know'}" data-cont>Continue</button></div>`;
       sheet.hidden = false; sheet.querySelector('[data-cont]').onclick = render; prog();
@@ -365,12 +445,14 @@
       const V2 = W || CP, t = status(s), name = label(s), nx = nextUp(V2 ? wordPath() : synSets), e = V2 ? wordEstimate() : synEstimate();
       Tone.done(); if (!CP || pass) V.confetti(el);
       const weakG = CP ? [...new Set(items.map(it => it.x.g))].map(g => ({ g, n: items.filter(it => it.x.g === g && it.misses).length })).filter(x => x.n).sort((a, b) => b.n - a.n) : [];
+      const oldN = items.filter(it => it.old).length, oldOk = items.filter(it => it.old && !it.misses).length;
       const tough = items.filter(it => it.misses).map(it => V2 ? `<b>${esc(it.x.w.word)}</b> (${esc(it.x.w.synonym)})` : `<b>${esc(it.x.q.w)}</b> (${esc(it.x.q.c[LET.indexOf(it.x.q.a)])})`);
       body.innerHTML = `<div class="vx-end">
         <div class="vx-big">${CP && !pass ? 'Not yet' : CP && t.cls !== 'gold' ? esc(name) + ' passed!' : t.cls === 'gold' ? esc(name) + ' locked in' : t.mastered && !was ? esc(name) + ' mastered!' : practice ? 'Practice done' : 'All done'}</div>
         <p>${CP && !pass ? `You need ${Math.ceil(PASS * items.length)} of ${items.length} right first time. ${weakG[0] ? `Look over <b>${esc(weakG[0].g.name)}</b>, then try again.` : ''}` : CP && t.cls !== 'gold' ? 'You can tell these groups apart. Come back in two days to lock it in.' : t.cls === 'gold' ? 'Right again days later. These have stuck.' : t.mastered ? 'Come back in two days and get them right again to lock them in.' : ''}</p>
         <div class="vx-stats"><div><b>${items.length}</b>${W ? 'words' : 'questions'}</div><div><b>${Math.round(clean / items.length * 100)}%</b>right first time</div><div><b>${best}</b>best streak</div></div>
         ${V2 && e.learned >= 8 ? `<p>Estimated mastery: <b>${e.pct}%</b>, about ${e.known} of ${e.total} words.</p>` : !V2 && e.tried >= 20 ? `<p>Estimated: about <b>${e.of30} of 30</b> synonyms on a test.</p>` : ''}
+        ${CP && oldN ? `<p>Words from earlier groups: <b>${oldOk} of ${oldN}</b> remembered first time.${oldOk < oldN * .8 ? ' The next checkpoints will bring back more of them.' : ''}</p>` : ''}
         ${tough.length ? `<p class="vx-tough">Worth another look: ${tough.join(', ')}</p>` : '<p>No misses at all.</p>'}
         <div class="vx-row">${nx !== s ? `<button class="vx-btn know" data-next>Next: ${esc(label(nx))}</button>` : CP && !pass ? '<button class="vx-btn know" data-next>Try again</button>' : ''}<button class="vx-btn" data-close2>${V2 ? 'All groups' : 'All sets'}</button></div></div>`;
       const n = body.querySelector('[data-next]'); if (n) n.onclick = () => V.closeShell(el, key, () => { draw(root, s.kind); intro(nx, host(root)); });

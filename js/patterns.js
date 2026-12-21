@@ -4,14 +4,13 @@
 //   tick 1: the form answered right, in 72 seconds or less;
 //   tick 2: right again at least two days later (it stuck).
 // A miss takes the form back to no ticks and brings a similar question back a few turns later.
-// Questions from the full tests (4, 7, 9 and 11) join a pattern only after that test's maths is done.
+// Questions used in Tests 1–5 join a pattern only after that test's maths is done; unused bank questions are always in.
 (function () {
   'use strict';
   const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const LET = ['A', 'B', 'C', 'D', 'E'];
   const LIMIT = 72;                      // seconds per question, as on the real test
   const GAP = 2 * 864e5;                 // two days before the second tick can be earned
-  const FULL = ['T4', 'T7', 'T9', 'T11'];
   let PP = null, QBYID = null;
 
   // ------------------------------------------------------------ data
@@ -30,18 +29,64 @@
   function st() {
     const s = Store.state;
     if (!s.patterns) s.patterns = { forms: {}, qs: {} };
+    if (!s.patterns.pace) s.patterns.pace = []; if (!s.patterns.ret) s.patterns.ret = [];
     return s.patterns;
   }
-  // The forms of a pattern, with the full-test questions added once those tests are done.
+  // Maths questions from the tests on show that were not copied from the bank (the SSATB and Peterson's ones), by pattern.
+  let SHOWN = null;
+  function shownQs(code) {
+    if (!SHOWN) {
+      SHOWN = {};
+      Data.D.index.forEach(ix => Data.test(ix.id).sections.forEach(s => (s.questions || []).forEach(q => {
+        if (q.type === 'maths' && q.pattern && !q.src) (SHOWN[q.pattern] = SHOWN[q.pattern] || []).push({ id: q.id, part: 2, ref: q.id, answer: q.answer, work_html: q.solution_html });
+      })));
+    }
+    return SHOWN[code] || [];
+  }
+  // A test question is open once the test that uses it is done; a bank question no test uses is always open.
+  const isOpen = q => { const o = Data.owner(q.ref); return !o || testDone(o); };
+  const extraQs = P => P.part2.concat(shownQs(P.code));
+  // The forms of a pattern, with the test questions added once they are open.
   function formsOf(P) {
     const out = P.forms.map((f, i) => ({ key: P.code + '#' + i, title: f.title, items: f.items }));
-    const open = P.part2.filter(q => FULL.includes((q.ref || '').split('-')[0]) && testDone(q.ref.split('-')[0]));
-    if (open.length) out.push({ key: P.code + '#full', title: 'From your full tests', items: open, full: true });
+    const open = extraQs(P).filter(isOpen);
+    if (open.length) out.push({ key: P.code + '#full', title: 'From the tests', items: open, full: true });
     return out;
   }
-  const lockedCount = P => P.part2.filter(q => !testDone((q.ref || '').split('-')[0])).length;
+  const lockedCount = P => extraQs(P).filter(q => !isOpen(q)).length;
+  // "From Test 2, Quantitative 1, question 3" for a test on show; bank questions just say where they came from.
+  function srcLabel(ref) {
+    const t = Data.owner(ref), id = t && Data.shownAs(ref);
+    if (!id) return 'From the question bank';
+    const [, sec, n] = id.split('-');
+    return 'From ' + Data.indexEntry(t).title + ', ' + Data.section(t, t + '-' + sec).title + ', question ' + n;
+  }
   function fstate(key) { return st().forms[key] || { lvl: 0 }; }
   const due = f => f.lvl === 1 && Date.now() - (f.at || 0) >= GAP;
+  const Study = () => window.Vocab && window.Vocab.Study;
+  // Hidden signals on a form (see verbal.js): answered right but slowly, or learned late in a long sitting, and not yet proved in a mix.
+  const flagged = x => (x.slow || 0) > (x.quick || 0) || (x.tired || 0) > (x.mxat || 0);
+
+  // ------------------------------------------------------------ mixed review
+  // Forms already learned, from different patterns, with no pattern name on show: the test itself is mixed.
+  // Lost or due forms first, then shaky ones, then the oldest (longest since learned or last right in a mix).
+  function mixPool() {
+    const out = [];
+    // a form lost in a mix (mxn) stays in the mix until it's back
+    PP.patterns.forEach(P => formsOf(P).forEach(f => { const x = fstate(f.key); if (x.lvl >= 1 || x.mxn) out.push({ P, f, x }); }));
+    return out;
+  }
+  const canMix = () => new Set(mixPool().map(o => o.P.code)).size >= 2;
+  function mixList() {
+    const S = Study(), sit = S ? S.sitNow() : {};
+    let n = 10; if (sit.long) n += 4; if (S && S.heldUp(st().ret) < .8) n += 4;
+    const rank = o => (o.x.lvl === 0 || due(o.x) ? 0 : 2) + (flagged(o.x) ? 0 : 1) + (o.x.mxat || o.x.t1 || o.x.at || 0) / 1e13;
+    const pool = mixPool().sort((a, b) => rank(a) - rank(b)), out = [], used = new Set();
+    pool.forEach(o => { if (out.length < n && !used.has(o.P.code)) { used.add(o.P.code); out.push(o); } });   // one per pattern first
+    pool.forEach(o => { if (out.length < n && !out.includes(o)) out.push(o); });
+    for (let i = out.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [out[i], out[j]] = [out[j], out[i]]; }
+    return out;
+  }
   function status(P) {
     const F = formsOf(P), s = F.map(f => fstate(f.key));
     const sum = s.reduce((a, x) => a + x.lvl, 0), seen = s.some(x => x.seen);
@@ -81,21 +126,23 @@
     const nx = nextUp();
     const groups = [];
     all.forEach(x => { let g = groups.find(g => g.k === x.P.group); if (!g) groups.push(g = { k: x.P.group, name: x.P.groupName, items: [] }); g.items.push(x); });
-    const locked = FULL.filter(t => !testDone(t));
+    const locked = Data.D.index.filter(ix => !testDone(ix.id)).map(ix => ix.title.replace('Test ', ''));
     root.innerHTML = `<div class="plain"><div class="wrap pt">
       <h1>Maths by pattern</h1>${Pages.saveBar()}
-      <p class="lead-in">The 600 maths questions in our 12 tests fall into 68 patterns, each asked in a few set ways. Pick a pattern and keep going until each way of asking it is right, in ${LIMIT} seconds or less. Get it right again two days later and it's locked in.</p>
+      <p class="lead-in">Our maths questions fall into 68 patterns, each asked in a few set ways. Pick a pattern and keep going until each way of asking it is right, in ${LIMIT} seconds or less. Get it right again two days later and it's locked in.</p>
       <div class="pt-head">
         <div class="pt-meter"><div class="pt-meter-n"><b>${mastered}</b> of ${all.length} patterns mastered${gold ? ` · <b>${gold}</b> locked in` : ''}${dueN ? ` · <span class="due">${dueN} due for review</span>` : ''}</div>
           <div class="vx-bar"><i style="width:${(mastered / all.length * 100).toFixed(1)}%"></i></div></div>
-        <button class="pbtn go" data-go="${nx.code}">${mastered || all.some(x => x.s.cls === 'learn') ? 'Continue' : 'Start'}: ${esc(nx.code)} ${esc(nx.name)}</button>
+        <div class="pt-acts"><button class="pbtn go" data-go="${nx.code}">${mastered || all.some(x => x.s.cls === 'learn') ? 'Continue' : 'Start'}: ${esc(nx.code)} ${esc(nx.name)}</button>
+        ${canMix() ? '<button class="pbtn" data-mix>Mixed review</button>' : ''}</div>
       </div>
       ${groups.map(g => `<section class="pt-group"><h2><span>${esc(g.k)}</span>${esc(g.name)}</h2><div class="pt-grid">
         ${g.items.map(({ P, s }) => `<button class="pt-tile ${s.cls}" data-go="${P.code}">${ring(s.pct, s.cls)}<span class="pt-code">${esc(P.code)}</span><span class="pt-name">${esc(P.name)}</span><span class="pt-lab">${s.cls === 'done' || s.cls === 'gold' ? '✓ ' : ''}${esc(s.label)}</span></button>`).join('')}
       </div></section>`).join('')}
-      <p class="muted pt-note">${locked.length ? `Questions from Tests ${locked.map(t => t.slice(1)).join(', ')} stay hidden until you've done that test's maths, so the full tests stay fresh. ` : 'Questions from your full tests are included in their patterns. '}About 400 questions come from the other eight tests, and 243 were written to fill in forms that had too few.</p>
+      <p class="muted pt-note">${locked.length ? `Questions used in Test${locked.length > 1 ? 's' : ''} ${locked.join(', ')} stay hidden until you've done that test's maths, so the tests stay fresh. ` : 'Questions from all five tests are now included in their patterns. '}The rest come from our question bank, with 243 written to fill in forms that had too few.</p>
     </div></div>`;
     root.querySelectorAll('[data-go]').forEach(b => b.onclick = () => intro(b.dataset.go, root));
+    const mx = root.querySelector('[data-mix]'); if (mx) mx.onclick = () => session(null, root, mixList());
   }
 
   // ------------------------------------------------------------ the pattern card
@@ -111,7 +158,7 @@
       <div class="pt-card-name">${esc(P.name)}</div>
       <dl><dt>Spot it</dt><dd>${esc(P.see)}</dd><dt>Do</dt><dd>${esc(P.do)}</dd><dt>Trap</dt><dd>${esc(P.trap)}</dd></dl>
       <ol class="pt-forms">${F.map(f => { const x = fstate(f.key); return `<li class="l${x.lvl}${due(x) ? ' due' : ''}"><span class="ticks">${x.lvl >= 1 ? '✓' : '○'}${x.lvl >= 2 ? '✓' : '○'}</span>${esc(f.title)}</li>`; }).join('')}</ol>
-      ${lk ? `<p class="pt-lock">${lk} more from your full tests unlock after you've done those tests.</p>` : ''}
+      ${lk ? `<p class="pt-lock">${lk} more from the tests unlock after you've done those tests.</p>` : ''}
       <div class="vx-row"><button class="vx-btn know" data-start>${s.mastered && !F.some(f => due(fstate(f.key))) ? 'Practise again' : s.pct ? 'Keep going' : 'Start'}</button></div>
       <div class="fc-keys">1–5 or A–E to answer · Enter to continue · Esc to exit</div>
     </div>`;
@@ -136,18 +183,18 @@
     if (fresh.length) return fresh[0];
     return pool.slice().sort((a, b) => ((qs[a.part + ':' + a.id] || {}).t || 0) - ((qs[b.part + ':' + b.id] || {}).t || 0))[0];
   }
-  function session(P, root) {
-    const V = window.Vocab, Tone = V.Tone;
-    const F = formsOf(P);
-    let work = F.filter(f => { const x = fstate(f.key); return x.lvl === 0 || due(x); });
-    const practice = !work.length;
+  function session(P, root, list) {
+    const V = window.Vocab, Tone = V.Tone, MIX = !!list;
+    const F = MIX ? [] : formsOf(P);
+    let work = MIX ? [] : F.filter(f => { const x = fstate(f.key); return x.lvl === 0 || due(x); });
+    const practice = !MIX && !work.length;
     if (practice) work = F.slice();
-    const el = V.shell('test', P.code + ' ' + P.name);
+    const el = V.shell('test', MIX ? 'Mixed review' : P.code + ' ' + P.name);
     const body = el.querySelector('[data-body]'), sheet = el.querySelector('[data-sheet]');
-    const items = work.map(f => ({ f, done: false, misses: 0, slow: 0, last: null }));
+    const items = MIX ? list.map(o => ({ f: o.f, P: o.P, done: false, misses: 0, slow: 0, last: null })) : work.map(f => ({ f, P, done: false, misses: 0, slow: 0, last: null }));
     let queue = items.slice(), cur = null, q = null, locked = false, t0 = 0, timer = 0;
     let streak = 0, best = 0, clean = 0;
-    const was = status(P).mastered;
+    const was = MIX ? false : status(P).mastered;
     const prog = () => { el.querySelector('[data-prog]').style.width = (items.filter(x => x.done).length / items.length * 100) + '%'; };
 
     function render() {
@@ -158,16 +205,16 @@
       const stem = eq ? eq.stem_html : q.stem_html, choices = eq ? eq.choices_html : q.choices_html, fig = eq && eq.figure_html;
       const left = items.filter(x => !x.done).length;
       body.innerHTML = `<div class="pt-q">
-        <div class="q-kind"><span>${esc(cur.f.title)}</span><span class="pt-meta">${left} to go${q.star ? ' · ●' : ''} · <span data-clock>0 s</span></span></div>
+        <div class="q-kind"><span>${esc(MIX ? 'Which pattern is this? Solve it.' : cur.f.title)}</span><span class="pt-meta">${left} to go${q.star ? ' · ●' : ''}${MIX ? '' : ' · <span data-clock>0 s</span>'}</span></div>
         ${q.img ? `<img class="pt-img" src="${esc(q.img)}" alt="Question ${esc(q.id)}">` : `<div class="pt-stem">${stem}</div>${fig ? `<div class="pt-fig">${fig}</div>` : ''}`}
         <div class="q-opts pt-opts${q.img ? ' letters' : ''}">${LET.map((L, k) => `<button class="q-opt" data-opt="${L}"><kbd>${L}</kbd>${q.img ? '' : `<span>${choices[k]}</span>`}</button>`).join('')}</div>
-        <div class="pt-src">${q.ref ? 'From ' + esc(q.ref.replace(/^T(\d+)-Q(\d)-(\d+)$/, 'Test $1, Maths $2, question $3')) : 'Practice question'}</div>
+        <div class="pt-src">${q.ref ? esc(srcLabel(q.ref)) : 'Practice question'}</div>
       </div>`;
       body.querySelectorAll('[data-opt]').forEach(b => b.onclick = () => pick(b));
       body.classList.remove('q-in'); void body.offsetWidth; body.classList.add('q-in');
       t0 = performance.now(); clearInterval(timer);
       const clk = body.querySelector('[data-clock]');
-      timer = setInterval(() => { const s = Math.floor((performance.now() - t0) / 1000); clk.textContent = s + ' s'; clk.classList.toggle('over', s > LIMIT); }, 250);
+      if (clk) timer = setInterval(() => { const s = Math.floor((performance.now() - t0) / 1000); clk.textContent = s + ' s'; clk.classList.toggle('over', s > LIMIT); }, 250);
     }
     function pick(b) {
       if (locked) return; locked = true; clearInterval(timer);
@@ -178,12 +225,21 @@
       const S = st(), now = Date.now(), qk = q.part + ':' + q.id;
       const qr = S.qs[qk] || (S.qs[qk] = { n: 0 }); qr.n++; qr.t = now; if (ok) qr.ok = 1;
       const fr = S.forms[cur.f.key] || (S.forms[cur.f.key] = { lvl: 0 }); fr.seen = 1;
+      // How quick a right answer was, for this learner (hidden; the 72-second rule above is the visible one).
+      const ms = performance.now() - t0, Sy = Study();
+      if (Sy) Sy.sitting(false);   // every answer keeps the sitting going
+      let quick = false;
+      if (ok && fast && Sy && ms < 5 * 60e3) { quick = Sy.pace(S.pace, ms, 40000, LIMIT * 1000, 30000) === 'fast'; Sy.keep(S.pace, ms); }
+      if (ok && fast) { if (quick) fr.quick = now; } else if (ok) fr.slow = now;
+      // A form's first answer in a mixed review shows whether it held up.
+      if (MIX && !cur.tried) { cur.tried = 1; fr.mxn = (fr.mxn || 0) + 1; if (ok && fast) { fr.mxr = (fr.mxr || 0) + 1; fr.mxat = now; } if (Sy) Sy.remember(S.ret, ok && fast); }
       let r;
       if (ok && fast) {
         r = 'right'; if (!cur.misses && !cur.slow) clean++; streak++; best = Math.max(best, streak); cur.done = true;
-        if (fr.lvl === 0) { fr.lvl = 1; fr.at = fr.t1 = now; } // t1 and miss let two devices' progress be combined
+        if (fr.lvl === 0) { fr.lvl = 1; fr.at = fr.t1 = now; if (Sy && Sy.sitting(true).long) fr.tired = now; } // t1 and miss let two devices' progress be combined
         else if (due(fr)) { fr.lvl = 2; fr.at = now; }
-        Tone.right(); if (streak % 5 === 0) setTimeout(Tone.streak, 200);
+        if (quick && Tone.great) Tone.great(); else Tone.right();
+        if (streak % 5 === 0) setTimeout(Tone.streak, 200);
       } else if (ok) {
         r = 'slow'; cur.slow++; streak = 0;
         queue.splice(Math.min(queue.length, 2), 0, cur); Tone.almost();
@@ -196,11 +252,12 @@
       V.setStreak(el, streak);
       const eq = q.ref ? examQ(q.ref) : null;
       const work = q.work_html ? `<p class="pt-work">${q.work_html}</p>` : q.work_img ? `<img class="pt-wimg" src="${esc(q.work_img)}" alt="Working">` : eq && eq.solution_html ? `<p class="pt-work">${eq.solution_html}</p>` : '';
-      const praise = ['Nice!', 'Great!', 'Correct!', 'You got it!', 'Spot on!'];
-      const head = r === 'right' ? praise[Math.floor(Math.random() * praise.length)] + (streak >= 5 && streak % 5 === 0 ? ` ${streak} in a row!` : '') + ` <span class="pt-t">${secs} s</span>`
-        : r === 'slow' ? `Right, but it took ${secs} s. One more like it, inside ${LIMIT}.` : `Not quite. The answer is ${q.answer}.`;
+      const praise = quick ? ['Brilliant!', 'Superb!', 'Outstanding!', 'Nailed it!', 'Excellent!'] : ['Nice!', 'Great!', 'Correct!', 'You got it!', 'Spot on!'];
+      const which = MIX ? `<p class="pt-work">Pattern: <b>${esc(cur.P.code)} ${esc(cur.P.name)}</b> · ${esc(cur.f.title)}</p>` : '';
+      const head = r === 'right' ? praise[Math.floor(Math.random() * praise.length)] + (streak >= 5 && streak % 5 === 0 ? ` ${streak} in a row!` : '') + (MIX ? '' : ` <span class="pt-t">${secs} s</span>`)
+        : r === 'slow' ? (MIX ? 'Right. One more like it later.' : `Right, but it took ${secs} s. One more like it, inside ${LIMIT}.`) : `Not quite. The answer is ${q.answer}.`;
       sheet.className = 'vx-sheet ' + (r === 'wrong' ? 'bad' : 'good');
-      sheet.innerHTML = `<div class="vx-sheet-in"><div><b>${head}</b>${work}</div><button class="vx-btn ${r === 'wrong' ? 'miss' : 'know'}" data-cont>Continue</button></div>`;
+      sheet.innerHTML = `<div class="vx-sheet-in"><div><b>${head}</b>${which}${work}</div><button class="vx-btn ${r === 'wrong' ? 'miss' : 'know'}" data-cont>Continue</button></div>`;
       sheet.hidden = false;
       sheet.querySelector('[data-cont]').onclick = render;
       prog();
@@ -208,6 +265,18 @@
     }
     function finish() {
       clearInterval(timer);
+      if (MIX) {
+        const held = items.filter(x => !x.misses && !x.slow).length, lost = items.filter(x => x.misses).map(x => x.P);
+        Tone.done(); V.confetti(el);
+        body.innerHTML = `<div class="vx-end">
+          <div class="vx-big">Mixed review done</div>
+          <p><b>${held} of ${items.length}</b> held up first time.${held < items.length * .8 ? ' The next mixed review will bring back more of your older patterns.' : ''}</p>
+          ${lost.length ? `<p class="vx-tough">Go back over: ${[...new Set(lost)].map(P => `<b>${esc(P.code)} ${esc(P.name)}</b>`).join(', ')}</p>` : '<p>No misses at all.</p>'}
+          <div class="vx-row"><button class="vx-btn know" data-again>Another mixed review</button><button class="vx-btn" data-close2>All patterns</button></div></div>`;
+        body.querySelector('[data-again]').onclick = () => V.closeShell(el, key, () => { draw(root); session(null, host(root), mixList()); });
+        body.querySelector('[data-close2]').onclick = close;
+        return;
+      }
       const s = status(P), acc = Math.round(clean / items.length * 100);
       const newly = s.mastered && !was;
       Tone.done(); V.confetti(el);

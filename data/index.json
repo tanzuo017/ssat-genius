@@ -1,12 +1,63 @@
 [
  {
+  "id": "M1",
+  "title": "Test 1",
+  "file": "test-m1.json",
+  "date": "",
+  "full_sitting": true,
+  "maths_level": "real",
+  "maths_on_paper": true,
+  "mix": true
+ },
+ {
+  "id": "S1",
+  "title": "Test 2",
+  "file": "test-s1.json",
+  "date": "",
+  "full_sitting": true,
+  "maths_level": "real",
+  "maths_on_paper": true,
+  "source": "SSATB Official Guide, Practice Test I"
+ },
+ {
+  "id": "S2",
+  "title": "Test 3",
+  "file": "test-s2.json",
+  "date": "",
+  "full_sitting": true,
+  "maths_level": "real",
+  "maths_on_paper": true,
+  "source": "SSATB Official Guide, Practice Test II"
+ },
+ {
+  "id": "M2",
+  "title": "Test 4",
+  "file": "test-m2.json",
+  "date": "",
+  "full_sitting": true,
+  "maths_level": "real",
+  "maths_on_paper": true,
+  "mix": true
+ },
+ {
+  "id": "M3",
+  "title": "Test 5",
+  "file": "test-m3.json",
+  "date": "",
+  "full_sitting": true,
+  "maths_level": "top",
+  "maths_on_paper": true,
+  "mix": true
+ },
+ {
   "id": "T1",
   "title": "Test 1",
   "file": "test-01.json",
   "date": "Wed 16 Dec",
   "full_sitting": false,
   "maths_level": "real",
-  "maths_on_paper": true
+  "maths_on_paper": true,
+  "hidden": true
  },
  {
   "id": "T2",
@@ -15,7 +66,8 @@
   "date": "Thu 17 Dec",
   "full_sitting": false,
   "maths_level": "real",
-  "maths_on_paper": true
+  "maths_on_paper": true,
+  "hidden": true
  },
  {
   "id": "T3",
@@ -24,7 +76,8 @@
   "date": "Fri 18 Dec",
   "full_sitting": false,
   "maths_level": "top",
-  "maths_on_paper": true
+  "maths_on_paper": true,
+  "hidden": true
  },
  {
   "id": "T4",
@@ -33,7 +86,8 @@
   "date": "Sat 19 Dec",
   "full_sitting": true,
   "maths_level": "real",
-  "maths_on_paper": false
+  "maths_on_paper": false,
+  "hidden": true
  },
  {
   "id": "T5",
@@ -42,7 +96,8 @@
   "date": "Sun 20 Dec",
   "full_sitting": false,
   "maths_level": "top",
-  "maths_on_paper": false
+  "maths_on_paper": false,
+  "hidden": true
  },
  {
   "id": "T6",
@@ -51,7 +106,8 @@
   "date": "Mon 21 Dec",
   "full_sitting": false,
   "maths_level": "top",
-  "maths_on_paper": false
+  "maths_on_paper": false,
+  "hidden": true
  },
  {
   "id": "T7",
@@ -60,7 +116,8 @@
   "date": "Tue 22 Dec",
   "full_sitting": true,
   "maths_level": "real",
-  "maths_on_paper": false
+  "maths_on_paper": false,
+  "hidden": true
  },
  {
   "id": "T8",
@@ -69,7 +126,8 @@
   "date": "Wed 23 Dec",
   "full_sitting": false,
   "maths_level": "top",
-  "maths_on_paper": false
+  "maths_on_paper": false,
+  "hidden": true
  },
  {
   "id": "T9",
@@ -78,7 +136,8 @@
   "date": "Thu 24 Dec",
   "full_sitting": true,
   "maths_level": "real",
-  "maths_on_paper": false
+  "maths_on_paper": false,
+  "hidden": true
  },
  {
   "id": "T10",
@@ -87,7 +146,8 @@
   "date": "Fri 25 Dec",
   "full_sitting": false,
   "maths_level": "top",
-  "maths_on_paper": false
+  "maths_on_paper": false,
+  "hidden": true
  },
  {
   "id": "T11",
@@ -96,7 +156,8 @@
   "date": "Sat 26 Dec",
   "full_sitting": true,
   "maths_level": "real",
-  "maths_on_paper": false
+  "maths_on_paper": false,
+  "hidden": true
  },
  {
   "id": "T12",
@@ -105,6 +166,7 @@
   "date": "Spare",
   "full_sitting": false,
   "maths_level": "top",
-  "maths_on_paper": false
+  "maths_on_paper": false,
+  "hidden": true
  }
 ]

@@ -26,6 +26,8 @@
   }
   const Tone = {
     right() { note(784, 0, .14, 'triangle', .22); note(1175, .085, .28, 'triangle', .2); note(2350, .085, .2, 'sine', .04); },
+    // A quick right answer: a brighter, fuller rise with a sparkle on top.
+    great() { [784, 988, 1175, 1568].forEach((f, i) => note(f, i * .045, .26, 'triangle', .19)); [2350, 3136].forEach((f, i) => note(f, .16 + i * .05, .3, 'sine', .05)); },
     almost() { note(659, 0, .14, 'triangle', .18); note(880, .09, .22, 'triangle', .14); },
     wrong() { note(311, 0, .16, 'square', .05, 280); note(233, .12, .3, 'square', .05, 207); },
     streak() { [784, 988, 1175, 1568].forEach((f, i) => note(f, i * .06, .22, 'triangle', .16)); },
@@ -261,5 +263,33 @@
     next();
   }
 
-  window.Vocab = { focus, test, Tone, shell, closeShell, setStreak, confetti };
+  // ------------------------------------------------------------ hidden study signals
+  // How fast an answer was, against the learner's own recent pace (never shown on screen).
+  // `log` is a stored list of recent right-answer times in ms; `base` is the starting guess before there are enough.
+  const median = a => { const b = a.slice().sort((x, y) => x - y); return b[b.length >> 1]; };
+  function pace(log, ms, base, floor, ceil) {
+    const m = log.length >= 8 ? median(log) : base;
+    const fast = ms <= Math.min(m * .7, ceil), slow = ms >= Math.max(m * 1.8, floor);
+    return fast ? 'fast' : slow ? 'slow' : 'ok';
+  }
+  const keep = (log, ms) => { log.push(Math.round(ms)); if (log.length > 40) log.shift(); };
+  // A sitting: answers with no break of more than 20 minutes. Things learned late in a long sitting tend to stick less,
+  // so they are marked "tired" and mixed reviews lean on them (and on older work) more. Memory only.
+  const SIT = { start: 0, last: 0, learned: 0 };
+  function sitting(learnedOne) {
+    const now = Date.now();
+    if (now - SIT.last > 20 * 60e3) { SIT.start = now; SIT.learned = 0; }
+    SIT.last = now; if (learnedOne) SIT.learned++;
+    const mins = (now - SIT.start) / 60e3;
+    return { mins, learned: SIT.learned, long: mins >= 30 || SIT.learned >= 40, veryLong: mins >= 60 || SIT.learned >= 80 };
+  }
+  function sitNow() {
+    if (Date.now() - SIT.last > 20 * 60e3) return { mins: 0, learned: 0, long: false, veryLong: false };
+    const mins = (Date.now() - SIT.start) / 60e3;
+    return { mins, learned: SIT.learned, long: mins >= 30 || SIT.learned >= 40, veryLong: mins >= 60 || SIT.learned >= 80 };
+  }
+  // Older items in mixed practice: a rolling list of 1 (still right) and 0 (forgotten), newest last.
+  const remember = (log, ok) => { log.push(ok ? 1 : 0); if (log.length > 60) log.shift(); };
+  const heldUp = log => { const r = log.slice(-30); return r.length >= 10 ? r.reduce((a, b) => a + b, 0) / r.length : 1; };
+  window.Vocab = { focus, test, Tone, shell, closeShell, setStreak, confetti, Study: { pace, keep, sitting, sitNow, remember, heldUp } };
 })();

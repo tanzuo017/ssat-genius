@@ -69,7 +69,7 @@ const head = ({ title, desc, slug, up, graph, type, extra }) => `<!doctype html>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Host+Grotesk:wght@300;400;500;600&display=swap">
-<link rel="stylesheet" href="${up}site.css?v=61">
+<link rel="stylesheet" href="${up}site.css?v=62">
 ${ld({ '@context': 'https://schema.org', '@graph': graph })}
 </head>`;
 const tail = up => `<script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
@@ -84,14 +84,14 @@ const FOOTER = welcomeHTML.match(/<footer>[\s\S]*?<\/footer>/)[0];
 
 // ---------------------------------------------------------------- 1. homepage
 const HOME_FAQ = [
-  ['Is there a free full-length SSAT practice test?', 'Yes. SSAT Genius has 12 free full-length Upper Level SSAT practice tests. Each one is a complete test day: writing sample, two quantitative sections, reading, verbal and the experimental section, timed like the real test. ' + (GOOGLE ? 'You can start without signing up. There is no card or paywall, and you only continue with Google if you want to save your progress.' : 'You only need an email address. There is no card, password or paywall.')],
+  ['Is there a free full-length SSAT practice test?', 'Yes. SSAT Genius has 5 free full-length Upper Level SSAT practice tests. Each one is a complete test day: writing sample, two quantitative sections, reading and verbal, timed like the real test, and three also include the unscored experimental section. ' + (GOOGLE ? 'You can start without signing up. There is no card or paywall, and you only continue with Google if you want to save your progress.' : 'You only need an email address. There is no card, password or paywall.')],
   ['Can I practise on the Prometric SSAT screen before test day?', 'Yes. SSAT Genius runs every practice test on a screen laid out like the computer-based SSAT at Prometric test centres: question number and section timer at the top, Back, Next and flag buttons, a review grid, locked sections and enforced breaks. It is unofficial practice and is not affiliated with The Enrollment Management Association (EMA) or Prometric.'],
-  ['Is SSAT Genius really free?', 'Yes. All 12 tests, score reports, vocabulary practice and worksheets are free, with no trial and no paywall, and it stays that way.'],
+  ['Is SSAT Genius really free?', 'Yes. All 5 tests, score reports, vocabulary practice and worksheets are free, with no trial and no paywall, and it stays that way.'],
   ['Is SSAT Genius the official SSAT?', 'No. SSAT Genius is independent and not affiliated with the SSAT, EMA or Prometric. Scaled scores and percentiles are estimates.'],
   ['Where does my data go?', GOOGLE ? 'Nowhere, unless you choose to save it. Without an account, results stay in your browser tab and go when you close it. If you continue with Google, they are saved to your account and in your browser, and other users cannot see them. Sign-in uses your Google name and email.' : 'Nowhere. Results stay in your own browser, under your email address.']
 ];
 let index = read('index.html');
-const homeDesc = '12 free full-length Upper Level SSAT practice tests on a Prometric-style computer screen. Timed, scored and explained, with estimated percentiles. ' + (GOOGLE ? 'No sign-up, no card.' : 'Email only, no card.') + ' Free forever.';
+const homeDesc = '5 free full-length Upper Level SSAT practice tests on a Prometric-style computer screen. Timed, scored and explained, with estimated percentiles. ' + (GOOGLE ? 'No sign-up, no card.' : 'Email only, no card.') + ' Free forever.';
 const homeTitle = 'Free SSAT Practice Tests (Upper Level) on a Prometric-Style Screen | SSAT Genius';
 const homeGraph = [
   ORG,
@@ -159,11 +159,11 @@ const FREE_FAQ = [
 ];
 write('free-ssat-practice-test/index.html', page({
   slug: 'free-ssat-practice-test/',
-  title: 'Free SSAT Practice Test: 12 Full-Length Upper Level Tests | SSAT Genius',
-  desc: 'Take a free full-length Upper Level SSAT practice test online. 12 complete tests with real timing, scoring with estimated percentiles, and explanations. No card, no password.',
+  title: 'Free SSAT Practice Test: 5 Full-Length Upper Level Tests | SSAT Genius',
+  desc: 'Take a free full-length Upper Level SSAT practice test online. 5 complete tests with real timing, scoring with estimated percentiles, and explanations. No card, no password.',
   h1: 'Free SSAT practice tests',
-  lead: '12 full-length Upper Level tests, timed and scored like the real thing. Free, forever.',
-  answer: 'SSAT Genius has <b>12 free full-length Upper Level SSAT practice tests</b> online. Each is a complete test day with the real sections, timing and breaks, scored with the SSAT’s +1 / −¼ rule and reported as an estimated scaled score and percentile. ' + (GOOGLE ? 'You can start without signing up: no card, no trial.' : 'You only need an email: no card, no password, no trial.'),
+  lead: '5 full-length Upper Level tests, timed and scored like the real thing. Free, forever.',
+  answer: 'SSAT Genius has <b>5 free full-length Upper Level SSAT practice tests</b> online. Each is a complete test day with the real sections, timing and breaks, scored with the SSAT’s +1 / −¼ rule and reported as an estimated scaled score and percentile. ' + (GOOGLE ? 'You can start without signing up: no card, no trial.' : 'You only need an email: no card, no password, no trial.'),
   body: `
     <section id="q-whats-in"><h2>What is in each test</h2>
       <table class="day"><thead><tr><th>Section</th><th>Questions</th><th>Time</th></tr></thead><tbody>
@@ -175,7 +175,7 @@ write('free-ssat-practice-test/index.html', page({
         <tr><td>Experimental (unscored)</td><td>16</td><td>15 min</td></tr>
         <tr><th>Total</th><th>167</th><th>3 h 5 min, plus breaks</th></tr>
       </tbody></table>
-      <p>Across the 12 tests that is 600 maths questions, 480 reading questions, 720 synonyms and analogies, and 24 essay prompts.</p>
+      <p>Across the 5 tests that is 250 maths questions, 200 reading questions, 300 synonyms and analogies, and 10 essay prompts.</p>
     </section>
     <section id="q-after"><h2>What you get after each test</h2>
       <ul class="ticks">
@@ -187,7 +187,7 @@ write('free-ssat-practice-test/index.html', page({
     </section>
     <section id="q-compare"><h2>Free SSAT practice options compared</h2>
       <table class="day"><thead><tr><th></th><th>Free full-length tests</th><th>Computer test screen</th><th>Cost</th></tr></thead><tbody>
-        <tr><td><b>SSAT Genius</b></td><td>12 (Upper Level)</td><td>Prometric-style</td><td>Free</td></tr>
+        <tr><td><b>SSAT Genius</b></td><td>5 (Upper Level)</td><td>Prometric-style</td><td>Free</td></tr>
         <tr><td>Official SSAT mini practice test</td><td>None (30-question mini test)</td><td>Official</td><td>Free; full official tests are paid</td></tr>
         <tr><td>Most prep websites</td><td>Usually one sample test or short quizzes</td><td>Varies</td><td>Full sets usually paid</td></tr>
       </tbody></table>
@@ -212,10 +212,10 @@ const PRO_FAQ = [
 write('prometric-ssat-practice/index.html', page({
   slug: 'prometric-ssat-practice/',
   title: 'Prometric SSAT Practice: Free Computer-Based SSAT on a Test-Centre Screen | SSAT Genius',
-  desc: 'Practise the Prometric (computer-based) SSAT for free on a screen laid out like the test centre’s: section timer, flags, review grid, locked sections and real breaks. 12 full Upper Level tests.',
+  desc: 'Practise the Prometric (computer-based) SSAT for free on a screen laid out like the test centre’s: section timer, flags, review grid, locked sections and real breaks. 5 full Upper Level tests.',
   h1: 'Prometric SSAT practice',
   lead: 'Rehearse the computer-based SSAT on a screen laid out like the test centre’s, so nothing on test day feels new.',
-  answer: 'Yes, you can practise the Prometric SSAT interface for free. <b>SSAT Genius runs 12 full-length Upper Level tests on a Prometric-style screen</b>: question number and section timer at the top, clickable answers, Back, Next and flag buttons, a review grid, sections that lock when they end, and enforced breaks. It is unofficial practice, not affiliated with EMA or Prometric.',
+  answer: 'Yes, you can practise the Prometric SSAT interface for free. <b>SSAT Genius runs 5 full-length Upper Level tests on a Prometric-style screen</b>: question number and section timer at the top, clickable answers, Back, Next and flag buttons, a review grid, sections that lock when they end, and enforced breaks. It is unofficial practice, not affiliated with EMA or Prometric.',
   body: `
     <section id="q-what"><h2>What changes at a Prometric centre</h2>
       <ul class="ticks">
@@ -259,7 +259,7 @@ const nice = d => new Date(d + 'T12:00:00Z').toLocaleDateString('en-GB', { day: 
 const AUTHOR = { '@type': 'Person', name: 'Tanzim', jobTitle: 'Founder, SSAT Genius', url: SITE };
 // The two practice landing pages are listed in the blog under "Practice"
 const EXTRA = [
-  { href: 'free-ssat-practice-test/', cat: 'practice', title: 'Free SSAT practice tests: 12 full-length Upper Level tests', desc: 'What is in each free test, what the report shows, and how it compares with other free options.' },
+  { href: 'free-ssat-practice-test/', cat: 'practice', title: 'Free SSAT practice tests: 5 full-length Upper Level tests', desc: 'What is in each free test, what the report shows, and how it compares with other free options.' },
   { href: 'prometric-ssat-practice/', cat: 'practice', title: 'Prometric SSAT practice: the computer-based test screen', desc: 'What changes at a Prometric centre and how to rehearse the test-centre screen for free.' }
 ];
 const card = (p, up) => p.href
@@ -334,7 +334,7 @@ POSTS.forEach((p, i) => {
   </section>
   <p class="note src">Facts checked against the <i>SSAT Prep Guide</i> by Test Innovators (used with permission) and <a href="https://www.ssat.org">ssat.org</a>. Dates, fees and retake rules change each season, so confirm them on ssat.org before you register. Examples are our own. SSAT is a registered trademark of The Enrollment Management Association; SSAT Genius is unofficial practice and is not affiliated with EMA or Prometric.</p>
   </article>
-  <section class="a-cta"><h2>Try it on a full Upper Level test.</h2><p><a class="pbtn go" href="${up}#home">Start free</a> <span class="muted">12 tests on a Prometric-style screen. Free forever.</span></p></section>
+  <section class="a-cta"><h2>Try it on a full Upper Level test.</h2><p><a class="pbtn go" href="${up}#home">Start free</a> <span class="muted">5 full tests on a Prometric-style screen. Free forever.</span></p></section>
   <section class="related"><h2>Keep reading</h2><div class="bcards">${p.related.map(s => card(BY_SLUG[s], up)).join('')}</div></section>
   <nav class="pn">${prev ? `<a href="../${prev.slug}/">← ${esc(prev.title)}</a>` : '<span></span>'}${next ? `<a href="../${next.slug}/">${esc(next.title)} →</a>` : '<span></span>'}</nav>`));
 });
@@ -363,14 +363,14 @@ ${urls.map((u, i) => `  <url><loc>${SITE}${u}</loc><lastmod>${TODAY}</lastmod><p
 write('robots.txt', `User-agent: *\nAllow: /\n\nSitemap: ${SITE}sitemap.xml\n`);
 write('llms.txt', `# SSAT Genius
 
-> Free, unofficial Upper Level SSAT practice: 12 full-length practice tests on a Prometric-style computer-based test screen, with scoring, estimated percentiles and explanations. Free forever; ${GOOGLE ? 'no sign-up needed (a Google account is used only to save progress).' : 'sign-up needs only an email.'} Not affiliated with The Enrollment Management Association (EMA), the SSAT or Prometric.
+> Free, unofficial Upper Level SSAT practice: 5 full-length practice tests on a Prometric-style computer-based test screen, with scoring, estimated percentiles and explanations. Free forever; ${GOOGLE ? 'no sign-up needed (a Google account is used only to save progress).' : 'sign-up needs only an email.'} Not affiliated with The Enrollment Management Association (EMA), the SSAT or Prometric.
 
 Key facts:
-- 12 full-length Upper Level SSAT practice tests (167 questions, 3 h 5 min each, same sections, order, timing and breaks as the real test). Six carry harder maths.
+- 5 full-length Upper Level SSAT practice tests (same sections, order, timing and breaks as the real test; three include the unscored experimental section).
 - Runs on a screen laid out like the Prometric computer-based SSAT: section timer, Back/Next, flag, review grid, locked sections, enforced breaks.
 - Reports: estimated scaled score and percentile by grade, wrong answers with explanations, time analysis.
 - Maths by pattern: the 600 maths questions sorted into 68 patterns, practised until every form is right.
-- Vocabulary in groups: 560 words in 70 groups of eight, with mixed checkpoints and an estimated mastery level; 396 synonym questions.
+- Vocabulary in groups: 760 words in 95 groups of eight, with mixed checkpoints and an estimated mastery level; 396 synonym questions.
 - Mistakes list: every missed question returns two days later until it is right.
 - Also: single-section practice, an extra verbal section for each test, printable synonym worksheets, a guide to the SSAT.
 - Method follows published research on problem types (Peltier and Vannest, 2017, doi:10.3102/0034654317720163), mixed practice (Rohrer et al., 2020, doi:10.1037/edu0000367) and self-testing (Roediger and Karpicke, 2006, doi:10.1111/j.1467-9280.2006.01693.x). Those studies tested the methods, not SSAT Genius.

@@ -1,0 +1,3529 @@
+{
+ "id": "S1",
+ "title": "Test 2",
+ "date": "",
+ "full_sitting": true,
+ "maths_level": "real",
+ "source": "SSATB Official Guide",
+ "sections": [
+  {
+   "id": "S1-W",
+   "order": 1,
+   "kind": "writing",
+   "title": "Writing Sample",
+   "minutes": 25,
+   "scored": false,
+   "option_a": "Which three literary figures would you invite to dinner and why?",
+   "option_b": "The silence was overwhelming."
+  },
+  {
+   "id": "S1-B1",
+   "order": null,
+   "kind": "break",
+   "title": "Scheduled break",
+   "minutes": 10
+  },
+  {
+   "id": "S1-Q1",
+   "order": 2,
+   "kind": "quantitative",
+   "title": "Quantitative 1",
+   "minutes": 30,
+   "scored": true,
+   "questions": [
+    {
+     "id": "S1-Q1-1",
+     "number": 1,
+     "type": "maths",
+     "stem_html": "Jimmy plans to buy a beach ball for every one of his 13 staff members for their end-of-year party. There are three beach balls in each package. How many packages must he buy?",
+     "figure_html": null,
+     "figure_note": null,
+     "choices_html": [
+      "2",
+      "4",
+      "5",
+      "6",
+      "10"
+     ],
+     "answer": "C",
+     "solution_html": "13 ÷ 3 = 4 remainder 1. Four packages give only 12 balls, so he must round up to 5.",
+     "skill": "Arithmetic",
+     "area": "Numbers and operations",
+     "pattern": "H4",
+     "difficulty": 1,
+     "source": "SSATB Official Guide"
+    },
+    {
+     "id": "S1-Q1-2",
+     "number": 2,
+     "type": "maths",
+     "stem_html": "Estimate the total amount of rain that fell during 8 hours of Hurricane Irene, according to the table.",
+     "figure_html": "<div class=\"tt-cap\"><b>Hurricane Irene</b></div><table class=\"qt\"><tr><th>Hour</th><th>cm of rain</th></tr><tr><td>1</td><td>0.1</td></tr><tr><td>2</td><td>0.5</td></tr><tr><td>3</td><td>2.3</td></tr><tr><td>4</td><td>6.9</td></tr><tr><td>5</td><td>7.0</td></tr><tr><td>6</td><td>3.5</td></tr><tr><td>7</td><td>2.5</td></tr><tr><td>8</td><td>0.3</td></tr></table>",
+     "figure_note": null,
+     "choices_html": [
+      "7 cm",
+      "13 cm",
+      "14 cm",
+      "20 cm",
+      "24 cm"
+     ],
+     "answer": "E",
+     "solution_html": "0.1 + 0.5 + 2.3 + 6.9 + 7.0 + 3.5 + 2.5 + 0.3 = 23.1 cm, which is closest to 24 cm.",
+     "skill": "Estimation",
+     "area": "Numbers and operations",
+     "pattern": "A8",
+     "difficulty": 1,
+     "source": "SSATB Official Guide"
+    },
+    {
+     "id": "S1-Q1-3",
+     "number": 3,
+     "type": "maths",
+     "stem_html": "Which figure can be drawn without lifting the pencil or retracing?",
+     "figure_html": null,
+     "figure_note": null,
+     "choices_html": [
+      "<svg class=\"fig ch\" viewBox=\"0 0 64 44\" width=\"64\" height=\"44\" role=\"img\"><line class=\"s\" x1=\"2\" y1=\"12\" x2=\"56\" y2=\"12\"/><path class=\"s\" d=\"M14 6 C10 26 18 42 34 42 C50 42 58 26 54 6\"/></svg>",
+      "<svg class=\"fig ch\" viewBox=\"0 0 64 44\" width=\"64\" height=\"44\" role=\"img\"><path class=\"s\" d=\"M4 3L56 3L56 41L4 41\"/><line class=\"s\" x1=\"30\" y1=\"22\" x2=\"56\" y2=\"22\"/></svg>",
+      "<svg class=\"fig ch\" viewBox=\"0 0 64 44\" width=\"64\" height=\"44\" role=\"img\"><rect class=\"s\" x=\"4\" y=\"2\" width=\"52\" height=\"40\"/><line class=\"s\" x1=\"4\" y1=\"34\" x2=\"56\" y2=\"34\"/><path class=\"s\" d=\"M4 34L30 2L56 34\"/></svg>",
+      "<svg class=\"fig ch\" viewBox=\"0 0 64 44\" width=\"64\" height=\"44\" role=\"img\"><ellipse class=\"s\" cx=\"30\" cy=\"22\" rx=\"26\" ry=\"20\"/><line class=\"s\" x1=\"4\" y1=\"22\" x2=\"56\" y2=\"22\"/><line class=\"s\" x1=\"30\" y1=\"2\" x2=\"30\" y2=\"22\"/></svg>",
+      "<svg class=\"fig ch\" viewBox=\"0 0 64 44\" width=\"64\" height=\"44\" role=\"img\"><rect class=\"s\" x=\"4\" y=\"2\" width=\"52\" height=\"40\"/><line class=\"s\" x1=\"4\" y1=\"2\" x2=\"56\" y2=\"42\"/><line class=\"s\" x1=\"56\" y1=\"2\" x2=\"4\" y2=\"42\"/></svg>"
+     ],
+     "answer": "C",
+     "solution_html": "Count the points where an odd number of lines meet. A figure can be drawn in one stroke only if there are 0 or 2 such points. (A), (B), (D) and (E) each have 4. In (C) every point has an even number of lines, so it can be drawn in one go.",
+     "skill": "Visual and spatial reasoning",
+     "area": "Reasoning",
+     "pattern": "H8",
+     "difficulty": 2,
+     "source": "SSATB Official Guide"
+    },
+    {
+     "id": "S1-Q1-4",
+     "number": 4,
+     "type": "maths",
+     "stem_html": "Jennifer earns a base hourly rate of $8 per hour at her job. However, if she works more than 10 hours in a week, she earns $9 per hour for each hour she works after the first 10 hours. How much money does Jennifer earn if she works 16 hours in one week?",
+     "figure_html": null,
+     "figure_note": null,
+     "choices_html": [
+      "$128",
+      "$134",
+      "$135",
+      "$138",
+      "$144"
+     ],
+     "answer": "B",
+     "solution_html": "First 10 hours: 10 × $8 = $80. The other 6 hours: 6 × $9 = $54. Total $80 + $54 = $134.",
+     "skill": "Word problems into equations",
+     "area": "Algebra",
+     "pattern": "C5",
+     "difficulty": 1,
+     "source": "SSATB Official Guide"
+    },
+    {
+     "id": "S1-Q1-5",
+     "number": 5,
+     "type": "maths",
+     "stem_html": "Fred has <i>a</i> sticks more than Annie. Annie has 7 sticks. How many sticks does Fred have?",
+     "figure_html": null,
+     "figure_note": null,
+     "choices_html": [
+      "<i>a</i> − 7",
+      "7 + <i>a</i>",
+      "<span class=\"f\"><span><i>a</i></span><span>7</span></span>",
+      "7 − <i>a</i>",
+      "<span class=\"f\"><span>7</span><span><i>a</i></span></span>"
+     ],
+     "answer": "B",
+     "solution_html": "\"<i>a</i> more than 7\" means 7 + <i>a</i>.",
+     "skill": "Word problems into equations",
+     "area": "Algebra",
+     "pattern": "C5",
+     "difficulty": 1,
+     "source": "SSATB Official Guide"
+    },
+    {
+     "id": "S1-Q1-6",
+     "number": 6,
+     "type": "maths",
+     "stem_html": "A small cube has a side length of 2 inches. How many small cubes are needed to make a larger cube whose base has a perimeter of 32 inches?",
+     "figure_html": null,
+     "figure_note": null,
+     "choices_html": [
+      "8",
+      "16",
+      "32",
+      "64",
+      "192"
+     ],
+     "answer": "D",
+     "solution_html": "The base is a square with perimeter 32, so each side is 8 inches. That is 8 ÷ 2 = 4 small cubes along each edge, so 4 × 4 × 4 = 64 cubes.",
+     "skill": "Volume and surface area",
+     "area": "Geometry and measurement",
+     "pattern": "D7",
+     "difficulty": 2,
+     "source": "SSATB Official Guide"
+    },
+    {
+     "id": "S1-Q1-7",
+     "number": 7,
+     "type": "maths",
+     "stem_html": "Which of the following could be the value of <i>A</i> if <span class=\"f\"><span>1</span><span>5</span></span> + <i>A</i> &gt; 1?",
+     "figure_html": null,
+     "figure_note": null,
+     "choices_html": [
+      "<span class=\"f\"><span>1</span><span>5</span></span>",
+      "<span class=\"f\"><span>2</span><span>5</span></span>",
+      "<span class=\"f\"><span>2</span><span>3</span></span>",
+      "<span class=\"f\"><span>1</span><span>2</span></span>",
+      "<span class=\"f\"><span>9</span><span>10</span></span>"
+     ],
+     "answer": "E",
+     "solution_html": "<i>A</i> must be greater than 1 − <span class=\"f\"><span>1</span><span>5</span></span> = <span class=\"f\"><span>4</span><span>5</span></span> = 0.8. Only <span class=\"f\"><span>9</span><span>10</span></span> = 0.9 is bigger than 0.8.",
+     "skill": "Arithmetic",
+     "area": "Numbers and operations",
+     "pattern": "G2",
+     "difficulty": 1,
+     "source": "SSATB Official Guide"
+    },
+    {
+     "id": "S1-Q1-8",
+     "number": 8,
+     "type": "maths",
+     "stem_html": "<i>Questions 8–9 are based on the graph.</i><br>The fractional part of the number of biologists employed in education in year X was approximately",
+     "figure_html": "<svg class=\"fig \" viewBox=\"0 0 372 277\" width=\"372\" height=\"277\" role=\"img\"><text style=\"font-size:10px\" class=\"tt\" x=\"225\" y=\"12\" text-anchor=\"middle\">HOW SCIENTISTS AND ENGINEERS WERE EMPLOYED</text><text style=\"font-size:10px\" class=\"tt\" x=\"225\" y=\"25\" text-anchor=\"middle\">IN THE UNITED STATES IN YEAR X</text><text class=\"tt\" x=\"106\" y=\"58\" text-anchor=\"end\">Engineers</text><rect class=\"s\" x=\"112\" y=\"44\" width=\"170.2\" height=\"20\" style=\"fill:#333\"/><rect class=\"s\" x=\"282.2\" y=\"44\" width=\"11.5\" height=\"20\" style=\"fill:#999\"/><rect class=\"s\" x=\"293.7\" y=\"44\" width=\"48.3\" height=\"20\" style=\"fill:#e8e8e8\"/><text class=\"tt\" x=\"106\" y=\"87\" text-anchor=\"end\">Metallurgists</text><rect class=\"s\" x=\"112\" y=\"73\" width=\"204.7\" height=\"20\" style=\"fill:#333\"/><rect class=\"s\" x=\"316.7\" y=\"73\" width=\"6.8999999999999995\" height=\"20\" style=\"fill:#999\"/><rect class=\"s\" x=\"323.6\" y=\"73\" width=\"18.4\" height=\"20\" style=\"fill:#e8e8e8\"/><text class=\"tt\" x=\"106\" y=\"116\" text-anchor=\"end\">Chemists</text><rect class=\"s\" x=\"112\" y=\"102\" width=\"195.49999999999997\" height=\"20\" style=\"fill:#333\"/><rect class=\"s\" x=\"307.5\" y=\"102\" width=\"16.099999999999998\" height=\"20\" style=\"fill:#999\"/><rect class=\"s\" x=\"323.6\" y=\"102\" width=\"18.4\" height=\"20\" style=\"fill:#e8e8e8\"/><text class=\"tt\" x=\"106\" y=\"145\" text-anchor=\"end\">Physicists</text><rect class=\"s\" x=\"112\" y=\"131\" width=\"128.79999999999998\" height=\"20\" style=\"fill:#333\"/><rect class=\"s\" x=\"240.79999999999998\" y=\"131\" width=\"43.699999999999996\" height=\"20\" style=\"fill:#999\"/><rect class=\"s\" x=\"284.5\" y=\"131\" width=\"57.49999999999999\" height=\"20\" style=\"fill:#e8e8e8\"/><text class=\"tt\" x=\"106\" y=\"174\" text-anchor=\"end\">Mathematicians</text><rect class=\"s\" x=\"112\" y=\"160\" width=\"94.3\" height=\"20\" style=\"fill:#333\"/><rect class=\"s\" x=\"206.3\" y=\"160\" width=\"66.69999999999999\" height=\"20\" style=\"fill:#999\"/><rect class=\"s\" x=\"273.0\" y=\"160\" width=\"69.0\" height=\"20\" style=\"fill:#e8e8e8\"/><text class=\"tt\" x=\"106\" y=\"203\" text-anchor=\"end\">Biologists</text><rect class=\"s\" x=\"112\" y=\"189\" width=\"57.49999999999999\" height=\"20\" style=\"fill:#333\"/><rect class=\"s\" x=\"169.5\" y=\"189\" width=\"80.5\" height=\"20\" style=\"fill:#999\"/><rect class=\"s\" x=\"250.0\" y=\"189\" width=\"92.0\" height=\"20\" style=\"fill:#e8e8e8\"/><line class=\"s\" x1=\"112\" y1=\"213\" x2=\"342.0\" y2=\"213\"/><line class=\"s\" x1=\"112.0\" y1=\"38\" x2=\"112.0\" y2=\"42\"/><line class=\"s\" x1=\"112.0\" y1=\"213\" x2=\"112.0\" y2=\"218\"/><text class=\"tt\" x=\"112.0\" y=\"231\" text-anchor=\"middle\">0</text><line class=\"s\" x1=\"135.0\" y1=\"38\" x2=\"135.0\" y2=\"42\"/><line class=\"s\" x1=\"135.0\" y1=\"213\" x2=\"135.0\" y2=\"218\"/><text class=\"tt\" x=\"135.0\" y=\"231\" text-anchor=\"middle\">10</text><line class=\"s\" x1=\"158.0\" y1=\"38\" x2=\"158.0\" y2=\"42\"/><line class=\"s\" x1=\"158.0\" y1=\"213\" x2=\"158.0\" y2=\"218\"/><text class=\"tt\" x=\"158.0\" y=\"231\" text-anchor=\"middle\">20</text><line class=\"s\" x1=\"181.0\" y1=\"38\" x2=\"181.0\" y2=\"42\"/><line class=\"s\" x1=\"181.0\" y1=\"213\" x2=\"181.0\" y2=\"218\"/><text class=\"tt\" x=\"181.0\" y=\"231\" text-anchor=\"middle\">30</text><line class=\"s\" x1=\"204.0\" y1=\"38\" x2=\"204.0\" y2=\"42\"/><line class=\"s\" x1=\"204.0\" y1=\"213\" x2=\"204.0\" y2=\"218\"/><text class=\"tt\" x=\"204.0\" y=\"231\" text-anchor=\"middle\">40</text><line class=\"s\" x1=\"227.0\" y1=\"38\" x2=\"227.0\" y2=\"42\"/><line class=\"s\" x1=\"227.0\" y1=\"213\" x2=\"227.0\" y2=\"218\"/><text class=\"tt\" x=\"227.0\" y=\"231\" text-anchor=\"middle\">50</text><line class=\"s\" x1=\"250.0\" y1=\"38\" x2=\"250.0\" y2=\"42\"/><line class=\"s\" x1=\"250.0\" y1=\"213\" x2=\"250.0\" y2=\"218\"/><text class=\"tt\" x=\"250.0\" y=\"231\" text-anchor=\"middle\">60</text><line class=\"s\" x1=\"273.0\" y1=\"38\" x2=\"273.0\" y2=\"42\"/><line class=\"s\" x1=\"273.0\" y1=\"213\" x2=\"273.0\" y2=\"218\"/><text class=\"tt\" x=\"273.0\" y=\"231\" text-anchor=\"middle\">70</text><line class=\"s\" x1=\"296.0\" y1=\"38\" x2=\"296.0\" y2=\"42\"/><line class=\"s\" x1=\"296.0\" y1=\"213\" x2=\"296.0\" y2=\"218\"/><text class=\"tt\" x=\"296.0\" y=\"231\" text-anchor=\"middle\">80</text><line class=\"s\" x1=\"319.0\" y1=\"38\" x2=\"319.0\" y2=\"42\"/><line class=\"s\" x1=\"319.0\" y1=\"213\" x2=\"319.0\" y2=\"218\"/><text class=\"tt\" x=\"319.0\" y=\"231\" text-anchor=\"middle\">90</text><line class=\"s\" x1=\"342.0\" y1=\"38\" x2=\"342.0\" y2=\"42\"/><line class=\"s\" x1=\"342.0\" y1=\"213\" x2=\"342.0\" y2=\"218\"/><text class=\"tt\" x=\"342.0\" y=\"231\" text-anchor=\"middle\">100</text><text class=\"tt\" x=\"227.0\" y=\"245\" text-anchor=\"middle\">Percent</text><rect class=\"s\" x=\"60\" y=\"255\" width=\"14\" height=\"14\" style=\"fill:#333\"/><text class=\"tt\" x=\"80\" y=\"267\" text-anchor=\"start\">Industry</text><rect class=\"s\" x=\"165\" y=\"255\" width=\"14\" height=\"14\" style=\"fill:#999\"/><text class=\"tt\" x=\"185\" y=\"267\" text-anchor=\"start\">Education</text><rect class=\"s\" x=\"270\" y=\"255\" width=\"14\" height=\"14\" style=\"fill:#e8e8e8\"/><text class=\"tt\" x=\"290\" y=\"267\" text-anchor=\"start\">Government</text></svg>",
+     "figure_note": null,
+     "choices_html": [
+      "<span class=\"f\"><span>1</span><span>4</span></span>",
+      "<span class=\"f\"><span>7</span><span>20</span></span>",
+      "<span class=\"f\"><span>1</span><span>2</span></span>",
+      "<span class=\"f\"><span>3</span><span>5</span></span>",
+      "<span class=\"f\"><span>7</span><span>10</span></span>"
+     ],
+     "answer": "B",
+     "solution_html": "The Education part of the Biologists bar runs from about 25% to 60%, which is 35% = <span class=\"f\"><span>35</span><span>100</span></span> = <span class=\"f\"><span>7</span><span>20</span></span>.",
+     "skill": "Graphs and tables",
+     "area": "Data analysis",
+     "pattern": "E2",
+     "difficulty": 2,
+     "source": "SSATB Official Guide"
+    },
+    {
+     "id": "S1-Q1-9",
+     "number": 9,
+     "type": "maths",
+     "stem_html": "If the number of engineers in the United States in year X was 30,000, approximately what was the difference in the number of engineers in government and the number in education?",
+     "figure_html": "<svg class=\"fig \" viewBox=\"0 0 372 277\" width=\"372\" height=\"277\" role=\"img\"><text style=\"font-size:10px\" class=\"tt\" x=\"225\" y=\"12\" text-anchor=\"middle\">HOW SCIENTISTS AND ENGINEERS WERE EMPLOYED</text><text style=\"font-size:10px\" class=\"tt\" x=\"225\" y=\"25\" text-anchor=\"middle\">IN THE UNITED STATES IN YEAR X</text><text class=\"tt\" x=\"106\" y=\"58\" text-anchor=\"end\">Engineers</text><rect class=\"s\" x=\"112\" y=\"44\" width=\"170.2\" height=\"20\" style=\"fill:#333\"/><rect class=\"s\" x=\"282.2\" y=\"44\" width=\"11.5\" height=\"20\" style=\"fill:#999\"/><rect class=\"s\" x=\"293.7\" y=\"44\" width=\"48.3\" height=\"20\" style=\"fill:#e8e8e8\"/><text class=\"tt\" x=\"106\" y=\"87\" text-anchor=\"end\">Metallurgists</text><rect class=\"s\" x=\"112\" y=\"73\" width=\"204.7\" height=\"20\" style=\"fill:#333\"/><rect class=\"s\" x=\"316.7\" y=\"73\" width=\"6.8999999999999995\" height=\"20\" style=\"fill:#999\"/><rect class=\"s\" x=\"323.6\" y=\"73\" width=\"18.4\" height=\"20\" style=\"fill:#e8e8e8\"/><text class=\"tt\" x=\"106\" y=\"116\" text-anchor=\"end\">Chemists</text><rect class=\"s\" x=\"112\" y=\"102\" width=\"195.49999999999997\" height=\"20\" style=\"fill:#333\"/><rect class=\"s\" x=\"307.5\" y=\"102\" width=\"16.099999999999998\" height=\"20\" style=\"fill:#999\"/><rect class=\"s\" x=\"323.6\" y=\"102\" width=\"18.4\" height=\"20\" style=\"fill:#e8e8e8\"/><text class=\"tt\" x=\"106\" y=\"145\" text-anchor=\"end\">Physicists</text><rect class=\"s\" x=\"112\" y=\"131\" width=\"128.79999999999998\" height=\"20\" style=\"fill:#333\"/><rect class=\"s\" x=\"240.79999999999998\" y=\"131\" width=\"43.699999999999996\" height=\"20\" style=\"fill:#999\"/><rect class=\"s\" x=\"284.5\" y=\"131\" width=\"57.49999999999999\" height=\"20\" style=\"fill:#e8e8e8\"/><text class=\"tt\" x=\"106\" y=\"174\" text-anchor=\"end\">Mathematicians</text><rect class=\"s\" x=\"112\" y=\"160\" width=\"94.3\" height=\"20\" style=\"fill:#333\"/><rect class=\"s\" x=\"206.3\" y=\"160\" width=\"66.69999999999999\" height=\"20\" style=\"fill:#999\"/><rect class=\"s\" x=\"273.0\" y=\"160\" width=\"69.0\" height=\"20\" style=\"fill:#e8e8e8\"/><text class=\"tt\" x=\"106\" y=\"203\" text-anchor=\"end\">Biologists</text><rect class=\"s\" x=\"112\" y=\"189\" width=\"57.49999999999999\" height=\"20\" style=\"fill:#333\"/><rect class=\"s\" x=\"169.5\" y=\"189\" width=\"80.5\" height=\"20\" style=\"fill:#999\"/><rect class=\"s\" x=\"250.0\" y=\"189\" width=\"92.0\" height=\"20\" style=\"fill:#e8e8e8\"/><line class=\"s\" x1=\"112\" y1=\"213\" x2=\"342.0\" y2=\"213\"/><line class=\"s\" x1=\"112.0\" y1=\"38\" x2=\"112.0\" y2=\"42\"/><line class=\"s\" x1=\"112.0\" y1=\"213\" x2=\"112.0\" y2=\"218\"/><text class=\"tt\" x=\"112.0\" y=\"231\" text-anchor=\"middle\">0</text><line class=\"s\" x1=\"135.0\" y1=\"38\" x2=\"135.0\" y2=\"42\"/><line class=\"s\" x1=\"135.0\" y1=\"213\" x2=\"135.0\" y2=\"218\"/><text class=\"tt\" x=\"135.0\" y=\"231\" text-anchor=\"middle\">10</text><line class=\"s\" x1=\"158.0\" y1=\"38\" x2=\"158.0\" y2=\"42\"/><line class=\"s\" x1=\"158.0\" y1=\"213\" x2=\"158.0\" y2=\"218\"/><text class=\"tt\" x=\"158.0\" y=\"231\" text-anchor=\"middle\">20</text><line class=\"s\" x1=\"181.0\" y1=\"38\" x2=\"181.0\" y2=\"42\"/><line class=\"s\" x1=\"181.0\" y1=\"213\" x2=\"181.0\" y2=\"218\"/><text class=\"tt\" x=\"181.0\" y=\"231\" text-anchor=\"middle\">30</text><line class=\"s\" x1=\"204.0\" y1=\"38\" x2=\"204.0\" y2=\"42\"/><line class=\"s\" x1=\"204.0\" y1=\"213\" x2=\"204.0\" y2=\"218\"/><text class=\"tt\" x=\"204.0\" y=\"231\" text-anchor=\"middle\">40</text><line class=\"s\" x1=\"227.0\" y1=\"38\" x2=\"227.0\" y2=\"42\"/><line class=\"s\" x1=\"227.0\" y1=\"213\" x2=\"227.0\" y2=\"218\"/><text class=\"tt\" x=\"227.0\" y=\"231\" text-anchor=\"middle\">50</text><line class=\"s\" x1=\"250.0\" y1=\"38\" x2=\"250.0\" y2=\"42\"/><line class=\"s\" x1=\"250.0\" y1=\"213\" x2=\"250.0\" y2=\"218\"/><text class=\"tt\" x=\"250.0\" y=\"231\" text-anchor=\"middle\">60</text><line class=\"s\" x1=\"273.0\" y1=\"38\" x2=\"273.0\" y2=\"42\"/><line class=\"s\" x1=\"273.0\" y1=\"213\" x2=\"273.0\" y2=\"218\"/><text class=\"tt\" x=\"273.0\" y=\"231\" text-anchor=\"middle\">70</text><line class=\"s\" x1=\"296.0\" y1=\"38\" x2=\"296.0\" y2=\"42\"/><line class=\"s\" x1=\"296.0\" y1=\"213\" x2=\"296.0\" y2=\"218\"/><text class=\"tt\" x=\"296.0\" y=\"231\" text-anchor=\"middle\">80</text><line class=\"s\" x1=\"319.0\" y1=\"38\" x2=\"319.0\" y2=\"42\"/><line class=\"s\" x1=\"319.0\" y1=\"213\" x2=\"319.0\" y2=\"218\"/><text class=\"tt\" x=\"319.0\" y=\"231\" text-anchor=\"middle\">90</text><line class=\"s\" x1=\"342.0\" y1=\"38\" x2=\"342.0\" y2=\"42\"/><line class=\"s\" x1=\"342.0\" y1=\"213\" x2=\"342.0\" y2=\"218\"/><text class=\"tt\" x=\"342.0\" y=\"231\" text-anchor=\"middle\">100</text><text class=\"tt\" x=\"227.0\" y=\"245\" text-anchor=\"middle\">Percent</text><rect class=\"s\" x=\"60\" y=\"255\" width=\"14\" height=\"14\" style=\"fill:#333\"/><text class=\"tt\" x=\"80\" y=\"267\" text-anchor=\"start\">Industry</text><rect class=\"s\" x=\"165\" y=\"255\" width=\"14\" height=\"14\" style=\"fill:#999\"/><text class=\"tt\" x=\"185\" y=\"267\" text-anchor=\"start\">Education</text><rect class=\"s\" x=\"270\" y=\"255\" width=\"14\" height=\"14\" style=\"fill:#e8e8e8\"/><text class=\"tt\" x=\"290\" y=\"267\" text-anchor=\"start\">Government</text></svg>",
+     "figure_note": null,
+     "choices_html": [
+      "5,000",
+      "6,000",
+      "7,000",
+      "15,000",
+      "22,500"
+     ],
+     "answer": "A",
+     "solution_html": "For engineers, Government is about 100 − 79 = 21% and Education about 79 − 74 = 5%. The difference is about 16% of 30,000 = 4,800, closest to 5,000.",
+     "skill": "Graphs and tables",
+     "area": "Data analysis",
+     "pattern": "E2",
+     "difficulty": 3,
+     "source": "SSATB Official Guide"
+    },
+    {
+     "id": "S1-Q1-10",
+     "number": 10,
+     "type": "maths",
+     "stem_html": "Heather is collecting dimes. She saves one dime on the first day, two dimes on the second day, and three dimes on the third day. If this pattern continues, how much money will Heather have saved at the end of 30 days?",
+     "figure_html": null,
+     "figure_note": null,
+     "choices_html": [
+      "$45.50",
+      "$46.00",
+      "$46.10",
+      "$46.50",
+      "$47.50"
+     ],
+     "answer": "D",
+     "solution_html": "1 + 2 + … + 30 = 30 × 31 ÷ 2 = 465 dimes. 465 × $0.10 = $46.50.",
+     "skill": "Number sense and number theory",
+     "area": "Numbers and operations",
+     "pattern": "A1",
+     "difficulty": 3,
+     "source": "SSATB Official Guide"
+    },
+    {
+     "id": "S1-Q1-11",
+     "number": 11,
+     "type": "maths",
+     "stem_html": "When <i>A</i> + <i>B</i> = 13 and 2<i>D</i> + <i>B</i> = 13, what is the value of <i>D</i>?",
+     "figure_html": null,
+     "figure_note": null,
+     "choices_html": [
+      "13",
+      "5",
+      "−5",
+      "−7",
+      "It cannot be determined from the information given."
+     ],
+     "answer": "E",
+     "solution_html": "There are three unknowns and only two equations. Subtracting gives <i>A</i> = 2<i>D</i>, but nothing fixes <i>D</i> itself. For example <i>D</i> = 1, <i>B</i> = 11 and <i>D</i> = 2, <i>B</i> = 9 both work.",
+     "skill": "Logic puzzles",
+     "area": "Reasoning",
+     "pattern": "H5",
+     "difficulty": 2,
+     "source": "SSATB Official Guide"
+    },
+    {
+     "id": "S1-Q1-12",
+     "number": 12,
+     "type": "maths",
+     "stem_html": "In the figure, segment <i>PQ</i> is 45 centimeters long. How long is segment <i>RQ</i>?",
+     "figure_html": "<svg class=\"fig \" viewBox=\"0 0 250 58\" width=\"250\" height=\"58\" role=\"img\"><text class=\"t\" x=\"10\" y=\"13\" text-anchor=\"middle\"><tspan font-style=\"italic\">P</tspan></text><text class=\"t\" x=\"105\" y=\"13\" text-anchor=\"middle\"><tspan font-style=\"italic\">R</tspan></text><text class=\"t\" x=\"238\" y=\"13\" text-anchor=\"middle\"><tspan font-style=\"italic\">Q</tspan></text><line class=\"s\" x1=\"10\" y1=\"24\" x2=\"238\" y2=\"24\"/><line class=\"s\" x1=\"10\" y1=\"18\" x2=\"10\" y2=\"30\"/><line class=\"s\" x1=\"105\" y1=\"18\" x2=\"105\" y2=\"30\"/><line class=\"s\" x1=\"238\" y1=\"18\" x2=\"238\" y2=\"30\"/><line class=\"h\" x1=\"10\" y1=\"44\" x2=\"44\" y2=\"44\"/><line class=\"h\" x1=\"72\" y1=\"44\" x2=\"105\" y2=\"44\"/><line class=\"h\" x1=\"105\" y1=\"44\" x2=\"152\" y2=\"44\"/><line class=\"h\" x1=\"186\" y1=\"44\" x2=\"238\" y2=\"44\"/><text class=\"t\" x=\"58\" y=\"49\" text-anchor=\"middle\">2<tspan font-style=\"italic\">N</tspan></text><text class=\"t\" x=\"169\" y=\"49\" text-anchor=\"middle\">3<tspan font-style=\"italic\">N</tspan></text><path class=\"h\" d=\"M16 40L10 44L16 48\"/><path class=\"h\" d=\"M99 40L105 44L99 48\"/><path class=\"h\" d=\"M111 40L105 44L111 48\"/><path class=\"h\" d=\"M232 40L238 44L232 48\"/></svg>",
+     "figure_note": null,
+     "choices_html": [
+      "15 cm",
+      "18 cm",
+      "24 cm",
+      "27 cm",
+      "30 cm"
+     ],
+     "answer": "D",
+     "solution_html": "2<i>N</i> + 3<i>N</i> = 5<i>N</i> = 45, so <i>N</i> = 9 and <i>RQ</i> = 3 × 9 = 27 cm.",
+     "skill": "Number sense and number theory",
+     "area": "Geometry and measurement",
+     "pattern": "H7",
+     "difficulty": 2,
+     "source": "SSATB Official Guide"
+    },
+    {
+     "id": "S1-Q1-13",
+     "number": 13,
+     "type": "maths",
+     "stem_html": "<div><span class=\"f\"><span>87,412</span><span>3,024</span></span> =</div>The result of the above calculation is closest to which of the following?",
+     "figure_html": null,
+     "figure_note": null,
+     "choices_html": [
+      "30",
+      "2,900",
+      "30,000",
+      "85,000",
+      "90,000"
+     ],
+     "answer": "A",
+     "solution_html": "87,412 ÷ 3,024 ≈ 87,000 ÷ 3,000 = 29, closest to 30.",
+     "skill": "Estimation",
+     "area": "Numbers and operations",
+     "pattern": "A8",
+     "difficulty": 1,
+     "source": "SSATB Official Guide"
+    },
+    {
+     "id": "S1-Q1-14",
+     "number": 14,
+     "type": "maths",
+     "stem_html": "The mass required to trigger a mouse trap is 157g. What is the largest mass of cheese a 4 oz. mouse could carry and not set off the trap? (1 oz. = 28g)",
+     "figure_html": null,
+     "figure_note": null,
+     "choices_html": [
+      "28g",
+      "44g",
+      "45g",
+      "56g",
+      "112g"
+     ],
+     "answer": "B",
+     "solution_html": "The mouse weighs 4 × 28 = 112g. Together they must stay under 157g, so the cheese must be less than 157 − 112 = 45g. Of the choices, 44g is the largest that works.",
+     "skill": "Converting units",
+     "area": "Geometry and measurement",
+     "pattern": "F1",
+     "difficulty": 2,
+     "source": "SSATB Official Guide"
+    },
+    {
+     "id": "S1-Q1-15",
+     "number": 15,
+     "type": "maths",
+     "stem_html": "<sup>4</sup>√<span class=\"o\"><i>a</i><sup>9</sup></span> =",
+     "figure_html": null,
+     "figure_note": null,
+     "choices_html": [
+      "36<i>a</i>",
+      "<i>a</i><sup>3</sup>",
+      "<i>a</i><sup>5</sup>",
+      "<i>a</i><sup>36</sup>",
+      "(<i>a</i><sup>2</sup>) <sup>4</sup>√<span class=\"o\"><i>a</i></span>"
+     ],
+     "answer": "E",
+     "solution_html": "<i>a</i><sup>9</sup> = <i>a</i><sup>8</sup> · <i>a</i> and <i>a</i><sup>8</sup> = (<i>a</i><sup>2</sup>)<sup>4</sup>, so the fourth root is <i>a</i><sup>2</sup> times the fourth root of <i>a</i>.",
+     "skill": "Radicals",
+     "area": "Algebra",
+     "pattern": "G7",
+     "difficulty": 3,
+     "source": "SSATB Official Guide"
+    },
+    {
+     "id": "S1-Q1-16",
+     "number": 16,
+     "type": "maths",
+     "stem_html": "If 30% of a number is 150, then 70% of that same number is",
+     "figure_html": null,
+     "figure_note": null,
+     "choices_html": [
+      "70",
+      "100",
+      "190",
+      "350",
+      "2100"
+     ],
+     "answer": "D",
+     "solution_html": "10% of the number is 150 ÷ 3 = 50, so 70% is 7 × 50 = 350.",
+     "skill": "Rates, ratios and percentages",
+     "area": "Numbers and operations",
+     "pattern": "B2",
+     "difficulty": 1,
+     "source": "SSATB Official Guide"
+    },
+    {
+     "id": "S1-Q1-17",
+     "number": 17,
+     "type": "maths",
+     "stem_html": "If the points (4, 2) and (−1, <i>k</i>) are on a line that is perpendicular to the line <i>y</i> = 2<i>x</i> + 1, what is the value of <i>k</i>?",
+     "figure_html": null,
+     "figure_note": null,
+     "choices_html": [
+      "−<span class=\"f\"><span>1</span><span>2</span></span>",
+      "−<span class=\"f\"><span>7</span><span>2</span></span>",
+      "<span class=\"f\"><span>9</span><span>2</span></span>",
+      "<span class=\"f\"><span>7</span><span>2</span></span>",
+      "12"
+     ],
+     "answer": "C",
+     "solution_html": "A perpendicular line has slope −<span class=\"f\"><span>1</span><span>2</span></span>. Going from <i>x</i> = 4 to <i>x</i> = −1 is a run of −5, so the rise is −<span class=\"f\"><span>1</span><span>2</span></span> × (−5) = <span class=\"f\"><span>5</span><span>2</span></span>. <i>k</i> = 2 + <span class=\"f\"><span>5</span><span>2</span></span> = <span class=\"f\"><span>9</span><span>2</span></span>.",
+     "skill": "Slope and lines",
+     "area": "Algebra",
+     "pattern": "G8",
+     "difficulty": 3,
+     "source": "SSATB Official Guide"
+    },
+    {
+     "id": "S1-Q1-18",
+     "number": 18,
+     "type": "maths",
+     "stem_html": "The figure shows an L-shaped triple. Which game board can be completely covered by placing L-shaped triples on the board without overlapping?",
+     "figure_html": "<svg class=\"fig \" viewBox=\"0 0 36 36\" width=\"36\" height=\"36\" role=\"img\"><rect class=\"s\" x=\"1\" y=\"1\" width=\"16\" height=\"16\"/><rect class=\"s\" x=\"17\" y=\"1\" width=\"16\" height=\"16\"/><rect class=\"s\" x=\"1\" y=\"17\" width=\"16\" height=\"16\"/></svg>",
+     "figure_note": null,
+     "choices_html": [
+      "<svg class=\"fig ch\" viewBox=\"0 0 50 50\" width=\"50\" height=\"50\" role=\"img\"><rect class=\"s\" x=\"1\" y=\"1\" width=\"48\" height=\"48\"/><line class=\"h\" x1=\"17\" y1=\"1\" x2=\"17\" y2=\"49\"/><line class=\"h\" x1=\"33\" y1=\"1\" x2=\"33\" y2=\"49\"/><line class=\"h\" x1=\"1\" y1=\"17\" x2=\"49\" y2=\"17\"/><line class=\"h\" x1=\"1\" y1=\"33\" x2=\"49\" y2=\"33\"/></svg>",
+      "<svg class=\"fig ch\" viewBox=\"0 0 66 50\" width=\"66\" height=\"50\" role=\"img\"><rect class=\"s\" x=\"1\" y=\"1\" width=\"64\" height=\"48\"/><line class=\"h\" x1=\"17\" y1=\"1\" x2=\"17\" y2=\"49\"/><line class=\"h\" x1=\"33\" y1=\"1\" x2=\"33\" y2=\"49\"/><line class=\"h\" x1=\"49\" y1=\"1\" x2=\"49\" y2=\"49\"/><line class=\"h\" x1=\"1\" y1=\"17\" x2=\"65\" y2=\"17\"/><line class=\"h\" x1=\"1\" y1=\"33\" x2=\"65\" y2=\"33\"/></svg>",
+      "<svg class=\"fig ch\" viewBox=\"0 0 82 50\" width=\"82\" height=\"50\" role=\"img\"><rect class=\"s\" x=\"1\" y=\"1\" width=\"80\" height=\"48\"/><line class=\"h\" x1=\"17\" y1=\"1\" x2=\"17\" y2=\"49\"/><line class=\"h\" x1=\"33\" y1=\"1\" x2=\"33\" y2=\"49\"/><line class=\"h\" x1=\"49\" y1=\"1\" x2=\"49\" y2=\"49\"/><line class=\"h\" x1=\"65\" y1=\"1\" x2=\"65\" y2=\"49\"/><line class=\"h\" x1=\"1\" y1=\"17\" x2=\"81\" y2=\"17\"/><line class=\"h\" x1=\"1\" y1=\"33\" x2=\"81\" y2=\"33\"/></svg>",
+      "<svg class=\"fig ch\" viewBox=\"0 0 66 34\" width=\"66\" height=\"34\" role=\"img\"><rect class=\"s\" x=\"1\" y=\"1\" width=\"64\" height=\"32\"/><line class=\"h\" x1=\"17\" y1=\"1\" x2=\"17\" y2=\"33\"/><line class=\"h\" x1=\"33\" y1=\"1\" x2=\"33\" y2=\"33\"/><line class=\"h\" x1=\"49\" y1=\"1\" x2=\"49\" y2=\"33\"/><line class=\"h\" x1=\"1\" y1=\"17\" x2=\"65\" y2=\"17\"/></svg>",
+      "<svg class=\"fig ch\" viewBox=\"0 0 66 66\" width=\"66\" height=\"66\" role=\"img\"><rect class=\"s\" x=\"1\" y=\"1\" width=\"64\" height=\"64\"/><line class=\"h\" x1=\"17\" y1=\"1\" x2=\"17\" y2=\"65\"/><line class=\"h\" x1=\"33\" y1=\"1\" x2=\"33\" y2=\"65\"/><line class=\"h\" x1=\"49\" y1=\"1\" x2=\"49\" y2=\"65\"/><line class=\"h\" x1=\"1\" y1=\"17\" x2=\"65\" y2=\"17\"/><line class=\"h\" x1=\"1\" y1=\"33\" x2=\"65\" y2=\"33\"/><line class=\"h\" x1=\"1\" y1=\"49\" x2=\"65\" y2=\"49\"/></svg>"
+     ],
+     "answer": "B",
+     "solution_html": "Each piece covers 3 squares, so the board needs a multiple of 3 squares: that rules out 4 × 2 = 8 and 4 × 4 = 16. A 3 × 3 board and a 3 × 5 board can't be covered (try it: a corner piece always leaves a gap). A 3 × 4 board splits into two 3 × 2 blocks, and each 3 × 2 block is two L-pieces, so (B) works.",
+     "skill": "Visual and spatial reasoning",
+     "area": "Reasoning",
+     "pattern": "G14",
+     "difficulty": 3,
+     "source": "SSATB Official Guide"
+    },
+    {
+     "id": "S1-Q1-19",
+     "number": 19,
+     "type": "maths",
+     "stem_html": "A circle, a square, and an equilateral triangle all have the same perimeter. Which of the following lists the shapes in increasing order of area?",
+     "figure_html": null,
+     "figure_note": null,
+     "choices_html": [
+      "circle, square, triangle",
+      "circle, triangle, square",
+      "triangle, circle, square",
+      "square, triangle, circle",
+      "triangle, square, circle"
+     ],
+     "answer": "E",
+     "solution_html": "Take perimeter 12. Triangle: side 4, area ≈ 6.9. Square: side 3, area 9. Circle: r = 12 ÷ 2π ≈ 1.91, area ≈ 11.5. For a fixed perimeter, the rounder the shape, the more area it holds.",
+     "skill": "Area",
+     "area": "Geometry and measurement",
+     "pattern": "D4",
+     "difficulty": 3,
+     "source": "SSATB Official Guide"
+    },
+    {
+     "id": "S1-Q1-20",
+     "number": 20,
+     "type": "maths",
+     "stem_html": "A parking lot owner sold 20% of the area of his lot to his neighbor. Later that year he sold 20% of the remainder of his lot to another neighbor. What percent of his original parking area does he now have?",
+     "figure_html": null,
+     "figure_note": null,
+     "choices_html": [
+      "16%",
+      "40%",
+      "60%",
+      "64%",
+      "80%"
+     ],
+     "answer": "D",
+     "solution_html": "Each sale keeps 80%: 0.8 × 0.8 = 0.64, so he keeps 64%. (It is not 60%: the second 20% is of a smaller amount.)",
+     "skill": "Rates, ratios and percentages",
+     "area": "Numbers and operations",
+     "pattern": "B1",
+     "difficulty": 2,
+     "source": "SSATB Official Guide"
+    },
+    {
+     "id": "S1-Q1-21",
+     "number": 21,
+     "type": "maths",
+     "stem_html": "If the dots in the figure shown are connected by starting at 1 and then going to 2, it will be necessary to retrace a line or lift the pencil to draw which figure?",
+     "figure_html": "<svg class=\"fig \" viewBox=\"0 0 110 112\" width=\"110\" height=\"112\" role=\"img\"><rect class=\"s\" x=\"1\" y=\"1\" width=\"106\" height=\"108\"/><circle class=\"dot\" cx=\"28\" cy=\"24\" r=\"2.5\"/><circle class=\"dot\" cx=\"62\" cy=\"24\" r=\"2.5\"/><text class=\"t\" x=\"70\" y=\"18\" text-anchor=\"middle\">1</text><circle class=\"dot\" cx=\"46\" cy=\"88\" r=\"2.5\"/><text class=\"t\" x=\"36\" y=\"94\" text-anchor=\"middle\">2</text><circle class=\"dot\" cx=\"80\" cy=\"88\" r=\"2.5\"/></svg>",
+     "figure_note": null,
+     "choices_html": [
+      "<svg class=\"fig ch\" viewBox=\"0 0 62 68\" width=\"62\" height=\"68\" role=\"img\"><line class=\"s\" x1=\"6\" y1=\"4\" x2=\"22\" y2=\"64\"/><line class=\"s\" x1=\"22\" y1=\"64\" x2=\"40\" y2=\"4\"/><line class=\"s\" x1=\"6\" y1=\"4\" x2=\"56\" y2=\"62\"/></svg>",
+      "<svg class=\"fig ch\" viewBox=\"0 0 62 68\" width=\"62\" height=\"68\" role=\"img\"><line class=\"s\" x1=\"40\" y1=\"4\" x2=\"22\" y2=\"64\"/><line class=\"s\" x1=\"22\" y1=\"64\" x2=\"56\" y2=\"62\"/><line class=\"s\" x1=\"56\" y1=\"62\" x2=\"6\" y2=\"4\"/></svg>",
+      "<svg class=\"fig ch\" viewBox=\"0 0 62 68\" width=\"62\" height=\"68\" role=\"img\"><line class=\"s\" x1=\"6\" y1=\"4\" x2=\"40\" y2=\"4\"/><line class=\"s\" x1=\"40\" y1=\"4\" x2=\"56\" y2=\"62\"/><line class=\"s\" x1=\"56\" y1=\"62\" x2=\"22\" y2=\"64\"/><line class=\"s\" x1=\"22\" y1=\"64\" x2=\"40\" y2=\"4\"/></svg>",
+      "<svg class=\"fig ch\" viewBox=\"0 0 62 68\" width=\"62\" height=\"68\" role=\"img\"><line class=\"s\" x1=\"6\" y1=\"4\" x2=\"56\" y2=\"62\"/><line class=\"s\" x1=\"40\" y1=\"4\" x2=\"56\" y2=\"62\"/><line class=\"s\" x1=\"40\" y1=\"4\" x2=\"22\" y2=\"64\"/></svg>",
+      "<svg class=\"fig ch\" viewBox=\"0 0 62 68\" width=\"62\" height=\"68\" role=\"img\"><line class=\"s\" x1=\"6\" y1=\"4\" x2=\"22\" y2=\"64\"/><line class=\"s\" x1=\"22\" y1=\"64\" x2=\"40\" y2=\"4\"/><line class=\"s\" x1=\"40\" y1=\"4\" x2=\"56\" y2=\"62\"/><line class=\"s\" x1=\"56\" y1=\"62\" x2=\"6\" y2=\"4\"/></svg>"
+     ],
+     "answer": "D",
+     "solution_html": "In (D) the lines are top-left to bottom-right, bottom-right to 1, and 1 to 2. The two loose ends are top-left and 2, so a single stroke must start at one of them. Starting at 1 means lifting the pencil. Every other figure can start 1 → 2 and carry on.",
+     "skill": "Visual and spatial reasoning",
+     "area": "Reasoning",
+     "pattern": "H8",
+     "difficulty": 3,
+     "source": "SSATB Official Guide"
+    },
+    {
+     "id": "S1-Q1-22",
+     "number": 22,
+     "type": "maths",
+     "stem_html": "If 60 percent of <i>t</i> is 8, what is 30 percent of 2<i>t</i>?",
+     "figure_html": null,
+     "figure_note": null,
+     "choices_html": [
+      "2",
+      "4",
+      "8",
+      "16",
+      "24"
+     ],
+     "answer": "C",
+     "solution_html": "30% of 2<i>t</i> is 0.3 × 2<i>t</i> = 0.6<i>t</i>, which is exactly 60% of <i>t</i> = 8.",
+     "skill": "Linear equations and systems",
+     "area": "Algebra",
+     "pattern": "C1",
+     "difficulty": 2,
+     "source": "SSATB Official Guide"
+    },
+    {
+     "id": "S1-Q1-23",
+     "number": 23,
+     "type": "maths",
+     "stem_html": "Let <i>x</i> be an integer such that 1 &lt; <i>x</i> &lt; 12. What is the probability that <i>x</i> is divisible by 3 but NOT divisible by 2?",
+     "figure_html": null,
+     "figure_note": null,
+     "choices_html": [
+      "<span class=\"f\"><span>1</span><span>6</span></span>",
+      "<span class=\"f\"><span>1</span><span>5</span></span>",
+      "<span class=\"f\"><span>3</span><span>10</span></span>",
+      "<span class=\"f\"><span>1</span><span>3</span></span>",
+      "<span class=\"f\"><span>7</span><span>10</span></span>"
+     ],
+     "answer": "B",
+     "solution_html": "<i>x</i> can be 2 to 11: 10 numbers. Divisible by 3: 3, 6, 9. Drop the even 6, leaving 3 and 9. Probability = <span class=\"f\"><span>2</span><span>10</span></span> = <span class=\"f\"><span>1</span><span>5</span></span>.",
+     "skill": "Probability",
+     "area": "Data analysis",
+     "pattern": "E5",
+     "difficulty": 3,
+     "source": "SSATB Official Guide"
+    },
+    {
+     "id": "S1-Q1-24",
+     "number": 24,
+     "type": "maths",
+     "stem_html": "If the average of five consecutive whole numbers is 18, what is the smallest number?",
+     "figure_html": null,
+     "figure_note": null,
+     "choices_html": [
+      "8",
+      "12",
+      "16",
+      "17",
+      "18"
+     ],
+     "answer": "C",
+     "solution_html": "For consecutive numbers the average is the middle one: 16, 17, 18, 19, 20. The smallest is 16.",
+     "skill": "Number sense and number theory",
+     "area": "Numbers and operations",
+     "pattern": "A1",
+     "difficulty": 1,
+     "source": "SSATB Official Guide"
+    },
+    {
+     "id": "S1-Q1-25",
+     "number": 25,
+     "type": "maths",
+     "stem_html": "A movie theater has an average of 400 customers per day. To increase business, the owner plans to reduce the regular price from $8.00 to $6.00 before 6 p.m. each day. If 100 people pay $8.00, how many people must pay $6.00 if daily sales are to remain the same as before the $6.00 price reduction plan?",
+     "figure_html": null,
+     "figure_note": null,
+     "choices_html": [
+      "360",
+      "400",
+      "420",
+      "480",
+      "500"
+     ],
+     "answer": "B",
+     "solution_html": "Sales now: 400 × $8 = $3,200. 100 people at $8 bring $800, leaving $2,400 to come from $6 tickets: 2,400 ÷ 6 = 400 people.",
+     "skill": "Word problems into equations",
+     "area": "Algebra",
+     "pattern": "C5",
+     "difficulty": 3,
+     "source": "SSATB Official Guide"
+    }
+   ]
+  },
+  {
+   "id": "S1-R",
+   "order": 3,
+   "kind": "reading",
+   "title": "Reading",
+   "minutes": 40,
+   "scored": true,
+   "passages": [
+    {
+     "id": "S1-R-P1",
+     "genre": "Literary fiction",
+     "credit": "From “A Painful Case” in Dubliners by James Joyce, 1914",
+     "is_poem": false,
+     "lines": [
+      {
+       "number": 1,
+       "text": "Mr. Duffy lived in Chapelizod because he wished to live as far as possible from",
+       "indent": true
+      },
+      {
+       "number": 2,
+       "text": "the city of which he was a citizen and because he found all other suburbs of Dublin",
+       "indent": false
+      },
+      {
+       "number": 3,
+       "text": "mean, modern, and pretentious. He had been for many years cashier of a private bank",
+       "indent": false
+      },
+      {
+       "number": 4,
+       "text": "in Baggot Street. Every morning he came in from Chapelizod by streetcar. At midday",
+       "indent": false
+      },
+      {
+       "number": 5,
+       "text": "he went to Dan Burke’s and took his lunch— a bottle of lager beer and a small trayful",
+       "indent": false
+      },
+      {
+       "number": 6,
+       "text": "of arrowroot biscuits. At four o’clock he was set free. He dined in an eating house on",
+       "indent": false
+      },
+      {
+       "number": 7,
+       "text": "George’s Street where he felt himself safe from the society of Dublin’s gilded youth",
+       "indent": false
+      },
+      {
+       "number": 8,
+       "text": "and where there was a certain plain honesty in the bill of fare. His evenings were spent",
+       "indent": false
+      },
+      {
+       "number": 9,
+       "text": "either before his landlady’s piano or roaming about the outskirts of the city. His liking",
+       "indent": false
+      },
+      {
+       "number": 10,
+       "text": "for Mozart’s music brought him sometimes to an opera or a concert. These were the",
+       "indent": false
+      },
+      {
+       "number": 11,
+       "text": "only dissipations of his life.",
+       "indent": false
+      }
+     ],
+     "questions": [
+      {
+       "id": "S1-R-1",
+       "number": 1,
+       "type": "reading",
+       "stem_html": "The author’s primary purpose in the passage is to",
+       "choices_html": [
+        "resolve a plot",
+        "create suspense",
+        "describe city life",
+        "describe a scene",
+        "describe a character"
+       ],
+       "answer": "E",
+       "solution_html": "Every sentence tells us about Mr. Duffy’s habits: where he lives, works, eats and spends his evenings. Nothing happens, so it is a character sketch.",
+       "skill": "Author's purpose and tone"
+      },
+      {
+       "id": "S1-R-2",
+       "number": 2,
+       "type": "reading",
+       "stem_html": "Why did Mr. Duffy prefer Chapelizod to the other suburbs of Dublin?",
+       "choices_html": [
+        "It was closer to Dan Burke’s.",
+        "It offered modern conveniences.",
+        "It was where his business was located.",
+        "It was a place where he was not known.",
+        "It was unpretentious and remote from Dublin."
+       ],
+       "answer": "E",
+       "solution_html": "Lines 1–3: he wanted to live far from the city and found the other suburbs “mean, modern, and pretentious.”",
+       "skill": "Details"
+      },
+      {
+       "id": "S1-R-3",
+       "number": 3,
+       "type": "reading",
+       "stem_html": "Mr. Duffy’s chief diversion apparently was",
+       "choices_html": [
+        "work",
+        "music",
+        "travel",
+        "the theater",
+        "good company"
+       ],
+       "answer": "B",
+       "solution_html": "Lines 9–10: his liking for Mozart’s music took him to operas and concerts, the “only dissipations of his life.”",
+       "skill": "Details"
+      },
+      {
+       "id": "S1-R-4",
+       "number": 4,
+       "type": "reading",
+       "stem_html": "As he is described in the passage, Mr. Duffy appears to be",
+       "choices_html": [
+        "cruel",
+        "degenerate",
+        "a creature of habit",
+        "a remorseful person",
+        "a man of many interests"
+       ],
+       "answer": "C",
+       "solution_html": "He does the same things at the same times every day (streetcar, lunch at Dan Burke’s, dinner on George’s Street).",
+       "skill": "Inference"
+      }
+     ]
+    },
+    {
+     "id": "S1-R-P2",
+     "genre": "Social studies",
+     "credit": "SSATB Official Guide to the Upper Level SSAT",
+     "is_poem": false,
+     "lines": [
+      {
+       "number": 1,
+       "text": "Louis XVI was modest, sincere, and mediocre; he had small capacity for",
+       "indent": true
+      },
+      {
+       "number": 2,
+       "text": "government. He had small, saucer-shaped blue eyes and a very small head, which he",
+       "indent": false
+      },
+      {
+       "number": 3,
+       "text": "finally lost on the guillotine. Americans have always adored Louis XVI as a democratic,",
+       "indent": false
+      },
+      {
+       "number": 4,
+       "text": "great-hearted monarch who sent his armies flocking to our banner that freedom might",
+       "indent": false
+      },
+      {
+       "number": 5,
+       "text": "not perish from the earth.",
+       "indent": false
+      },
+      {
+       "number": 6,
+       "text": "Louis may have been great-hearted, but he was as undemocratic as the rest of the",
+       "indent": true
+      },
+      {
+       "number": 7,
+       "text": "wigged aristocrats. Democracy was a sharp stone in his shoe, and he bitterly hated all",
+       "indent": false
+      },
+      {
+       "number": 8,
+       "text": "forms of republican government. Not only was he entirely out of sympathy with our",
+       "indent": false
+      },
+      {
+       "number": 9,
+       "text": "desire of independence, he also did all he could to prevent our revolutionary doctrines",
+       "indent": false
+      },
+      {
+       "number": 10,
+       "text": "from being spread in France. He would have liked to see us and our insurgent spirit",
+       "indent": false
+      },
+      {
+       "number": 11,
+       "text": "exterminated. He did not help us out of any unselfish passion for liberty, as Lafayette",
+       "indent": false
+      },
+      {
+       "number": 12,
+       "text": "theatrically insisted he did, but out of pure fear. He was afraid of England. He knew",
+       "indent": false
+      },
+      {
+       "number": 13,
+       "text": "that if England defeated her rebellious colonies— as she probably would unless General",
+       "indent": false
+      },
+      {
+       "number": 14,
+       "text": "Washington had immediate help from some foreign power—her military resources",
+       "indent": false
+      },
+      {
+       "number": 15,
+       "text": "would be tremendous. Then France, Britain’s ancient enemy, would meet disaster if the",
+       "indent": false
+      },
+      {
+       "number": 16,
+       "text": "old British lion should choose to pounce.",
+       "indent": false
+      }
+     ],
+     "questions": [
+      {
+       "id": "S1-R-5",
+       "number": 5,
+       "type": "reading",
+       "stem_html": "It can be inferred that Louis XVI was greatly concerned about",
+       "choices_html": [
+        "restraining the aristocracy",
+        "developing French colonies",
+        "advancing the ideals of freedom",
+        "protecting France from England",
+        "winning the admiration of the Americans"
+       ],
+       "answer": "D",
+       "solution_html": "Lines 12–16: he helped America out of “pure fear” of England, because a stronger England would threaten France.",
+       "skill": "Inference"
+      },
+      {
+       "id": "S1-R-6",
+       "number": 6,
+       "type": "reading",
+       "stem_html": "The author implies that Louis XVI believed that Washington’s troops were",
+       "choices_html": [
+        "ignorant and untrained",
+        "devoted to a worthy cause",
+        "afraid of French domination",
+        "unfairly criticized by the British",
+        "not strong enough to defeat the British"
+       ],
+       "answer": "E",
+       "solution_html": "Lines 13–14: England would probably win “unless General Washington had immediate help.”",
+       "skill": "Inference"
+      },
+      {
+       "id": "S1-R-7",
+       "number": 7,
+       "type": "reading",
+       "stem_html": "According to the author, Americans have believed that, as a king, Louis XVI was",
+       "choices_html": [
+        "cruel and despotic",
+        "idealistic but timid",
+        "sincere but ineffective",
+        "noble and freedom-loving",
+        "irresponsible and romantic"
+       ],
+       "answer": "D",
+       "solution_html": "Lines 3–4: Americans adored him as a “democratic, great-hearted monarch” who helped freedom survive.",
+       "skill": "Details"
+      },
+      {
+       "id": "S1-R-8",
+       "number": 8,
+       "type": "reading",
+       "stem_html": "According to the passage, France sent aid to General Washington because",
+       "choices_html": [
+        "Lafayette persuaded the king to do so",
+        "the king wanted to make friends with the Americans",
+        "the king wanted to express his sympathy for democratic beliefs",
+        "the king did not want England to increase her military resources",
+        "influential powers in France threatened to guillotine him if he refused to do so"
+       ],
+       "answer": "D",
+       "solution_html": "Lines 12–15: he feared that if England won, “her military resources would be tremendous.”",
+       "skill": "Details"
+      },
+      {
+       "id": "S1-R-9",
+       "number": 9,
+       "type": "reading",
+       "stem_html": "It can be inferred that Louis XVI heartily approved of",
+       "choices_html": [
+        "alliance with Britain",
+        "aiding weaker nations",
+        "a powerful aristocracy",
+        "colonial independence",
+        "republican government"
+       ],
+       "answer": "C",
+       "solution_html": "He hated democracy and republican government and was “as undemocratic as the rest of the wigged aristocrats.” A ruler like that favours a powerful aristocracy.",
+       "skill": "Inference"
+      },
+      {
+       "id": "S1-R-10",
+       "number": 10,
+       "type": "reading",
+       "stem_html": "The author refers to Lafayette as one who",
+       "choices_html": [
+        "opposed Louis XVI",
+        "was a wigged aristocrat",
+        "misrepresented Louis XVI",
+        "feared the spread of democracy",
+        "turned Louis XVI against Britain"
+       ],
+       "answer": "C",
+       "solution_html": "Line 11–12: Lafayette “theatrically insisted” Louis helped from a passion for liberty, which the author says was false.",
+       "skill": "Details"
+      }
+     ]
+    },
+    {
+     "id": "S1-R-P3",
+     "genre": "Essay",
+     "credit": "SSATB Official Guide to the Upper Level SSAT",
+     "is_poem": false,
+     "lines": [
+      {
+       "number": 1,
+       "text": "Many people suppose the situation in an operating room to be like this: the",
+       "indent": true
+      },
+      {
+       "number": 2,
+       "text": "atmosphere is tense; scarcely a word is spoken. The surgeon dominates the entire",
+       "indent": false
+      },
+      {
+       "number": 3,
+       "text": "room with a powerful personality and expresses with authority quiet, terse commands,",
+       "indent": false
+      },
+      {
+       "number": 4,
+       "text": "“Scalpel!”– “Scissors!”–“Sponge!”–“Hemostat!” The rest of the team say nothing, but",
+       "indent": false
+      },
+      {
+       "number": 5,
+       "text": "carry out the orders like automatons.",
+       "indent": false
+      },
+      {
+       "number": 6,
+       "text": "An operating room actually is not at all like this. What is happening is that the",
+       "indent": true
+      },
+      {
+       "number": 7,
+       "text": "changing needs of the patient, as they develop in the course of the operation, determine",
+       "indent": false
+      },
+      {
+       "number": 8,
+       "text": "what everybody does. When a surgical team has worked long enough together to",
+       "indent": false
+      },
+      {
+       "number": 9,
+       "text": "develop true teamwork, each member has such a grasp of the total situation and his or",
+       "indent": false
+      },
+      {
+       "number": 10,
+       "text": "her role in it that the needs of the patient give unequivocal orders.",
+       "indent": false
+      },
+      {
+       "number": 11,
+       "text": "A small artery is cut and begins to bleed. In a chain-of-command organization,",
+       "indent": true
+      },
+      {
+       "number": 12,
+       "text": "the surgeon would note this and say to the attendant, “Stop that bleeder.” The assistant",
+       "indent": false
+      },
+      {
+       "number": 13,
+       "text": "in turn would say to the surgical nurse, “Give me a hemostat,” and thus, coordinated",
+       "indent": false
+      },
+      {
+       "number": 14,
+       "text": "effort would be achieved. What actually happens is that the bleeder gives a simultaneous",
+       "indent": false
+      },
+      {
+       "number": 15,
+       "text": "command to all three members of the team, all of whom have been watching the",
+       "indent": false
+      },
+      {
+       "number": 16,
+       "text": "progress of the operation with equal attention. It says to the surgeon, “Get your hand",
+       "indent": false
+      },
+      {
+       "number": 17,
+       "text": "out of the way until this is controlled.” It says to the instrument nurse, “Get a hemostat",
+       "indent": false
+      },
+      {
+       "number": 18,
+       "text": "ready,” and it says to the assistant, “Clamp that off.” This is the highest and most",
+       "indent": false
+      },
+      {
+       "number": 19,
+       "text": "efficient type of cooperation known. It is possible only where every member of the team",
+       "indent": false
+      },
+      {
+       "number": 20,
+       "text": "knows enough about the total job and that of each other member to see the relationship",
+       "indent": false
+      },
+      {
+       "number": 21,
+       "text": "of what he or she does to everything else that goes on.",
+       "indent": false
+      }
+     ],
+     "questions": [
+      {
+       "id": "S1-R-11",
+       "number": 11,
+       "type": "reading",
+       "stem_html": "In an operating room, the course of an operation depends mostly on the",
+       "choices_html": [
+        "patient",
+        "surgeon",
+        "surgical nurse",
+        "instrument nurse",
+        "surgeon’s assistant"
+       ],
+       "answer": "A",
+       "solution_html": "Lines 6–8: “the changing needs of the patient … determine what everybody does.”",
+       "skill": "Details"
+      },
+      {
+       "id": "S1-R-12",
+       "number": 12,
+       "type": "reading",
+       "stem_html": "A hemostat is used to",
+       "choices_html": [
+        "soak up blood",
+        "stitch a wound",
+        "cut blood vessels",
+        "clamp off blood vessels",
+        "hold the surgeon’s hand steady"
+       ],
+       "answer": "D",
+       "solution_html": "The bleeding artery tells the nurse to “Get a hemostat ready” and the assistant to “Clamp that off,” so a hemostat clamps vessels.",
+       "skill": "Inference"
+      },
+      {
+       "id": "S1-R-13",
+       "number": 13,
+       "type": "reading",
+       "stem_html": "Which of the following qualities is most desirable for the head of a surgical team?",
+       "choices_html": [
+        "a powerful personality",
+        "an authoritative voice",
+        "the ability to give forceful orders",
+        "a thorough knowledge of surgery",
+        "the ability to get along with patients"
+       ],
+       "answer": "D",
+       "solution_html": "Lines 19–21: real teamwork needs every member to know “the total job.” Forceful orders are the myth the passage rejects.",
+       "skill": "Inference"
+      },
+      {
+       "id": "S1-R-14",
+       "number": 14,
+       "type": "reading",
+       "stem_html": "The actual clamping off of arteries during an operation is apparently the job of the",
+       "choices_html": [
+        "surgeon",
+        "surgical team",
+        "surgical nurse",
+        "instrument nurse",
+        "surgeon’s assistant"
+       ],
+       "answer": "E",
+       "solution_html": "Line 18: the bleeder tells the assistant, “Clamp that off.”",
+       "skill": "Details"
+      },
+      {
+       "id": "S1-R-15",
+       "number": 15,
+       "type": "reading",
+       "stem_html": "This passage was probably written to",
+       "choices_html": [
+        "describe a particular operation",
+        "correct a false idea about operating room procedures",
+        "enumerate the conditions necessary for good teamwork",
+        "instruct surgeons as to the best way to control bleeding in a patient",
+        "instruct new members of a surgical team on operating room procedures"
+       ],
+       "answer": "B",
+       "solution_html": "The first paragraph gives what “many people suppose,” and the second begins “An operating room actually is not at all like this.”",
+       "skill": "Author's purpose and tone"
+      }
+     ]
+    },
+    {
+     "id": "S1-R-P4",
+     "genre": "Literary fiction",
+     "credit": "From Sister Carrie by Theodore Dreiser, 1900",
+     "is_poem": false,
+     "lines": [
+      {
+       "number": 1,
+       "text": "Many individuals are so constituted that their only thought is to obtain pleasure and",
+       "indent": true
+      },
+      {
+       "number": 2,
+       "text": "shun responsibility. They would like, butterfly-like, to wing forever in a summer garden,",
+       "indent": false
+      },
+      {
+       "number": 3,
+       "text": "flitting from flower to flower, and sipping honey for their sole delight. They have no feeling",
+       "indent": false
+      },
+      {
+       "number": 4,
+       "text": "that any result which might flow from their action should concern them. They have no",
+       "indent": false
+      },
+      {
+       "number": 5,
+       "text": "conception of the necessity of a well-organized society wherein all shall accept a certain",
+       "indent": false
+      },
+      {
+       "number": 6,
+       "text": "quota of responsibility and all realize a reasonable amount of happiness. They think only",
+       "indent": false
+      },
+      {
+       "number": 7,
+       "text": "of themselves because they have not yet been taught to think of society. For them pain and",
+       "indent": false
+      },
+      {
+       "number": 8,
+       "text": "necessity are the great taskmasters. Laws are but the fences which circumscribe the sphere",
+       "indent": false
+      },
+      {
+       "number": 9,
+       "text": "of their operations. When, after error, pain falls as a lash, they do not comprehend that their",
+       "indent": false
+      },
+      {
+       "number": 10,
+       "text": "suffering is due to misbehavior. Many such an individual is so lashed by necessity and law",
+       "indent": false
+      },
+      {
+       "number": 11,
+       "text": "that he falls fainting to the ground, dies hungry in the gutter or rotting in the jail and it",
+       "indent": false
+      },
+      {
+       "number": 12,
+       "text": "never once flashes across his mind that he has been lashed only in so far as he has persisted",
+       "indent": false
+      },
+      {
+       "number": 13,
+       "text": "in attempting to trespass the boundaries which necessity sets. A prisoner of fate, held",
+       "indent": false
+      },
+      {
+       "number": 14,
+       "text": "enchained for his own delight, he does not know that the walls are tall, that the sentinels",
+       "indent": false
+      },
+      {
+       "number": 15,
+       "text": "of life are forever pacing, musket in hand. He cannot perceive that all joy is within and not",
+       "indent": false
+      },
+      {
+       "number": 16,
+       "text": "without. He must be for scaling the bounds of society, for overpowering the sentinel. When",
+       "indent": false
+      },
+      {
+       "number": 17,
+       "text": "we hear the cries of the individual strung up by the thumbs, when we hear the ominous shot",
+       "indent": false
+      },
+      {
+       "number": 18,
+       "text": "which marks the end of another victim who has thought to break loose, we may be sure",
+       "indent": false
+      },
+      {
+       "number": 19,
+       "text": "that in another instance life has been misunderstood—we may be sure that society has been",
+       "indent": false
+      },
+      {
+       "number": 20,
+       "text": "struggled against until death alone would stop the individual from contention and evil.",
+       "indent": false
+      }
+     ],
+     "questions": [
+      {
+       "id": "S1-R-16",
+       "number": 16,
+       "type": "reading",
+       "stem_html": "The attitude of the author towards the “many individuals” (line 1) can best be described as",
+       "choices_html": [
+        "disgusted and hateful",
+        "confused and afraid",
+        "fearful and concerned",
+        "disdainful and resigned",
+        "optimistic and supportive"
+       ],
+       "answer": "D",
+       "solution_html": "He looks down on such people (butterflies “sipping honey”) but treats their fate as inevitable: “we may be sure” it ends this way.",
+       "skill": "Author's purpose and tone"
+      },
+      {
+       "id": "S1-R-17",
+       "number": 17,
+       "type": "reading",
+       "stem_html": "It can be inferred from the passage that a “well-organized” (line 5) society",
+       "choices_html": [
+        "has many laws directing daily life",
+        "balances individual needs with societal needs",
+        "instructs its citizens on how to find happiness",
+        "sets harsh punishments for those who break its laws",
+        "encourages its citizens to focus primarily on their own happiness"
+       ],
+       "answer": "B",
+       "solution_html": "Line 5–6: in such a society “all shall accept a certain quota of responsibility and all realize a reasonable amount of happiness.”",
+       "skill": "Inference"
+      },
+      {
+       "id": "S1-R-18",
+       "number": 18,
+       "type": "reading",
+       "stem_html": "The word “circumscribe” (line 8) most closely corresponds to",
+       "choices_html": [
+        "enjoin",
+        "reveal",
+        "amplify",
+        "establish",
+        "decimate"
+       ],
+       "answer": "D",
+       "solution_html": "Laws are “fences” that draw a boundary around their sphere: they establish its limits.",
+       "skill": "Language use"
+      },
+      {
+       "id": "S1-R-19",
+       "number": 19,
+       "type": "reading",
+       "stem_html": "One becomes a “prisoner of fate” (line 13) because he",
+       "choices_html": [
+        "overindulged in material pleasures",
+        "misunderstood the laws of his society",
+        "never found any item or activity that gave him pleasure",
+        "could not comprehend that his suffering is due to misbehavior",
+        "has attempted to climb over the walls of the town to escape the sentries"
+       ],
+       "answer": "D",
+       "solution_html": "Lines 9–13: he never understands that his suffering comes from trying to cross the boundaries necessity sets.",
+       "skill": "Details"
+      },
+      {
+       "id": "S1-R-20",
+       "number": 20,
+       "type": "reading",
+       "stem_html": "What best summarizes the main point of the passage?",
+       "choices_html": [
+        "Joy can only be achieved by indulging in many different pleasures.",
+        "A society can only flourish if its citizens focus solely on their duties to the society.",
+        "Following the rules of a society will never bring happiness and will result in misfortune and failure.",
+        "If one is not happy, it is because he has not embraced his responsibility to think of his personal needs.",
+        "Happiness is achieved by taking responsibility for one’s actions, thinking of others, and accepting certain rules and limitations."
+       ],
+       "answer": "E",
+       "solution_html": "The author says happiness comes from accepting responsibility and society’s limits, not from chasing pleasure.",
+       "skill": "Main idea"
+      }
+     ]
+    },
+    {
+     "id": "S1-R-P5",
+     "genre": "Social studies",
+     "credit": "SSATB Official Guide to the Upper Level SSAT",
+     "is_poem": false,
+     "lines": [
+      {
+       "number": 1,
+       "text": "Approximately 28 percent of all energy used in the United States is devoted to",
+       "indent": true
+      },
+      {
+       "number": 2,
+       "text": "transportation and of that fraction, 40 percent is supplied in the form of gasoline to",
+       "indent": false
+      },
+      {
+       "number": 3,
+       "text": "fuel the nation’s nearly 255 million registered passenger vehicles. Americans use more",
+       "indent": false
+      },
+      {
+       "number": 4,
+       "text": "energy to fuel their cars than they do for any other single purpose. The fuel used by",
+       "indent": false
+      },
+      {
+       "number": 5,
+       "text": "American automobiles and personal trucks would just about fill all the energy needs of",
+       "indent": false
+      },
+      {
+       "number": 6,
+       "text": "Japan, a nation of over 127 million and the world’s largest consumer of energy after the",
+       "indent": false
+      },
+      {
+       "number": 7,
+       "text": "United States and China. In an urgent effort to reduce consumption of an increasingly",
+       "indent": false
+      },
+      {
+       "number": 8,
+       "text": "costly fuel whose chief reserves lie overseas, the government has rightly identified the",
+       "indent": false
+      },
+      {
+       "number": 9,
+       "text": "American automobile and current habits of its utilization as prime targets for change.",
+       "indent": false
+      }
+     ],
+     "questions": [
+      {
+       "id": "S1-R-21",
+       "number": 21,
+       "type": "reading",
+       "stem_html": "This passage was probably taken from",
+       "choices_html": [
+        "a historical novel",
+        "a speech in a play",
+        "an editorial analysis",
+        "a gasoline commercial",
+        "a government contract"
+       ],
+       "answer": "C",
+       "solution_html": "It gives facts and then a judgment (“the government has rightly identified…”), which is what an editorial does.",
+       "skill": "Author's purpose and tone"
+      },
+      {
+       "id": "S1-R-22",
+       "number": 22,
+       "type": "reading",
+       "stem_html": "According to the passage, Japan’s gasoline consumption is",
+       "choices_html": [
+        "equal to that of China",
+        "127 million gallons a year",
+        "equal to that of the United States",
+        "less than that of the United States",
+        "larger than that of any other country"
+       ],
+       "answer": "D",
+       "solution_html": "American car fuel alone could supply all of Japan’s energy, so Japan uses less than the United States.",
+       "skill": "Inference"
+      },
+      {
+       "id": "S1-R-23",
+       "number": 23,
+       "type": "reading",
+       "stem_html": "This passage is mostly about",
+       "choices_html": [
+        "energy needs of Japan",
+        "alternative energy sources",
+        "car sales in the United States",
+        "the extent of oil reserves overseas",
+        "gasoline consumption in the United States"
+       ],
+       "answer": "E",
+       "solution_html": "Every sentence concerns how much fuel American cars use.",
+       "skill": "Main idea"
+      },
+      {
+       "id": "S1-R-24",
+       "number": 24,
+       "type": "reading",
+       "stem_html": "The passage provides information to answer which of the following questions?",
+       "choices_html": [
+        "How can current driving habits in the United States be changed?",
+        "How many Chinese have automobiles or personal trucks?",
+        "What proportion of United States energy is used for transportation?",
+        "How are various countries meeting their energy needs?",
+        "When will the world’s oil supply run out?"
+       ],
+       "answer": "C",
+       "solution_html": "Line 1: “Approximately 28 percent of all energy used in the United States is devoted to transportation.”",
+       "skill": "Details"
+      }
+     ]
+    },
+    {
+     "id": "S1-R-P6",
+     "genre": "Memoir",
+     "credit": "From Narrative of the Life of Frederick Douglass, 1845",
+     "is_poem": false,
+     "lines": [
+      {
+       "number": 1,
+       "text": "The plan which I adopted, and the one by which I was most successful, was that of",
+       "indent": true
+      },
+      {
+       "number": 2,
+       "text": "making friends of all the little white boys whom I met in the street. As many of these as",
+       "indent": false
+      },
+      {
+       "number": 3,
+       "text": "I could, I converted into teachers. With their kindly aid, obtained at different times and",
+       "indent": false
+      },
+      {
+       "number": 4,
+       "text": "in different places, I finally succeeded in learning to read. When I was sent on errands, I",
+       "indent": false
+      },
+      {
+       "number": 5,
+       "text": "always took my book with me, and by going one part of my errand quickly, I found time",
+       "indent": false
+      },
+      {
+       "number": 6,
+       "text": "to get a lesson before my return. I used also to carry bread with me, enough of which",
+       "indent": false
+      },
+      {
+       "number": 7,
+       "text": "was always in the house, and to which I was always welcome; for I was much better off",
+       "indent": false
+      },
+      {
+       "number": 8,
+       "text": "in this regard than many of the poor white children in our neighborhood. This bread I",
+       "indent": false
+      },
+      {
+       "number": 9,
+       "text": "used to bestow upon the hungry little urchins, who, in return, would give me that more",
+       "indent": false
+      },
+      {
+       "number": 10,
+       "text": "valuable bread of knowledge. I am strongly tempted to give the names of two or three of",
+       "indent": false
+      },
+      {
+       "number": 11,
+       "text": "those little boys, as a testimonial of the gratitude and affection I bear them; but prudence",
+       "indent": false
+      },
+      {
+       "number": 12,
+       "text": "forbids;— not that it would injure me, but it might embarrass them; for it is almost an",
+       "indent": false
+      },
+      {
+       "number": 13,
+       "text": "unpardonable offence to teach slaves to read in this Christian country. It is enough to say",
+       "indent": false
+      },
+      {
+       "number": 14,
+       "text": "of the dear little fellows, that they lived on Philpot Street, very near Durgin and Bailey’s",
+       "indent": false
+      },
+      {
+       "number": 15,
+       "text": "ship-yard. I used to talk this matter of slavery over with them. I would sometimes say to",
+       "indent": false
+      },
+      {
+       "number": 16,
+       "text": "them, I wished I could be as free as they would be when they got to be men. “You will be",
+       "indent": false
+      },
+      {
+       "number": 17,
+       "text": "free as soon as you are twenty-one,— but I am a slave for life!—Have not I as good a right",
+       "indent": false
+      },
+      {
+       "number": 18,
+       "text": "to be free as you have?” These words used to trouble them; they would express for me the",
+       "indent": false
+      },
+      {
+       "number": 19,
+       "text": "liveliest sympathy, and console me with the hope that something would occur by which I",
+       "indent": false
+      },
+      {
+       "number": 20,
+       "text": "might be free.",
+       "indent": false
+      }
+     ],
+     "questions": [
+      {
+       "id": "S1-R-25",
+       "number": 25,
+       "type": "reading",
+       "stem_html": "In lines 9-10 the phrase “that more valuable bread of knowledge” is an example of",
+       "choices_html": [
+        "hyperbole",
+        "metaphor",
+        "allegory",
+        "synecdoche",
+        "personification"
+       ],
+       "answer": "B",
+       "solution_html": "Knowledge is called “bread” without using like or as: a metaphor.",
+       "skill": "Language use"
+      },
+      {
+       "id": "S1-R-26",
+       "number": 26,
+       "type": "reading",
+       "stem_html": "In line 11, “prudence” most likely means",
+       "choices_html": [
+        "fear",
+        "caution",
+        "indifference",
+        "pragmatism",
+        "carelessness"
+       ],
+       "answer": "B",
+       "solution_html": "He holds back the names so as not to embarrass the boys: he is being cautious.",
+       "skill": "Language use"
+      },
+      {
+       "id": "S1-R-27",
+       "number": 27,
+       "type": "reading",
+       "stem_html": "In referring to “this Christian country” (line 13), the author’s tone is",
+       "choices_html": [
+        "ironic",
+        "pleasant",
+        "forgiving",
+        "charitable",
+        "superficial"
+       ],
+       "answer": "A",
+       "solution_html": "A “Christian” country that punishes teaching slaves to read: he means the opposite of the praise, so the tone is ironic.",
+       "skill": "Author's purpose and tone"
+      },
+      {
+       "id": "S1-R-28",
+       "number": 28,
+       "type": "reading",
+       "stem_html": "The passage implies that the author considers literacy to be the equivalent of",
+       "choices_html": [
+        "food",
+        "liberty",
+        "religion",
+        "teaching",
+        "friendship"
+       ],
+       "answer": "A",
+       "solution_html": "He trades his bread for “that more valuable bread of knowledge,” treating learning as food.",
+       "skill": "Inference"
+      },
+      {
+       "id": "S1-R-29",
+       "number": 29,
+       "type": "reading",
+       "stem_html": "Which of the following most accurately states the main idea of the passage?",
+       "choices_html": [
+        "It was socially acceptable for white and black children to interact.",
+        "The author discovered an effective alternative to formalized education.",
+        "The author was able to trick the children, demonstrating his superior intellect.",
+        "The author, though a slave, encountered exceptional children; this was not the norm.",
+        "The strong Christian values in America compensated for the difficulties the author encountered because of slavery."
+       ],
+       "answer": "B",
+       "solution_html": "With no school open to him, he turned street boys into teachers and learned to read.",
+       "skill": "Main idea"
+      }
+     ]
+    },
+    {
+     "id": "S1-R-P7",
+     "genre": "Memoir",
+     "credit": "From The Oregon Trail by Francis Parkman, 1849",
+     "is_poem": false,
+     "lines": [
+      {
+       "number": 1,
+       "text": "We had been five days in the hunting camp, and the meat, which had all this",
+       "indent": true
+      },
+      {
+       "number": 2,
+       "text": "time been drying in the sun, was now fit for transportation. Sufficient buffalo hides",
+       "indent": false
+      },
+      {
+       "number": 3,
+       "text": "also had been obtained to make the next season’s lodges; but it remained to provide the",
+       "indent": false
+      },
+      {
+       "number": 4,
+       "text": "long poles on which they were to be supported. These were only to be had among the",
+       "indent": false
+      },
+      {
+       "number": 5,
+       "text": "tall spruce woods in the hills, and in that direction, therefore, our next move was to be",
+       "indent": false
+      },
+      {
+       "number": 6,
+       "text": "made. Amid the general abundance of the camp at this time, there were no instances",
+       "indent": false
+      },
+      {
+       "number": 7,
+       "text": "of individual want; for, although the hide and tongue of the buffalo belong by exclusive",
+       "indent": false
+      },
+      {
+       "number": 8,
+       "text": "right to the hunter who has killed it, anyone else is equally entitled to help himself from",
+       "indent": false
+      },
+      {
+       "number": 9,
+       "text": "the rest of the carcass. Thus the weak, the aged, and even the lazy come in for a share of",
+       "indent": false
+      },
+      {
+       "number": 10,
+       "text": "the spoils, and many a helpless old woman, who would otherwise perish from starvation,",
+       "indent": false
+      },
+      {
+       "number": 11,
+       "text": "is sustained in abundance.",
+       "indent": false
+      }
+     ],
+     "questions": [
+      {
+       "id": "S1-R-30",
+       "number": 30,
+       "type": "reading",
+       "stem_html": "The main reason for staying five days in the hunting camp was to",
+       "choices_html": [
+        "allow the meat to dry",
+        "obtain spruce poles",
+        "secure additional buffalo hides",
+        "provide for the aged and helpless",
+        "eat as much of the fresh meat as possible"
+       ],
+       "answer": "A",
+       "solution_html": "Lines 1–2: the meat “had all this time been drying in the sun, [and] was now fit for transportation.”",
+       "skill": "Details"
+      },
+      {
+       "id": "S1-R-31",
+       "number": 31,
+       "type": "reading",
+       "stem_html": "The hunter who killed a buffalo",
+       "choices_html": [
+        "was entitled to the better cuts of meat",
+        "could do anything he wished with the carcass",
+        "shared the carcass only with his elderly relatives",
+        "could take only the hide and tongue before sharing the carcass",
+        "usually gave the carcass to the old and infirm and to the sick"
+       ],
+       "answer": "D",
+       "solution_html": "Lines 7–9: the hide and tongue belong to the hunter; anyone may help himself to the rest.",
+       "skill": "Details"
+      },
+      {
+       "id": "S1-R-32",
+       "number": 32,
+       "type": "reading",
+       "stem_html": "According to the passage, the buffalo hides were",
+       "choices_html": [
+        "canoes",
+        "clothing",
+        "blankets",
+        "dwellings",
+        "moccasins"
+       ],
+       "answer": "D",
+       "solution_html": "Lines 2–3: the hides were for “the next season’s lodges,” which are dwellings.",
+       "skill": "Details"
+      },
+      {
+       "id": "S1-R-33",
+       "number": 33,
+       "type": "reading",
+       "stem_html": "Which of the following conclusions can best be drawn from the passage?",
+       "choices_html": [
+        "There was no permanent settlement and the entire tribe was at the hunting camp.",
+        "There was no permanent settlement, but there were several separate camps that moved along together.",
+        "There was no permanent settlement and the entire tribe, with the exception of the weak and the aged, was at the hunting camp.",
+        "While the hunters were at the hunting camp, the rest of the tribe remained in a permanent settlement up in the hills.",
+        "While the hunters were at the hunting camp, the rest of the tribe remained at a permanent settlement at a location not given."
+       ],
+       "answer": "A",
+       "solution_html": "The weak, the aged and old women are fed at the camp, so the whole tribe was there; the camp is about to move into the hills.",
+       "skill": "Inference"
+      }
+     ]
+    },
+    {
+     "id": "S1-R-P8",
+     "genre": "Humanities",
+     "credit": "SSATB Official Guide to the Upper Level SSAT",
+     "is_poem": false,
+     "lines": [
+      {
+       "number": 1,
+       "text": "Improvements in technology, in the tools and crafts men employ in making a",
+       "indent": true
+      },
+      {
+       "number": 2,
+       "text": "living, have too often been ignored by the historical annalist. Farmers, carpenters, and",
+       "indent": false
+      },
+      {
+       "number": 3,
+       "text": "miners live on a different level from philosophers, poets, and historians; the invention",
+       "indent": false
+      },
+      {
+       "number": 4,
+       "text": "of the wheelbarrow, the windmill, and the horse collar were innovations of little interest",
+       "indent": false
+      },
+      {
+       "number": 5,
+       "text": "to scholars on their high, intellectual plateau. This gulf between theory and practice,",
+       "indent": false
+      },
+      {
+       "number": 6,
+       "text": "between those who labor and those who think, has perverted the writing of history,",
+       "indent": false
+      },
+      {
+       "number": 7,
+       "text": "giving it a one-sided, intellectualized interpretation. The humanists, for instance, when",
+       "indent": false
+      },
+      {
+       "number": 8,
+       "text": "they peered backward from the fifteenth century, concluded that the thousand years",
+       "indent": false
+      },
+      {
+       "number": 9,
+       "text": "following the collapse of Roman rule had been a dark age. It seemed so to them because",
+       "indent": false
+      },
+      {
+       "number": 10,
+       "text": "arts and letters and other manifestations of the high intellectual tradition had declined",
+       "indent": false
+      },
+      {
+       "number": 11,
+       "text": "when the Roman Empire in the West disintegrated and had not revived until their own",
+       "indent": false
+      },
+      {
+       "number": 12,
+       "text": "day.",
+       "indent": false
+      },
+      {
+       "number": 13,
+       "text": "Had the humanists paid more attention to technological developments, they",
+       "indent": true
+      },
+      {
+       "number": 14,
+       "text": "might have modified their conception of the “dark ages,” for the practical inventive",
+       "indent": false
+      },
+      {
+       "number": 15,
+       "text": "genius of the European peoples continued to function although the Roman Empire",
+       "indent": false
+      },
+      {
+       "number": 16,
+       "text": "dissolved. Medieval craftsmen devised and introduced labor-saving devices which even",
+       "indent": false
+      },
+      {
+       "number": 17,
+       "text": "the Greeks and Romans had failed to invent when their civilization was flourishing",
+       "indent": false
+      },
+      {
+       "number": 18,
+       "text": "so brilliantly in the thousand years between 600 BCE and 400 CE. In some respects",
+       "indent": false
+      },
+      {
+       "number": 19,
+       "text": "medieval society was neither static nor stagnant despite the contempt the humanists",
+       "indent": false
+      },
+      {
+       "number": 20,
+       "text": "conceived for it.",
+       "indent": false
+      }
+     ],
+     "questions": [
+      {
+       "id": "S1-R-34",
+       "number": 34,
+       "type": "reading",
+       "stem_html": "Which of the following is the author’s main point?",
+       "choices_html": [
+        "It is impossible ever to bridge the gulf between scientists and humanists.",
+        "Medieval society was intellectually inferior to that of the preceding Roman Empire.",
+        "The writing of history should emphasize intellectual activities rather than technological developments.",
+        "It is possible for historians to present an inaccurate view of civilizations because of their intellectual bias.",
+        "The inventions of the Greeks and Romans provided the ideas for labor-saving devices of medieval times."
+       ],
+       "answer": "D",
+       "solution_html": "Lines 5–7: the gulf between thinkers and workers “perverted the writing of history,” giving it a one-sided view.",
+       "skill": "Main idea"
+      },
+      {
+       "id": "S1-R-35",
+       "number": 35,
+       "type": "reading",
+       "stem_html": "In the author’s opinion, medieval civilization was superior to the Greek and Roman civilizations in the area of",
+       "choices_html": [
+        "painting",
+        "philosophy",
+        "technology",
+        "government",
+        "the writing of history"
+       ],
+       "answer": "C",
+       "solution_html": "Lines 15–17: medieval craftsmen made labor-saving devices the Greeks and Romans “had failed to invent.”",
+       "skill": "Details"
+      },
+      {
+       "id": "S1-R-36",
+       "number": 36,
+       "type": "reading",
+       "stem_html": "According to the author, the fifteenth-century humanists considered the preceding thousand years to be a “dark age” (line 14) because",
+       "choices_html": [
+        "intellectual accomplishments did not flourish",
+        "labor-saving devices had not yet been invented",
+        "the level of technological development was so low",
+        "the years prior to Roman rule had been so brilliant",
+        "the laborers and the philosophers could not communicate with one another"
+       ],
+       "answer": "A",
+       "solution_html": "Lines 9–12: arts and letters “had declined” and not revived until the humanists’ own day.",
+       "skill": "Details"
+      },
+      {
+       "id": "S1-R-37",
+       "number": 37,
+       "type": "reading",
+       "stem_html": "The author apparently believes that historical accounts would be more accurate if",
+       "choices_html": [
+        "history was written solely for humanists",
+        "technology was subordinated to philosophy",
+        "historians were required to define their terms",
+        "technological developments were not ignored",
+        "intellectual endeavors were taken into account"
+       ],
+       "answer": "D",
+       "solution_html": "Line 12–13: had the humanists noticed technology, they “might have modified their conception.”",
+       "skill": "Inference"
+      }
+     ]
+    },
+    {
+     "id": "S1-R-P9",
+     "genre": "Nature essay",
+     "credit": "SSATB Official Guide to the Upper Level SSAT",
+     "is_poem": false,
+     "lines": [
+      {
+       "number": 1,
+       "text": "I have seen a baby canary two days out of the nest take a bath in the water where",
+       "indent": true
+      },
+      {
+       "number": 2,
+       "text": "I had been soaking seeds, and a thorough job he did of it, too! Once finished, he dried",
+       "indent": false
+      },
+      {
+       "number": 3,
+       "text": "his face by wiping it, his tail by shaking it, and his wings by picking the drops of water",
+       "indent": false
+      },
+      {
+       "number": 4,
+       "text": "with his bill. You could hardly believe it, even though you knew it was just his ghostly,",
+       "indent": false
+      },
+      {
+       "number": 5,
+       "text": "departed relatives working through him.",
+       "indent": false
+      }
+     ],
+     "questions": [
+      {
+       "id": "S1-R-38",
+       "number": 38,
+       "type": "reading",
+       "stem_html": "Which of the following is probably true of the young canary?",
+       "choices_html": [
+        "He knew how to bathe by instinct.",
+        "He took his first bath entirely by accident.",
+        "He was a figment of the writer’s imagination.",
+        "He was introduced to the water by the writer.",
+        "He had taken several baths before the writer saw him."
+       ],
+       "answer": "A",
+       "solution_html": "Only two days out of the nest, he bathed thoroughly with no one to teach him: instinct.",
+       "skill": "Inference"
+      },
+      {
+       "id": "S1-R-39",
+       "number": 39,
+       "type": "reading",
+       "stem_html": "The writer’s reaction to watching the young canary take a bath is one of",
+       "choices_html": [
+        "reverence",
+        "sympathy",
+        "amazement",
+        "amusement",
+        "indifference"
+       ],
+       "answer": "C",
+       "solution_html": "“You could hardly believe it” shows amazement.",
+       "skill": "Author's purpose and tone"
+      },
+      {
+       "id": "S1-R-40",
+       "number": 40,
+       "type": "reading",
+       "stem_html": "What does the author mean when he says, “it was just his ghostly, departed relatives working through him” (lines 4-5)?",
+       "choices_html": [
+        "The canary’s relatives looked after him while he bathed.",
+        "The bird was taught how to take a bath before he left the nest.",
+        "Even though the canary’s mother had left, she was still watching over him.",
+        "The canary was taking a bath more out of fear than a desire to be clean.",
+        "The canary was acting according to his inherited ability to take care of himself."
+       ],
+       "answer": "E",
+       "solution_html": "His “departed relatives” working through him means behaviour inherited from his ancestors.",
+       "skill": "Language use"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S1-B2",
+   "order": null,
+   "kind": "break",
+   "title": "Scheduled break",
+   "minutes": 10
+  },
+  {
+   "id": "S1-V",
+   "order": 4,
+   "kind": "verbal",
+   "title": "Verbal",
+   "minutes": 30,
+   "scored": true,
+   "questions": [
+    {
+     "id": "S1-V-1",
+     "number": 1,
+     "type": "synonym",
+     "stem_html": "COLLABORATE",
+     "choices_html": [
+      "settle",
+      "embroider",
+      "forge ahead",
+      "pass sentence",
+      "work together"
+     ],
+     "answer": "E",
+     "solution_html": "collaborate means work together",
+     "skill": "Synonyms"
+    },
+    {
+     "id": "S1-V-2",
+     "number": 2,
+     "type": "synonym",
+     "stem_html": "AILMENT",
+     "choices_html": [
+      "illness",
+      "arrival",
+      "affection",
+      "ignorance",
+      "enthusiasm"
+     ],
+     "answer": "A",
+     "solution_html": "ailment means illness",
+     "skill": "Synonyms"
+    },
+    {
+     "id": "S1-V-3",
+     "number": 3,
+     "type": "synonym",
+     "stem_html": "MEMENTO",
+     "choices_html": [
+      "script",
+      "badge",
+      "souvenir",
+      "directory",
+      "engraving"
+     ],
+     "answer": "C",
+     "solution_html": "memento means souvenir",
+     "skill": "Synonyms"
+    },
+    {
+     "id": "S1-V-4",
+     "number": 4,
+     "type": "synonym",
+     "stem_html": "JEOPARDIZE",
+     "choices_html": [
+      "liberate",
+      "improvise",
+      "endanger",
+      "simonize",
+      "implicate"
+     ],
+     "answer": "C",
+     "solution_html": "jeopardize means endanger",
+     "skill": "Synonyms"
+    },
+    {
+     "id": "S1-V-5",
+     "number": 5,
+     "type": "synonym",
+     "stem_html": "FIASCO",
+     "choices_html": [
+      "regret",
+      "calculation",
+      "inexperience",
+      "total failure",
+      "thorough dejection"
+     ],
+     "answer": "D",
+     "solution_html": "fiasco means total failure",
+     "skill": "Synonyms"
+    },
+    {
+     "id": "S1-V-6",
+     "number": 6,
+     "type": "synonym",
+     "stem_html": "COLOSSAL",
+     "choices_html": [
+      "limp",
+      "huge",
+      "close",
+      "sweet",
+      "smooth"
+     ],
+     "answer": "B",
+     "solution_html": "colossal means huge",
+     "skill": "Synonyms"
+    },
+    {
+     "id": "S1-V-7",
+     "number": 7,
+     "type": "synonym",
+     "stem_html": "FLAMBOYANT",
+     "choices_html": [
+      "showy",
+      "certain",
+      "aggressive",
+      "independent",
+      "accommodating"
+     ],
+     "answer": "A",
+     "solution_html": "flamboyant means showy",
+     "skill": "Synonyms"
+    },
+    {
+     "id": "S1-V-8",
+     "number": 8,
+     "type": "synonym",
+     "stem_html": "EMPATHY",
+     "choices_html": [
+      "pathos",
+      "apathy",
+      "telepathy",
+      "forcefulness",
+      "understanding"
+     ],
+     "answer": "E",
+     "solution_html": "empathy means understanding",
+     "skill": "Synonyms"
+    },
+    {
+     "id": "S1-V-9",
+     "number": 9,
+     "type": "synonym",
+     "stem_html": "EXHILARATE",
+     "choices_html": [
+      "expel",
+      "repeat",
+      "excite",
+      "discuss",
+      "display"
+     ],
+     "answer": "C",
+     "solution_html": "exhilarate means excite",
+     "skill": "Synonyms"
+    },
+    {
+     "id": "S1-V-10",
+     "number": 10,
+     "type": "synonym",
+     "stem_html": "ENCUMBER",
+     "choices_html": [
+      "repel",
+      "burden",
+      "agitate",
+      "disprove",
+      "disappoint"
+     ],
+     "answer": "B",
+     "solution_html": "encumber means burden",
+     "skill": "Synonyms"
+    },
+    {
+     "id": "S1-V-11",
+     "number": 11,
+     "type": "synonym",
+     "stem_html": "JEER",
+     "choices_html": [
+      "avoid",
+      "desert",
+      "call for",
+      "scoff at",
+      "take from"
+     ],
+     "answer": "D",
+     "solution_html": "jeer means scoff at",
+     "skill": "Synonyms"
+    },
+    {
+     "id": "S1-V-12",
+     "number": 12,
+     "type": "synonym",
+     "stem_html": "RETORT",
+     "choices_html": [
+      "sharp answer",
+      "naive question",
+      "deafening shout",
+      "arrogant demand",
+      "careless error"
+     ],
+     "answer": "A",
+     "solution_html": "retort means sharp answer",
+     "skill": "Synonyms"
+    },
+    {
+     "id": "S1-V-13",
+     "number": 13,
+     "type": "synonym",
+     "stem_html": "MEDLEY",
+     "choices_html": [
+      "mood",
+      "motive",
+      "mixture",
+      "mastery",
+      "measure"
+     ],
+     "answer": "C",
+     "solution_html": "medley means mixture",
+     "skill": "Synonyms"
+    },
+    {
+     "id": "S1-V-14",
+     "number": 14,
+     "type": "synonym",
+     "stem_html": "DUBIOUS",
+     "choices_html": [
+      "useful",
+      "devious",
+      "honest",
+      "doubtful",
+      "synchronous"
+     ],
+     "answer": "D",
+     "solution_html": "dubious means doubtful",
+     "skill": "Synonyms"
+    },
+    {
+     "id": "S1-V-15",
+     "number": 15,
+     "type": "synonym",
+     "stem_html": "CALLOW",
+     "choices_html": [
+      "small",
+      "elderly",
+      "unseen",
+      "wooden",
+      "unsophisticated"
+     ],
+     "answer": "E",
+     "solution_html": "callow means unsophisticated",
+     "skill": "Synonyms"
+    },
+    {
+     "id": "S1-V-16",
+     "number": 16,
+     "type": "synonym",
+     "stem_html": "INSTIGATE",
+     "choices_html": [
+      "do without",
+      "stir up",
+      "cry out",
+      "try again",
+      "go along"
+     ],
+     "answer": "B",
+     "solution_html": "instigate means stir up",
+     "skill": "Synonyms"
+    },
+    {
+     "id": "S1-V-17",
+     "number": 17,
+     "type": "synonym",
+     "stem_html": "DEBILITATED",
+     "choices_html": [
+      "charged",
+      "released",
+      "annoyed",
+      "weakened",
+      "intolerant"
+     ],
+     "answer": "D",
+     "solution_html": "debilitated means weakened",
+     "skill": "Synonyms"
+    },
+    {
+     "id": "S1-V-18",
+     "number": 18,
+     "type": "synonym",
+     "stem_html": "IDIOSYNCRASY",
+     "choices_html": [
+      "inquiring attitude",
+      "illogical conclusion",
+      "instinctive reaction",
+      "impressive cunning",
+      "individual peculiarity"
+     ],
+     "answer": "E",
+     "solution_html": "idiosyncrasy means individual peculiarity",
+     "skill": "Synonyms"
+    },
+    {
+     "id": "S1-V-19",
+     "number": 19,
+     "type": "synonym",
+     "stem_html": "SIMULATE",
+     "choices_html": [
+      "pause",
+      "hinder",
+      "reform",
+      "include",
+      "pretend"
+     ],
+     "answer": "E",
+     "solution_html": "simulate means pretend",
+     "skill": "Synonyms"
+    },
+    {
+     "id": "S1-V-20",
+     "number": 20,
+     "type": "synonym",
+     "stem_html": "LORE",
+     "choices_html": [
+      "sound judgment",
+      "undivided attention",
+      "organized resistance",
+      "traditional knowledge",
+      "complicated arrangement"
+     ],
+     "answer": "D",
+     "solution_html": "lore means traditional knowledge",
+     "skill": "Synonyms"
+    },
+    {
+     "id": "S1-V-21",
+     "number": 21,
+     "type": "synonym",
+     "stem_html": "CULTIVATE",
+     "choices_html": [
+      "create",
+      "nurture",
+      "activate",
+      "neglect",
+      "landscape"
+     ],
+     "answer": "B",
+     "solution_html": "cultivate means nurture",
+     "skill": "Synonyms"
+    },
+    {
+     "id": "S1-V-22",
+     "number": 22,
+     "type": "synonym",
+     "stem_html": "QUALM",
+     "choices_html": [
+      "decree",
+      "captivity",
+      "violation",
+      "misgiving",
+      "obligation"
+     ],
+     "answer": "D",
+     "solution_html": "qualm means misgiving",
+     "skill": "Synonyms"
+    },
+    {
+     "id": "S1-V-23",
+     "number": 23,
+     "type": "synonym",
+     "stem_html": "TENTATIVE",
+     "choices_html": [
+      "hurried",
+      "enticing",
+      "uncertain",
+      "excited",
+      "thoughtless"
+     ],
+     "answer": "C",
+     "solution_html": "tentative means uncertain",
+     "skill": "Synonyms"
+    },
+    {
+     "id": "S1-V-24",
+     "number": 24,
+     "type": "synonym",
+     "stem_html": "PRECOCIOUS",
+     "choices_html": [
+      "quick",
+      "erratic",
+      "valuable",
+      "advanced",
+      "dangerous"
+     ],
+     "answer": "D",
+     "solution_html": "precocious means advanced",
+     "skill": "Synonyms"
+    },
+    {
+     "id": "S1-V-25",
+     "number": 25,
+     "type": "synonym",
+     "stem_html": "BURGEON",
+     "choices_html": [
+      "profit",
+      "debase",
+      "flourish",
+      "extract",
+      "galvanize"
+     ],
+     "answer": "C",
+     "solution_html": "burgeon means flourish",
+     "skill": "Synonyms"
+    },
+    {
+     "id": "S1-V-26",
+     "number": 26,
+     "type": "synonym",
+     "stem_html": "ACUMEN",
+     "choices_html": [
+      "humor",
+      "malice",
+      "intellect",
+      "ignorance",
+      "optimism"
+     ],
+     "answer": "C",
+     "solution_html": "acumen means intellect",
+     "skill": "Synonyms"
+    },
+    {
+     "id": "S1-V-27",
+     "number": 27,
+     "type": "synonym",
+     "stem_html": "IMPRUDENT",
+     "choices_html": [
+      "irritated",
+      "sluggish",
+      "awkward",
+      "foolhardy",
+      "incoherent"
+     ],
+     "answer": "D",
+     "solution_html": "imprudent means foolhardy",
+     "skill": "Synonyms"
+    },
+    {
+     "id": "S1-V-28",
+     "number": 28,
+     "type": "synonym",
+     "stem_html": "ABORIGINAL",
+     "choices_html": [
+      "unique",
+      "hateful",
+      "flexible",
+      "essential",
+      "primordial"
+     ],
+     "answer": "E",
+     "solution_html": "aboriginal means primordial",
+     "skill": "Synonyms"
+    },
+    {
+     "id": "S1-V-29",
+     "number": 29,
+     "type": "synonym",
+     "stem_html": "BRANDISH",
+     "choices_html": [
+      "burn",
+      "mark",
+      "boast",
+      "wave",
+      "quarrel"
+     ],
+     "answer": "D",
+     "solution_html": "brandish means wave",
+     "skill": "Synonyms"
+    },
+    {
+     "id": "S1-V-30",
+     "number": 30,
+     "type": "synonym",
+     "stem_html": "RAZE",
+     "choices_html": [
+      "clutter",
+      "unhook",
+      "demolish",
+      "minimize",
+      "counteract"
+     ],
+     "answer": "C",
+     "solution_html": "raze means demolish",
+     "skill": "Synonyms"
+    },
+    {
+     "id": "S1-V-31",
+     "number": 31,
+     "type": "analogy",
+     "stem_html": "Menu is to foods as",
+     "choices_html": [
+      "sign is to roads",
+      "digest is to stories",
+      "magazine is to editions",
+      "catalog is to merchandise",
+      "encyclopedia is to volumes"
+     ],
+     "answer": "D",
+     "solution_html": "A menu lists foods; a catalog lists merchandise.",
+     "skill": "Analogies"
+    },
+    {
+     "id": "S1-V-32",
+     "number": 32,
+     "type": "analogy",
+     "stem_html": "Milk is to butter as",
+     "choices_html": [
+      "jelly is to bread",
+      "shirt is to clothes",
+      "wood is to paper",
+      "factory is to mill",
+      "vegetable is to colander"
+     ],
+     "answer": "C",
+     "solution_html": "Butter is made from milk; paper is made from wood.",
+     "skill": "Analogies"
+    },
+    {
+     "id": "S1-V-33",
+     "number": 33,
+     "type": "analogy",
+     "stem_html": "Photography is to images as",
+     "choices_html": [
+      "painting is to talent",
+      "sculpture is to forms",
+      "knitting is to dexterity",
+      "caricature is to etchings",
+      "statistics is to mathematics"
+     ],
+     "answer": "B",
+     "solution_html": "Photography produces images; sculpture produces forms.",
+     "skill": "Analogies"
+    },
+    {
+     "id": "S1-V-34",
+     "number": 34,
+     "type": "analogy",
+     "stem_html": "Eternity is to time as",
+     "choices_html": [
+      "deity is to religion",
+      "credulity is to love",
+      "infinity is to number",
+      "community is to size",
+      "maternity is to motherhood"
+     ],
+     "answer": "C",
+     "solution_html": "Eternity is endless time; infinity is an endless number.",
+     "skill": "Analogies"
+    },
+    {
+     "id": "S1-V-35",
+     "number": 35,
+     "type": "analogy",
+     "stem_html": "Teacher is to assignment as doctor is to",
+     "choices_html": [
+      "disease",
+      "hospital",
+      "operation",
+      "stethoscope",
+      "prescription"
+     ],
+     "answer": "E",
+     "solution_html": "A teacher gives an assignment; a doctor gives a prescription.",
+     "skill": "Analogies"
+    },
+    {
+     "id": "S1-V-36",
+     "number": 36,
+     "type": "analogy",
+     "stem_html": "Farmer is to cook as",
+     "choices_html": [
+      "barber is to tailor",
+      "rancher is to miner",
+      "physician is to dentist",
+      "plumber is to electrician",
+      "lumberjack is to carpenter"
+     ],
+     "answer": "E",
+     "solution_html": "A farmer supplies the raw material a cook works with; a lumberjack supplies wood for a carpenter.",
+     "skill": "Analogies"
+    },
+    {
+     "id": "S1-V-37",
+     "number": 37,
+     "type": "analogy",
+     "stem_html": "Creep is to run as",
+     "choices_html": [
+      "fall is to dive",
+      "trickle is to pour",
+      "shift is to change",
+      "anchor is to moor",
+      "recoil is to bounce"
+     ],
+     "answer": "B",
+     "solution_html": "Creep is a slow, small version of run; trickle is a slow, small version of pour.",
+     "skill": "Analogies"
+    },
+    {
+     "id": "S1-V-38",
+     "number": 38,
+     "type": "analogy",
+     "stem_html": "Copious is to abundant as docile is to",
+     "choices_html": [
+      "bulk",
+      "meek",
+      "temper",
+      "dominant",
+      "momentous"
+     ],
+     "answer": "B",
+     "solution_html": "Copious means abundant; docile means meek.",
+     "skill": "Analogies"
+    },
+    {
+     "id": "S1-V-39",
+     "number": 39,
+     "type": "analogy",
+     "stem_html": "Calendar is to days as",
+     "choices_html": [
+      "caliper is to density",
+      "odometer is to aroma",
+      "sundial is to sunlight",
+      "fluoroscope is to light",
+      "chronometer is to time"
+     ],
+     "answer": "E",
+     "solution_html": "A calendar measures days; a chronometer measures time.",
+     "skill": "Analogies"
+    },
+    {
+     "id": "S1-V-40",
+     "number": 40,
+     "type": "analogy",
+     "stem_html": "Avarice is to greed as",
+     "choices_html": [
+      "fury is to anger",
+      "stream is to pond",
+      "flurries is to blizzard",
+      "insight is to epiphany",
+      "laughter is to delight"
+     ],
+     "answer": "A",
+     "solution_html": "Avarice is extreme greed; fury is extreme anger.",
+     "skill": "Analogies"
+    },
+    {
+     "id": "S1-V-41",
+     "number": 41,
+     "type": "analogy",
+     "stem_html": "Shelter is to protection as",
+     "choices_html": [
+      "pane is to window",
+      "bed is to blanket",
+      "picture is to wall",
+      "curtain is to privacy",
+      "lampshade is to brightness"
+     ],
+     "answer": "D",
+     "solution_html": "A shelter gives protection; a curtain gives privacy.",
+     "skill": "Analogies"
+    },
+    {
+     "id": "S1-V-42",
+     "number": 42,
+     "type": "analogy",
+     "stem_html": "Evict is to home as",
+     "choices_html": [
+      "bewitch is to magic",
+      "conjure is to amulet",
+      "possess is to treasure",
+      "banish is to country",
+      "charm is to location"
+     ],
+     "answer": "D",
+     "solution_html": "To evict is to force someone out of a home; to banish is to force someone out of a country.",
+     "skill": "Analogies"
+    },
+    {
+     "id": "S1-V-43",
+     "number": 43,
+     "type": "analogy",
+     "stem_html": "Paroled is to pardoned as conditional is to",
+     "choices_html": [
+      "absolute",
+      "corrupted",
+      "improbable",
+      "annihilated",
+      "manipulated"
+     ],
+     "answer": "A",
+     "solution_html": "A parole is conditional; a pardon is absolute.",
+     "skill": "Analogies"
+    },
+    {
+     "id": "S1-V-44",
+     "number": 44,
+     "type": "analogy",
+     "stem_html": "Nonfiction is to biography as fiction is to",
+     "choices_html": [
+      "essay",
+      "history",
+      "novel",
+      "editorial",
+      "autobiography"
+     ],
+     "answer": "C",
+     "solution_html": "A biography is a type of nonfiction; a novel is a type of fiction.",
+     "skill": "Analogies"
+    },
+    {
+     "id": "S1-V-45",
+     "number": 45,
+     "type": "analogy",
+     "stem_html": "Capitulate is to surrender as",
+     "choices_html": [
+      "insinuate is to pause",
+      "prevaricate is to flatter",
+      "remonstrate is to protest",
+      "attenuate is to strengthen",
+      "amalgamate is to separate"
+     ],
+     "answer": "C",
+     "solution_html": "Capitulate means surrender; remonstrate means protest.",
+     "skill": "Analogies"
+    },
+    {
+     "id": "S1-V-46",
+     "number": 46,
+     "type": "analogy",
+     "stem_html": "Contract is to individuals as",
+     "choices_html": [
+      "treaty is to nations",
+      "license is to permits",
+      "cohesion is to unions",
+      "marriage is to proposal",
+      "alliance is to permanence"
+     ],
+     "answer": "A",
+     "solution_html": "A contract binds individuals; a treaty binds nations.",
+     "skill": "Analogies"
+    },
+    {
+     "id": "S1-V-47",
+     "number": 47,
+     "type": "analogy",
+     "stem_html": "Prune is to eradicate as",
+     "choices_html": [
+      "write is to edit",
+      "infer is to criticize",
+      "abbreviate is to delete",
+      "condense is to abridge",
+      "assume is to conclude"
+     ],
+     "answer": "C",
+     "solution_html": "Prune is a milder form of eradicate (cut back vs. wipe out); abbreviate is a milder form of delete.",
+     "skill": "Analogies"
+    },
+    {
+     "id": "S1-V-48",
+     "number": 48,
+     "type": "analogy",
+     "stem_html": "Discovering is to cache as",
+     "choices_html": [
+      "overlooking is to fact",
+      "overhearing is to secret",
+      "overhauling is to engine",
+      "overpaying is to employee",
+      "overthrowing is to government"
+     ],
+     "answer": "B",
+     "solution_html": "You discover a cache (hidden store); you overhear a secret. Both uncover something hidden.",
+     "skill": "Analogies"
+    },
+    {
+     "id": "S1-V-49",
+     "number": 49,
+     "type": "analogy",
+     "stem_html": "Glare is to light as",
+     "choices_html": [
+      "stare is to vision",
+      "blaze is to smoke",
+      "blare is to sound",
+      "power is to steam",
+      "motion is to speed"
+     ],
+     "answer": "C",
+     "solution_html": "A glare is harsh, intense light; a blare is harsh, loud sound.",
+     "skill": "Analogies"
+    },
+    {
+     "id": "S1-V-50",
+     "number": 50,
+     "type": "analogy",
+     "stem_html": "Competent is to worker as",
+     "choices_html": [
+      "pleasant is to artist",
+      "bright is to dancer",
+      "fluent is to speaker",
+      "dignified is to general",
+      "orderly is to professor"
+     ],
+     "answer": "C",
+     "solution_html": "A good worker is competent; a good speaker is fluent.",
+     "skill": "Analogies"
+    },
+    {
+     "id": "S1-V-51",
+     "number": 51,
+     "type": "analogy",
+     "stem_html": "Paint is to corrosion as grease is to",
+     "choices_html": [
+      "friction",
+      "flotation",
+      "rotation",
+      "contraction",
+      "combustion"
+     ],
+     "answer": "A",
+     "solution_html": "Paint prevents corrosion; grease prevents friction.",
+     "skill": "Analogies"
+    },
+    {
+     "id": "S1-V-52",
+     "number": 52,
+     "type": "analogy",
+     "stem_html": "Stoicism is to endurance as",
+     "choices_html": [
+      "awe is to astonishment",
+      "inspiration is to expiration",
+      "commitment is to despair",
+      "resolution is to anger",
+      "primary is to secondary"
+     ],
+     "answer": "A",
+     "solution_html": "Stoicism shows itself as endurance; awe shows itself as astonishment.",
+     "skill": "Analogies"
+    },
+    {
+     "id": "S1-V-53",
+     "number": 53,
+     "type": "analogy",
+     "stem_html": "Hinge is to door as",
+     "choices_html": [
+      "ink is to pen",
+      "lock is to key",
+      "bulb is to lamp",
+      "bell is to tower",
+      "fulcrum is to lever"
+     ],
+     "answer": "E",
+     "solution_html": "A door turns on a hinge; a lever turns on a fulcrum.",
+     "skill": "Analogies"
+    },
+    {
+     "id": "S1-V-54",
+     "number": 54,
+     "type": "analogy",
+     "stem_html": "Song is to playlist as",
+     "choices_html": [
+      "verse is to prose",
+      "ditty is to sonnet",
+      "art is to museum",
+      "trumpet is to brass",
+      "poem is to anthology"
+     ],
+     "answer": "E",
+     "solution_html": "A playlist is a collection of songs; an anthology is a collection of poems.",
+     "skill": "Analogies"
+    },
+    {
+     "id": "S1-V-55",
+     "number": 55,
+     "type": "analogy",
+     "stem_html": "Consume is to devour as",
+     "choices_html": [
+      "warn is to alert",
+      "shove is to push",
+      "pursue is to follow",
+      "suspend is to expel",
+      "upset is to annoy"
+     ],
+     "answer": "A",
+     "solution_html": "Devour is an intense way to consume; alert is an urgent way to warn. Both pairs are near-synonyms.",
+     "skill": "Analogies"
+    },
+    {
+     "id": "S1-V-56",
+     "number": 56,
+     "type": "analogy",
+     "stem_html": "Drizzle is to downpour as",
+     "choices_html": [
+      "rain is to trickle",
+      "storm is to drought",
+      "kindle is to blaze",
+      "minute is to hour",
+      "primary is to secondary"
+     ],
+     "answer": "C",
+     "solution_html": "A drizzle grows into a downpour; a kindle grows into a blaze.",
+     "skill": "Analogies"
+    },
+    {
+     "id": "S1-V-57",
+     "number": 57,
+     "type": "analogy",
+     "stem_html": "Flowery is to prose as",
+     "choices_html": [
+      "realistic is to film",
+      "obscene is to humor",
+      "rhythmic is to music",
+      "ornate is to furniture",
+      "historical is to uniform"
+     ],
+     "answer": "D",
+     "solution_html": "Flowery prose is over-decorated; ornate furniture is over-decorated.",
+     "skill": "Analogies"
+    },
+    {
+     "id": "S1-V-58",
+     "number": 58,
+     "type": "analogy",
+     "stem_html": "Contort is to straighten as",
+     "choices_html": [
+      "twist is to shout",
+      "devour is to eat",
+      "obscure is to darken",
+      "entangle is to streamline",
+      "complicate is to obfuscate"
+     ],
+     "answer": "D",
+     "solution_html": "Contort is the opposite of straighten; entangle is the opposite of streamline.",
+     "skill": "Analogies"
+    },
+    {
+     "id": "S1-V-59",
+     "number": 59,
+     "type": "analogy",
+     "stem_html": "Commission is to appointment as",
+     "choices_html": [
+      "mission is to trip",
+      "emission is to car",
+      "fission is to science",
+      "admission is to ticket",
+      "intermission is to break"
+     ],
+     "answer": "E",
+     "solution_html": "A commission is an appointment; an intermission is a break.",
+     "skill": "Analogies"
+    },
+    {
+     "id": "S1-V-60",
+     "number": 60,
+     "type": "analogy",
+     "stem_html": "Autograph is to pen as",
+     "choices_html": [
+      "calf is to cow",
+      "bait is to lure",
+      "danger is to harm",
+      "data is to calculator",
+      "thermometer is to temperature"
+     ],
+     "answer": "D",
+     "solution_html": "An autograph is written with a pen; data is processed with a calculator: the tool used to make or work with it.",
+     "skill": "Analogies"
+    }
+   ]
+  },
+  {
+   "id": "S1-Q2",
+   "order": 5,
+   "kind": "quantitative",
+   "title": "Quantitative 2",
+   "minutes": 30,
+   "scored": true,
+   "questions": [
+    {
+     "id": "S1-Q2-1",
+     "number": 1,
+     "type": "maths",
+     "stem_html": "Two numbers whose difference is 8 add up to 50. Identify the smaller number.",
+     "figure_html": null,
+     "figure_note": null,
+     "choices_html": [
+      "21",
+      "22",
+      "23",
+      "28",
+      "29"
+     ],
+     "answer": "A",
+     "solution_html": "Take the 8 away from the total: 50 − 8 = 42. Split equally: the smaller number is 21 (and the larger is 29).",
+     "skill": "Word problems into equations",
+     "area": "Algebra",
+     "pattern": "C3",
+     "difficulty": 1,
+     "source": "SSATB Official Guide"
+    },
+    {
+     "id": "S1-Q2-2",
+     "number": 2,
+     "type": "maths",
+     "stem_html": "If 50 × <i>A</i> = 50, then 50 − <i>A</i> =",
+     "figure_html": null,
+     "figure_note": null,
+     "choices_html": [
+      "0",
+      "<span class=\"f\"><span>1</span><span>50</span></span>",
+      "1",
+      "51",
+      "49"
+     ],
+     "answer": "E",
+     "solution_html": "<i>A</i> = 1, so 50 − 1 = 49.",
+     "skill": "Linear equations and systems",
+     "area": "Algebra",
+     "pattern": "C2",
+     "difficulty": 1,
+     "source": "SSATB Official Guide"
+    },
+    {
+     "id": "S1-Q2-3",
+     "number": 3,
+     "type": "maths",
+     "stem_html": "200 − 7<span class=\"f\"><span>15</span><span>16</span></span> =",
+     "figure_html": null,
+     "figure_note": null,
+     "choices_html": [
+      "192<span class=\"f\"><span>1</span><span>16</span></span>",
+      "192<span class=\"f\"><span>15</span><span>16</span></span>",
+      "193<span class=\"f\"><span>1</span><span>4</span></span>",
+      "193<span class=\"f\"><span>15</span><span>16</span></span>",
+      "194"
+     ],
+     "answer": "A",
+     "solution_html": "200 − 8 = 192, then add back the <span class=\"f\"><span>1</span><span>16</span></span> you took too much: 192<span class=\"f\"><span>1</span><span>16</span></span>.",
+     "skill": "Arithmetic",
+     "area": "Numbers and operations",
+     "pattern": "G2",
+     "difficulty": 1,
+     "source": "SSATB Official Guide"
+    },
+    {
+     "id": "S1-Q2-4",
+     "number": 4,
+     "type": "maths",
+     "stem_html": "A rope 7<span class=\"f\"><span>1</span><span>4</span></span> feet long can be cut into how many pieces each 3 inches long?",
+     "figure_html": null,
+     "figure_note": null,
+     "choices_html": [
+      "8",
+      "15",
+      "21",
+      "22",
+      "29"
+     ],
+     "answer": "E",
+     "solution_html": "7<span class=\"f\"><span>1</span><span>4</span></span> feet = 7 × 12 + 3 = 87 inches. 87 ÷ 3 = 29 pieces.",
+     "skill": "Converting units",
+     "area": "Geometry and measurement",
+     "pattern": "F1",
+     "difficulty": 1,
+     "source": "SSATB Official Guide"
+    },
+    {
+     "id": "S1-Q2-5",
+     "number": 5,
+     "type": "maths",
+     "stem_html": "0.040 × 100.00 =",
+     "figure_html": null,
+     "figure_note": null,
+     "choices_html": [
+      "0.04",
+      "0.4",
+      "4.0",
+      "40",
+      "400"
+     ],
+     "answer": "C",
+     "solution_html": "Multiplying by 100 moves the decimal point two places right: 0.040 → 4.0.",
+     "skill": "Arithmetic",
+     "area": "Numbers and operations",
+     "pattern": "H1",
+     "difficulty": 1,
+     "source": "SSATB Official Guide"
+    },
+    {
+     "id": "S1-Q2-6",
+     "number": 6,
+     "type": "maths",
+     "stem_html": "If <i>X</i> &gt; 4, then 3<i>X</i> + 6 could be",
+     "figure_html": null,
+     "figure_note": null,
+     "choices_html": [
+      "15",
+      "16",
+      "17",
+      "18",
+      "19"
+     ],
+     "answer": "E",
+     "solution_html": "<i>X</i> &gt; 4 means 3<i>X</i> + 6 &gt; 3 × 4 + 6 = 18. Only 19 is more than 18.",
+     "skill": "Linear equations and systems",
+     "area": "Algebra",
+     "pattern": "C2",
+     "difficulty": 2,
+     "source": "SSATB Official Guide"
+    },
+    {
+     "id": "S1-Q2-7",
+     "number": 7,
+     "type": "maths",
+     "stem_html": "Find the quotient of 6.2 and 0.31.",
+     "figure_html": null,
+     "figure_note": null,
+     "choices_html": [
+      "<span class=\"f\"><span>1</span><span>20</span></span>",
+      "<span class=\"f\"><span>1</span><span>2</span></span>",
+      "2",
+      "20",
+      "200"
+     ],
+     "answer": "D",
+     "solution_html": "6.2 ÷ 0.31 = 620 ÷ 31 = 20.",
+     "skill": "Arithmetic",
+     "area": "Numbers and operations",
+     "pattern": "H1",
+     "difficulty": 1,
+     "source": "SSATB Official Guide"
+    },
+    {
+     "id": "S1-Q2-8",
+     "number": 8,
+     "type": "maths",
+     "stem_html": "The average height of two boys is 5.2 feet and the average height of four girls is 4.9 feet. What is the average height, in feet, of all six children?",
+     "figure_html": null,
+     "figure_note": null,
+     "choices_html": [
+      "3.83",
+      "4.8",
+      "4.9",
+      "5",
+      "5.05"
+     ],
+     "answer": "D",
+     "solution_html": "Turn averages into totals: boys 2 × 5.2 = 10.4, girls 4 × 4.9 = 19.6. Total 30 ÷ 6 children = 5.",
+     "skill": "Mean, median, mode, range",
+     "area": "Data analysis",
+     "pattern": "A2",
+     "difficulty": 2,
+     "source": "SSATB Official Guide"
+    },
+    {
+     "id": "S1-Q2-9",
+     "number": 9,
+     "type": "maths",
+     "stem_html": "All of the following products are equal EXCEPT",
+     "figure_html": null,
+     "figure_note": null,
+     "choices_html": [
+      "1 × <span class=\"f\"><span>1</span><span>4</span></span>",
+      "2 × <span class=\"f\"><span>1</span><span>8</span></span>",
+      "4 × <span class=\"f\"><span>1</span><span>16</span></span>",
+      "5 × <span class=\"f\"><span>1</span><span>20</span></span>",
+      "6 × <span class=\"f\"><span>10</span><span>24</span></span>"
+     ],
+     "answer": "E",
+     "solution_html": "(A) to (D) all equal <span class=\"f\"><span>1</span><span>4</span></span>. (E) is <span class=\"f\"><span>60</span><span>24</span></span> = 2.5.",
+     "skill": "Arithmetic",
+     "area": "Numbers and operations",
+     "pattern": "H6",
+     "difficulty": 1,
+     "source": "SSATB Official Guide"
+    },
+    {
+     "id": "S1-Q2-10",
+     "number": 10,
+     "type": "maths",
+     "stem_html": "What is the value of the greatest of four consecutive integers if the least minus twice the greatest equals 8?",
+     "figure_html": null,
+     "figure_note": null,
+     "choices_html": [
+      "−14",
+      "−11",
+      "−2",
+      "1",
+      "4"
+     ],
+     "answer": "B",
+     "solution_html": "Call them <i>n</i>, <i>n</i> + 1, <i>n</i> + 2, <i>n</i> + 3. Then <i>n</i> − 2(<i>n</i> + 3) = 8, so −<i>n</i> − 6 = 8 and <i>n</i> = −14. The greatest is −14 + 3 = −11.",
+     "skill": "Word problems into equations",
+     "area": "Algebra",
+     "pattern": "C5",
+     "difficulty": 3,
+     "source": "SSATB Official Guide"
+    },
+    {
+     "id": "S1-Q2-11",
+     "number": 11,
+     "type": "maths",
+     "stem_html": "<i>Questions 11–12 refer to the graph.</i><br>What fraction of the Taylors' monthly income is spent for food?",
+     "figure_html": "<svg class=\"fig \" viewBox=\"0 0 330 310\" width=\"330\" height=\"310\" role=\"img\"><text class=\"tt\" x=\"165\" y=\"14\" text-anchor=\"middle\">HOW THE TAYLORS SPEND THEIR</text><text class=\"tt\" x=\"165\" y=\"28\" text-anchor=\"middle\">MONTHLY INCOME</text><path class=\"s\" style=\"fill:#fff\" d=\"M165 172L165.0 38.0A134 134 0 0 1 292.4 213.4Z\"/><text class=\"tt\" x=\"230\" y=\"101\" text-anchor=\"middle\">House</text><text class=\"tt\" x=\"230\" y=\"115\" text-anchor=\"middle\">Payments,</text><text class=\"tt\" x=\"230\" y=\"129\" text-anchor=\"middle\">Heat, and</text><text class=\"tt\" x=\"230\" y=\"143\" text-anchor=\"middle\">Electricity</text><text class=\"tt\" x=\"230\" y=\"157\" text-anchor=\"middle\">$600</text><path class=\"s\" style=\"fill:#fff\" d=\"M165 172L292.4 213.4A134 134 0 0 1 107.9 293.2Z\"/><text class=\"tt\" x=\"197\" y=\"229\" text-anchor=\"middle\">Taxes,</text><text class=\"tt\" x=\"197\" y=\"243\" text-anchor=\"middle\">Social Security,</text><text class=\"tt\" x=\"197\" y=\"257\" text-anchor=\"middle\">and Pensions</text><text class=\"tt\" x=\"197\" y=\"271\" text-anchor=\"middle\">$540</text><path class=\"s\" style=\"fill:#fff\" d=\"M165 172L107.9 293.2A134 134 0 0 1 47.6 236.6Z\"/><text class=\"tt\" x=\"110\" y=\"221\" text-anchor=\"middle\">Cars and</text><text class=\"tt\" x=\"110\" y=\"235\" text-anchor=\"middle\">Gasoline</text><text class=\"tt\" x=\"110\" y=\"249\" text-anchor=\"middle\">$200</text><path class=\"s\" style=\"fill:#fff\" d=\"M165 172L47.6 236.6A134 134 0 0 1 43.8 114.9Z\"/><text class=\"tt\" x=\"85\" y=\"172\" text-anchor=\"middle\">Food</text><text class=\"tt\" x=\"85\" y=\"186\" text-anchor=\"middle\">$300</text><path class=\"s\" style=\"fill:#fff\" d=\"M165 172L43.8 114.9A134 134 0 0 1 165.0 38.0Z\"/><text class=\"tt\" x=\"122\" y=\"94\" text-anchor=\"middle\">Everything</text><text class=\"tt\" x=\"122\" y=\"108\" text-anchor=\"middle\">Else</text><text class=\"tt\" x=\"122\" y=\"122\" text-anchor=\"middle\">$360</text></svg>",
+     "figure_note": null,
+     "choices_html": [
+      "<span class=\"f\"><span>1</span><span>10</span></span>",
+      "<span class=\"f\"><span>3</span><span>20</span></span>",
+      "<span class=\"f\"><span>1</span><span>5</span></span>",
+      "<span class=\"f\"><span>1</span><span>4</span></span>",
+      "<span class=\"f\"><span>3</span><span>10</span></span>"
+     ],
+     "answer": "B",
+     "solution_html": "Total income = 600 + 540 + 200 + 300 + 360 = $2,000. Food: <span class=\"f\"><span>300</span><span>2,000</span></span> = <span class=\"f\"><span>3</span><span>20</span></span>.",
+     "skill": "Graphs and tables",
+     "area": "Data analysis",
+     "pattern": "E2",
+     "difficulty": 2,
+     "source": "SSATB Official Guide"
+    },
+    {
+     "id": "S1-Q2-12",
+     "number": 12,
+     "type": "maths",
+     "stem_html": "The amount the Taylors spend for taxes, Social Security, and pensions is what percent of the amount they spend for house payments, heat, and electricity?",
+     "figure_html": "<svg class=\"fig \" viewBox=\"0 0 330 310\" width=\"330\" height=\"310\" role=\"img\"><text class=\"tt\" x=\"165\" y=\"14\" text-anchor=\"middle\">HOW THE TAYLORS SPEND THEIR</text><text class=\"tt\" x=\"165\" y=\"28\" text-anchor=\"middle\">MONTHLY INCOME</text><path class=\"s\" style=\"fill:#fff\" d=\"M165 172L165.0 38.0A134 134 0 0 1 292.4 213.4Z\"/><text class=\"tt\" x=\"230\" y=\"101\" text-anchor=\"middle\">House</text><text class=\"tt\" x=\"230\" y=\"115\" text-anchor=\"middle\">Payments,</text><text class=\"tt\" x=\"230\" y=\"129\" text-anchor=\"middle\">Heat, and</text><text class=\"tt\" x=\"230\" y=\"143\" text-anchor=\"middle\">Electricity</text><text class=\"tt\" x=\"230\" y=\"157\" text-anchor=\"middle\">$600</text><path class=\"s\" style=\"fill:#fff\" d=\"M165 172L292.4 213.4A134 134 0 0 1 107.9 293.2Z\"/><text class=\"tt\" x=\"197\" y=\"229\" text-anchor=\"middle\">Taxes,</text><text class=\"tt\" x=\"197\" y=\"243\" text-anchor=\"middle\">Social Security,</text><text class=\"tt\" x=\"197\" y=\"257\" text-anchor=\"middle\">and Pensions</text><text class=\"tt\" x=\"197\" y=\"271\" text-anchor=\"middle\">$540</text><path class=\"s\" style=\"fill:#fff\" d=\"M165 172L107.9 293.2A134 134 0 0 1 47.6 236.6Z\"/><text class=\"tt\" x=\"110\" y=\"221\" text-anchor=\"middle\">Cars and</text><text class=\"tt\" x=\"110\" y=\"235\" text-anchor=\"middle\">Gasoline</text><text class=\"tt\" x=\"110\" y=\"249\" text-anchor=\"middle\">$200</text><path class=\"s\" style=\"fill:#fff\" d=\"M165 172L47.6 236.6A134 134 0 0 1 43.8 114.9Z\"/><text class=\"tt\" x=\"85\" y=\"172\" text-anchor=\"middle\">Food</text><text class=\"tt\" x=\"85\" y=\"186\" text-anchor=\"middle\">$300</text><path class=\"s\" style=\"fill:#fff\" d=\"M165 172L43.8 114.9A134 134 0 0 1 165.0 38.0Z\"/><text class=\"tt\" x=\"122\" y=\"94\" text-anchor=\"middle\">Everything</text><text class=\"tt\" x=\"122\" y=\"108\" text-anchor=\"middle\">Else</text><text class=\"tt\" x=\"122\" y=\"122\" text-anchor=\"middle\">$360</text></svg>",
+     "figure_note": null,
+     "choices_html": [
+      "30%",
+      "50%",
+      "60%",
+      "80%",
+      "90%"
+     ],
+     "answer": "E",
+     "solution_html": "<span class=\"f\"><span>540</span><span>600</span></span> = 0.9 = 90%.",
+     "skill": "Graphs and tables",
+     "area": "Data analysis",
+     "pattern": "E2",
+     "difficulty": 2,
+     "source": "SSATB Official Guide"
+    },
+    {
+     "id": "S1-Q2-13",
+     "number": 13,
+     "type": "maths",
+     "stem_html": "Mr. Kocher paid $30,000 for a rectangular lot 1,200 feet wide and 1,600 feet long. What was his approximate cost per square foot?",
+     "figure_html": null,
+     "figure_note": null,
+     "choices_html": [
+      "1.6¢",
+      "16¢",
+      "$1.60",
+      "$6.10",
+      "$16.00"
+     ],
+     "answer": "A",
+     "solution_html": "Area = 1,200 × 1,600 = 1,920,000 square feet. $30,000 ÷ 1,920,000 ≈ $0.016, which is about 1.6¢.",
+     "skill": "Rates, ratios and percentages",
+     "area": "Numbers and operations",
+     "pattern": "G17",
+     "difficulty": 3,
+     "source": "SSATB Official Guide"
+    },
+    {
+     "id": "S1-Q2-14",
+     "number": 14,
+     "type": "maths",
+     "stem_html": "One staple weighs 31 mg. If a box of staples holds 250 staples, how many grams does the whole box of staples weigh?",
+     "figure_html": null,
+     "figure_note": null,
+     "choices_html": [
+      "6.75",
+      "7.75",
+      "67.5",
+      "77.5",
+      "7,750"
+     ],
+     "answer": "B",
+     "solution_html": "31 × 250 = 7,750 mg. There are 1,000 mg in a gram, so 7.75 g.",
+     "skill": "Converting units",
+     "area": "Geometry and measurement",
+     "pattern": "F1",
+     "difficulty": 2,
+     "source": "SSATB Official Guide"
+    },
+    {
+     "id": "S1-Q2-15",
+     "number": 15,
+     "type": "maths",
+     "stem_html": "A truck driver took between 5<span class=\"f\"><span>1</span><span>2</span></span> and 6 hours to make a 350-mile trip. The average speed, in miles per hour, must have been between",
+     "figure_html": null,
+     "figure_note": null,
+     "choices_html": [
+      "48 and 50",
+      "50 and 55",
+      "55 and 58",
+      "59 and 63",
+      "64 and 100"
+     ],
+     "answer": "D",
+     "solution_html": "Fastest: 350 ÷ 5.5 ≈ 63.6 mph. Slowest: 350 ÷ 6 ≈ 58.3 mph. The speed lies around 58 to 64, which is best described by 59 and 63.",
+     "skill": "Rates, ratios and percentages",
+     "area": "Algebra",
+     "pattern": "B5",
+     "difficulty": 3,
+     "source": "SSATB Official Guide"
+    },
+    {
+     "id": "S1-Q2-16",
+     "number": 16,
+     "type": "maths",
+     "stem_html": "<span class=\"f\"><span>4<i>x</i><sup>−3</sup><i>z</i></span><span>2<sup>−2</sup><i>y</i><sup>4</sup><i>w</i><sup>−2</sup></span></span> =",
+     "figure_html": null,
+     "figure_note": null,
+     "choices_html": [
+      "<span class=\"f\"><span>2<i>y</i><sup>4</sup><i>z</i></span><span><i>x</i><sup>−3</sup><i>w</i><sup>−2</sup></span></span>",
+      "<span class=\"f\"><span>2<i>z</i></span><span><i>x</i><sup>3</sup><i>y</i><sup>4</sup><i>w</i><sup>2</sup></span></span>",
+      "<span class=\"f\"><span>8<i>w</i><sup>2</sup><i>z</i></span><span><i>x</i><sup>3</sup><i>y</i><sup>4</sup></span></span>",
+      "<span class=\"f\"><span>16<i>w</i><sup>2</sup><i>z</i></span><span><i>x</i><sup>3</sup><i>y</i><sup>4</sup></span></span>",
+      "<span class=\"f\"><span><i>w</i><sup>2</sup><i>z</i></span><span><i>x</i><sup>3</sup><i>y</i><sup>4</sup></span></span>"
+     ],
+     "answer": "D",
+     "solution_html": "A negative power flips to the other side of the fraction. 2<sup>−2</sup> on the bottom becomes 2<sup>2</sup> = 4 on top; <i>w</i><sup>−2</sup> moves up as <i>w</i><sup>2</sup>; <i>x</i><sup>−3</sup> moves down as <i>x</i><sup>3</sup>. Top: 4 × 4 × <i>w</i><sup>2</sup><i>z</i> = 16<i>w</i><sup>2</sup><i>z</i>.",
+     "skill": "Exponents",
+     "area": "Algebra",
+     "pattern": "A7",
+     "difficulty": 3,
+     "source": "SSATB Official Guide"
+    },
+    {
+     "id": "S1-Q2-17",
+     "number": 17,
+     "type": "maths",
+     "stem_html": "<span class=\"nw\">6 <span style=\"border-top:1px solid;border-left:1px solid;padding:0 4px;border-top-left-radius:6px\">936</span></span> =",
+     "figure_html": null,
+     "figure_note": null,
+     "choices_html": [
+      "<span class=\"f\"><span>900</span><span>6</span></span> × <span class=\"f\"><span>30</span><span>6</span></span> × <span class=\"f\"><span>6</span><span>6</span></span>",
+      "<span class=\"f\"><span>900</span><span>6</span></span> + <span class=\"f\"><span>30</span><span>6</span></span> + <span class=\"f\"><span>6</span><span>6</span></span>",
+      "<span class=\"f\"><span>90</span><span>6</span></span> + <span class=\"f\"><span>36</span><span>6</span></span>",
+      "<span class=\"f\"><span>900</span><span>6</span></span> + 36",
+      "<span class=\"f\"><span>9</span><span>6</span></span> + <span class=\"f\"><span>3</span><span>6</span></span> + <span class=\"f\"><span>6</span><span>6</span></span>"
+     ],
+     "answer": "B",
+     "solution_html": "Split 936 into 900 + 30 + 6 and divide each part by 6: 150 + 5 + 1 = 156, which is (B). The other choices do not add back to 936 ÷ 6.",
+     "skill": "Arithmetic",
+     "area": "Numbers and operations",
+     "pattern": "G2",
+     "difficulty": 2,
+     "source": "SSATB Official Guide"
+    },
+    {
+     "id": "S1-Q2-18",
+     "number": 18,
+     "type": "maths",
+     "stem_html": "Combine and simplify:<br>(5<i>x</i><sup>3</sup> + 7<i>x</i> − 3) − (<i>x</i><sup>3</sup> − 2<i>x</i><sup>2</sup> + 7<i>x</i> − 8)",
+     "figure_html": null,
+     "figure_note": null,
+     "choices_html": [
+      "4<i>x</i><sup>3</sup> − 2<i>x</i><sup>2</sup> + 14<i>x</i> − 11",
+      "4<i>x</i><sup>3</sup> − 2<i>x</i><sup>2</sup> − 11",
+      "4<i>x</i><sup>3</sup> + 2<i>x</i><sup>2</sup> − 14<i>x</i> + 5",
+      "4<i>x</i><sup>3</sup> + 2<i>x</i><sup>2</sup> − 11",
+      "4<i>x</i><sup>3</sup> + 2<i>x</i><sup>2</sup> + 5"
+     ],
+     "answer": "E",
+     "solution_html": "Change every sign in the second bracket: 5<i>x</i><sup>3</sup> + 7<i>x</i> − 3 − <i>x</i><sup>3</sup> + 2<i>x</i><sup>2</sup> − 7<i>x</i> + 8 = 4<i>x</i><sup>3</sup> + 2<i>x</i><sup>2</sup> + 5.",
+     "skill": "Polynomial and quadratic",
+     "area": "Algebra",
+     "pattern": "C6",
+     "difficulty": 2,
+     "source": "SSATB Official Guide"
+    },
+    {
+     "id": "S1-Q2-19",
+     "number": 19,
+     "type": "maths",
+     "stem_html": "Which of the following gives the number of cents in <i>a</i> dimes, <i>n</i> nickels, and 2 quarters?",
+     "figure_html": null,
+     "figure_note": null,
+     "choices_html": [
+      "<span class=\"f\"><span><i>a</i></span><span>10</span></span> + <span class=\"f\"><span><i>n</i></span><span>5</span></span> + 50",
+      "<span class=\"f\"><span>10</span><span><i>a</i></span></span> + <span class=\"f\"><span>5</span><span><i>n</i></span></span> + 50",
+      "<i>a</i> + 10<i>n</i> + 2",
+      "10<i>a</i> + 5<i>n</i> + 50",
+      "10<i>a</i> + 50<i>n</i> + 5"
+     ],
+     "answer": "D",
+     "solution_html": "A dime is 10¢, a nickel 5¢, a quarter 25¢: 10<i>a</i> + 5<i>n</i> + 2 × 25 = 10<i>a</i> + 5<i>n</i> + 50.",
+     "skill": "Arithmetic",
+     "area": "Algebra",
+     "pattern": "F2",
+     "difficulty": 1,
+     "source": "SSATB Official Guide"
+    },
+    {
+     "id": "S1-Q2-20",
+     "number": 20,
+     "type": "maths",
+     "stem_html": "In the figure, C is the center of the circle and ∠<i>ACB</i> is right. Vertices A and B of the triangle are on the circle. If the area of the triangle ACB is 8, then what is the area of the shaded region?",
+     "figure_html": "<svg class=\"fig \" viewBox=\"0 0 200 170\" width=\"200\" height=\"170\" role=\"img\"><circle class=\"s\" cx=\"95\" cy=\"85\" r=\"72\"/><path style=\"fill:#999;stroke:currentColor;stroke-width:1.5\" d=\"M146.9 34.1A72 72 0 0 1 146.9 135.9Z\"/><line class=\"s\" x1=\"95\" y1=\"85\" x2=\"146.9\" y2=\"34.1\"/><line class=\"s\" x1=\"95\" y1=\"85\" x2=\"146.9\" y2=\"135.9\"/><line class=\"s\" x1=\"146.9\" y1=\"34.1\" x2=\"146.9\" y2=\"135.9\"/><path class=\"h\" d=\"M104.3 75.9L113.6 85L104.3 94.1\"/><circle class=\"dot\" cx=\"95\" cy=\"85\" r=\"2.5\"/><circle class=\"dot\" cx=\"146.9\" cy=\"34.1\" r=\"2.5\"/><circle class=\"dot\" cx=\"146.9\" cy=\"135.9\" r=\"2.5\"/><text class=\"tt\" x=\"84\" y=\"89\" text-anchor=\"middle\">C</text><text class=\"tt\" x=\"150\" y=\"28\" text-anchor=\"middle\">A</text><text class=\"tt\" x=\"152\" y=\"148\" text-anchor=\"middle\">B</text></svg>",
+     "figure_note": null,
+     "choices_html": [
+      "8 − 4π",
+      "4π − 8",
+      "16π − 8",
+      "8π − 8",
+      "It cannot be determined from the information given."
+     ],
+     "answer": "B",
+     "solution_html": "CA and CB are both radii, so the triangle's area is <span class=\"f\"><span>1</span><span>2</span></span><i>r</i><sup>2</sup> = 8, giving <i>r</i><sup>2</sup> = 16. The right angle cuts off a quarter of the circle: <span class=\"f\"><span>1</span><span>4</span></span> × 16π = 4π. Shaded = quarter circle − triangle = 4π − 8.",
+     "skill": "Area",
+     "area": "Geometry and measurement",
+     "pattern": "D4",
+     "difficulty": 3,
+     "source": "SSATB Official Guide"
+    },
+    {
+     "id": "S1-Q2-21",
+     "number": 21,
+     "type": "maths",
+     "stem_html": "A rectangular prism has a volume of 288 cubic meters. What are its dimensions?",
+     "figure_html": null,
+     "figure_note": null,
+     "choices_html": [
+      "12m by 6m by 2m",
+      "12m by 12m by 4m",
+      "8m by 8m by 4m",
+      "8m by 9m by 4m",
+      "4m by 7m by 9m"
+     ],
+     "answer": "D",
+     "solution_html": "Multiply each set: 144, 576, 256, 288, 252. Only 8 × 9 × 4 = 288.",
+     "skill": "Volume and surface area",
+     "area": "Geometry and measurement",
+     "pattern": "D7",
+     "difficulty": 1,
+     "source": "SSATB Official Guide"
+    },
+    {
+     "id": "S1-Q2-22",
+     "number": 22,
+     "type": "maths",
+     "stem_html": "Simplify the variable expression: <span class=\"f\"><span>15<i>g</i><sup>2</sup><i>v</i><sup>3</sup><i>z</i></span><span>35<i>g</i><i>v</i><sup>2</sup><i>z</i></span></span>",
+     "figure_html": null,
+     "figure_note": null,
+     "choices_html": [
+      "<span class=\"f\"><span><i>g</i><i>v</i></span><span>3</span></span>",
+      "<span class=\"f\"><span>3</span><span>7<i>g</i><i>v</i></span></span>",
+      "<span class=\"f\"><span>3<i>g</i><i>v</i></span><span>7</span></span>",
+      "<span class=\"f\"><span>3<i>g</i><sup>3</sup><i>v</i><sup>5</sup><i>z</i><sup>2</sup></span><span>7</span></span>",
+      "<span class=\"f\"><span>5<i>g</i><i>v</i></span><span>7<i>z</i></span></span>"
+     ],
+     "answer": "C",
+     "solution_html": "<span class=\"f\"><span>15</span><span>35</span></span> = <span class=\"f\"><span>3</span><span>7</span></span>; <i>g</i><sup>2</sup> ÷ <i>g</i> = <i>g</i>; <i>v</i><sup>3</sup> ÷ <i>v</i><sup>2</sup> = <i>v</i>; <i>z</i> ÷ <i>z</i> = 1. Result: <span class=\"f\"><span>3<i>g</i><i>v</i></span><span>7</span></span>.",
+     "skill": "Exponents",
+     "area": "Algebra",
+     "pattern": "A7",
+     "difficulty": 2,
+     "source": "SSATB Official Guide"
+    },
+    {
+     "id": "S1-Q2-23",
+     "number": 23,
+     "type": "maths",
+     "stem_html": "In a survey, each of 500 people was found to have a checking account, a savings account, or both. If 300 of these people have checking accounts and 300 have savings accounts, how many people have both a checking account and a savings account?",
+     "figure_html": null,
+     "figure_note": null,
+     "choices_html": [
+      "50",
+      "100",
+      "150",
+      "250",
+      "300"
+     ],
+     "answer": "B",
+     "solution_html": "Total = checking + savings − both: 500 = 300 + 300 − both, so both = 100.",
+     "skill": "Set theory",
+     "area": "Data analysis",
+     "pattern": "E4",
+     "difficulty": 2,
+     "source": "SSATB Official Guide"
+    },
+    {
+     "id": "S1-Q2-24",
+     "number": 24,
+     "type": "maths",
+     "stem_html": "Grandma's Soup Company packages tomato soup that serves four in cylindrical cans having a base diameter of 8 cm and a height of 10 cm. It wants to introduce the soup in single-serving cans as well. If the company keeps the height of the new can at 10 cm, what should its new base diameter equal?",
+     "figure_html": null,
+     "figure_note": null,
+     "choices_html": [
+      "1",
+      "√<span class=\"o\">2</span>",
+      "2",
+      "4",
+      "2√<span class=\"o\">2</span>"
+     ],
+     "answer": "E",
+     "solution_html": "With the same height, volume depends on the base area, which grows with diameter squared. One serving is <span class=\"f\"><span>1</span><span>4</span></span> of the volume, so the diameter is multiplied by √<span class=\"f\"><span>1</span><span>4</span></span> = <span class=\"f\"><span>1</span><span>2</span></span>: 8 × <span class=\"f\"><span>1</span><span>2</span></span> = 4 cm.",
+     "skill": "Area",
+     "area": "Geometry and measurement",
+     "pattern": "D6",
+     "difficulty": 3,
+     "source": "SSATB Official Guide"
+    },
+    {
+     "id": "S1-Q2-25",
+     "number": 25,
+     "type": "maths",
+     "stem_html": "If <i>a</i> &gt; 1, which of the following is greatest?",
+     "figure_html": null,
+     "figure_note": null,
+     "choices_html": [
+      "3<i>a</i> + 1",
+      "<i>a</i> + 1",
+      "<i>a</i> − 1",
+      "<span class=\"f\"><span><i>a</i></span><span><i>a</i></span></span> + 1",
+      "<i>a</i> + <span class=\"f\"><span>1</span><span><i>a</i></span></span>"
+     ],
+     "answer": "A",
+     "solution_html": "Try <i>a</i> = 2: 7, 3, 1, 2, 2.5. In general 3<i>a</i> + 1 beats <i>a</i> + 1 by 2<i>a</i>, and beats <i>a</i> + <span class=\"f\"><span>1</span><span><i>a</i></span></span> because <span class=\"f\"><span>1</span><span><i>a</i></span></span> &lt; 1. So (A).",
+     "skill": "Number sense and number theory",
+     "area": "Algebra",
+     "pattern": "A5",
+     "difficulty": 2,
+     "source": "SSATB Official Guide"
+    }
+   ]
+  }
+ ]
+}

@@ -656,6 +656,8 @@ html.vx-open{overflow:hidden}
 .vb-list em{font-style:normal;font-weight:500;color:var(--ink);margin-right:10px}
 .vb-list .ticks{font-size:13px;letter-spacing:2px;color:var(--faint)}.vb-list .l1 .ticks,.vb-list .l2 .ticks{color:#3f8a44}.vb-list .due .ticks{color:var(--red)}
 .vb-list.hid li>span:last-child{visibility:hidden}
+.vb-list .vb-root{display:block;margin-top:3px;font-size:13px;color:var(--faint);letter-spacing:.01em}
+.vx-sheet .vx-root,.vx-sheet .vx-src{display:block;margin-top:6px;font-size:14px;opacity:.85}.vx-sheet .vx-src{font-size:12px;opacity:.65}
 .pt-tile.cp{border-style:dashed;border-color:#cfcabd}.pt-tile.cp.ready{border:1px solid var(--yellow-d);background:#fffbea}.pt-tile.cp.done,.pt-tile.cp.gold{border-style:solid}
 @media (max-width:700px){.vb-list{padding:2px 14px}.vb-list li{grid-template-columns:30px 1fr;gap:2px 8px}.vb-list li>span:last-child{grid-column:2}}
 /* homepage features and research */
@@ -673,3 +675,7 @@ html.vx-open{overflow:hidden}
 .feats .src::after{content:" ↗"}
 .feats .src:hover{color:var(--ink);text-decoration-color:var(--yellow)}
 @media (max-width:900px){.feats>div,.feats>.half{grid-column:span 6}}
+
+/* maths patterns: continue + mixed review side by side */
+.pt-acts{display:flex;gap:10px;flex-wrap:wrap;width:100%}
+.pt-head .pt-acts .pbtn{width:auto;flex:1 1 220px}

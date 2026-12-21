@@ -302,7 +302,7 @@
 
         <h2 class="sub">Verbal</h2>
         <div class="techs">
-          ${tcard('10–15 minutes of words a day', 'Short daily sessions build vocabulary best. Flashcards, your own sentences, saying words aloud and quick sketches all work: find yours.', 'Practise with the <a href="#welcome">720 synonyms and analogies</a> in SSAT Genius.')}
+          ${tcard('10–15 minutes of words a day', 'Short daily sessions build vocabulary best. Flashcards, your own sentences, saying words aloud and quick sketches all work: find yours.', 'Practise with the <a href="#words">760 words in groups</a> in SSAT Genius.')}
           ${tcard('Break unknown words apart', 'Roots carry meaning. Spot a piece you know from another word, then pick the choice that fits it.', '<b>BENEVOLENT</b>: "bene" as in benefit, so something good → <i>kind</i>.')}
           ${tcard('Feel the charge', 'Even if you can\'t define it, decide if a word is positive, negative or neutral. The answer should match. In analogies, both pairs should match too.', '<b>MALICIOUS</b> feels negative → rule out <i>cheerful</i>, <i>generous</i>.')}
           ${tcard('Predict before you look', 'Cover the choices and think of your own word, phrase or even a sentence you\'ve heard it in. Then pick the closest. This beats tempting look-alikes.', '<b>DORMANT</b>: "a dormant volcano" → sleeping → <i>inactive</i>.')}
@@ -381,7 +381,7 @@
       <div class="hero">
         <div data-rv>
           <h1>Practise the SSAT on the screen <span class="hl">you'll actually see.<span class="hl-pen" aria-hidden="true">${pencil()}</span></span></h1>
-          <p class="lede">12 full-length Upper Level tests. Timed, scored and explained. Free, forever.</p>
+          <p class="lede">5 full-length Upper Level tests. Timed, scored and explained. Free, forever.</p>
           ${joinForm('email-top')}
           <p class="fine">${google ? 'No sign-up. No card.' : 'Email only. No password, no card.'}</p>
           ${prev.length && google ? `<p class="fine" data-ask style="margin-top:14px">Saved your progress before? <button class="linkbtn" data-google>Continue with Google</button> to open it.<span class="err" data-err>${esc(Cloud.error)}</span></p>` : prev.length ? `<p class="fine" style="margin-top:14px">Welcome back: ${prev.slice(-3).map(p => `<button class="linkbtn" data-as="${esc(p.email)}">${esc(p.email)}</button>`).join(' · ')}</p>` : ''}
@@ -403,15 +403,15 @@
           <div><svg class="deco" viewBox="0 0 130 30" aria-hidden="true">${'ABCDE'.split('').map((l, i) => `<circle cx="${13 + i * 26}" cy="15" r="11" fill="${i === 2 ? '#f5c330' : 'none'}" stroke="${i === 2 ? '#f5c330' : '#d9d5cb'}"/><text x="${13 + i * 26}" y="19" font-size="11" text-anchor="middle" fill="${i === 2 ? '#1e2127' : '#b5b2aa'}" font-family="Arial">${l}</text>`).join('')}</svg><b>720</b><span>Synonyms and analogies</span></div>
           <div class="y tall"><div class="deco" style="width:70%;rotate:-28deg;right:-14px;top:40px">${pencil()}</div><b>$0</b><span>Forever</span></div>
           <div><svg class="deco" viewBox="0 0 120 70" aria-hidden="true" fill="none" stroke="#d9d5cb"><path d="M0 14h120M0 34h120M0 54h120"/><path d="M4 30c14-10 22 6 34-2s18-8 30-2" stroke="#d4432c"/></svg><b>24</b><span>Essay prompts</span></div>
-          <div class="wide"><div class="mini-day" aria-hidden="true"><i style="flex:25">W</i><i class="b" style="flex:10"></i><i style="flex:30">Q</i><i style="flex:40">R</i><i class="b" style="flex:10"></i><i style="flex:30">V</i><i style="flex:30">Q</i><i style="flex:15">X</i></div><b>12</b><span>Full tests, each a complete test day</span></div>
+          <div class="wide"><div class="mini-day" aria-hidden="true"><i style="flex:25">W</i><i class="b" style="flex:10"></i><i style="flex:30">Q</i><i style="flex:40">R</i><i class="b" style="flex:10"></i><i style="flex:30">V</i><i style="flex:30">Q</i><i style="flex:15">X</i></div><b>5</b><span>Full tests, each a complete test day</span></div>
         </div>
       </section>
 
       <section id="features">
         <h2 data-rv>Everything you need to improve</h2>
         <div class="feats" data-stagger>
-          <div class="half"><div class="fill">${FEAT.pattern()}</div><b>Maths by pattern</b><p>600 test questions come down to 68 patterns. Learn the method, then get every version of it right.</p>${google ? '<a href="#patterns">Try a pattern</a>' : ''}</div>
-          <div class="half"><div class="fill">${FEAT.vocab()}</div><b>Words in groups</b><p>560 words, eight at a time, grouped by meaning. Checkpoints mix in everything you've learned so far.</p>${google ? '<a href="#words">Learn your first group</a>' : ''}</div>
+          <div class="half"><div class="fill">${FEAT.pattern()}</div><b>Maths by pattern</b><p>Hundreds of test questions come down to 68 patterns. Learn the method, then get every version of it right.</p>${google ? '<a href="#patterns">Try a pattern</a>' : ''}</div>
+          <div class="half"><div class="fill">${FEAT.vocab()}</div><b>Words in groups</b><p>760 words, eight at a time, grouped by meaning. Checkpoints mix in everything you've learned so far.</p>${google ? '<a href="#words">Learn your first group</a>' : ''}</div>
           ${google ? `<div><div class="fill">${FEAT.save()}</div><b>Save your progress</b><p>Start without an account. Continue with Google when you want your tests, words and mistakes kept.</p></div>` : ''}
           <div><div class="fill">${FEAT.report()}</div><b>Reports that show why</b><p>Estimated score and percentile, time on every question, and a worked answer for each one.</p></div>
           <div><div class="fill">${FEAT.mistakes()}</div><b>Mistakes come back</b><p>Every question you miss returns two days later, until you get it right.</p></div>
@@ -558,7 +558,7 @@
     }
     h += `<div class="tiles">
       ${Report.tile('Latest total (est.)', latest ? latest.m.total.toLocaleString('en-US') : '—', latest ? `${esc(latest.ix.title)} · percentile ${latest.m.totalPct}` : 'finish a full test to see one')}
-      ${Report.tile('Tests finished', `${totals.length}<span class="muted" style="font-size:20px"> / 12</span>`, `${past.length} report${past.length === 1 ? '' : 's'} in all`)}
+      ${Report.tile('Tests finished', `${totals.length}<span class="muted" style="font-size:20px"> / ${Data.D.index.length}</span>`, `${past.length} report${past.length === 1 ? '' : 's'} in all`)}
       ${Report.tile('Weakest skill', weakest ? `${Math.round(weakest.acc * 100)}%` : '—', weakest ? esc(weakest.skill) : 'needs a few more answers')}
       ${Report.tile('Over the time limit', slowShare == null ? '—' : slowShare + '%', 'of questions answered')}
     </div>`;
@@ -714,7 +714,7 @@
     t.sections.filter(s => s.kind !== 'break').concat(Data.extras(testId)).forEach(s => {
       const n = s.kind === 'writing' ? 1 : Data.questions(s).length;
       const last = L[s.id];
-      h += `<tr><td>${esc(s.title)}${s.extra ? ' <span class="muted">(extra: the same words as Verbal, with new choices)</span>' : s.scored ? '' : ' <span class="muted">(not scored)</span>'}</td><td class="num">${s.minutes}</td><td class="num">${n}</td>
+      h += `<tr><td>${esc(s.title)}${s.extra ? ' <span class="muted">(extra practice: 60 more synonyms and analogies, not scored)</span>' : s.scored ? '' : ' <span class="muted">(not scored)</span>'}</td><td class="num">${s.minutes}</td><td class="num">${n}</td>
         <td>${last ? (last.rows ? `${last.right} right, ${last.wrong} wrong, ${last.blank} blank` : 'done') + ` · <a href="#report/${last.att.id}">report</a>` : ''}</td>
         <td><a href="#" data-sec="${s.id}">Start</a></td></tr>`;
     });
