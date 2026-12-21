@@ -679,3 +679,6 @@ html.vx-open{overflow:hidden}
 /* maths patterns: continue + mixed review side by side */
 .pt-acts{display:flex;gap:10px;flex-wrap:wrap;width:100%}
 .pt-head .pt-acts .pbtn{width:auto;flex:1 1 220px}
+
+/* long-sitting credit line */
+.vb-grind{border-left:3px solid #e8b931;background:#fff8e1;padding:10px 14px;border-radius:6px;margin:0 0 14px;font-size:15px;line-height:1.45;text-align:left}

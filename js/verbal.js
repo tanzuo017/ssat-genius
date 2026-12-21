@@ -27,6 +27,19 @@
   const Study = () => window.Vocab && window.Vocab.Study;
   // Answer time is never shown. Per step: starting guess, slowest that still counts as normal, fastest that counts as quick (ms).
   const PACE = { sort: [3500, 9000, 4000], pick: [4500, 12000, 5000], ssat: [6000, 15000, 6500] };
+  // Long sittings: learning sets start full (pick, then type every new word) and get lighter as the sitting
+  // goes on, so a tired learner keeps going. Missed or slow words are always typed. Checkpoints never shrink.
+  let shownMark = 0;   // the last half-hour of this sitting that got a well-done line
+  function grind() {
+    const S = Study(), t = S ? S.sitNow() : { mins: 0, learned: 0 };
+    const share = Math.max(0, Math.min(1, 1 - Math.max((t.mins - 20) / 40, (t.learned - 24) / 56)));
+    const h = Math.floor(t.mins / 60), m = Math.round(t.mins % 60), time = h ? `${h} h ${m} min` : `${m} minutes`;
+    let note = '';
+    if (share < 1) note = t.mins >= 60 || t.learned >= 80
+      ? `${time} and ${t.learned} new words this sitting. That is a serious grind, and it counts. Sets are at their lightest now: you only type the words you miss or hesitate on. Checkpoints stay full, so nothing slips.`
+      : `${time} and ${t.learned} new words so far. Respect for sticking with it. Sets are getting lighter as you go: fewer words to type, checkpoints unchanged.`;
+    return { share, note, ...t };
+  }
   const flagged = k => (k.slow || 0) > (k.quick || 0) || (k.tired || 0) > (k.mxat || 0);
   const due = r => r.lvl === 1 && Date.now() - (r.at || 0) >= GAP;
   const rec = (kind, id) => (st()[kind][id]) || { lvl: 0 };
@@ -180,7 +193,8 @@
     const li = (r, html) => `<li class="l${r.lvl}${due(r) ? ' due' : ''}">${tick(r)}${html}</li>`;
     let mid;
     // A group opens with all eight words on show. Once they've been met the meanings are covered, so going back is a real test.
-    if (W) mid = `<p class="vb-lead">${unseen ? 'Eight words that share a meaning. Read them through, then answer on them.' : 'You\'ve met these. Try them before you look.'}</p>
+    const gr = W ? grind() : null;
+    if (W) mid = `${gr.note ? `<p class="vb-grind">${esc(gr.note)}</p>` : ''}<p class="vb-lead">${unseen ? 'Eight words that share a meaning. Read them through, then answer on them.' : 'You\'ve met these. Try them before you look.'}</p>
       <ul class="vb-list${unseen ? '' : ' hid'}" data-list>${s.items.map(x => li(rec('words', x.id), `<b>${esc(x.w.word)}</b><span><em>${esc(x.w.synonym)}</em>${esc(x.w.meaning)}${x.w.root ? `<small class="vb-root">${esc(x.w.root)}</small>` : ''}</span>`)).join('')}</ul>${unseen ? '' : '<button class="linkbtn" data-show>Show the meanings</button>'}`;
     else if (CP) mid = `<p class="vb-lead">${earlier(s).length ? `These groups, mixed with words from ${earlier(s).length === 1 ? 'the earlier group' : `all ${earlier(s).length} earlier groups`} you\'ve met.` : 'Can you tell these groups apart?'} Quick sorts first, then SSAT-style questions. Get ${Math.round(PASS * 100)}% right first time to pass.</p>
       <ul class="pt-forms">${s.groups.map(g => `<li class="${learned(g) ? 'l1' : ''}"><span class="ticks">${learned(g) ? '✓' : '○'}</span>${esc(g.name)}</li>`).join('')}</ul>`;
@@ -307,10 +321,10 @@
     let work = s.items.filter(x => { const r = rec(s.kind, x.id); return r.lvl === 0 || due(r); });
     const practice = !CP && !work.length;
     if (practice) work = s.items.slice();
-    // Learning sets are kept short: one pick per word. Typing the word is added only for a word you missed or
-    // were slow on. Checkpoints keep their full length, and they bring back slow, tired and oldest words first,
-    // so long sittings get more mixed review there rather than longer learning sets.
-    const items = CP ? mix(s) : (W ? shuffle(work.slice()) : work).map(x => ({ x, steps: ['pick'], i: 0, misses: 0, slow: 0 }));
+    // A new word is picked, then typed; deep into a long sitting, fewer of them are typed (see grind()).
+    // A word missed or answered slowly is always typed. Checkpoints keep their full length.
+    const G = grind(), typeN = W && !practice ? Math.round(G.share * work.length) : 0;
+    const items = CP ? mix(s) : (W ? shuffle(work.slice()) : work).map((x, k) => ({ x, steps: W && !due(rec('words', x.id)) && k < typeN ? ['pick', 'type'] : ['pick'], i: 0, misses: 0, slow: 0 }));
     const total = items.reduce((a, it) => a + it.steps.length, 0);
     let queue = items.slice(), cur = null, locked2 = false, t0 = 0, timer = 0, streak = 0, best = 0, clean = 0;
     const was = status(s).mastered;
@@ -442,6 +456,10 @@
       const V2 = W || CP, t = status(s), name = label(s), nx = nextUp(V2 ? wordPath() : synSets), e = V2 ? wordEstimate() : synEstimate();
       Tone.done(); if (!CP || pass) V.confetti(el);
       const weakG = CP ? [...new Set(items.map(it => it.x.g))].map(g => ({ g, n: items.filter(it => it.x.g === g && it.misses).length })).filter(x => x.n).sort((a, b) => b.n - a.n) : [];
+      // Every half hour of a sitting gets a line of credit, once.
+      const g = grind(), mark = Math.floor(g.mins / 30); let cheer = '';
+      if (mark < shownMark) shownMark = 0;   // a new sitting
+      if (V2 && mark > shownMark && mark >= 1) { shownMark = mark; cheer = `${mark * 30} minutes of focused study in one go, with ${g.learned} new words. Most people stop long before this. ${g.share < 1 ? 'Learning sets are lighter now to carry you further; checkpoints keep the bar where it was.' : ''}`; }
       const oldN = items.filter(it => it.old).length, oldOk = items.filter(it => it.old && !it.misses).length;
       const tough = items.filter(it => it.misses).map(it => V2 ? `<b>${esc(it.x.w.word)}</b> (${esc(it.x.w.synonym)})` : `<b>${esc(it.x.q.w)}</b> (${esc(it.x.q.c[LET.indexOf(it.x.q.a)])})`);
       body.innerHTML = `<div class="vx-end">
@@ -449,6 +467,7 @@
         <p>${CP && !pass ? `You need ${Math.ceil(PASS * items.length)} of ${items.length} right first time. ${weakG[0] ? `Look over <b>${esc(weakG[0].g.name)}</b>, then try again.` : ''}` : CP && t.cls !== 'gold' ? 'You can tell these groups apart. Come back in two days to lock it in.' : t.cls === 'gold' ? 'Right again days later. These have stuck.' : t.mastered ? 'Come back in two days and get them right again to lock them in.' : ''}</p>
         <div class="vx-stats"><div><b>${items.length}</b>${W ? 'words' : 'questions'}</div><div><b>${Math.round(clean / items.length * 100)}%</b>right first time</div><div><b>${best}</b>best streak</div></div>
         ${V2 && e.learned >= 8 ? `<p>Estimated mastery: <b>${e.pct}%</b>, about ${e.known} of ${e.total} words.</p>` : !V2 && e.tried >= 20 ? `<p>Estimated: about <b>${e.of30} of 30</b> synonyms on a test.</p>` : ''}
+        ${cheer ? `<p class="vb-grind">${esc(cheer)}</p>` : ''}
         ${CP && oldN ? `<p>Words from earlier groups: <b>${oldOk} of ${oldN}</b> remembered first time.${oldOk < oldN * .8 ? ' The next checkpoints will bring back more of them.' : ''}</p>` : ''}
         ${tough.length ? `<p class="vx-tough">Worth another look: ${tough.join(', ')}</p>` : '<p>No misses at all.</p>'}
         <div class="vx-row">${nx !== s ? `<button class="vx-btn know" data-next>Next: ${esc(label(nx))}</button>` : CP && !pass ? '<button class="vx-btn know" data-next>Try again</button>' : ''}<button class="vx-btn" data-close2>${V2 ? 'All groups' : 'All sets'}</button></div></div>`;
