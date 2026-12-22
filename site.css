@@ -655,11 +655,11 @@ html.vx-open{overflow:hidden}
 .vb-list li:first-child{border-top:0}.vb-list b{font-size:18px;font-weight:600}.vb-list span{font-size:15px;color:var(--muted)}
 .vb-list em{font-style:normal;font-weight:500;color:var(--ink);margin-right:10px}
 .vb-list .ticks{font-size:13px;letter-spacing:2px;color:var(--faint)}.vb-list .l1 .ticks,.vb-list .l2 .ticks{color:#3f8a44}.vb-list .due .ticks{color:var(--red)}
-.vb-list.hid li>span:last-child{display:none}.vb-list.hid li{padding:9px 0}
+.vb-list.hid li>span:nth-child(3){display:none}.vb-list.hid .vb-ex{display:none!important}.vb-list.hid li{padding:9px 0}
 .vb-list .vb-root{display:block;margin-top:3px;font-size:13px;color:var(--faint);letter-spacing:.01em}
 .vx-sheet .vx-root,.vx-sheet .vx-src{display:block;margin-top:6px;font-size:14px;opacity:.85}.vx-sheet .vx-src{font-size:12px;opacity:.65}
 .pt-tile.cp{border-style:dashed;border-color:#cfcabd}.pt-tile.cp.ready{border:1px solid var(--yellow-d);background:#fffbea}.pt-tile.cp.done,.pt-tile.cp.gold{border-style:solid}
-@media (max-width:700px){.vb-list{padding:2px 14px}.vb-list li{grid-template-columns:30px 1fr;gap:2px 8px}.vb-list li>span:last-child{grid-column:2}}
+@media (max-width:700px){.vb-list{padding:2px 14px}.vb-list li{grid-template-columns:30px 1fr;gap:2px 8px}.vb-list li>span:nth-child(3){grid-column:2}.vb-chev{left:9px}}
 /* homepage features and research */
 .feats{display:grid;grid-template-columns:repeat(6,1fr);gap:10px}
 .feats>div{grid-column:span 2;background:var(--card);border:1px solid var(--line);padding:0 22px 22px;display:flex;flex-direction:column;transition:border-color .3s var(--ease)}
@@ -696,9 +696,17 @@ html.vx-open{overflow:hidden}
 @media (max-width:520px){.vb-tabs{display:grid;grid-template-columns:1fr 1fr;overflow:visible}.vb-tabs a{text-align:center;padding:9px 8px}}
 .rt-s{display:block;margin:1px 0}.rt-ex{color:var(--faint);font-style:italic;font-weight:400}
 .rt-opp{color:#b3261e!important;font-weight:600;background:#fdecea;padding:3px 6px;border-radius:6px;display:block;margin-top:4px}
-.vb-ex-btn{display:inline-flex;align-items:center;gap:5px;margin-top:7px;padding:3px 10px 3px 0;border:0;background:none;font:inherit;font-size:13px;font-weight:600;color:var(--ink);cursor:pointer}
-.vb-ex-btn::after{content:'';width:6px;height:6px;border-right:1.6px solid currentColor;border-bottom:1.6px solid currentColor;transform:rotate(45deg) translateY(-2px);transition:transform .2s}
-.vb-ex-btn[aria-expanded="true"]::after{transform:rotate(-135deg) translate(-1px,0)}
-.vb-ex{margin-top:6px;padding:10px 12px;border-left:3px solid var(--yellow,#e6b422);background:rgba(230,180,34,.08);border-radius:0 8px 8px 0}
-.vb-ex p{margin:0;font-size:15px;line-height:1.5;color:var(--ink)}.vb-ex p+p{margin-top:8px}.vb-ex b{font-size:inherit;font-weight:700}
+.vb-list li[data-ex]{cursor:pointer;position:relative;-webkit-tap-highlight-color:transparent}.vb-list.hid li[data-ex]{cursor:default}
+.vb-chev{position:absolute;left:11px;top:37px;width:7px;height:7px;border-right:1.5px solid var(--faint);border-bottom:1.5px solid var(--faint);transform:rotate(45deg);opacity:.75;transition:transform .32s cubic-bezier(.34,1.56,.64,1),opacity .15s}
+.vb-list li[aria-expanded="true"] .vb-chev{transform:translateY(3px) rotate(-135deg);opacity:1}.vb-list.hid .vb-chev{display:none}
+.vb-list li[data-ex]:hover .vb-chev{opacity:1}
+/* Opens with a crisp height ease (no overshoot), then the card settles with a small spring. */
+.vb-ex{grid-column:2/-1;display:grid;grid-template-rows:0fr;transition:grid-template-rows .24s cubic-bezier(.2,.8,.2,1)}
+.vb-ex-in{overflow:hidden;min-height:0;opacity:0;transform:translateY(-6px);transition:opacity .14s ease,transform .36s cubic-bezier(.34,1.56,.64,1)}
+.vb-ex-in:not(:empty){border-left:3px solid var(--yellow);background:rgba(230,180,34,.08);border-radius:0 8px 8px 0}
+.vb-ex-in>p:first-child{padding-top:10px}.vb-ex-in>p:last-child{padding-bottom:10px}.vb-ex-in>p{padding-left:12px;padding-right:12px}
+.vb-list li[aria-expanded="true"] .vb-ex{grid-template-rows:1fr}
+.vb-list li[aria-expanded="true"] .vb-ex-in{opacity:1;transform:none;margin-top:8px;transition:opacity .18s ease .04s,transform .36s cubic-bezier(.34,1.56,.64,1)}
+.vb-ex p{margin:0;font-size:15px;line-height:1.5;color:var(--ink)}.vb-ex p+p{padding-top:8px}.vb-ex b{font-size:inherit;font-weight:700}
+@media (prefers-reduced-motion:reduce){.vb-ex,.vb-ex-in,.vb-chev{transition:none!important}}
 .vb-ex-tag{display:block;font-style:normal;font-size:12px;color:var(--faint);margin-bottom:2px}
