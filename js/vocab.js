@@ -41,6 +41,7 @@
     const el = document.createElement('div');
     el.className = 'vx vx-' + kind;
     el.setAttribute('role', 'dialog'); el.setAttribute('aria-label', title);
+    el.setAttribute('data-lenis-prevent', '');   // smooth scroll is paused while this is open; let the screen scroll normally
     el.innerHTML = `<div class="vx-top">
         <button class="vx-x" data-close aria-label="Close">×</button>
         <div class="vx-bar"><i data-prog></i></div>

@@ -655,7 +655,7 @@ html.vx-open{overflow:hidden}
 .vb-list li:first-child{border-top:0}.vb-list b{font-size:18px;font-weight:600}.vb-list span{font-size:15px;color:var(--muted)}
 .vb-list em{font-style:normal;font-weight:500;color:var(--ink);margin-right:10px}
 .vb-list .ticks{font-size:13px;letter-spacing:2px;color:var(--faint)}.vb-list .l1 .ticks,.vb-list .l2 .ticks{color:#3f8a44}.vb-list .due .ticks{color:var(--red)}
-.vb-list.hid li>span:last-child{visibility:hidden}
+.vb-list.hid li>span:last-child{display:none}.vb-list.hid li{padding:9px 0}
 .vb-list .vb-root{display:block;margin-top:3px;font-size:13px;color:var(--faint);letter-spacing:.01em}
 .vx-sheet .vx-root,.vx-sheet .vx-src{display:block;margin-top:6px;font-size:14px;opacity:.85}.vx-sheet .vx-src{font-size:12px;opacity:.65}
 .pt-tile.cp{border-style:dashed;border-color:#cfcabd}.pt-tile.cp.ready{border:1px solid var(--yellow-d);background:#fffbea}.pt-tile.cp.done,.pt-tile.cp.gold{border-style:solid}
@@ -689,3 +689,8 @@ html.vx-open{overflow:hidden}
 .more-src{margin:36px 0 8px}
 .more-src ul{padding-left:20px}
 .more-src li{margin:6px 0}
+
+/* Roots drill */
+.rt-n{font-style:normal;display:inline-grid;place-items:center;width:16px;height:16px;border-radius:50%;background:var(--yellow,#f5c330);color:var(--ink);font-size:10px;font-weight:700;margin:0 4px 0 2px;vertical-align:1px}
+.vb-stem u{text-decoration:none;background:linear-gradient(transparent 62%,rgba(245,195,48,.55) 62%)}
+@media (max-width:520px){.vb-tabs{display:grid;grid-template-columns:1fr 1fr;overflow:visible}.vb-tabs a{text-align:center;padding:9px 8px}}

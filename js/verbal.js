@@ -144,7 +144,7 @@
 
   // ------------------------------------------------------------ the pages
   const host = root => root.isConnected ? root : document.querySelector('[data-page]') || root;
-  const tabs = on => `<div class="seg vb-tabs noprint">${[['', 'Learn words'], ['synonyms', 'Synonyms'], ['cards', 'Flashcards']].map(([k, l]) => `<a href="#words${k ? '/' + k : ''}" class="${on === k ? 'on' : ''}"${on === k ? ' aria-current="page"' : ''}>${l}</a>`).join('')}</div>`;
+  const tabs = on => `<div class="seg vb-tabs noprint">${[['', 'Learn words'], ['roots', 'Roots'], ['synonyms', 'Synonyms'], ['cards', 'Flashcards']].map(([k, l]) => `<a href="#words${k ? '/' + k : ''}" class="${on === k ? 'on' : ''}"${on === k ? ' aria-current="page"' : ''}>${l}</a>`).join('')}</div>`;
   function page(root, tab) {
     if (tab === 'synonyms') {
       root.innerHTML = `<div class="plain"><div class="wrap pt"><h1>Vocabulary</h1>${tabs('synonyms')}<p class="muted" data-load>Loading the questions…</p></div></div>`;

@@ -106,7 +106,7 @@
     else if (page === 'paper') Pages.paper(el, arg);
     else if (page === 'progress') Pages.progress(el);
     else if (page === 'errors') Pages.errors(el);
-    else if (page === 'words') { if (arg === 'cards') Pages.words(el); else Verbal.page(el, arg); }
+    else if (page === 'words') { if (arg === 'cards') Pages.words(el); else if (arg === 'roots') Roots.page(el); else Verbal.page(el, arg); }
     else if (page === 'patterns') Patterns.page(el);
     else if (page === 'worksheets') Pages.worksheets(el);
     else Pages.home(el);

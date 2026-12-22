@@ -44,7 +44,7 @@
   }
   const each = (a, b, f) => { const out = {}; Object.keys(Object.assign({}, a, b)).forEach(k => { out[k] = f((a || {})[k], (b || {})[k]); }); return out; };
   function mergeVerbal(x, y) {
-    return { words: each(x && x.words, y && y.words, mergeForm), syn: each(x && x.syn, y && y.syn, mergeForm), cps: each(x && x.cps, y && y.cps, mergeForm),
+    return { words: each(x && x.words, y && y.words, mergeForm), syn: each(x && x.syn, y && y.syn, mergeForm), cps: each(x && x.cps, y && y.cps, mergeForm), roots: each(x && x.roots, y && y.roots, mergeForm),
       pace: mergeStats(x && x.pace, y && y.pace), ret: longer(x && x.ret, y && y.ret) };
   }
   function mergePatterns(x, y) {
