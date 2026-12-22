@@ -154,7 +154,7 @@
   }
 
   function topbar(on) {
-    const items = [['home', 'Dashboard'], ['progress', 'Progress'], ['errors', 'Mistakes'], ['words', 'Vocabulary'], ['patterns', 'Maths patterns'], ['worksheets', 'Worksheets']];
+    const items = [['home', 'Dashboard'], ['plan', 'Plan'], ['progress', 'Progress'], ['errors', 'Mistakes'], ['words', 'Vocabulary'], ['patterns', 'Maths patterns'], ['worksheets', 'Worksheets']];
     const p = Store.currentProfile();
     const name = Store.displayName();
     return `<header class="topbar noprint"><div class="in">${BRAND}
@@ -525,6 +525,23 @@
       <div class="bot"><span class="qbtn">?</span><div class="sp"></div><span class="gb">⚑</span><span class="gb">‹ Back</span><span class="gb">Next ›</span></div></div>`;
   }
 
+  // Start a test, or one section of it. A test already running has to be finished or abandoned first.
+  function ready() {
+    if (phone()) return phoneDialog();
+    if (Store.state.active) { alert('Finish or abandon the test in progress first (see the dashboard).'); return; }
+    return true;
+  }
+  function startFull(id) {
+    if (!ready()) return;
+    if (!Store.state.settings.grade) { alert('Choose your grade on the dashboard first, so percentiles make sense.'); return; }
+    Exam.startFull(id, speed()); location.hash = '#exam';
+  }
+  function startSection(testId, sectionId) {
+    if (!ready()) return;
+    if (!Store.state.settings.grade) Store.state.settings.grade = 9;
+    Exam.startSection(testId, sectionId, speed()); location.hash = '#exam';
+  }
+
   // ------------------------------------------------------------ Dashboard
   function home(root) {
     const st = Store.state;
@@ -545,7 +562,7 @@
     let h = `<div class="plain"><div class="wrap">
       <div class="hello"><div>${name ? `<p class="muted" style="margin:0">${greet},</p><h1>${esc(name)}</h1>` : `<h1>${greet}</h1>`}
         <p class="muted">${dtt == null ? '' : dtt > 0 ? `<b style="color:var(--s-ink)">${dtt} day${dtt === 1 ? '' : 's'}</b> until your test.` : dtt === 0 ? '<b>Test day. Good luck.</b>' : 'Your test date has passed. Update it below if you are sitting again.'}</p></div>
-        <div class="row noprint"><a class="pbtn" href="#worksheets">Worksheets</a><a class="pbtn go" href="#" data-next>${nextLabel()}</a></div></div>`;
+        <div class="row noprint"><a class="pbtn" href="#worksheets">Worksheets</a><a class="pbtn${dtt > 0 && !active ? '' : ' go'}" href="#" data-next>${nextLabel()}</a></div></div>`;
     h += saveBar();
     if (active) {
       const t = Data.test(active.testId);
@@ -556,6 +573,7 @@
     if (!st.settings.grade) {
       h += `<div class="banner ok"><div><b>Which grade are you in?</b> Percentiles compare you with students in the same grade.</div><div class="seg" style="margin-left:auto">${[8, 9, 10, 11].map(g => `<button data-grade="${g}">Grade ${g}</button>`).join('')}</div></div>`;
     }
+    h += `<div data-today>${Plan.todayCard(true)}</div>`;
     h += `<div class="tiles">
       ${Report.tile('Latest total (est.)', latest ? latest.m.total.toLocaleString('en-US') : '—', latest ? `${esc(latest.ix.title)} · percentile ${latest.m.totalPct}` : 'finish a full test to see one')}
       ${Report.tile('Tests finished', `${totals.length}<span class="muted" style="font-size:20px"> / ${Data.D.index.length}</span>`, `${past.length} report${past.length === 1 ? '' : 's'} in all`)}
@@ -604,6 +622,7 @@
     </div></div></div>`;
     root.innerHTML = h;
 
+    Plan.wireToday(root.querySelector('[data-today]'), () => home(root));
     const saveG = g => { st.settings.grade = g; Store.save(); home(root); };
     root.querySelectorAll('[data-grade]').forEach(b => b.onclick = () => saveG(+b.dataset.grade));
     root.querySelector('[data-gradesel]').onchange = e => saveG(e.target.value ? +e.target.value : null);
@@ -614,12 +633,6 @@
     const ab = root.querySelector('[data-abandon]'); if (ab) ab.onclick = () => {
       if (!confirm('Abandon this attempt? Its answers will be deleted.')) return;
       Store.removeAttempt(st.active); home(root);
-    };
-    const startFull = id => {
-      if (phone()) return phoneDialog();
-      if (st.active) { alert('Finish or abandon the test in progress first.'); return; }
-      if (!st.settings.grade) { alert('Choose your grade first, so percentiles make sense.'); return; }
-      Exam.startFull(id, speed()); location.hash = '#exam';
     };
     root.querySelectorAll('[data-full]').forEach(a => a.onclick = e => { e.preventDefault(); startFull(a.dataset.full); });
     root.querySelector('[data-next]').onclick = e => { e.preventDefault(); const n = nextTest(); if (st.active && !phone()) location.hash = '#exam'; else startFull(n); };
@@ -721,11 +734,7 @@
     h += `</table></div></div>`;
     root.innerHTML = h;
     root.querySelectorAll('[data-sec]').forEach(a => a.onclick = e => {
-      e.preventDefault();
-      if (phone()) return phoneDialog();
-      if (st.active) { alert('Finish or abandon the test in progress first (see Home).'); return; }
-      if (!st.settings.grade) st.settings.grade = 9;
-      Exam.startSection(testId, a.dataset.sec, speed()); location.hash = '#exam';
+      e.preventDefault(); startSection(testId, a.dataset.sec);
     });
   }
 
@@ -929,5 +938,5 @@
   }
   function shuffle(a) { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
 
-  window.Pages = { phone, phoneDialog, markWord: mark, saveBar, saveDialog, saveLater, home, welcome, about, topbar, worksheets, sections, paper, progress, errors, words };
+  window.Pages = { startFull, startSection, phone, phoneDialog, markWord: mark, saveBar, saveDialog, saveLater, home, welcome, about, topbar, worksheets, sections, paper, progress, errors, words };
 })();

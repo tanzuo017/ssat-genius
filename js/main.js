@@ -53,7 +53,7 @@
     els.forEach(el => { el.classList.add('rv'); io.observe(el); });
   }
 
-  const titles = { home: 'Dashboard', progress: 'Progress', errors: 'Mistakes', words: 'Vocabulary', patterns: 'Maths by pattern', worksheets: 'Worksheets', report: 'Report', sections: 'One section', paper: 'Paper answers', welcome: 'Free SSAT Practice Tests (Upper Level) on a Prometric-Style Screen', ssat: 'What is the SSAT?' };
+  const titles = { home: 'Dashboard', plan: 'Plan', progress: 'Progress', errors: 'Mistakes', words: 'Vocabulary', patterns: 'Maths by pattern', worksheets: 'Worksheets', report: 'Report', sections: 'One section', paper: 'Paper answers', welcome: 'Free SSAT Practice Tests (Upper Level) on a Prometric-Style Screen', ssat: 'What is the SSAT?' };
   const isRunning = () => { const st = Store.state; return !!(st.active && st.attempts[st.active] && st.attempts[st.active].phase !== 'complete'); };
 
   let booted = false;
@@ -97,6 +97,8 @@
     Exam.unmount();
     document.title = T.appName + ' · ' + (titles[page] || 'Dashboard');
     root.innerHTML = `${Pages.topbar(titles[page] ? page : 'home')}<div data-page></div>`;
+    const nav = root.querySelector('.topbar .nav'), here = nav.querySelector('.on');
+    if (here && nav.scrollWidth > nav.clientWidth) nav.scrollLeft = here.offsetLeft - nav.offsetLeft - (nav.clientWidth - here.offsetWidth) / 2;   // phones: keep the current page in view
     const el = root.querySelector('[data-page]');
     smooth(true);
     if (lenis) lenis.scrollTo(0, { immediate: true }); else window.scrollTo(0, 0);
@@ -104,6 +106,7 @@
     if (page === 'report') Report.render(el, arg);
     else if (page === 'sections') Pages.sections(el, arg);
     else if (page === 'paper') Pages.paper(el, arg);
+    else if (page === 'plan') Plan.page(el);
     else if (page === 'progress') Pages.progress(el);
     else if (page === 'errors') Pages.errors(el);
     else if (page === 'words') { if (arg === 'cards') Pages.words(el); else if (arg === 'roots') Roots.page(el); else Verbal.page(el, arg); }

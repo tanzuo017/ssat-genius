@@ -80,6 +80,12 @@
     Object.keys(Object.assign({}, old.words, neu.words)).forEach(w => { out.words[w] = mergeWord((old.words || {})[w], (neu.words || {})[w]); });
     if (old.patterns || neu.patterns) out.patterns = mergePatterns(old.patterns, neu.patterns);
     if (old.verbal || neu.verbal) out.verbal = mergeVerbal(old.verbal, neu.verbal);
+    // The study plan: the newer choices win, and ticks from the same day's list on either device are both kept.
+    if (old.plan || neu.plan) {
+      const p = old.plan || {}, q = neu.plan || {};
+      out.plan = Object.assign({}, p, q);
+      if (p.day && p.day === q.day && p.key === q.key) out.plan = Object.assign(out.plan, { days: p.days, ticks: Object.assign({}, p.ticks, q.ticks) });
+    }
     const union = (x, y) => [...new Map([...(x || []), ...(y || [])].map(v => [JSON.stringify(v), v])).values()];
     out.retries = {};
     Object.keys(Object.assign({}, old.retries, neu.retries)).forEach(q => { out.retries[q] = union((old.retries || {})[q], (neu.retries || {})[q]); });

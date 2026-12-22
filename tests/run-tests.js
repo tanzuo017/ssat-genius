@@ -133,6 +133,14 @@ function browser(opts) {
   await w.Cloud.signOut();
   check('logging out leaves nothing for the next guest', [w.Store.hasProgress(), w.Store.currentProfile()], [false, null]);
 
+  const pl = (o, at) => ({ updatedAt: at, settings: {}, attempts: {}, words: {}, retries: {}, ideaRuns: [], deleted: {}, active: null, plan: o });
+  const day = { day: '2026-12-22', key: 'x|60', days: [1] };
+  const mp = w.Cloud.merge(pl({ ...day, mins: 60, goal: 90, ticks: { 0: 1 } }, 1), pl({ ...day, mins: 60, goal: 95, ticks: { 2: 1 } }, 2)).plan;
+  check('plan sync keeps both devices\' ticks and the newer goal', [Object.keys(mp.ticks), mp.goal], [['0', '2'], 95]);
+  const mp2 = w.Cloud.merge(pl({ ...day, day: '2026-12-21', ticks: { 0: 1 } }, 1), pl({ ...day, ticks: {} }, 2)).plan;
+  check('yesterday\'s ticks do not carry over', [mp2.day, Object.keys(mp2.ticks)], ['2026-12-22', []]);
+  check('a device with no plan does not wipe it', w.Cloud.merge(pl({ ...day, goal: 98 }, 1), pl(undefined, 2)).plan && 1, 1);
+
   console.log(`\n${pass} passed, ${fail} failed`);
   process.exit(fail ? 1 : 0);
 })().catch(e => { console.error(e); process.exit(1); });
