@@ -193,12 +193,14 @@
     el.querySelector('[data-prog]').style.width = t.pct + '%';
     const unseen = W && s.items.some(x => !rec('words', x.id).seen);
     const tick = r => `<span class="ticks">${r.lvl >= 1 ? '✓' : '○'}${r.lvl >= 2 ? '✓' : '○'}</span>`;
-    const li = (r, html, ex) => `<li class="l${r.lvl}${due(r) ? ' due' : ''}"${ex ? ` data-ex="${esc(ex)}" tabindex="0" role="button" aria-expanded="false"` : ''}>${tick(r)}${html}</li>`;
+    // Word rows draw the two progress marks as circles; the right one, filled yellow, is also the button that opens the sentences.
+    const dots = r => `<span class="ticks tk"><i class="${r.lvl >= 1 ? 'on' : ''}">${r.lvl >= 1 ? '✓' : ''}</i><i class="tk-ex ${r.lvl >= 2 ? 'on' : ''}">${r.lvl >= 2 ? '✓' : ''}</i></span>`;
+    const li = (r, html, ex) => `<li class="l${r.lvl}${due(r) ? ' due' : ''}"${ex ? ` data-ex="${esc(ex)}" tabindex="0" role="button" aria-expanded="false" aria-label="${esc(ex)}: show two example sentences"` : ''}>${ex ? dots(r) : tick(r)}${html}</li>`;
     let mid;
     // A group opens with all eight words on show. Once they've been met the meanings are covered, so going back is a real test.
     const gr = W ? grind() : null;
     if (W) mid = `${gr.note ? `<p class="vb-grind">${esc(gr.note)}</p>` : ''}<p class="vb-lead">${unseen ? 'Eight words that share a meaning. Read them through, then answer on them.' : 'You\'ve met these. Try them before you look.'}</p>
-      <ul class="vb-list${unseen ? '' : ' hid'}" data-list>${s.items.map(x => li(rec('words', x.id), `<b>${esc(x.w.word)}</b><span><em>${esc(x.w.synonym)}</em>${esc(x.w.meaning)}${x.w.root ? `<small class="vb-root">${esc(x.w.root)}</small>` : ''}</span><i class="vb-chev" aria-hidden="true"></i><div class="vb-ex"><div class="vb-ex-in"></div></div>`, x.w.word)).join('')}</ul>${unseen ? '' : '<button class="linkbtn" data-show>Show the meanings</button>'}`;
+      <ul class="vb-list${unseen ? '' : ' hid'}" data-list>${s.items.map(x => li(rec('words', x.id), `<b>${esc(x.w.word)}</b><span><em>${esc(x.w.synonym)}</em>${esc(x.w.meaning)}${x.w.root ? `<small class="vb-root">${esc(x.w.root)}</small>` : ''}</span><div class="vb-ex"><div class="vb-ex-in"></div></div>`, x.w.word)).join('')}</ul>${unseen ? '' : '<button class="linkbtn" data-show>Show the meanings</button>'}`;
     else if (CP) mid = `<p class="vb-lead">${earlier(s).length ? `These groups, mixed with words from ${earlier(s).length === 1 ? 'the earlier group' : `all ${earlier(s).length} earlier groups`} you\'ve met.` : 'Can you tell these groups apart?'} Quick sorts first, then SSAT-style questions. Get ${Math.round(PASS * 100)}% right first time to pass.</p>
       <ul class="pt-forms">${s.groups.map(g => `<li class="${learned(g) ? 'l1' : ''}"><span class="ticks">${learned(g) ? '✓' : '○'}</span>${esc(g.name)}</li>`).join('')}</ul>`;
     // A synonym set shows its words only once they've been met, so the first try stays a real one.

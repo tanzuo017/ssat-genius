@@ -659,7 +659,7 @@ html.vx-open{overflow:hidden}
 .vb-list .vb-root{display:block;margin-top:3px;font-size:13px;color:var(--faint);letter-spacing:.01em}
 .vx-sheet .vx-root,.vx-sheet .vx-src{display:block;margin-top:6px;font-size:14px;opacity:.85}.vx-sheet .vx-src{font-size:12px;opacity:.65}
 .pt-tile.cp{border-style:dashed;border-color:#cfcabd}.pt-tile.cp.ready{border:1px solid var(--yellow-d);background:#fffbea}.pt-tile.cp.done,.pt-tile.cp.gold{border-style:solid}
-@media (max-width:700px){.vb-list{padding:2px 14px}.vb-list li{grid-template-columns:30px 1fr;gap:2px 8px}.vb-list li>span:nth-child(3){grid-column:2}.vb-chev{left:9px}}
+@media (max-width:700px){.vb-list{padding:2px 14px}.vb-list li{grid-template-columns:30px 1fr;gap:2px 8px}.vb-list li>span:nth-child(3){grid-column:2}}
 /* homepage features and research */
 .feats{display:grid;grid-template-columns:repeat(6,1fr);gap:10px}
 .feats>div{grid-column:span 2;background:var(--card);border:1px solid var(--line);padding:0 22px 22px;display:flex;flex-direction:column;transition:border-color .3s var(--ease)}
@@ -697,9 +697,6 @@ html.vx-open{overflow:hidden}
 .rt-s{display:block;margin:1px 0}.rt-ex{color:var(--faint);font-style:italic;font-weight:400}
 .rt-opp{color:#b3261e!important;font-weight:600;background:#fdecea;padding:3px 6px;border-radius:6px;display:block;margin-top:4px}
 .vb-list li[data-ex]{cursor:pointer;position:relative;-webkit-tap-highlight-color:transparent}.vb-list.hid li[data-ex]{cursor:default}
-.vb-chev{position:absolute;left:11px;top:37px;width:7px;height:7px;border-right:1.5px solid var(--faint);border-bottom:1.5px solid var(--faint);transform:rotate(45deg);opacity:.75;transition:transform .32s cubic-bezier(.34,1.56,.64,1),opacity .15s}
-.vb-list li[aria-expanded="true"] .vb-chev{transform:translateY(3px) rotate(-135deg);opacity:1}.vb-list.hid .vb-chev{display:none}
-.vb-list li[data-ex]:hover .vb-chev{opacity:1}
 /* Opens with a crisp height ease (no overshoot), then the card settles with a small spring. */
 .vb-ex{grid-column:2/-1;display:grid;grid-template-rows:0fr;transition:grid-template-rows .24s cubic-bezier(.2,.8,.2,1)}
 .vb-ex-in{overflow:hidden;min-height:0;opacity:0;transform:translateY(-6px);transition:opacity .14s ease,transform .36s cubic-bezier(.34,1.56,.64,1)}
@@ -708,5 +705,20 @@ html.vx-open{overflow:hidden}
 .vb-list li[aria-expanded="true"] .vb-ex{grid-template-rows:1fr}
 .vb-list li[aria-expanded="true"] .vb-ex-in{opacity:1;transform:none;margin-top:8px;transition:opacity .18s ease .04s,transform .36s cubic-bezier(.34,1.56,.64,1)}
 .vb-ex p{margin:0;font-size:15px;line-height:1.5;color:var(--ink)}.vb-ex p+p{padding-top:8px}.vb-ex b{font-size:inherit;font-weight:700}
-@media (prefers-reduced-motion:reduce){.vb-ex,.vb-ex-in,.vb-chev{transition:none!important}}
+/* The two marks as circles: a tick inside means learned. The right circle is filled yellow while the sentences are shut. */
+.vb-list .tk{display:inline-flex;gap:5px;letter-spacing:0}
+.tk i{position:relative;display:inline-grid;place-items:center;width:13px;height:13px;border-radius:50%;border:1.5px solid #b9bcc2;background:#fff;font-style:normal;font-size:9px;font-weight:700;line-height:1;color:#3f8a44;box-sizing:border-box}
+.tk i.on{border-color:#3f8a44}.vb-list .due .tk i{border-color:var(--red)}
+.tk .tk-ex{border-color:var(--yellow-d);box-shadow:inset 0 0 0 6px var(--yellow);transition:box-shadow .28s cubic-bezier(.34,1.56,.64,1),transform .28s cubic-bezier(.34,1.56,.64,1),border-color .2s}
+.tk .tk-ex::after{content:'';position:absolute;inset:-2px;border-radius:50%;border:1.5px solid var(--yellow-d);opacity:0;transform:scale(1)}
+.vb-list li[data-ex]:hover .tk-ex{transform:scale(1.12)}
+.vb-list li[aria-expanded="true"] .tk-ex{box-shadow:inset 0 0 0 0 var(--yellow);border-color:#b9bcc2;animation:tk-pop .34s cubic-bezier(.34,1.56,.64,1)}
+.vb-list li[aria-expanded="true"] .tk-ex.on{border-color:#3f8a44}
+.vb-list li[aria-expanded="true"] .tk-ex::after{animation:tk-ring .5s ease-out}
+@keyframes tk-pop{0%{transform:scale(1)}35%{transform:scale(.72)}100%{transform:scale(1)}}
+@keyframes tk-ring{0%{opacity:.9;transform:scale(1)}100%{opacity:0;transform:scale(2.3)}}
+.vb-list.hid .tk-ex{box-shadow:none;border-color:#b9bcc2}.vb-list.hid .tk-ex.on{border-color:#3f8a44}
+/* The sentences drop in just after the circle empties. */
+.vb-list li[aria-expanded="true"] .vb-ex{transition-delay:.08s}.vb-list li[aria-expanded="true"] .vb-ex-in{transition-delay:.12s,.1s}
+@media (prefers-reduced-motion:reduce){.vb-ex,.vb-ex-in,.tk i{transition:none!important;animation:none!important}.tk i::after{display:none}}
 .vb-ex-tag{display:block;font-style:normal;font-size:12px;color:var(--faint);margin-bottom:2px}
