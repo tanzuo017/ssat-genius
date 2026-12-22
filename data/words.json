@@ -1891,8 +1891,8 @@
  {
   "word": "thwart",
   "part_of_speech": "verb",
-  "synonym": "frustrate",
-  "meaning": "prevent from succeeding",
+  "synonym": "prevent",
+  "meaning": "stop a plan from succeeding (on the SSAT, \"frustrate\" can mean this too)",
   "family": "hinder",
   "list": 5,
   "src": ""
@@ -2658,7 +2658,7 @@
  {
   "word": "solvent",
   "part_of_speech": "adjective",
-  "synonym": "creditworthy",
+  "synonym": "debt-free",
   "meaning": "able to pay all debts",
   "family": "wealthy",
   "list": 6,
@@ -3785,7 +3785,7 @@
  {
   "word": "trite",
   "part_of_speech": "adjective",
-  "synonym": "common",
+  "synonym": "clichéd",
   "meaning": "used too often to be interesting",
   "family": "common",
   "list": 9,
@@ -3884,7 +3884,7 @@
  {
   "word": "quaint",
   "part_of_speech": "adjective",
-  "synonym": "picturesque",
+  "synonym": "old-fashioned",
   "meaning": "old-fashioned in a charming way",
   "family": "rare",
   "list": 9,
@@ -5741,7 +5741,7 @@
  {
   "word": "incriminate",
   "part_of_speech": "verb",
-  "synonym": "accuse",
+  "synonym": "implicate",
   "meaning": "make someone look guilty",
   "family": "blame",
   "list": 11,
@@ -6031,7 +6031,7 @@
  {
   "word": "tolerant",
   "part_of_speech": "adjective",
-  "synonym": "patient",
+  "synonym": "open-minded",
   "meaning": "accepting of others and their views",
   "family": "soothe and mild",
   "list": 11,

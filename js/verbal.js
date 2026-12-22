@@ -183,6 +183,9 @@
     root.querySelectorAll('[data-go]').forEach(b => b.onclick = () => intro(sets.find(s => s.key === b.dataset.go), root));
   }
 
+  let SENT = null;
+  function sentences(cb) { if (SENT) return cb(SENT); fetch('data/sentences.json?v=1').then(r => r.json()).then(d => { SENT = d; cb(d); }).catch(() => {}); }
+
   // ------------------------------------------------------------ the set card
   function intro(s, root) {
     const V = window.Vocab, W = s.kind === 'words', CP = s.kind === 'cps', t = status(s);
@@ -195,7 +198,7 @@
     // A group opens with all eight words on show. Once they've been met the meanings are covered, so going back is a real test.
     const gr = W ? grind() : null;
     if (W) mid = `${gr.note ? `<p class="vb-grind">${esc(gr.note)}</p>` : ''}<p class="vb-lead">${unseen ? 'Eight words that share a meaning. Read them through, then answer on them.' : 'You\'ve met these. Try them before you look.'}</p>
-      <ul class="vb-list${unseen ? '' : ' hid'}" data-list>${s.items.map(x => li(rec('words', x.id), `<b>${esc(x.w.word)}</b><span><em>${esc(x.w.synonym)}</em>${esc(x.w.meaning)}${x.w.root ? `<small class="vb-root">${esc(x.w.root)}</small>` : ''}</span>`)).join('')}</ul>${unseen ? '' : '<button class="linkbtn" data-show>Show the meanings</button>'}`;
+      <ul class="vb-list${unseen ? '' : ' hid'}" data-list>${s.items.map(x => li(rec('words', x.id), `<b>${esc(x.w.word)}</b><span><em>${esc(x.w.synonym)}</em>${esc(x.w.meaning)}${x.w.root ? `<small class="vb-root">${esc(x.w.root)}</small>` : ''}<button class="vb-ex-btn" data-ex="${esc(x.w.word)}" aria-expanded="false">See it in a sentence</button><div class="vb-ex" hidden></div></span>`)).join('')}</ul>${unseen ? '' : '<button class="linkbtn" data-show>Show the meanings</button>'}`;
     else if (CP) mid = `<p class="vb-lead">${earlier(s).length ? `These groups, mixed with words from ${earlier(s).length === 1 ? 'the earlier group' : `all ${earlier(s).length} earlier groups`} you\'ve met.` : 'Can you tell these groups apart?'} Quick sorts first, then SSAT-style questions. Get ${Math.round(PASS * 100)}% right first time to pass.</p>
       <ul class="pt-forms">${s.groups.map(g => `<li class="${learned(g) ? 'l1' : ''}"><span class="ticks">${learned(g) ? '✓' : '○'}</span>${esc(g.name)}</li>`).join('')}</ul>`;
     // A synonym set shows its words only once they've been met, so the first try stays a real one.
@@ -207,6 +210,14 @@
       ${mid}
       <div class="vx-row"><button class="vx-btn know" data-start>${unseen ? 'Ask me' : CP ? 'Start' : t.mastered && t.cls !== 'due' ? 'Practise again' : t.pct ? 'Keep going' : 'Start'}</button></div>
       <div class="fc-keys">${W ? '1–4' : CP ? 'Number keys' : '1–5 or A–E'} to answer · Enter to continue · Esc to exit</div></div>`;
+    // Two example sentences per word, each using it a different way; loaded the first time one is opened.
+    body.querySelectorAll('[data-ex]').forEach(b => b.onclick = () => sentences(d => {
+      const box = b.nextElementSibling, open = box.hidden, ex = d[b.dataset.ex];
+      if (!ex) return;
+      const mark = t => esc(t).replace(/\*([^*]+)\*/g, '<b>$1</b>');
+      if (!box.innerHTML) box.innerHTML = `<p>${mark(ex[0])}</p><p>${ex[2] ? `<i class="vb-ex-tag">${esc(ex[2])}</i>` : ''}${mark(ex[1])}</p>`;
+      box.hidden = !open; b.setAttribute('aria-expanded', open); b.textContent = open ? 'Hide the sentences' : 'See it in a sentence';
+    }));
     const sh = body.querySelector('[data-show]'); if (sh) sh.onclick = () => { body.querySelector('[data-list]').classList.remove('hid'); sh.remove(); };
     const key = e => { if (e.key === 'Escape') close(); else if (e.key === 'Enter') { e.preventDefault(); go(); } };
     function close() { V.closeShell(el, key, () => draw(root, s.kind)); }

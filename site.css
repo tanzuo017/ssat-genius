@@ -696,3 +696,9 @@ html.vx-open{overflow:hidden}
 @media (max-width:520px){.vb-tabs{display:grid;grid-template-columns:1fr 1fr;overflow:visible}.vb-tabs a{text-align:center;padding:9px 8px}}
 .rt-s{display:block;margin:1px 0}.rt-ex{color:var(--faint);font-style:italic;font-weight:400}
 .rt-opp{color:#b3261e!important;font-weight:600;background:#fdecea;padding:3px 6px;border-radius:6px;display:block;margin-top:4px}
+.vb-ex-btn{display:inline-flex;align-items:center;gap:5px;margin-top:7px;padding:3px 10px 3px 0;border:0;background:none;font:inherit;font-size:13px;font-weight:600;color:var(--ink);cursor:pointer}
+.vb-ex-btn::after{content:'';width:6px;height:6px;border-right:1.6px solid currentColor;border-bottom:1.6px solid currentColor;transform:rotate(45deg) translateY(-2px);transition:transform .2s}
+.vb-ex-btn[aria-expanded="true"]::after{transform:rotate(-135deg) translate(-1px,0)}
+.vb-ex{margin-top:6px;padding:10px 12px;border-left:3px solid var(--yellow,#e6b422);background:rgba(230,180,34,.08);border-radius:0 8px 8px 0}
+.vb-ex p{margin:0;font-size:15px;line-height:1.5;color:var(--ink)}.vb-ex p+p{margin-top:8px}.vb-ex b{font-size:inherit;font-weight:700}
+.vb-ex-tag{display:block;font-style:normal;font-size:12px;color:var(--faint);margin-bottom:2px}
