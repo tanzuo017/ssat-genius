@@ -694,3 +694,5 @@ html.vx-open{overflow:hidden}
 .rt-n{font-style:normal;display:inline-grid;place-items:center;width:16px;height:16px;border-radius:50%;background:var(--yellow,#f5c330);color:var(--ink);font-size:10px;font-weight:700;margin:0 4px 0 2px;vertical-align:1px}
 .vb-stem u{text-decoration:none;background:linear-gradient(transparent 62%,rgba(245,195,48,.55) 62%)}
 @media (max-width:520px){.vb-tabs{display:grid;grid-template-columns:1fr 1fr;overflow:visible}.vb-tabs a{text-align:center;padding:9px 8px}}
+.rt-s{display:block;margin:1px 0}.rt-ex{color:var(--faint);font-style:italic;font-weight:400}
+.rt-opp{color:#b3261e!important;font-weight:600;background:#fdecea;padding:3px 6px;border-radius:6px;display:block;margin-top:4px}

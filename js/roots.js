@@ -25,12 +25,14 @@
   }
   const forms = p => p.f.replace(/\s*\(\d\)/, '');
   const label = p => forms(p) + (/\((\d)\)/.test(p.f) ? ' (' + p.f.match(/\((\d)\)/)[1] + ')' : '');
-  const meaning = p => p.m.join('; ');
+  // Each meaning is stored as "sense (example words)"; questions use the sense alone so the examples don't give it away.
+  const bare = m => m.replace(/\s*\([^)]*\)/g, '');
+  const meaning = p => p.m.map(bare).join('; ');
   const tokens = p => forms(p).replace(/[()]/g, ',').split(',').map(x => x.trim().replace(/^-|-$/g, '').toLowerCase()).filter(Boolean);
 
   function load(cb) {
     if (SETS) return cb();
-    fetch('data/roots.json?v=1').then(r => r.json()).then(list => {
+    fetch('data/roots.json?v=2').then(r => r.json()).then(list => {
       PARTS = list; SETS = [];
       KINDS.forEach(([k, name, code]) => {
         const L = list.filter(p => p.k === k), order = [...L.filter(p => p.star), ...L.filter(p => !p.star)];
@@ -65,7 +67,7 @@
     const known = PARTS.filter(p => rec(p.id).lvl >= 1).length, nx = nextUp(), started = PARTS.some(p => rec(p.id).seen);
     root.innerHTML = `<div class="plain"><div class="wrap pt">
       <h1>Vocabulary</h1>${Verbal.tabs('roots')}${Pages.saveBar()}
-      <p class="lead-in">${PARTS.length} prefixes, roots and suffixes from the SSATB guide and Peterson's, with <b>every</b> meaning (in- is "not" and also "into"). Learn what a part means, then use it to work out a hard SSAT word. Split by parts, not syllables: peel the prefix, peel the suffix, and the root is what's left.</p>
+      <p class="lead-in">${PARTS.length} prefixes, roots and suffixes from the SSATB guide and Peterson's, with <b>every</b> meaning. Watch the ⚠ parts: their meanings can point opposite ways (im- is "not" in improbable but "into" in import). Learn what a part means, then use it to work out a hard SSAT word. Split by parts, not syllables: peel the prefix, peel the suffix, and the root is what's left.</p>
       <div class="vb-est">${known >= 8 ? `<b>${Math.round(known / PARTS.length * 100)}%</b><span>You know ${known} of the ${PARTS.length} parts.</span>` : `<b>—</b><span>Learn ${8 - known} more part${known === 7 ? '' : 's'} to see how many you know.</span>`}</div>
       <div class="pt-head">
         <div class="pt-meter"><div class="pt-meter-n"><b>${mastered}</b> of ${SETS.length} sets mastered${dueN ? ` · <span class="due">${dueN} due for review</span>` : ''}</div>
@@ -86,12 +88,13 @@
     el.querySelector('[data-prog]').style.width = t.pct + '%';
     const unseen = s.items.some(p => !rec(p.id).seen);
     const tick = r => `<span class="ticks">${r.lvl >= 1 ? '✓' : '○'}${r.lvl >= 2 ? '✓' : '○'}</span>`;
-    const senses = p => p.m.length > 1 ? p.m.map((m, i) => `<i class="rt-n">${i + 1}</i>${esc(m)}`).join(' ') : esc(p.m[0]);
+    const one = m => { const x = m.match(/^(.*?)\s*\(([^()]*)\)\s*$/); return x ? `${esc(x[1])} <span class="rt-ex">${esc(x[2])}</span>` : esc(m); };
+    const senses = p => p.m.length > 1 ? p.m.map((m, i) => `<span class="rt-s"><i class="rt-n">${i + 1}</i>${one(m)}</span>`).join('') : one(p.m[0]);
     body.innerHTML = `<div class="pt-card">
       <div class="pt-card-code">${esc(s.code)} · ${esc(s.group)}</div>
       <div class="pt-card-name">${esc(s.name)}</div>
       <p class="vb-lead">${unseen ? 'Eight word parts. Learn every meaning of each: the numbers mark different meanings, and the test can use any of them.' : 'You\'ve met these. Try them before you look.'}</p>
-      <ul class="vb-list${unseen ? '' : ' hid'}" data-list>${s.items.map(p => { const r = rec(p.id); return `<li class="l${r.lvl}${due(r) ? ' due' : ''}">${tick(r)}<b>${esc(label(p))}</b><span><em>${senses(p)}</em>${esc(p.ex)}${p.note ? `<small class="vb-root">${esc(p.note)}</small>` : ''}${p.pos ? `<small class="vb-root">makes a ${esc(p.pos)}</small>` : ''}</span></li>`; }).join('')}</ul>
+      <ul class="vb-list${unseen ? '' : ' hid'}" data-list>${s.items.map(p => { const r = rec(p.id); return `<li class="l${r.lvl}${due(r) ? ' due' : ''}">${tick(r)}<b>${esc(label(p))}</b><span><em>${senses(p)}</em>${p.note ? `<small class="vb-root${p.opp ? ' rt-opp' : ''}">${p.opp ? '⚠ ' : ''}${esc(p.note)}</small>` : ''}${p.pos ? `<small class="vb-root">makes a ${esc(p.pos)}</small>` : ''}</span></li>`; }).join('')}</ul>
       ${unseen ? '' : '<button class="linkbtn" data-show>Show the meanings</button>'}
       <div class="vx-row"><button class="vx-btn know" data-start>${unseen ? 'Ask me' : t.mastered && t.cls !== 'due' ? 'Practise again' : 'Start'}</button></div>
       <div class="fc-keys">1–5 to answer · Enter to continue · Esc to exit</div></div>`;
@@ -157,7 +160,7 @@
         kind = 'Use the part: choose the closest synonym';
         prompt = marked(cur.w.w, p, cur.w.t); sub = cur.misses ? `${esc(label(p))} = ${esc(meaning(p))}` : 'split it, add up the parts, then choose';
       } else {
-        cur.sense = cur.sense || pickOne(p.m); cur.ans = label(p); ch = partChoices(p);
+        cur.sense = cur.sense || bare(pickOne(p.m)); cur.ans = label(p); ch = partChoices(p);
         kind = `Which ${p.k === 'pre' ? 'prefix' : p.k === 'suf' ? 'suffix' : 'root'} can mean this?`;
         prompt = esc(cur.sense); sub = 'one meaning of it';
       }
@@ -173,10 +176,10 @@
       body.querySelectorAll('[data-opt]').forEach(x => { if (x.dataset.opt === cur.ans) x.classList.add('right'); });
       if (ok) { cur.i++; streak++; best = Math.max(best, streak); V.setStreak(el, streak); Tone.right(); if (streak % 5 === 0) setTimeout(Tone.streak, 200); if (cur.i < 2) queue.splice(Math.min(queue.length, 3), 0, cur); else score(p.id, !cur.misses); }
       else { b.classList.add('wrong'); cur.misses++; streak = 0; V.setStreak(el, 0); Tone.wrong(); queue.splice(Math.min(queue.length, 3), 0, cur); body.classList.remove('shake'); void body.offsetWidth; body.classList.add('shake'); }
-      const all = p.m.length > 1 ? p.m.map((m, i) => `${i + 1}. ${esc(m)}`).join(' &nbsp; ') : esc(p.m[0]);
+      const all = p.m.length > 1 ? p.m.map((m, i) => `${i + 1}. ${esc(m)}`).join('<br>') : esc(p.m[0]);
       let line = `<b>${esc(label(p))}</b> = ${all}`;
       if (step === 'word') line = `<b>${esc(cur.w.w)}</b> = ${esc(cur.w.s)}<span class="vx-root">Parts: ${esc(cur.w.r)}</span><span class="vx-root">${esc(label(p))} = ${all}</span>`;
-      else if (p.note) line += `<span class="vx-root">${esc(p.note)}</span>`;
+      if (p.opp) line += `<span class="vx-root rt-opp">⚠ ${esc(p.note)}</span>`; else if (p.note && step !== 'word') line += `<span class="vx-root">${esc(p.note)}</span>`;
       sheet.className = 'vx-sheet ' + (ok ? 'good' : 'bad');
       sheet.innerHTML = `<div class="vx-sheet-in"><div><b>${ok ? pickOne(['Right', 'Yes', 'Good']) : 'Not quite'}</b><p>${line}</p></div><button class="vx-btn ${ok ? 'know' : 'miss'}" data-cont>Continue</button></div>`;
       sheet.hidden = false; sheet.querySelector('[data-cont]').onclick = render; prog();
