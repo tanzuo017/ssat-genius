@@ -214,15 +214,15 @@
       <div class="fc-keys">${W ? '1–4' : CP ? 'Number keys' : '1–5 or A–E'} to answer · Enter to continue · Esc to exit</div></div>`;
     // Two example sentences per word, each using it a different way; loaded the first time one is opened.
     // Tap a word's row to see it in two sentences. Not while the meanings are covered, so a revisit stays a real test.
+    if (W) sentences(() => {}); // fetch early so the first tap opens at once
     body.querySelectorAll('[data-ex]').forEach(row => {
-      const toggle = () => { if (row.closest('.hid')) return; sentences(d => {
-        const box = row.querySelector('.vb-ex-in'), ex = d[row.dataset.ex], open = row.getAttribute('aria-expanded') !== 'true';
-        if (!ex) return;
-        const mark = t => esc(t).replace(/\*([^*]+)\*/g, '<b>$1</b>');
-        if (!box.innerHTML) box.innerHTML = `<p>${mark(ex[0])}</p><p>${ex[2] ? `<i class="vb-ex-tag">${esc(ex[2])}</i>` : ''}${mark(ex[1])}</p>`;
-        void box.offsetHeight; // lay out the new text first so the opening animates
+      const toggle = () => {
+        if (row.closest('.hid')) return;
+        const box = row.querySelector('.vb-ex-in'), open = row.getAttribute('aria-expanded') !== 'true';
+        const fill = d => { const ex = d[row.dataset.ex]; if (!ex || box.innerHTML) return; const mark = t => esc(t).replace(/\*([^*]+)\*/g, '<b>$1</b>'); box.innerHTML = `<p>${mark(ex[0])}</p><p>${ex[2] ? `<i class="vb-ex-tag">${esc(ex[2])}</i>` : ''}${mark(ex[1])}</p>`; };
+        if (SENT) fill(SENT); else sentences(fill);
         row.setAttribute('aria-expanded', open);
-      }); };
+      };
       row.onclick = toggle;
       row.onkeydown = e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); e.stopPropagation(); toggle(); } };
     });
