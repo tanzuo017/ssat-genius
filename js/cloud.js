@@ -43,8 +43,14 @@
     return out;
   }
   const each = (a, b, f) => { const out = {}; Object.keys(Object.assign({}, a, b)).forEach(k => { out[k] = f((a || {})[k], (b || {})[k]); }); return out; };
+  // Analogies: ticks as above; the later mixed score is kept.
+  function mergeAna(x, y) {
+    const out = each(x, y, mergeForm), m = [x && x.mix, y && y.mix].filter(Boolean).sort((a, b) => b.at - a.at)[0];
+    if (m) out.mix = m; else delete out.mix;
+    return out;
+  }
   function mergeVerbal(x, y) {
-    return { words: each(x && x.words, y && y.words, mergeForm), syn: each(x && x.syn, y && y.syn, mergeForm), cps: each(x && x.cps, y && y.cps, mergeForm), roots: each(x && x.roots, y && y.roots, mergeForm),
+    return { words: each(x && x.words, y && y.words, mergeForm), syn: each(x && x.syn, y && y.syn, mergeForm), cps: each(x && x.cps, y && y.cps, mergeForm), roots: each(x && x.roots, y && y.roots, mergeForm), ana: mergeAna(x && x.ana, y && y.ana),
       pace: mergeStats(x && x.pace, y && y.pace), ret: longer(x && x.ret, y && y.ret) };
   }
   function mergePatterns(x, y) {

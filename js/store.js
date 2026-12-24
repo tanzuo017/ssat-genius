@@ -39,7 +39,7 @@
   function guestData() { try { return JSON.parse(read(GUEST) || 'null'); } catch (e) { return null; } }
   function hasProgress() {
     return !!(Object.keys(state.attempts).length || Object.keys(state.words).length || Object.keys(state.retries).length
-      || state.ideaRuns.length || (state.verbal && Object.keys(state.verbal.syn || {}).length)
+      || state.ideaRuns.length || (state.verbal && (Object.keys(state.verbal.syn || {}).length || Object.keys(state.verbal.ana || {}).length))
       || (state.patterns && Object.keys(state.patterns.qs || {}).length)
       || (state.facts && Object.keys(state.facts.cards || {}).length));
   }

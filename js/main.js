@@ -109,7 +109,7 @@
     else if (page === 'plan') Plan.page(el);
     else if (page === 'progress') Pages.progress(el);
     else if (page === 'errors') Pages.errors(el);
-    else if (page === 'words') { if (arg === 'cards') Pages.words(el); else if (arg === 'roots') Roots.page(el); else Verbal.page(el, arg); }
+    else if (page === 'words') { if (arg === 'cards') Pages.words(el); else if (arg === 'roots') Roots.page(el); else if (arg === 'analogies') Analogies.page(el); else Verbal.page(el, arg); }
     else if (page === 'patterns') { if (arg === 'facts') Facts.page(el); else Patterns.page(el); }
     else if (page === 'worksheets') Pages.worksheets(el);
     else Pages.home(el);
