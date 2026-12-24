@@ -6,6 +6,7 @@
 // A miss takes the form back to no ticks and brings a similar question back a few turns later.
 // "Try first" sorts the patterns fast: one question each, no hints, commonest patterns first. Right: skip it, or practise more.
 // Wrong or "I don't know": it goes on the practice list.
+// Once a form's own questions have been seen, repeats come from fresh.js: the same pattern with new numbers.
 // Questions used in Tests 1–5 join a pattern only after that test's maths is done; unused bank questions are always in.
 (function () {
   'use strict';
@@ -16,12 +17,17 @@
   let PP = null, QBYID = null;
 
   // ------------------------------------------------------------ data
+  // The practice questions, and the generators that write the same forms with new numbers. Without the generators, old questions repeat.
   function load(cb) {
-    if (window.PATTERN_PRACTICE) { PP = window.PATTERN_PRACTICE; return cb(); }
-    const s = document.createElement('script'); s.src = 'data/pattern-practice.js?v=1';
-    s.onload = () => { PP = window.PATTERN_PRACTICE; cb(); };
-    s.onerror = () => cb(new Error('load'));
-    document.head.appendChild(s);
+    if (window.PATTERN_PRACTICE && window.Fresh) { PP = window.PATTERN_PRACTICE; return cb(); }
+    let left = 2, bad = false;
+    const add = (src, must) => {
+      const s = document.createElement('script'); s.src = src;
+      const end = err => { if (err && must) bad = true; if (--left) return; PP = window.PATTERN_PRACTICE; cb(bad ? new Error('load') : undefined); };
+      s.onload = () => end(false); s.onerror = () => end(true);
+      document.head.appendChild(s);
+    };
+    add('data/pattern-practice.js?v=1', true); add('js/fresh.js?v=1', false);
   }
   function examQ(id) {
     if (!QBYID) { QBYID = {}; Object.values(Data.D.tests).forEach(t => t.sections.forEach(s => (s.questions || []).forEach(q => { QBYID[q.id] = q; }))); }
@@ -53,6 +59,21 @@
   }
   // A test question is open once the test that uses it is done; a bank question no test uses is always open.
   const isOpen = q => { const o = Data.owner(q.ref); return !o || testDone(o); };
+  // A question already seen comes back as the same form with new numbers, so the answer can't be remembered.
+  // A test question borrows the form of its pattern that its wording is closest to.
+  const words = h => new Set(String(h).replace(/<svg[\s\S]*?<\/svg>|<[^>]+>|&\w+;/g, ' ').toLowerCase().match(/[a-z]{2,}/g) || []);
+  function twin(f) {
+    if (!f.full) return f.key;
+    const src = f.items[Math.floor(Math.random() * f.items.length)], w = words(examQ(src.ref).stem_html), P = PP.patterns.find(p => p.code === f.key.split('#')[0]);
+    let best = null, top = -1;
+    P.forms.forEach((g, i) => g.items.forEach(q => {
+      const s = q.ref ? (examQ(q.ref) || {}).stem_html : q.stem_html; if (!s) return;
+      const v = words(s); let n = 0; v.forEach(x => { if (w.has(x)) n++; });
+      const r = n / (w.size + v.size - n || 1); if (r > top) { top = r; best = P.code + '#' + i; }
+    }));
+    return best || P.code + '#0';
+  }
+  function freshQ(f) { try { return window.Fresh ? Fresh.make(twin(f)) : null; } catch (e) { return null; } }
   const extraQs = P => P.part2.concat(shownQs(P.code));
   // The forms of a pattern, with the test questions added once they are open.
   function formsOf(P) {
@@ -134,7 +155,8 @@
       const d = q.ref ? examQ(q.ref).difficulty || 2 : 2;
       all.push({ f, q, r: (qs[q.part + ':' + q.id] ? 100 : 0) + (q.img ? 10 : 0) + Math.abs(3 - d) * 2 + (q.star ? 0 : 1) });
     }));
-    return all.sort((a, b) => a.r - b.r)[0];
+    const top = all.sort((a, b) => a.r - b.r)[0], nu = top.r >= 100 && freshQ(top.f);
+    return nu ? { f: top.f, q: nu } : top;
   }
   function tryFirst(list, root) {
     const V = window.Vocab, Tone = V.Tone, one = list.length === 1;
@@ -159,7 +181,7 @@
       body.querySelectorAll('[data-opt]').forEach(x => { x.disabled = true; if (x.dataset.opt === q.answer) x.classList.add('good'); });
       body.querySelector('[data-dunno]').hidden = true;
       if (b && !ok) b.classList.add('bad');
-      const S = st(), now = Date.now(), qk = q.part + ':' + q.id, qr = S.qs[qk] || (S.qs[qk] = { n: 0 }), fr = S.forms[c.f.key] || (S.forms[c.f.key] = { lvl: 0 });
+      const S = st(), now = Date.now(), qr = qrec(q), fr = S.forms[c.f.key] || (S.forms[c.f.key] = { lvl: 0 });
       qr.n++; qr.t = now; if (ok) qr.ok = 1; fr.seen = 1;
       if (!ok) { fr.lvl = 0; fr.at = 0; fr.miss = now; delete fr.t1; }
       res = { ok, fast, now };
@@ -289,10 +311,15 @@
   }
 
   // ------------------------------------------------------------ a session
+  // Only our own questions keep a record; new-number ones would fill the saved data up.
+  function qrec(q) { if (q.fresh) return {}; const S = st(), k = q.part + ':' + q.id; return S.qs[k] || (S.qs[k] = { n: 0 }); }
   function pickQ(f, avoid) {
     const qs = st().qs;
+    // the ● question first, then ones not seen yet, then the same form with new numbers
+    const unseen = f.items.filter(q => q !== avoid && !qs[q.part + ':' + q.id]);
+    if (unseen.length) return unseen.find(q => q.star) || unseen[0];
+    const nu = freshQ(f); if (nu) return nu;
     const right = q => (qs[q.part + ':' + q.id] || {}).ok;
-    // the ● question first, then ones not yet got right, then the least recently seen
     const list = f.items.filter(q => q !== avoid);
     const pool = list.length ? list : f.items;
     const fresh = pool.filter(q => !right(q));
@@ -303,12 +330,12 @@
   }
   // The question itself, shared by practice and "try first".
   function qHtml(q, head) {
-    const eq = q.ref ? examQ(q.ref) : null, src = eq || q, fig = eq && eq.figure_html;
+    const eq = q.ref ? examQ(q.ref) : null, src = eq || q, fig = src.figure_html;
     return `<div class="pt-q">
         <div class="q-kind">${head}</div>
         ${q.img ? `<img class="pt-img" src="${esc(q.img)}" alt="Question ${esc(q.id)}">` : `<div class="pt-stem">${src.stem_html}</div>${fig ? `<div class="pt-fig">${fig}</div>` : ''}`}
         <div class="q-opts pt-opts${q.img ? ' letters' : ''}">${LET.map((L, k) => `<button class="q-opt" data-opt="${L}"><kbd>${L}</kbd>${q.img ? '' : `<span>${src.choices_html[k]}</span>`}</button>`).join('')}</div>
-        <div class="pt-src">${q.ref ? esc(srcLabel(q.ref)) : 'Practice question'}</div>
+        <div class="pt-src">${q.ref ? esc(srcLabel(q.ref)) : q.fresh ? 'New numbers' : 'Practice question'}</div>
       </div>`;
   }
   function workHtml(q) {
@@ -347,8 +374,7 @@
       const ok = b.dataset.opt === q.answer, fast = secs <= LIMIT;
       body.querySelectorAll('[data-opt]').forEach(x => { x.disabled = true; if (x.dataset.opt === q.answer) x.classList.add('good'); });
       if (!ok) b.classList.add('bad');
-      const S = st(), now = Date.now(), qk = q.part + ':' + q.id;
-      const qr = S.qs[qk] || (S.qs[qk] = { n: 0 }); qr.n++; qr.t = now; if (ok) qr.ok = 1;
+      const S = st(), now = Date.now(), qr = qrec(q); qr.n++; qr.t = now; if (ok) qr.ok = 1;
       const fr = S.forms[cur.f.key] || (S.forms[cur.f.key] = { lvl: 0 }); fr.seen = 1;
       // How quick a right answer was, for this learner (hidden; the 72-second rule above is the visible one).
       const ms = performance.now() - t0, Sy = Study();
