@@ -40,7 +40,8 @@
   function hasProgress() {
     return !!(Object.keys(state.attempts).length || Object.keys(state.words).length || Object.keys(state.retries).length
       || state.ideaRuns.length || (state.verbal && Object.keys(state.verbal.syn || {}).length)
-      || (state.patterns && Object.keys(state.patterns.qs || {}).length));
+      || (state.patterns && Object.keys(state.patterns.qs || {}).length)
+      || (state.facts && Object.keys(state.facts.cards || {}).length));
   }
   function displayName(p) { p = p || currentProfile(); if (!p) return state.settings.name || ''; return p.name || p.email.split('@')[0].replace(/[._-]+/g, ' ').replace(/\b\w/g, c => c.toUpperCase()); }
 

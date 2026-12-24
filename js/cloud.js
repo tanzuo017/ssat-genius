@@ -52,6 +52,14 @@
     return { tries: each(x && x.tries, y && y.tries, later), forms: each(x && x.forms, y && y.forms, mergeForm), qs: each(x && x.qs, y && y.qs, mergeQ), pace: longer(x && x.pace, y && y.pace), ret: longer(x && x.ret, y && y.ret) };
   }
 
+  // Quick facts: ticks as above, with the latest thinking time; the newer voice training wins.
+  function mergeFacts(x, y) {
+    if (!x || !y) return x || y;
+    const card = (a, b) => { const out = mergeForm(a, b); if (!a || !b) return out; const l = Math.max(a.at || 0, a.miss || 0) > Math.max(b.at || 0, b.miss || 0) ? a : b; const ms = l.ms || a.ms || b.ms; if (ms) out.ms = ms; if (l.q) out.q = l.q; return out; };
+    const v = !x.voice || !y.voice ? x.voice || y.voice : (x.voice.at || 0) > (y.voice.at || 0) ? x.voice : y.voice;
+    return Object.assign({}, x, y, { cards: each(x.cards, y.cards, card) }, v ? { voice: v } : {});
+  }
+
   // Vocabulary: days known on either side add up, unless the newer side has just missed the word.
   function mergeWord(old, neu) {
     if (!old || !neu) return old || neu;
@@ -80,6 +88,7 @@
     out.words = {};
     Object.keys(Object.assign({}, old.words, neu.words)).forEach(w => { out.words[w] = mergeWord((old.words || {})[w], (neu.words || {})[w]); });
     if (old.patterns || neu.patterns) out.patterns = mergePatterns(old.patterns, neu.patterns);
+    if (old.facts || neu.facts) out.facts = mergeFacts(old.facts, neu.facts);
     if (old.verbal || neu.verbal) out.verbal = mergeVerbal(old.verbal, neu.verbal);
     // The study plan: the newer choices win, and ticks from the same day's list on either device are both kept.
     if (old.plan || neu.plan) {

@@ -262,7 +262,7 @@
       return `<button class="pt-tile ${cls}${v ? ' v-' + v : ''}" data-go="${P.code}">${ring(skip ? 100 : s.pct, cls)}<span class="pt-code">${esc(P.code)}</span><span class="pt-name">${esc(P.name)}</span><span class="pt-lab">${skip ? '✓ Known' : v === 'more' ? 'Practise · ' + s.one + ' of ' + s.forms : (s.mastered ? '✓ ' : '') + esc(s.label)}</span></button>`;
     };
     root.innerHTML = `<div class="plain"><div class="wrap pt">
-      <h1>Maths by pattern</h1>${Pages.saveBar()}
+      <h1>Maths by pattern</h1>${Facts.tabs('')}${Pages.saveBar()}
       <p class="lead-in">Our maths questions fall into 68 patterns, each asked in a few set ways. Try one question from each. Skip what you know and practise the rest.</p>
       <div class="pt-head">
         <div class="pt-meter"><div class="pt-meter-n"><b>${known}</b> known · <b>${more.length}</b> to practise · <b>${left.length}</b> not tried${gold ? ` · <b>${gold}</b> locked in` : ''}${dueN ? ` · <span class="due">${dueN} due for review</span>` : ''}</div>
