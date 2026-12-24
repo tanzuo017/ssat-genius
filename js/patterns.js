@@ -4,6 +4,8 @@
 //   tick 1: the form answered right, in 72 seconds or less;
 //   tick 2: right again at least two days later (it stuck).
 // A miss takes the form back to no ticks and brings a similar question back a few turns later.
+// "Try first" sorts the patterns fast: one question each, no hints, commonest patterns first. Right: skip it, or practise more.
+// Wrong or "I don't know": it goes on the practice list.
 // Questions used in Tests 1–5 join a pattern only after that test's maths is done; unused bank questions are always in.
 (function () {
   'use strict';
@@ -25,11 +27,17 @@
     if (!QBYID) { QBYID = {}; Object.values(Data.D.tests).forEach(t => t.sections.forEach(s => (s.questions || []).forEach(q => { QBYID[q.id] = q; }))); }
     return QBYID[id];
   }
-  const testDone = id => { try { return !!Analysis.testMarks(id).maths; } catch (e) { return false; } };
+  let DONE = null;   // worked out once per redraw: every question asks
+  const testDone = id => {
+    if (!DONE) { DONE = {}; setTimeout(() => { DONE = null; }, 0); }
+    if (!(id in DONE)) { try { DONE[id] = !!Analysis.testMarks(id).maths; } catch (e) { DONE[id] = false; } }
+    return DONE[id];
+  };
   function st() {
     const s = Store.state;
     if (!s.patterns) s.patterns = { forms: {}, qs: {} };
     if (!s.patterns.pace) s.patterns.pace = []; if (!s.patterns.ret) s.patterns.ret = [];
+    if (!s.patterns.tries) s.patterns.tries = {};
     return s.patterns;
   }
   // Maths questions from the tests on show that were not copied from the bank (the SSATB and Peterson's ones), by pattern.
@@ -48,12 +56,12 @@
   const extraQs = P => P.part2.concat(shownQs(P.code));
   // The forms of a pattern, with the test questions added once they are open.
   function formsOf(P) {
-    const out = P.forms.map((f, i) => ({ key: P.code + '#' + i, title: f.title, items: f.items }));
+    const out = P.forms.map((f, i) => ({ key: P.code + '#' + i, title: f.title, items: f.items.filter(q => !q.ref || isOpen(q)) })).filter(f => f.items.length);
     const open = extraQs(P).filter(isOpen);
     if (open.length) out.push({ key: P.code + '#full', title: 'From the tests', items: open, full: true });
     return out;
   }
-  const lockedCount = P => extraQs(P).filter(q => !isOpen(q)).length;
+  const lockedCount = P => extraQs(P).concat(...P.forms.map(f => f.items.filter(q => q.ref))).filter(q => !isOpen(q)).length;
   // "From Test 2, Quantitative 1, question 3" for a test on show; bank questions just say where they came from.
   function srcLabel(ref) {
     const t = Data.owner(ref), id = t && Data.shownAs(ref);
@@ -100,6 +108,106 @@
     return { pct, label, cls, mastered: s.every(x => x.lvl >= 1), forms: F.length, one };
   }
 
+  // ------------------------------------------------------------ try first
+  // Known, needs practice, or not tried yet (null). A miss after a skip puts the pattern back on the practice list.
+  function verdict(P, s) {
+    if ((s || status(P)).mastered) return 'known';
+    const t = st().tries[P.code]; if (!t) return null;
+    return t.v === 'skip' && !formsOf(P).some(f => (fstate(f.key).miss || 0) > t.at) ? 'known' : 'more';
+  }
+  // Patterns by how often they come up in the tests on show, commonest first.
+  let ORDER = null;
+  function byUse() {
+    if (!ORDER) {
+      const n = {};
+      Data.D.index.forEach(ix => Data.test(ix.id).sections.forEach(s => s.scored && (s.questions || []).forEach(q => { if (q.pattern) n[q.pattern] = (n[q.pattern] || 0) + 1; })));
+      ORDER = PP.patterns.slice().sort((a, b) => (n[b.code] || 0) - (n[a.code] || 0));
+    }
+    return ORDER;
+  }
+  const untried = () => byUse().filter(P => !verdict(P));
+  const toDo = () => byUse().filter(P => verdict(P) === 'more');
+  // The question to try: not seen before if possible, and on the harder side, so a right answer means something.
+  function tryQ(P) {
+    const qs = st().qs, all = [];
+    formsOf(P).forEach(f => f.items.forEach(q => {
+      const d = q.ref ? examQ(q.ref).difficulty || 2 : 2;
+      all.push({ f, q, r: (qs[q.part + ':' + q.id] ? 100 : 0) + (q.img ? 10 : 0) + Math.abs(3 - d) * 2 + (q.star ? 0 : 1) });
+    }));
+    return all.sort((a, b) => a.r - b.r)[0];
+  }
+  function tryFirst(list, root) {
+    const V = window.Vocab, Tone = V.Tone, one = list.length === 1;
+    const el = V.shell('test', 'Try first'), body = el.querySelector('[data-body]'), sheet = el.querySelector('[data-sheet]');
+    let i = -1, P = null, c = null, locked = false, t0 = 0, res = null;
+    const count = { known: 0, more: 0 };
+    function next() {
+      i++; sheet.hidden = true; locked = false; res = null;
+      el.querySelector('[data-prog]').style.width = (i / list.length * 100) + '%';
+      if (i >= list.length) return finish();
+      P = list[i]; c = tryQ(P);
+      body.innerHTML = qHtml(c.q, `<span>${one ? 'Solve it from scratch' : `${i + 1} of ${list.length}`}</span>`) ;
+      body.querySelector('.pt-q').insertAdjacentHTML('beforeend', '<button class="linkbtn pt-dunno" data-dunno>I don’t know this</button>');
+      body.querySelectorAll('[data-opt]').forEach(b => b.onclick = () => answer(b));
+      body.querySelector('[data-dunno]').onclick = () => answer(null);
+      body.scrollTop = 0; body.classList.remove('q-in'); void body.offsetWidth; body.classList.add('q-in');
+      t0 = performance.now();
+    }
+    function answer(b) {
+      if (locked) return; locked = true;
+      const secs = Math.round((performance.now() - t0) / 1000), q = c.q, ok = !!b && b.dataset.opt === q.answer, fast = secs <= LIMIT;
+      body.querySelectorAll('[data-opt]').forEach(x => { x.disabled = true; if (x.dataset.opt === q.answer) x.classList.add('good'); });
+      body.querySelector('[data-dunno]').hidden = true;
+      if (b && !ok) b.classList.add('bad');
+      const S = st(), now = Date.now(), qk = q.part + ':' + q.id, qr = S.qs[qk] || (S.qs[qk] = { n: 0 }), fr = S.forms[c.f.key] || (S.forms[c.f.key] = { lvl: 0 });
+      qr.n++; qr.t = now; if (ok) qr.ok = 1; fr.seen = 1;
+      if (!ok) { fr.lvl = 0; fr.at = 0; fr.miss = now; delete fr.t1; }
+      res = { ok, fast, now };
+      S.tries[P.code] = { at: now, v: ok && fast ? 'skip' : 'more' };   // kept if you leave before choosing
+      Store.save();
+      if (ok) Tone.right(); else if (b) Tone.wrong();
+      const head = ok ? (fast ? 'Right.' : `Right, but it took ${secs} s.`) : (b ? 'Not quite. ' : '') + `The answer is ${q.answer}.`;
+      const more = one ? 'Practise more of this' : 'Practise more';
+      const btns = !ok ? `<button class="vx-btn know" data-v="more">${one ? 'Practise this' : 'Next'}</button>`
+        : fast ? `<button class="vx-btn" data-v="more">${more}</button><button class="vx-btn know" data-v="skip">Skip, I know it</button>`
+        : `<button class="vx-btn" data-v="skip">Skip, I know it</button><button class="vx-btn know" data-v="more">${more}</button>`;
+      sheet.className = 'vx-sheet ' + (ok ? 'good' : 'bad');
+      sheet.innerHTML = `<div class="vx-sheet-in"><div><b>${head}</b><p class="pt-work"><b>${esc(P.code)} ${esc(P.name)}</b>${ok || one ? '' : ' is on your practice list.'}</p>${ok ? '' : workHtml(q) + `<p class="pt-work">${esc(P.do)}</p>`}</div><div class="pt-pick">${btns}</div></div>`;
+      sheet.hidden = false;
+      sheet.querySelectorAll('[data-v]').forEach(x => x.onclick = () => decide(x.dataset.v));
+      setTimeout(() => { const k = sheet.querySelector('.know'); if (k && !sheet.hidden) k.focus(); }, 30);
+    }
+    function decide(v) {
+      if (!res) return;
+      const S = st(), fr = S.forms[c.f.key];
+      S.tries[P.code] = { at: res.now, v };
+      if (v === 'skip' && res.fast) { if (!fr.lvl) { fr.lvl = 1; fr.at = fr.t1 = res.now; } else if (due(fr)) { fr.lvl = 2; fr.at = res.now; } }
+      Store.save(); count[v === 'skip' ? 'known' : 'more']++;
+      if (one) { const p = P; return v === 'more' ? leave(() => session(p, host(root))) : close(); }
+      next();
+    }
+    function finish() {
+      const L = toDo(); Tone.done();
+      body.innerHTML = `<div class="vx-end"><div class="vx-big">${L.length ? L.length + ' to practise' : 'Nothing to practise'}</div>
+        <p>You know ${PP.patterns.filter(p => verdict(p) === 'known').length} of ${PP.patterns.length} patterns.</p>
+        ${L.length ? `<p class="vx-tough">${L.map(p => `<b>${esc(p.code)} ${esc(p.name)}</b>`).join(', ')}</p>` : ''}
+        <div class="vx-row">${L.length ? `<button class="vx-btn know" data-prac>Practise ${esc(L[0].name)}</button>` : ''}<button class="vx-btn" data-close2>All patterns</button></div></div>`;
+      const p = body.querySelector('[data-prac]'); if (p) p.onclick = () => leave(() => intro(L[0].code, host(root)));
+      body.querySelector('[data-close2]').onclick = close;
+    }
+    const key = e => {
+      if (e.key === 'Escape') return close();
+      if (locked || i >= list.length || e.metaKey || e.ctrlKey || e.altKey) return;
+      const k = e.key.toUpperCase(), n = /^[1-5]$/.test(k) ? +k - 1 : LET.indexOf(k);
+      if (n >= 0) { const b = body.querySelectorAll('[data-opt]')[n]; if (b) answer(b); }
+    };
+    const leave = then => V.closeShell(el, key, () => { draw(root); if (then) then(); });
+    const close = () => leave();
+    el.querySelector('[data-close]').onclick = close;
+    document.addEventListener('keydown', key);
+    next();
+  }
+
   // ------------------------------------------------------------ the page
   function page(root) {
     root.innerHTML = '<div class="plain"><div class="wrap"><h1>Maths by pattern</h1><p class="muted">Loading the patterns…</p></div></div>';
@@ -116,32 +224,42 @@
   }
   function nextUp() {
     const list = PP.patterns.map(P => ({ P, s: status(P) }));
-    return (list.find(x => x.s.cls === 'due') || list.find(x => x.s.cls === 'learn') || list.find(x => !x.s.mastered) || list[0]).P;
+    return toDo()[0] || (list.find(x => x.s.cls === 'due') || list.find(x => x.s.cls === 'learn' && !verdict(x.P, x.s)) || list.find(x => !verdict(x.P, x.s)) || list[0]).P;
   }
   function draw(root) {
     root = host(root);
-    const all = PP.patterns.map(P => ({ P, s: status(P) }));
-    const mastered = all.filter(x => x.s.mastered).length, gold = all.filter(x => x.s.cls === 'gold').length;
+    const all = PP.patterns.map(P => { const s = status(P); return { P, s, v: verdict(P, s) }; });
+    const known = all.filter(x => x.v === 'known').length, more = toDo().map(P => all.find(x => x.P === P)), left = untried(), gold = all.filter(x => x.s.cls === 'gold').length;
     const dueN = all.filter(x => x.s.cls === 'due').length;
     const nx = nextUp();
     const groups = [];
     all.forEach(x => { let g = groups.find(g => g.k === x.P.group); if (!g) groups.push(g = { k: x.P.group, name: x.P.groupName, items: [] }); g.items.push(x); });
     const locked = Data.D.index.filter(ix => !testDone(ix.id)).map(ix => ix.title.replace('Test ', ''));
+    const tile = ({ P, s, v }) => {
+      const skip = v === 'known' && !s.mastered, cls = skip ? 'done' : s.cls;
+      return `<button class="pt-tile ${cls}${v ? ' v-' + v : ''}" data-go="${P.code}">${ring(skip ? 100 : s.pct, cls)}<span class="pt-code">${esc(P.code)}</span><span class="pt-name">${esc(P.name)}</span><span class="pt-lab">${skip ? '✓ Known' : v === 'more' ? 'Practise · ' + s.one + ' of ' + s.forms : (s.mastered ? '✓ ' : '') + esc(s.label)}</span></button>`;
+    };
     root.innerHTML = `<div class="plain"><div class="wrap pt">
       <h1>Maths by pattern</h1>${Pages.saveBar()}
-      <p class="lead-in">Our maths questions fall into 68 patterns, each asked in a few set ways. Pick a pattern and keep going until each way of asking it is right, in ${LIMIT} seconds or less. Get it right again two days later and it's locked in.</p>
+      <p class="lead-in">Our maths questions fall into 68 patterns, each asked in a few set ways. Try one question from each. Skip what you know and practise the rest.</p>
       <div class="pt-head">
-        <div class="pt-meter"><div class="pt-meter-n"><b>${mastered}</b> of ${all.length} patterns mastered${gold ? ` · <b>${gold}</b> locked in` : ''}${dueN ? ` · <span class="due">${dueN} due for review</span>` : ''}</div>
-          <div class="vx-bar"><i style="width:${(mastered / all.length * 100).toFixed(1)}%"></i></div></div>
-        <div class="pt-acts"><button class="pbtn go" data-go="${nx.code}">${mastered || all.some(x => x.s.cls === 'learn') ? 'Continue' : 'Start'}: ${esc(nx.code)} ${esc(nx.name)}</button>
+        <div class="pt-meter"><div class="pt-meter-n"><b>${known}</b> known · <b>${more.length}</b> to practise · <b>${left.length}</b> not tried${gold ? ` · <b>${gold}</b> locked in` : ''}${dueN ? ` · <span class="due">${dueN} due for review</span>` : ''}</div>
+          <div class="vx-bar"><i style="width:${(known / all.length * 100).toFixed(1)}%"></i></div></div>
+        <div class="pt-acts">${left.length ? `<button class="pbtn go" data-try>Try first: ${left.length} left</button>` : ''}
+        ${more.length || !left.length ? `<button class="pbtn${left.length ? '' : ' go'}" data-go="${nx.code}">Practise: ${esc(nx.code)} ${esc(nx.name)}</button>` : ''}
         ${canMix() ? '<button class="pbtn" data-mix>Mixed review</button>' : ''}</div>
       </div>
+      ${more.length ? `<section class="pt-group"><h2>To practise, commonest first</h2><div class="pt-grid">${more.map(tile).join('')}</div></section>` : ''}
       ${groups.map(g => `<section class="pt-group"><h2><span>${esc(g.k)}</span>${esc(g.name)}</h2><div class="pt-grid">
-        ${g.items.map(({ P, s }) => `<button class="pt-tile ${s.cls}" data-go="${P.code}">${ring(s.pct, s.cls)}<span class="pt-code">${esc(P.code)}</span><span class="pt-name">${esc(P.name)}</span><span class="pt-lab">${s.cls === 'done' || s.cls === 'gold' ? '✓ ' : ''}${esc(s.label)}</span></button>`).join('')}
+        ${g.items.map(tile).join('')}
       </div></section>`).join('')}
-      <p class="muted pt-note">${locked.length ? `Questions used in Test${locked.length > 1 ? 's' : ''} ${locked.join(', ')} stay hidden until you've done that test's maths, so the tests stay fresh. ` : 'Questions from all five tests are now included in their patterns. '}The rest come from our question bank, with 243 written to fill in forms that had too few.</p>
+      <p class="muted pt-note">${locked.length ? `Questions used in Test${locked.length > 1 ? 's' : ''} ${locked.join(', ')} stay hidden until you've done that test's maths, so the tests stay fresh. ` : 'Questions from all the tests are now included in their patterns. '}The rest come from our question bank, with 243 written to fill in forms that had too few.</p>
     </div></div>`;
-    root.querySelectorAll('[data-go]').forEach(b => b.onclick = () => intro(b.dataset.go, root));
+    root.querySelectorAll('[data-go]').forEach(b => b.onclick = () => {
+      const x = all.find(y => y.P.code === b.dataset.go);
+      if (x.v || x.s.cls !== 'new') intro(x.P.code, root); else tryFirst([x.P], root);
+    });
+    const tr = root.querySelector('[data-try]'); if (tr) tr.onclick = () => tryFirst(untried(), root);
     const mx = root.querySelector('[data-mix]'); if (mx) mx.onclick = () => session(null, root, mixList());
   }
 
@@ -183,6 +301,20 @@
     if (fresh.length) return fresh[0];
     return pool.slice().sort((a, b) => ((qs[a.part + ':' + a.id] || {}).t || 0) - ((qs[b.part + ':' + b.id] || {}).t || 0))[0];
   }
+  // The question itself, shared by practice and "try first".
+  function qHtml(q, head) {
+    const eq = q.ref ? examQ(q.ref) : null, src = eq || q, fig = eq && eq.figure_html;
+    return `<div class="pt-q">
+        <div class="q-kind">${head}</div>
+        ${q.img ? `<img class="pt-img" src="${esc(q.img)}" alt="Question ${esc(q.id)}">` : `<div class="pt-stem">${src.stem_html}</div>${fig ? `<div class="pt-fig">${fig}</div>` : ''}`}
+        <div class="q-opts pt-opts${q.img ? ' letters' : ''}">${LET.map((L, k) => `<button class="q-opt" data-opt="${L}"><kbd>${L}</kbd>${q.img ? '' : `<span>${src.choices_html[k]}</span>`}</button>`).join('')}</div>
+        <div class="pt-src">${q.ref ? esc(srcLabel(q.ref)) : 'Practice question'}</div>
+      </div>`;
+  }
+  function workHtml(q) {
+    const eq = q.ref ? examQ(q.ref) : null;
+    return q.work_html ? `<p class="pt-work">${q.work_html}</p>` : q.work_img ? `<img class="pt-wimg" src="${esc(q.work_img)}" alt="Working">` : eq && eq.solution_html ? `<p class="pt-work">${eq.solution_html}</p>` : '';
+  }
   function session(P, root, list) {
     const V = window.Vocab, Tone = V.Tone, MIX = !!list;
     const F = MIX ? [] : formsOf(P);
@@ -201,15 +333,8 @@
       prog(); sheet.hidden = true; sheet.className = 'vx-sheet'; locked = false;
       if (!queue.length) return finish();
       cur = queue.shift(); q = pickQ(cur.f, cur.last); cur.last = q;
-      const eq = q.ref ? examQ(q.ref) : null;
-      const stem = eq ? eq.stem_html : q.stem_html, choices = eq ? eq.choices_html : q.choices_html, fig = eq && eq.figure_html;
       const left = items.filter(x => !x.done).length;
-      body.innerHTML = `<div class="pt-q">
-        <div class="q-kind"><span>${esc(MIX ? 'Which pattern is this? Solve it.' : cur.f.title)}</span><span class="pt-meta">${left} to go${q.star ? ' · ●' : ''}${MIX ? '' : ' · <span data-clock>0 s</span>'}</span></div>
-        ${q.img ? `<img class="pt-img" src="${esc(q.img)}" alt="Question ${esc(q.id)}">` : `<div class="pt-stem">${stem}</div>${fig ? `<div class="pt-fig">${fig}</div>` : ''}`}
-        <div class="q-opts pt-opts${q.img ? ' letters' : ''}">${LET.map((L, k) => `<button class="q-opt" data-opt="${L}"><kbd>${L}</kbd>${q.img ? '' : `<span>${choices[k]}</span>`}</button>`).join('')}</div>
-        <div class="pt-src">${q.ref ? esc(srcLabel(q.ref)) : 'Practice question'}</div>
-      </div>`;
+      body.innerHTML = qHtml(q, `<span>${esc(MIX ? 'Which pattern is this? Solve it.' : cur.f.title)}</span><span class="pt-meta">${left} to go${q.star ? ' · ●' : ''}${MIX ? '' : ' · <span data-clock>0 s</span>'}</span>`);
       body.querySelectorAll('[data-opt]').forEach(b => b.onclick = () => pick(b));
       body.classList.remove('q-in'); void body.offsetWidth; body.classList.add('q-in');
       t0 = performance.now(); clearInterval(timer);
@@ -250,8 +375,7 @@
       }
       Store.save();
       V.setStreak(el, streak);
-      const eq = q.ref ? examQ(q.ref) : null;
-      const work = q.work_html ? `<p class="pt-work">${q.work_html}</p>` : q.work_img ? `<img class="pt-wimg" src="${esc(q.work_img)}" alt="Working">` : eq && eq.solution_html ? `<p class="pt-work">${eq.solution_html}</p>` : '';
+      const work = workHtml(q);
       const praise = quick ? ['Brilliant!', 'Superb!', 'Outstanding!', 'Nailed it!', 'Excellent!'] : ['Nice!', 'Great!', 'Correct!', 'You got it!', 'Spot on!'];
       const which = MIX ? `<p class="pt-work">Pattern: <b>${esc(cur.P.code)} ${esc(cur.P.name)}</b> · ${esc(cur.f.title)}</p>` : '';
       const head = r === 'right' ? praise[Math.floor(Math.random() * praise.length)] + (streak >= 5 && streak % 5 === 0 ? ` ${streak} in a row!` : '') + (MIX ? '' : ` <span class="pt-t">${secs} s</span>`)
@@ -304,5 +428,5 @@
     render();
   }
 
-  window.Patterns = { page, _status: status, _forms: formsOf, _load: load, _ring: ring };
+  window.Patterns = { page, _status: status, _forms: formsOf, _load: load, _ring: ring, _verdict: verdict, _tryQ: tryQ, _order: byUse };
 })();

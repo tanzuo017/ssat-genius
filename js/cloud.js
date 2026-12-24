@@ -48,7 +48,8 @@
       pace: mergeStats(x && x.pace, y && y.pace), ret: longer(x && x.ret, y && y.ret) };
   }
   function mergePatterns(x, y) {
-    return { forms: each(x && x.forms, y && y.forms, mergeForm), qs: each(x && x.qs, y && y.qs, mergeQ), pace: longer(x && x.pace, y && y.pace), ret: longer(x && x.ret, y && y.ret) };
+    const later = (a, b) => (!a || !b ? a || b : (b.at || 0) > (a.at || 0) ? b : a);
+    return { tries: each(x && x.tries, y && y.tries, later), forms: each(x && x.forms, y && y.forms, mergeForm), qs: each(x && x.qs, y && y.qs, mergeQ), pace: longer(x && x.pace, y && y.pace), ret: longer(x && x.ret, y && y.ret) };
   }
 
   // Vocabulary: days known on either side add up, unless the newer side has just missed the word.

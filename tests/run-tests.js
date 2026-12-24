@@ -75,6 +75,8 @@ check('sync: a later miss clears the ticks', both({ lvl: 2, at: 50, t1: 10 }, { 
 check('sync: an earlier miss does not', both({ lvl: 1, at: 50, t1: 50 }, { lvl: 0, at: 0, miss: 40 }).lvl, 1);
 check('sync: a miss between ticks leaves one', both({ lvl: 2, at: 50, t1: 10 }, { lvl: 0, at: 0, miss: 40 }).lvl, 1);
 check('sync: progress saved before miss dates still counts', both({ lvl: 2, at: 50, seen: 1 }, { lvl: 0, at: 0, seen: 1 }).lvl, 2);
+const tr = (u, t) => ({ updatedAt: u, patterns: { forms: {}, qs: {}, tries: t } });
+check('sync keeps the later try-first answer and both devices\' patterns', merge(tr(5, { A1: { at: 9, v: 'skip' }, B1: { at: 1, v: 'more' } }), tr(6, { A1: { at: 3, v: 'more' } })).patterns.tries, { A1: { at: 9, v: 'skip' }, B1: { at: 1, v: 'more' } });
 check('sync joins question history', merge(pat(1, {}, { q: { n: 3, t: 5, ok: 1 } }), pat(2, {}, { q: { n: 1, t: 9 } })).patterns.qs.q, { n: 3, t: 9, ok: 1 });
 const again = merge(pat(1, { f: { lvl: 2, at: 50, t1: 10 } }), pat(2, { f: { lvl: 0, at: 0, miss: 40 } }));
 check('sync twice changes nothing', merge(again, again).patterns, again.patterns);
