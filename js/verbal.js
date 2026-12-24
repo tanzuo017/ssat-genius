@@ -297,7 +297,7 @@
     const sort = [], ask = [], old = earlier(s), pool = [...s.groups, ...old];
     const apart = g => pool.filter(o => o !== g && (g.mates.includes(o) || !near(o.family, g.family)));
     // A real question beats a made-up one: the SSATB guide first, then Peterson's (both editor-checked), then the question bank.
-    // A question used in one of the five tests only counts once that test's verbal is done.
+    // A question used in one of the tests on show only counts once that test's verbal is done.
     const VP = window.VERBAL_PRACTICE || {};
     const open = id => { const o = Data.owner(id); return !o || verbalDone(o); };
     const ogq = x => { for (const s of synSets || []) for (const it of s.items) if (it.q.og && it.q.w === x.id && open(it.id)) return it.q; return null; };

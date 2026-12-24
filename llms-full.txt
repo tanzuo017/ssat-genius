@@ -45,7 +45,7 @@ Choosing a format and a date: Prometric, at home or paper
 
 Making a plan: How to study for the SSAT
 
-Trying it: 5 free full-length Upper Level practice tests
+Trying it: 8 free full-length Upper Level practice tests
 
 What does the SSAT actually measure?
 
@@ -939,7 +939,7 @@ Both, weighted to your test format. On paper, practise bubbling an answer sheet 
 
 How SSAT Genius fits the loop
 
-Each of the 5 free practice tests ends with a report: estimated percentiles by section, every wrong answer, and where your time went. Missed words go to a weak pile for the vocabulary practice, and single sections let you practise one gap at a time.
+Each of the 8 free practice tests ends with a report: estimated percentiles by section, every wrong answer, and where your time went. Missed words go to a weak pile for the vocabulary practice, and single sections let you practise one gap at a time.
 
 Make a mistakes log
 
@@ -1057,7 +1057,7 @@ Add every word you miss in practice, including words from the wrong choices.
 
 Practise with SSAT Genius
 
-SSAT Genius has 300 synonym and analogy questions across its five tests, and 760 vocabulary words in eleven lists. Focus mode shows one large flashcard at a time. Test mode asks multiple choice first, then has you type the word, and brings missed words back until you know them.
+SSAT Genius has 480 synonym and analogy questions across its eight tests, and 760 vocabulary words in eleven lists. Focus mode shows one large flashcard at a time. Test mode asks multiple choice first, then has you type the word, and brings missed words back until you know them.
 
 What makes the hard synonyms hard
 
@@ -1819,7 +1819,7 @@ Lean towards the ISEE if analogies feel random to you even after practice, if qu
 
 How to decide in one weekend
 
-Take a full, timed SSAT practice test. SSAT Genius has five free Upper Level tests with estimated percentiles.
+Take a full, timed SSAT practice test. SSAT Genius has eight free Upper Level tests with estimated percentiles.
 
 Take a full, timed ISEE practice test from ERB's official materials.
 
@@ -1843,7 +1843,7 @@ SSAT only: analogies by relationship type, a clear guessing policy, and stamina 
 
 ISEE only: sentence completions using context clues, quantitative comparisons, and answering every question.
 
-Free full-length SSAT practice is available on SSAT Genius, with five Upper Level tests on a screen laid out like the computer-based test. ERB publishes official ISEE practice material on its own site.
+Free full-length SSAT practice is available on SSAT Genius, with eight Upper Level tests on a screen laid out like the computer-based test. ERB publishes official ISEE practice material on its own site.
 
 Can you send both?
 
@@ -2582,7 +2582,7 @@ Yes, by 15 minutes. The Upper Level SSAT takes 3 hours 5 minutes including the e
 
 Is the experimental section in practice tests?
 
-Most published practice tests leave it out, because it isn't scored. SSAT Genius includes an experimental section in three of its five full Upper Level tests, so you can practise the full length and the full order of the real test, with the same breaks and timing.
+Most published practice tests leave it out, because it isn't scored. SSAT Genius includes an experimental section in six of its eight full Upper Level tests, so you can practise the full length and the full order of the real test, with the same breaks and timing.
 
 What the experimental section looks like
 

@@ -320,7 +320,7 @@ module.exports = [
 <p>Yes, by 15 minutes. The Upper Level SSAT takes 3 hours 5 minutes including the essay, the two breaks and the experimental section. With check-in, instructions and the end of the session, plan for about three and a half hours at a test centre. Build that stamina in practice: at least a few of your practice tests should be full length, including a last short mixed section, so the final 15 minutes don't come as a shock.</p>
 
 <h2>Is the experimental section in practice tests?</h2>
-<p>Most published practice tests leave it out, because it isn't scored. SSAT Genius includes an experimental section in three of its five full Upper Level tests, so you can practise the full length and the full order of the real test, with the same breaks and timing.</p>
+<p>Most published practice tests leave it out, because it isn't scored. SSAT Genius includes an experimental section in six of its eight full Upper Level tests, so you can practise the full length and the full order of the real test, with the same breaks and timing.</p>
 
 <h2>What the experimental section looks like</h2>
 <p>It is a mixed set: a few synonyms and analogies, one short reading passage with questions, and a handful of maths questions. On paper they appear in one block; on screen they appear one at a time like the other sections. The directions match the scored sections, so nothing about the format should be new. The only difference is that the questions are newly written, so some can feel more awkward than usual.</p>

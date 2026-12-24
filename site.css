@@ -126,6 +126,7 @@ details.q[open] summary::before{transform:rotate(45deg)}
 .tcard:hover{border-color:#c9c5bb;transform:translateY(-2px)}
 .tcard .t{display:flex;justify-content:space-between;align-items:baseline}
 .tcard .t b{font-weight:500;font-size:18px;letter-spacing:-.01em}
+.tcard .star{margin-left:8px;font-size:15px;color:var(--ink)}
 .tcard .sc{font-weight:300;font-size:30px;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
 .dots{display:flex;gap:4px}
 .dots span{flex:1;height:4px;background:var(--line2);transition:background .4s var(--ease)}

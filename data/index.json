@@ -7,7 +7,8 @@
   "full_sitting": true,
   "maths_level": "real",
   "maths_on_paper": true,
-  "mix": true
+  "mix": true,
+  "star": true
  },
  {
   "id": "S1",
@@ -17,7 +18,8 @@
   "full_sitting": true,
   "maths_level": "real",
   "maths_on_paper": true,
-  "source": "SSATB Official Guide, Practice Test I"
+  "source": "SSATB Official Guide, Practice Test I",
+  "star": true
  },
  {
   "id": "S2",
@@ -27,7 +29,8 @@
   "full_sitting": true,
   "maths_level": "real",
   "maths_on_paper": true,
-  "source": "SSATB Official Guide, Practice Test II"
+  "source": "SSATB Official Guide, Practice Test II",
+  "star": true
  },
  {
   "id": "M2",
@@ -37,12 +40,44 @@
   "full_sitting": true,
   "maths_level": "real",
   "maths_on_paper": true,
-  "mix": true
+  "mix": true,
+  "star": true
  },
  {
   "id": "M3",
   "title": "Test 5",
   "file": "test-m3.json",
+  "date": "",
+  "full_sitting": true,
+  "maths_level": "top",
+  "maths_on_paper": true,
+  "mix": true,
+  "star": true
+ },
+ {
+  "id": "M4",
+  "title": "Test 6",
+  "file": "test-m4.json",
+  "date": "",
+  "full_sitting": true,
+  "maths_level": "real",
+  "maths_on_paper": true,
+  "mix": true
+ },
+ {
+  "id": "M5",
+  "title": "Test 7",
+  "file": "test-m5.json",
+  "date": "",
+  "full_sitting": true,
+  "maths_level": "real",
+  "maths_on_paper": true,
+  "mix": true
+ },
+ {
+  "id": "M6",
+  "title": "Test 8",
+  "file": "test-m6.json",
   "date": "",
   "full_sitting": true,
   "maths_level": "top",

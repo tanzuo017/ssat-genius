@@ -6,7 +6,7 @@
   // Extra sections (Verbal 2) sit beside a test: they can be sat on their own but are never part of the full test or its marks.
   const X = window.VERBAL_2 || {};
   function test(id) { return D.tests[id]; }
-  // The bank's extra verbal sections sit beside the five tests. T4, T7 and T9's are left out: their words are in Tests 1, 4 and 5.
+  // The bank's extra verbal sections sit beside Tests 1 to 5. T4, T7 and T9's are left out: their words are in Tests 1, 4 and 5.
   const MORE = { M1: ['T1', 'T2'], S1: ['T3', 'T5'], S2: ['T6', 'T8'], M2: ['T10', 'T11'], M3: ['T12'] }, XC = {};
   function extras(testId) {
     if (!MORE[testId]) return X[testId] ? [X[testId]] : [];
@@ -45,7 +45,7 @@
 
   function indexEntry(id) { return D.index.find(t => t.id === id); }
 
-  // Which of the five tests on show uses a question (by its own id or the bank id it was copied from).
+  // Which of the tests on show uses a question (by its own id or the bank id it was copied from).
   // Practice keeps such questions back until that test is done, so the test stays unseen.
   let OWN = null;
   function owner(qid) {

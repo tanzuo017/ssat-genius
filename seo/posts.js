@@ -51,7 +51,7 @@ const POSTS = [
 <ul>
 <li>Choosing a format and a date: <a href="../ssat-prometric-home-or-paper/">Prometric, at home or paper</a></li>
 <li>Making a plan: <a href="../how-to-study-for-the-ssat/">How to study for the SSAT</a></li>
-<li>Trying it: <a href="../../free-ssat-practice-test/">5 free full-length Upper Level practice tests</a></li>
+<li>Trying it: <a href="../../free-ssat-practice-test/">8 free full-length Upper Level practice tests</a></li>
 </ul>`,
   faq: [
     ['Is the SSAT the same as the SAT?', 'No. The SSAT is for admission to private and boarding secondary schools (grades 4 to 12). The SAT is the College Board test for university admission.'],
@@ -353,7 +353,7 @@ const POSTS = [
 <p>Both, weighted to your test format. On paper, practise bubbling an answer sheet so a bubbling slip happens in practice, not on the day. On a computer, practise reading from a screen for three hours. Online practice also gives timing feedback for either format.</p>
 
 <h2>How SSAT Genius fits the loop</h2>
-<p>Each of the <a href="../../free-ssat-practice-test/">5 free practice tests</a> ends with a report: estimated percentiles by section, every wrong answer, and where your time went. Missed words go to a weak pile for the <a href="../ssat-synonyms-techniques/">vocabulary practice</a>, and single sections let you practise one gap at a time.</p>`,
+<p>Each of the <a href="../../free-ssat-practice-test/">8 free practice tests</a> ends with a report: estimated percentiles by section, every wrong answer, and where your time went. Missed words go to a weak pile for the <a href="../ssat-synonyms-techniques/">vocabulary practice</a>, and single sections let you practise one gap at a time.</p>`,
   faq: [
     ['How long does it take to prepare for the SSAT?', 'Six months is ideal, but any amount helps. Even a week spent learning the format and timing can raise a score.'],
     ['How many practice tests should I take before the SSAT?', 'Enough to run the loop several times: a diagnostic first, then a full test after each round of targeted practice. Sit at least one with the breaks, in your test format.'],
@@ -399,7 +399,7 @@ const POSTS = [
 <p>Add every word you miss in practice, including words from the wrong choices.</p>
 
 <h2>Practise with SSAT Genius</h2>
-<p>SSAT Genius has 300 synonym and analogy questions across its five tests, and 760 vocabulary words in eleven lists. Focus mode shows one large flashcard at a time. Test mode asks multiple choice first, then has you type the word, and brings missed words back until you know them.</p>`,
+<p>SSAT Genius has 480 synonym and analogy questions across its eight tests, and 760 vocabulary words in eleven lists. Focus mode shows one large flashcard at a time. Test mode asks multiple choice first, then has you type the word, and brings missed words back until you know them.</p>`,
   faq: [
     ['How many synonym questions are on the SSAT?', 'The first half of the 60-question Verbal section, so about 30, on the Middle and Upper Levels.'],
     ['How do you study vocabulary for the SSAT?', '10–15 minutes a day with flashcards, your own sentences and saying words aloud. Add every word you miss in practice, including words from the wrong answer choices.'],

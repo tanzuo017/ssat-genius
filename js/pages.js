@@ -381,7 +381,7 @@
       <div class="hero">
         <div data-rv>
           <h1>Practise the SSAT on the screen <span class="hl">you'll actually see.<span class="hl-pen" aria-hidden="true">${pencil()}</span></span></h1>
-          <p class="lede">5 full-length Upper Level tests. Timed, scored and explained. Free, forever.</p>
+          <p class="lede">8 full-length Upper Level tests. Timed, scored and explained. Free, forever.</p>
           ${joinForm('email-top')}
           <p class="fine">${google ? 'No sign-up. No card.' : 'Email only. No password, no card.'}</p>
           ${prev.length && google ? `<p class="fine" data-ask style="margin-top:14px">Saved your progress before? <button class="linkbtn" data-google>Continue with Google</button> to open it.<span class="err" data-err>${esc(Cloud.error)}</span></p>` : prev.length ? `<p class="fine" style="margin-top:14px">Welcome back: ${prev.slice(-3).map(p => `<button class="linkbtn" data-as="${esc(p.email)}">${esc(p.email)}</button>`).join(' · ')}</p>` : ''}
@@ -587,7 +587,7 @@
       const secs = t.sections.filter(s => s.kind !== 'break');
       const done = secs.filter(s => m.sectionsDone.includes(s.id)).length;
       const rep = past.find(a => a.testId === ix.id);
-      h += `<div class="tcard"><div class="t"><b>${esc(ix.title)}</b>${ix.maths_level === 'top' ? '<span class="pill amber">harder maths</span>' : ''}</div>
+      h += `<div class="tcard"><div class="t"><b>${esc(ix.title)}${ix.star ? '<span class="star" role="img" aria-label="Starred">★</span>' : ''}</b>${ix.maths_level === 'top' ? '<span class="pill amber">harder maths</span>' : ''}</div>
         <div class="dots" title="${done} of ${secs.length} sections done">${secs.map(s => `<span class="${m.sectionsDone.includes(s.id) ? 'on' : ''}" title="${esc(s.title)}"></span>`).join('')}</div>
         <div class="row" style="justify-content:space-between;align-items:baseline">
           ${m.total ? `<span class="sc">${m.total.toLocaleString('en-US')}</span><span class="muted">pct ${m.totalPct}</span>` : `<span class="muted" style="font-size:14px">${done ? `${done} of ${secs.length} sections done` : 'Not started'}</span>`}</div>

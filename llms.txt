@@ -1,9 +1,9 @@
 # SSAT Genius
 
-> Free, unofficial Upper Level SSAT practice: 5 full-length practice tests on a Prometric-style computer-based test screen, with scoring, estimated percentiles and explanations. Free forever; no sign-up needed (a Google account is used only to save progress). Not affiliated with The Enrollment Management Association (EMA), the SSAT or Prometric.
+> Free, unofficial Upper Level SSAT practice: 8 full-length practice tests on a Prometric-style computer-based test screen, with scoring, estimated percentiles and explanations. Free forever; no sign-up needed (a Google account is used only to save progress). Not affiliated with The Enrollment Management Association (EMA), the SSAT or Prometric.
 
 Key facts:
-- 5 full-length Upper Level SSAT practice tests (same sections, order, timing and breaks as the real test; three include the unscored experimental section).
+- 8 full-length Upper Level SSAT practice tests (same sections, order, timing and breaks as the real test; six include the unscored experimental section).
 - Runs on a screen laid out like the Prometric computer-based SSAT: section timer, Back/Next, flag, review grid, locked sections, enforced breaks.
 - Reports: estimated scaled score and percentile by grade, wrong answers with explanations, time analysis.
 - Maths by pattern: the 600 maths questions sorted into 68 patterns, practised until every form is right.

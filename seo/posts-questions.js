@@ -146,7 +146,7 @@ module.exports = [
 
 <h2>How to decide in one weekend</h2>
 <ol>
-<li>Take a full, timed SSAT practice test. SSAT Genius has five free Upper Level tests with estimated percentiles.</li>
+<li>Take a full, timed SSAT practice test. SSAT Genius has eight free Upper Level tests with estimated percentiles.</li>
 <li>Take a full, timed ISEE practice test from ERB's official materials.</li>
 <li>Compare percentiles, not raw scores. The two tests have different scales and different comparison groups.</li>
 <li>Pick the test where you stand higher, and commit. Switching halfway through preparation wastes time.</li>
@@ -163,7 +163,7 @@ module.exports = [
 <li><strong>SSAT only:</strong> analogies by relationship type, a clear guessing policy, and stamina for a test of over three hours.</li>
 <li><strong>ISEE only:</strong> sentence completions using context clues, quantitative comparisons, and answering every question.</li>
 </ul>
-<p>Free full-length SSAT practice is available on SSAT Genius, with five Upper Level tests on a screen laid out like the computer-based test. ERB publishes official ISEE practice material on its own site.</p>
+<p>Free full-length SSAT practice is available on SSAT Genius, with eight Upper Level tests on a screen laid out like the computer-based test. ERB publishes official ISEE practice material on its own site.</p>
 
 <h2>Can you send both?</h2>
 <p>Usually you can, if a school accepts both, but there is rarely a reason to. Preparing for one test properly gives a better result than preparing for two halfway. Schools compare you with other applicants on the same test, so a strong result on one is all you need.</p>

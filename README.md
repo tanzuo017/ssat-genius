@@ -1,6 +1,6 @@
 # SSAT Genius: Upper Level SSAT practice (unofficial)
 
-A static website: a landing page, a dashboard, 5 full practice tests on a test-centre style exam screen, and a diagnostic report after every test or section.
+A static website: a landing page, a dashboard, 8 full practice tests on a test-centre style exam screen, and a diagnostic report after every test or section.
 
 ## Open it
 
