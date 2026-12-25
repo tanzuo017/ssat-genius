@@ -40,39 +40,46 @@
   }
   // What this learner's voice is known to be heard as: { heard: { meant: times } }
   let alias = {};
-  const meant = (h, want) => h === want || !!(alias[h] && alias[h][want]);
+  // Fifteen and fifty sound alike and nobody mixes them up in a times table, so either is taken for the other.
+  const twin = (h, want) => (want > 12 && want < 20 && h === (want - 10) * 10) || (h > 12 && h < 20 && want === (h - 10) * 10);
+  const meant = (h, want) => h === want || twin(h, want) || !!(alias[h] && alias[h][want]);
 
   // One number wanted. The last number said counts, so a correction ("54, no, 56") or a full sentence ("7 into 8 is 56") is fine.
-  function fits(list, want) {
+  // So is the answer said earlier, unless that number was in the question.
+  function fits(list, want, parts) {
     if (!list.length) return null;
     const L = list[list.length - 1], P = list[list.length - 2];
     if (meant(L.n, want)) return L;
     if (P && P.n > 0 && P.n < 20 && L.n >= 10 && L.n < 100 && P.n * 100 + L.n === want) return { n: want, last: L.last };
     if (want > 9) { let s = ''; for (let i = list.length - 1; i >= 0 && s.length < 4; i--) { s = list[i].n + s; if (+s === want && s[0] !== '0') return { n: want, last: L.last }; } }
-    return null;
+    return (parts || []).includes(want) ? null : list.find(x => x.n === want) || null;
   }
   // Two numbers wanted, any pair with this product, in any order. "Seven squared" counts as seven times seven.
   function fitsPair(list, words, prod) {
-    const L = list[list.length - 1], P = list[list.length - 2];
+    const L = list[list.length - 1];
     if (!L) return null;
     const vals = x => [x.n].concat(Object.keys(alias[x.n] || {}).map(Number));
-    if (P) for (const a of vals(P)) for (const b of vals(L)) if (a > 1 && b > 1 && a * b === prod) return { a, b, last: L.last };
+    // "Into" can be heard as "two", so one stray number between the pair is allowed.
+    for (let i = list.length - 1; i > 0; i--) for (let j = i - 1; j >= Math.max(0, i - 2); j--)
+      for (const a of vals(list[j])) for (const b of vals(list[i])) if (a > 1 && b > 1 && a * b === prod) return { a, b, last: list[i].last };
     const sq = words.some(w => /^squared?$/.test(w.word));
     if (sq && L.n > 1 && L.n * L.n === prod) return { a: L.n, b: L.n, last: words.length - 1 };
     return null;
   }
 
   // Judge what has been said since the question. ask = { want } or { prod }, plus parts: numbers in the question, which may be read aloud.
-  // quiet = seconds since the voice was last heard. Returns { ok } once sure, { bad, n }, { pass }, or null to keep listening.
-  const PATIENCE = .75, SETTLE = .28;
-  function judge(ask, W, quiet) {
+  // quiet = seconds since the voice was last heard; still = seconds since these words last changed.
+  // Returns { ok } once sure, { bad, n }, { pass }, or null to keep listening. A right answer is taken at once; a wrong one waits.
+  const PATIENCE = .75, SETTLE = .2, BLINK = .07;
+  function judge(ask, W, quiet, still = quiet) {
     if (!W.length) return null;
     if (W.some(w => PASS.includes(w.word))) return { pass: true };
     const list = numbers(W), last = W[W.length - 1];
-    const hit = ask.prod ? fitsPair(list, W, ask.prod) : fits(list, ask.want);
+    const hit = ask.prod ? fitsPair(list, W, ask.prod) : fits(list, ask.want, ask.parts);
     if (hit) {
-      // "Fifty six" can still turn into "fifty seven" while the last word is being worked out, so let it settle.
-      if (hit.last === W.length - 1 && quiet < SETTLE) return null;
+      // "Fifty" may become "fifty six" and "six" may become "sixty", so those wait for a short silence. Anything else is final.
+      const wait = ask.prod ? 0 : ask.want % 10 === 0 ? SETTLE : ask.want < 10 ? .12 : 0;
+      if (hit.last === W.length - 1 && (quiet < wait || still < BLINK)) return null;
       return { ok: true };
     }
     if (quiet < PATIENCE || !list.length) return null;             // still talking, or nothing said yet
@@ -135,7 +142,8 @@
     constructor() { super(); this.b = new Float32Array(Math.round(sampleRate * .04)); this.n = 0; }
     process(i) { const c = i[0][0]; if (c) for (let k = 0; k < c.length; k++) { this.b[this.n++] = c[k]; if (this.n === this.b.length) { this.port.postMessage(this.b.slice()); this.n = 0; } } return true; }
   })`;
-  // Several listeners run on the same sound, each with its own numbers; the question decides which one is read.
+  // There is a listener per list of numbers. Only the one the question needs is fed: running all three made a slow computer
+  // fall behind the voice. "Quiet" is counted in sound the engine has worked through, so a late word is never cut off.
   // opts: { lists: { num | small | pair: numbers }, onHeard(), onLevel(0..1), source } — source replaces the microphone in tests.
   async function open(opts) {
     let stream = null, ctx = null;
@@ -147,22 +155,27 @@
     try { wire(); } catch (e) { ctx.close(); ctx = make(0); wire(); }     // Firefox: the microphone must keep its own rate
     if (ctx.state === 'suspended') await ctx.resume();
     const rate = ctx.sampleRate, ids = {}, L = {};
-    Object.keys(opts.lists).forEach(k => { ids[k] = k + (++rid); L[k] = { old: [], part: [], skip: 0 }; });
+    Object.keys(opts.lists).forEach(k => { ids[k] = k + (++rid); L[k] = { old: [], part: [], skip: 0, sent: 0, got: 0, stale: 0, fed: 0, gap: 0, done: 0 }; });
     // old: finished words; part: the sentence being spoken; skip: how many of its words belong to an earlier question
-    let kind = Object.keys(ids)[0], total = 0, atPerf = performance.now(), floor = .004, loud = -9, onset = 0, from = 0, carry = 0, closed = false;
+    let kind = Object.keys(ids)[0], total = 0, atPerf = performance.now(), floor = .004, loud = -9, onset = 0, from = 0, carry = 0, closed = false, text = '', moved = 0, first = 0;
     Object.keys(ids).forEach(k => {
       worker.postMessage({ action: 'create', recognizerId: ids[k], sampleRate: rate, grammar: phrases(opts.lists[k], k) });
       worker.postMessage({ action: 'set', recognizerId: ids[k], key: 'words', value: true });
       onMsg[ids[k]] = m => {
         if (!m.result || closed) return;
         const x = L[k];
+        if (++x.got <= x.stale) return;                    // from before this list was last put away
+        x.done = x.got === x.sent ? total / rate : x.done + x.step;
         if (m.event === 'result') {                        // finished words have times, so older ones drop out exactly
-          x.old = x.old.concat((m.result.result || []).filter((w, i) => w.start >= from - .05 && (i >= x.skip || w.start >= from + .3))); x.part = []; x.skip = 0;
+          x.old = x.old.concat((m.result.result || []).filter((w, i) => w.start + x.gap >= from - .05 && (i >= x.skip || w.start + x.gap >= from + .3))); x.part = []; x.skip = 0;
         } else {
           x.part = (m.result.partial || '').split(' ').filter(Boolean).map(word => ({ word }));
           if (carry) x.skip = x.part.length;
         }
-        if (k === kind) opts.onHeard();
+        if (k !== kind) return;
+        const said = x.old.concat(x.part.slice(x.skip)).map(w => w.word).join(' ');
+        if (said !== text) { if (!text) first = x.done; text = said; moved = x.done; }
+        opts.onHeard();
       };
     });
     const feed = data => {
@@ -174,10 +187,11 @@
       const t = total / rate;
       if (rms > Math.max(.003, floor * 3)) { if (t - loud > .25) onset = t - data.length / rate; loud = t; }
       // Still talking when the question changed: those words, and their late arrivals, are not an answer to it.
-      if (carry === 1 && t - loud > .15) carry = t + .2;
+      if (carry === 1 && (t - loud > .15 || t - from > .4)) carry = t + (t - loud > .15 ? .2 : .04);   // .4: past that it is the room, not the voice
       if (carry > 1 && (t > carry || onset > from && t > onset + .2)) carry = 0;
       if (opts.onLevel) opts.onLevel(Math.min(1, rms * 9));
-      Object.values(ids).forEach(id => { const pcm = data.map(v => v * 32768); worker.postMessage({ action: 'audioChunk', recognizerId: id, data: pcm, sampleRate: rate }, [pcm.buffer]); });
+      const x = L[kind], pcm = data.map(v => v * 32768); x.sent++; x.fed += data.length; x.step = data.length / rate;
+      worker.postMessage({ action: 'audioChunk', recognizerId: ids[kind], data: pcm, sampleRate: rate }, [pcm.buffer]);
     };
     const url = URL.createObjectURL(new Blob([TAP], { type: 'text/javascript' }));
     await ctx.audioWorklet.addModule(url); URL.revokeObjectURL(url);
@@ -188,10 +202,17 @@
       now, rate, src,
       words: () => { const x = L[kind]; return x.old.concat(x.part.slice(x.skip)); },
       spoke: () => onset > from,                            // something was said since the question
-      think: () => onset > from - .3 ? Math.max(0, onset - from - .06) : Math.max(0, now() - from - .6),   // .06: the sound's way in; .6: a voice too soft to time
-      quiet: () => now() - loud,
+      think: () => onset > from - .3 ? Math.max(0, onset - from - .06) : Math.max(0, (text ? first : now()) - from - .4),   // .06: the sound's way in; .4: a voice too soft to time, so go by its first word
+      quiet: () => { const t = Math.min(now(), L[kind].done + .12); return Math.max(t - loud, t - moved - .3); },   // .3: a noisy room is never silent, but the words stop
+      still: () => now() - moved,
+      behind: () => (L[kind].sent - L[kind].got) * (L[kind].step || 0),
       ask(k) {
-        kind = k; from = now(); carry = from - loud < .15 ? 1 : 0;
+        if (k !== kind) {
+          const was = L[kind], x = L[k];
+          if (was.fed) { was.sent++; worker.postMessage({ action: 'retrieveFinalResult', recognizerId: ids[kind] }); }   // close its sentence
+          was.stale = was.sent; x.stale = x.sent; x.gap = (total - x.fed) / rate; x.done = total / rate; x.part = [];
+        }
+        kind = k; from = moved = now(); text = ''; carry = from - loud < .15 ? 1 : 0;
         Object.values(L).forEach(x => { x.old = []; x.skip = x.part.length; });
       },
       close() {

@@ -16,6 +16,11 @@ const calc = q => { const v = q.replace(/,/g, ''); let m;
   if ((m = v.match(/^√(\d+)$/))) return Math.sqrt(+m[1]); if ((m = v.match(/^∛(\d+)$/))) return Math.round(Math.cbrt(+m[1])); return NaN; };
 Facts._decks.forEach(d => d.cards.forEach(c => {
   ok(!keys.has(c.k), 'same key twice: ' + c.k); keys.add(c.k);
+  if (c.tri) {
+    const [a, b, h] = c.tri; ok(a * a + b * b === h * h && c.want === c.tri[c.miss] && Voice && Facts._small.includes(c.want), 'triangle ' + c.a);
+    for (let i = 0; i < 4; i++) { const shown = [...c.q(i).matchAll(/>([\d?]+)<\/text/g)].map(m => m[1]).sort(); ok(shown.join() === c.parts.map(String).concat('?').sort().join(), 'triangle shows ' + shown); }
+    return;
+  }
   for (let i = 0; i < 4; i++) { const q = c.q(); if (c.prod) ok(+q === c.prod, c.k); else ok(calc(q) === c.want, `${q} is not ${c.want}`); }
   c.a.replace(/,/g, '').split(' = ').forEach((s, i, all) => { const val = x => /^\d+$/.test(x) ? +x : calc(x); ok(val(s) === val(all[0]), c.a); });
   ok(c.hint && !/undefined|NaN/.test(c.hint), 'hint ' + c.k);
@@ -23,7 +28,7 @@ Facts._decks.forEach(d => d.cards.forEach(c => {
   if (c.k[0] === 'm' || c.k[0] === 's') ok(new RegExp('\\b' + c.want + '\\b').test(c.hint) || /zeros/.test(c.hint), `hint of ${c.a} never gets there: ${c.hint}`);
   ok((c.prod ? Facts._pairs : Facts._nums).includes(c.prod ? c.parts[0] && +c.a.match(/× (\d+)/)[1] : c.want), 'not listened for: ' + c.a);
 }));
-ok(Facts._decks[0].cards.filter(c => c.k[0] === 'm').length === 15, 'fifteen core facts');
+ok(Facts._decks.find(d => d.id === 'core').cards.filter(c => c.k[0] === 'm').length === 15, 'fifteen core facts');
 
 // Speech: the words heard since the question, then `quiet` seconds of silence.
 const speak = s => s.split(' ').map(word => ({ word }));
@@ -38,20 +43,31 @@ const N = (want, ...parts) => ({ want, parts }), P = prod => ({ prod, parts: [pr
   [N(8, 56, 7), 'fifty six by seven is eight', 'ok'], [N(8, 56, 7), 'fifty six divided by seven', 'wait'], [N(8, 56, 7), 'eight', 'ok'], [N(8, 56, 7), 'nine', 'bad'], [N(7, 49, 7), 'seven', 'ok'],
   [N(13, 169), 'square root of one hundred sixty nine is thirteen', 'ok'], [N(13, 169), 'root one hundred sixty nine', 'wait'], [N(13, 169), 'thirteen', 'ok'],
   [P(56), 'seven into eight', 'ok'], [P(56), 'eight times seven', 'ok'], [P(56), 'seven eight', 'ok'], [P(56), 'seven', 'wait'], [P(56), 'seven into nine', 'bad'], [P(56), 'fifty six is seven by eight', 'ok'], [P(56), 'four into fourteen', 'ok'], [P(56), 'seven into nine no eight into seven', 'ok'],
+  [P(56), 'seven two eight', 'ok'], [P(56), 'seven into eight is fifty six', 'ok'], [N(16, 4, 4), 'sixty', 'ok'], [N(56, 7, 8), 'fifty six I think', 'ok'], [N(12, 5, 13), 'five twelve thirteen', 'ok'], [N(5, 3, 4), 'three four', 'wait'], [N(5, 3, 4), 'three four five', 'ok'],
   [P(49), 'seven squared', 'ok'], [P(49), 'square of seven', 'ok'], [P(49), 'seven into seven', 'ok'], [P(49), 'eight squared', 'wait']
 ].forEach(([a, s, want]) => { const got = hear(a, s); ok(got === want, `"${s}" for ${a.prod || a.want}: ${got}, should be ${want}`); });
 // Never judged while still speaking, and "fifty" waits in case "six" is coming
 ok(hear(N(56, 7, 8), 'fifty four', .3) === 'wait', 'cut in too early');
 ok(hear(N(50, 5, 10), 'fifty', .1) === 'wait' && hear(N(50, 5, 10), 'fifty', .3) === 'ok', 'fifty');
-ok(hear(N(56, 7, 8), 'fifty six', .1) === 'wait' && hear(N(56, 7, 8), 'fifty six is', 0) === 'ok', '56 settles first');
+ok(hear(N(56, 7, 8), 'fifty six', .1) === 'ok' && hear(N(56, 7, 8), 'fifty six', .02) === 'wait', '56 is taken at once');
 // A learned mishearing
 Voice.setAlias({ 37: { 77: 1 } }); ok(hear(N(77, 7, 11), 'thirty seven') === 'ok' && hear(N(27, 3, 9), 'thirty seven') === 'bad', 'alias'); Voice.setAlias({});
 for (let i = 1; i < 1001; i++) { const w = Voice.say(i).split(' ').map(word => ({ word })), L = Voice.numbers(w); ok(L.length === 1 && L[0].n === i, 'say ' + i + ' reads back as ' + JSON.stringify(L)); }
 // Every word the lists use must be one the engine knows: checked when the engine was packed; here, just a sane size.
 ok(JSON.parse(Voice.phrases(Facts._nums)).length < 700, 'phrase list too long');
-// A run: ten cards, missed first
+// Runs: never the same card or its family within eight questions, a quick card once a run, a missed one back later, triangles in the mix
+let tris = 0, backs = 0, first = {};
+for (let t = 0; t < 400; t++) {
+  state.facts = { cards: {} }; if (t % 2) Facts._all.forEach(c => { if (Math.random() < .7) state.facts.cards[c.k] = { lvl: Math.random() < .3 ? 1 : 0, seen: 1, q: Math.floor(Math.random() * 3), at: Date.now() }; });
+  const P = Facts._picker(), seen = [], quick = new Set();
+  for (let i = 0; i < Facts._run; i++) {
+    const c = P.next(); ok(!seen.slice(-8).some(x => x.fam === c.fam), 'too soon: ' + c.a); ok(!quick.has(c.k), 'quick one asked twice: ' + c.a);
+    if (seen.includes(c)) backs++; if (c.tri) tris++; if (!i) first[c.k] = 1; seen.push(c);
+    if (Math.random() < .25) { Facts._score(c.k, false); P.again(c); } else { Facts._score(c.k, true, 1000); quick.add(c.k); }
+  }
+}
+ok(tris / 400 > 1.5, 'too few triangles: ' + tris / 400); ok(backs > 400, 'missed ones come back: ' + backs); ok(Object.keys(first).length > 80, 'runs start the same way: ' + Object.keys(first).length);
 state.facts = { cards: { m7x8: { lvl: 0, seen: 1, miss: 1 } } };
-const run = Facts._run(Facts._decks[0]); ok(run.length === 10 && run.some(c => c.k === 'm7x8'), 'run of ten with the missed one in it');
-Facts._score('m7x8', true, 2000); ok(!state.facts.cards.m7x8.lvl, 'slow is not quick'); [1, 2].forEach(() => Facts._score('m7x8', true, 1400)); ok(!state.facts.cards.m7x8.lvl, 'two quick answers are not enough'); Facts._score('m7x8', true, 1400); ok(state.facts.cards.m7x8.lvl === 1, 'three quick answers count'); Facts._score('m7x8', false); ok(!state.facts.cards.m7x8.lvl && !state.facts.cards.m7x8.q, 'a miss starts it again');
+Facts._score('m7x8', true, 3100); ok(!state.facts.cards.m7x8.lvl, 'slow is not quick'); [1, 2].forEach(() => Facts._score('m7x8', true, 2900)); ok(!state.facts.cards.m7x8.lvl, 'two quick answers are not enough'); Facts._score('m7x8', true, 2900); ok(state.facts.cards.m7x8.lvl === 1, 'three quick answers count'); Facts._score('m7x8', false); ok(!state.facts.cards.m7x8.lvl && !state.facts.cards.m7x8.q, 'a miss starts it again');
 console.log(`${keys.size} cards, ${n} checks: ${fail ? fail + ' problems' : 'all good'}`);
 process.exit(fail ? 1 : 0);

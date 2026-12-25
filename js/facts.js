@@ -1,10 +1,11 @@
-// Quick facts: times tables, squares, cubes, their roots and division, as rapid-fire cards answered by voice or by typing.
-// Each fact is asked both ways (7 × 8, and 56 = ? × ?). The target is 1.5 seconds from seeing the card to starting the answer.
-// Nothing stops the run: a miss shows the answer, moves on, and the card comes back a few cards later until it is quick.
-// A fact counts after three quick answers, and is locked in by one more at least two days later. A miss starts it again.
+// Quick facts: times tables, division, squares, cubes, their roots and the four common right triangles, in one shuffled practice.
+// Answered by voice or by typing. The target is 3 seconds from seeing the card to starting the answer.
+// Nothing stops the run: a miss shows the answer and moves on. A card is never asked again soon: a missed or slow one returns
+// after at least eight others, and a quick one not until another run, so the three quick answers it needs are three real recalls.
+// One more quick answer at least two days later locks it in. A miss starts it again.
 (function () {
   'use strict';
-  const TARGET = 1500, TIMES = 3, GAP = 2 * 864e5, RUN = 10;
+  const TARGET = 3000, TIMES = 3, GAP = 2 * 864e5, RUN = 25, APART = 8;
   const range = (a, b) => Array.from({ length: b - a + 1 }, (_, i) => a + i);
   const pickOne = a => a[Math.floor(Math.random() * a.length)];
   const nf = n => n >= 1000 ? n.toLocaleString('en-US') : String(n);
@@ -58,18 +59,28 @@
   const divs = []; core.concat(twelve.filter(([a]) => a !== 11 && a !== 5), rest.filter(([a, b]) => a !== 5 && b !== 11)).forEach(([a, b]) => { divs.push(div(a, b)); if (a !== b) divs.push(div(b, a)); });
   const sq = n => [{ k: 's' + n, q: () => `${n}²`, a: `${n}² = ${n * n}`, want: n * n, parts: [n, 2], hint: hintSq(n) }, { k: 'r' + n, q: () => `√${n * n}`, a: `√${n * n} = ${n}`, want: n, parts: [n * n], hint: `${n} × ${n} = ${n * n}.` }];
   const cube = n => [{ k: 'c' + n, q: () => `${n}³`, a: `${n}³ = ${nf(n ** 3)}`, want: n ** 3, parts: [n, 3], hint: hintCube(n) }, { k: 'q' + n, q: () => `∛${nf(n ** 3)}`, a: `∛${nf(n ** 3)} = ${n}`, want: n, parts: [n ** 3], hint: hintCube(n) }];
+  // The right triangles worth knowing by sight. One side is missing; the drawing is flipped and turned at random.
+  function drawing(s, miss, how, full) {
+    const [x, y] = how & 1 ? [s[1], s[0]] : [s[0], s[1]], W = x > y ? 230 : 110, H = x > y ? 120 : 155, L = how & 2 ? 165 + W / 2 : 165 - W / 2, R = 330 - L, B = 175, T = B - H, side = how & 2 ? 1 : -1;
+    const t = (n, px, py, a) => `<text x="${px}" y="${py}" text-anchor="${a}"${n === s[miss] ? ' class="ask"' : ''}>${n === s[miss] && !full ? '?' : n}</text>`;
+    return `<svg class="fa-tri" viewBox="0 0 330 215" role="img" aria-label="${full ? `Right triangle ${s.join(', ')}` : `Right triangle: ${s.filter((n, i) => i !== miss).map((n, i) => (miss === 2 || !i ? 'leg ' : 'longest side ') + n).join(', ')}. Find the third side`}"><path d="M${L} ${T}V${B}H${R}Z"/><path class="sq" d="M${L} ${B - 18}h${-side * 18}v18"/>${t(y, L + side * 12, B - H / 2 + 10, side < 0 ? 'end' : 'start')}${t(x, L - side * W / 2, B + 34, 'middle')}${t(s[2], L - side * (W / 2 + 14), B - H / 2 - 12, side < 0 ? 'start' : 'end')}</svg>`;
+  }
+  const tri = (a, b, c) => [2, 0, 1].map(miss => { const s = [a, b, c]; return { k: `t${c}:${miss}`, fam: 't' + c, tri: s, miss, q: how => drawing(s, miss, how), full: how => drawing(s, miss, how, true), a: s.join(', '), want: s[miss], parts: s.filter((n, i) => i !== miss), hint: `${a}, ${b}, ${c}: ${a * a} + ${b * b} = ${c * c}.` }; });
   const DECKS = [
-    { id: 'core', name: 'The hard fifteen', note: '3, 4, 6, 7 and 8', cards: table(core) },
-    { id: 't12', name: '12 times table', note: 'ten of them, plus two', cards: table(twelve) },
-    { id: 'squares', name: 'Squares and square roots', note: '11² to 20², and 25²', cards: [].concat(...range(11, 20).concat(25).map(sq)) },
-    { id: 'div', name: 'Fast division', note: 'the same tables, backwards', cards: divs },
-    { id: 'rest', name: '5, 9 and 11 times', note: 'the rest of the small tables', cards: table(rest) },
-    { id: 't15', name: '15 times table', note: 'ten of them, plus half again', cards: table(fifteen) },
-    { id: 't16', name: '16 times table', note: 'eight times, doubled', cards: table(sixteen) },
-    { id: 'cubes', name: 'Cubes and cube roots', note: '2³ to 10³', cards: [].concat(...range(2, 10).map(cube)) },
-    { id: 'big', name: '13 and 14 times', note: 'split by tens', cards: table(big) }
+    { id: 'tri', name: 'Common triangles', cards: [].concat(tri(3, 4, 5), tri(5, 12, 13), tri(8, 15, 17), tri(7, 24, 25)) },
+    { id: 'core', name: 'The hard fifteen', cards: table(core) },
+    { id: 't12', name: '12 times table', cards: table(twelve) },
+    { id: 'squares', name: 'Squares and square roots', cards: [].concat(...range(11, 20).concat(25).map(sq)) },
+    { id: 'div', name: 'Fast division', cards: divs },
+    { id: 'rest', name: '5, 9 and 11 times', cards: table(rest) },
+    { id: 't15', name: '15 times table', cards: table(fifteen) },
+    { id: 't16', name: '16 times table', cards: table(sixteen) },
+    { id: 'cubes', name: 'Cubes and cube roots', cards: [].concat(...range(2, 10).map(cube)) },
+    { id: 'big', name: '13 and 14 times', cards: table(big) }
   ];
   const ALL = [].concat(...DECKS.map(d => d.cards));
+  // Cards that give each other away (7 × 8, 56 = ? × ?, 56 ÷ 7) share a family and are kept apart.
+  ALL.forEach(c => { if (!c.fam) c.fam = 'n' + (c.prod || (/^[ms]/.test(c.k) ? c.want : c.k[0] === 'c' ? c.want : c.parts[0])); });
 
   // Numbers worth listening for: every answer, its near misses, and the small numbers.
   const NUMS = [...new Set(range(1, 25).concat(ALL.map(c => c.want || c.prod), ...ALL.filter(c => c.k[0] === 'm').map(c => [c.want - c.parts[0], c.want + c.parts[0], c.want - c.parts[1], c.want + c.parts[1]]), range(1, 10).map(n => n * 10), range(2, 25).map(n => n * n)))].filter(n => n > 0);
@@ -88,28 +99,27 @@
     else if (ms <= TARGET) { r.q = Math.min(TIMES, (r.q || 0) + 1); if (!r.lvl) { if (r.q >= TIMES) { r.lvl = 1; r.at = r.t1 = now; } } else if (due(r)) { r.lvl = 2; r.at = now; } }
     Store.save();
   }
-  function status(d) {
-    const R = d.cards.map(c => rec(c.k)), n = R.length, one = R.filter(r => r.lvl >= 1).length;
-    const pct = Math.round(R.reduce((a, r) => a + (r.lvl || (r.q || 0) / TIMES), 0) / (2 * n) * 100);
-    if (R.every(r => r.lvl === 2)) return { pct, one, n, cls: 'gold', label: 'Locked in' };
-    if (one === n) return R.some(due) ? { pct, one, n, cls: 'due', label: 'Review due' } : { pct, one, n, cls: 'done', label: '✓ All quick' };
-    return { pct, one, n, cls: R.some(r => r.seen) ? 'learn' : 'new', label: `${one} of ${n} quick` };
+  // Chooses the cards of one run, each when it is needed. again(c) brings a card back later in the run.
+  const KINDS = [['mb', .45], ['d', .17], ['sr', .15], ['t', .15], ['cq', .08]];
+  function picker() {
+    const used = new Set(), last = [], back = []; let i = 0;
+    const one = (list, w) => { let t = list.reduce((a, x) => a + w(x), 0) * Math.random(); return list.find(x => (t -= w(x)) < 0) || list[list.length - 1]; };
+    const near = c => last.slice(0, APART).includes(c.fam);
+    function choose() {
+      const b = back.findIndex(x => x.at <= i && !near(x.c)); if (b >= 0) return back.splice(b, 1)[0].c;
+      const free = ALL.filter(c => !used.has(c.k) && !near(c)), G = { miss: [], on: [], due: [], nu: [], done: [] };
+      free.forEach(c => { const r = rec(c.k); G[due(r) ? 'due' : r.lvl ? 'done' : !r.seen ? 'nu' : r.q ? 'on' : 'miss'].push(c); });
+      const open = [['miss', .3], ['on', .3], ['due', .15], ['nu', .25]].filter(g => G[g[0]].length);
+      if (!open.length) return one(G.done, c => rec(c.k).ms || 1);          // everything is quick: the slowest come up most
+      const list = G[one(open, g => g[1])[0]], kinds = KINDS.map(([k, w]) => [list.filter(c => k.includes(c.k[0])), w]).filter(x => x[0].length);
+      return one(one(kinds, x => x[1])[0], c => isHard(c) ? 2 : 1);
+    }
+    return {
+      next() { const c = choose(); used.add(c.k); last.unshift(c.fam); i++; return c; },
+      again(c) { back.push({ c, at: i + APART + Math.floor(Math.random() * 5) }); }
+    };
   }
-  const nextDeck = () => DECKS.find(d => status(d).cls === 'learn') || DECKS.find(d => status(d).cls === 'due') || DECKS.find(d => status(d).cls === 'new') || DECKS[0];
-  // Missed and slow facts first, then due, then new ones in order; when everything is quick, the slowest.
-  function runOf(d) {
-    const rank = c => { const r = rec(c.k); return r.lvl === 0 && r.seen ? 0 : due(r) ? 1 : r.lvl === 0 ? 2 : 3; };
-    const list = d.cards.map((c, i) => ({ c, i, r: rank(c), ms: rec(c.k).ms || 0 }));
-    const todo = list.filter(x => x.r < 3), old = todo.filter(x => x.r < 2), nu = todo.filter(x => x.r === 2);
-    // new facts arrive as both directions of the same few facts, so they back each other up
-    let out = old.sort((a, b) => a.r - b.r || b.ms - a.ms).concat(nu.sort((a, b) => half(d, a.i) - half(d, b.i)));
-    if (!out.length) out = list.sort((a, b) => b.ms - a.ms);
-    out = out.slice(0, RUN).map(x => x.c);
-    for (let i = out.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [out[i], out[j]] = [out[j], out[i]]; }
-    return out;
-  }
-  // Pairs a product with the first of its facts, so 7 × 8 and 56 come up together.
-  const half = (d, i) => { const c = d.cards[i]; if (!c.prod) return i; const j = d.cards.findIndex(x => x.want === c.prod && x.k[0] === 'm'); return j < 0 ? i : j + .5; };
+  const isHard = c => c.k[0] === 'm' && isCore(c.parts) || c.k[0] === 'b' && core.some(([a, b]) => a * b === c.prod);
 
   // ------------------------------------------------------------ the page
   const host = root => root.isConnected ? root : document.querySelector('[data-page]') || root;
@@ -117,30 +127,28 @@
   const mode = () => st().mode || (window.Voice && Voice.supported() ? 'voice' : 'type');
   function page(root) {
     root = host(root);
-    const all = DECKS.map(d => ({ d, s: status(d) })), quick = all.reduce((a, x) => a + x.s.one, 0), nx = nextDeck();
-    const times = ALL.map(c => rec(c.k)).filter(r => r.ms).map(r => r.ms), avg = times.length ? (times.reduce((a, b) => a + b, 0) / times.length / 1000).toFixed(1) : '';
+    const quick = ALL.filter(c => rec(c.k).lvl).length, times = ALL.map(c => rec(c.k)).filter(r => r.ms).map(r => r.ms), avg = times.length ? (times.reduce((a, b) => a + b, 0) / times.length / 1000).toFixed(1) : '';
     const m = mode(), can = window.Voice && Voice.supported(), trained = st().voice && st().voice.at;
     root.innerHTML = `<div class="plain"><div class="wrap pt">
       <h1>Quick facts</h1>${tabs('facts')}${Pages.saveBar()}
-      <p class="lead-in">Ten cards at a time. Start answering within 1.5 seconds, three times, and a card counts.</p>
-      <div class="pt-head">
-        <div class="pt-meter"><div class="pt-meter-n"><b>${quick}</b> of ${ALL.length} quick${avg ? ` · <b>${avg} s</b> on average` : ''}</div><div class="vx-bar"><i style="width:${(quick / ALL.length * 100).toFixed(1)}%"></i></div></div>
-        <div class="pt-acts"><button class="pbtn go" data-deck="${nx.id}">Start: ${nx.name}</button>
+      <p class="lead-in">Tables, division, squares, cubes and triangles, all mixed. Start answering within 3 seconds.</p>
+      <div class="pt-head fa-head">
+        <div class="pt-meter"><div class="pt-meter-n"><b>${quick}</b> of ${ALL.length} known${avg ? ` · <b>${avg} s</b> on average` : ''}</div><div class="vx-bar"><i style="width:${(ALL.reduce((a, c) => a + (rec(c.k).lvl ? 1 : (rec(c.k).q || 0) / TIMES), 0) / ALL.length * 100).toFixed(1)}%"></i></div></div>
+        <div class="pt-acts"><button class="pbtn go" data-go>Start</button>
           <div class="seg" role="group" aria-label="How to answer"><button data-mode="voice" class="${m === 'voice' ? 'on' : ''}" aria-pressed="${m === 'voice'}"${can ? '' : ' disabled'}>Speak</button><button data-mode="type" class="${m === 'type' ? 'on' : ''}" aria-pressed="${m === 'type'}">Type</button></div></div>
       </div>
-      <div class="pt-grid fa-grid">${all.map(({ d, s }) => `<button class="pt-tile ${s.cls}" data-deck="${d.id}">${Patterns._ring(s.pct, s.cls)}<span class="pt-code">${d.note}</span><span class="pt-name">${d.name}</span><span class="pt-lab">${s.label}</span></button>`).join('')}</div>
       ${m === 'voice' ? `<p class="muted pt-note">Say it your way: “seven into eight”, “seven eights”, “56 by 7”. Say “pass” if you don't know. Your voice stays on this device. <button class="linkbtn" data-train>${trained ? 'Teach it my voice again' : 'Teach it my voice'}</button></p>` : ''}
     </div></div>`;
-    root.querySelectorAll('[data-deck]').forEach(b => b.onclick = () => start(DECKS.find(d => d.id === b.dataset.deck), root));
+    root.querySelector('[data-go]').onclick = () => start(root);
     root.querySelectorAll('[data-mode]').forEach(b => b.onclick = () => { st().mode = b.dataset.mode; Store.save(); page(root); });
-    const t = root.querySelector('[data-train]'); if (t) t.onclick = () => withVoice(root, null, (el, mic) => train(el, mic, () => mic.end()));
+    const t = root.querySelector('[data-train]'); if (t) t.onclick = () => withVoice(root, false, (el, mic) => train(el, mic, () => mic.end()));
   }
 
   // ------------------------------------------------------------ microphone
   // Opens the overlay, loads the voice engine, then hands over { ear, end, el, ... }. Falls back to typing if anything is missing.
-  function start(d, root) {
-    if (mode() === 'type') return play(shell(d.name, root), d, null, root);
-    withVoice(root, d, (S, mic) => { if (st().voice && st().voice.at) play(S, d, mic, root); else train(S, mic, () => play(S, d, mic, root)); });
+  function start(root) {
+    if (mode() === 'type') return play(shell('Quick facts', root), null, root);
+    withVoice(root, true, (S, mic) => { if (st().voice && st().voice.at) play(S, mic, root); else train(S, mic, () => play(S, mic, root)); });
   }
   function shell(title, root) {
     const V = window.Vocab, el = V.shell('test', title), S = { el, body: el.querySelector('[data-body]'), prog: el.querySelector('[data-prog]'), onKey: null, stop: [] };
@@ -149,8 +157,8 @@
     el.classList.add('fa'); el.querySelector('[data-close]').onclick = () => S.close(); document.addEventListener('keydown', key);
     return S;
   }
-  async function withVoice(root, d, go) {
-    const S = shell(d ? d.name : 'Teach it my voice', root);
+  async function withVoice(root, run, go) {
+    const S = shell(run ? 'Quick facts' : 'Teach it my voice', root);
     const first = !Voice.isReady();
     S.body.innerHTML = `<div class="fa-load"><p>${first ? 'Getting the voice engine ready…' : 'Listening…'}</p><div class="vx-bar"><i data-dl></i></div><p class="muted" data-note></p></div>`;
     const bar = S.body.querySelector('[data-dl]'), note = S.body.querySelector('[data-note]');
@@ -167,8 +175,8 @@
     } catch (e) {
       if (S.dead) return;
       const no = e && (e.name === 'NotAllowedError' || e.name === 'SecurityError'), none = e && e.name === 'NotFoundError';
-      S.body.innerHTML = `<div class="vx-end"><div class="vx-big">${no ? 'The microphone is blocked' : none ? 'No microphone found' : 'The voice engine didn’t load'}</div><p>${no ? 'Allow it in your browser’s address bar, then try again.' : none ? 'Plug one in, or type your answers.' : 'Check your connection and try again.'}</p><div class="vx-row">${d ? '<button class="vx-btn know" data-type>Type instead</button>' : ''}<button class="vx-btn" data-x>Close</button></div></div>`;
-      const t = S.body.querySelector('[data-type]'); if (t) t.onclick = () => play(S, d, null, root);
+      S.body.innerHTML = `<div class="vx-end"><div class="vx-big">${no ? 'The microphone is blocked' : none ? 'No microphone found' : 'The voice engine didn’t load'}</div><p>${no ? 'Allow it in your browser’s address bar, then try again.' : none ? 'Plug one in, or type your answers.' : 'Check your connection and try again.'}</p><div class="vx-row">${run ? '<button class="vx-btn know" data-type>Type instead</button>' : ''}<button class="vx-btn" data-x>Close</button></div></div>`;
+      const t = S.body.querySelector('[data-type]'); if (t) t.onclick = () => play(S, null, root);
       S.body.querySelector('[data-x]').onclick = () => S.close();
     }
   }
@@ -209,18 +217,17 @@
   }
 
   // ------------------------------------------------------------ a run
-  function play(S, d, mic, root) {
-    const Tone = window.Vocab.Tone, cards = runOf(d).map(c => ({ c, need: rec(c.k).lvl ? 1 : TIMES - (rec(c.k).q || 0) }));
-    let queue = cards.slice(), cur = null, t0 = 0, keyAt = 0, locked = true, timer = 0, tmr = 0, streak = 0;
-    const best = [];
-    const total = cards.reduce((a, x) => a + x.need, 0), prog = () => { S.prog.style.width = Math.max(0, 1 - cards.reduce((a, x) => a + Math.max(0, x.need), 0) / total) * 100 + '%'; };
-    S.body.innerHTML = `<div class="q-kind">${cards.length} cards, as fast as you can</div><div class="fa-q">${mic ? 'Say the answer' : 'Type the answer'}</div>`;
+  function play(S, mic, root) {
+    const Tone = window.Vocab.Tone, pick = picker(), run = [], hard = new Set(), best = [];
+    let cur = null, t0 = 0, keyAt = 0, locked = true, timer = 0, tmr = 0, streak = 0, quickN = 0, heard = null;
+    S.prog.style.width = 0;
+    S.body.innerHTML = `<div class="q-kind">${RUN} questions, as fast as you can</div><div class="fa-q">${mic ? 'Say the answer' : 'Type the answer'}</div>`;
     function next() {
       if (S.dead) return;
-      prog(); if (!queue.length) return finish();
-      cur = queue.shift(); locked = false; keyAt = 0;
+      S.prog.style.width = run.length / RUN * 100 + '%'; if (run.length >= RUN) return finish();
+      cur = { c: pick.next(), how: Math.floor(Math.random() * 4) }; run.push(cur); locked = false; keyAt = 0; heard = null;
       const c = cur.c, two = !!c.two;
-      S.body.innerHTML = `<div class="fa-card" data-card><div class="fa-q">${c.q()}${two ? '<small>= ? × ?</small>' : ''}</div></div>
+      S.body.innerHTML = `<div class="fa-card" data-card><div class="fa-q">${c.q(cur.how)}${two ? '<small>= ? × ?</small>' : ''}</div></div>
         <div class="fa-under" data-under>${mic ? dot : two ? '<input class="fa-in" data-a inputmode="numeric" autocomplete="off" aria-label="First number"><span>×</span><input class="fa-in" data-b inputmode="numeric" autocomplete="off" aria-label="Second number">' : '<input class="fa-in" data-a inputmode="numeric" autocomplete="off" aria-label="Your answer">'}</div>
         <div class="fa-note" data-note></div><button class="linkbtn" data-pass>${mic ? 'Pass' : 'I don’t know'}</button>`;
       S.body.querySelector('[data-pass]').onclick = () => miss();
@@ -241,41 +248,49 @@
       };
       [a, b].forEach(x => { if (!x) return; x.oninput = () => check(false); x.onkeydown = e => { if (e.key === 'Enter' || e.key === ' ' || e.key === '*' || e.key === 'x') { e.preventDefault(); check(true); if (x === a && b && a.value && !locked) b.focus(); } }; });
     }
+    // A wrong number is not a miss yet: it may have been misheard. It is shown, and there are two seconds to say it again.
     function look() {
       if (locked || S.dead || !mic) return;
-      const c = cur.c, r = Voice.judge(c.prod ? { prod: c.prod, parts: c.parts } : { want: c.want, parts: c.parts }, mic.ear.words(), mic.ear.quiet());
-      // Heard a voice but no words: say so, and keep listening.
-      const n = S.body.querySelector('[data-note]');
-      if (!r) { if (mic.ear.spoke() && mic.ear.quiet() > 1.2 && !Voice.numbers(mic.ear.words()).length) n.textContent = 'Say that again?'; return; }
-      if (r.ok) right(mic.ear.think() * 1000); else if (r.pass) miss(); else miss(r.n);
+      const c = cur.c, W = mic.ear.words(), text = W.map(w => w.word).join(' '), note = S.body.querySelector('[data-note]');
+      if (heard && heard.text === text) { if (performance.now() - heard.at > 2000 && mic.ear.quiet() > .5) miss(heard.n); return; }
+      const r = Voice.judge(c.prod ? { prod: c.prod, parts: c.parts } : { want: c.want, parts: c.parts }, W, mic.ear.quiet(), mic.ear.still());
+      if (!r) {
+        const L = Voice.numbers(W);
+        if (mic.ear.quiet() > .9) { if (c.prod && L.length === 1 && c.prod % L[0].n === 0 && L[0].n > 1) note.textContent = `${L[0].n} × what?`; else if (mic.ear.spoke() && !L.length) note.textContent = 'Say that again?'; }
+        return;
+      }
+      if (r.ok) return right(mic.ear.think() * 1000);
+      if (r.pass) return miss();
+      if (heard) return miss(r.n);
+      heard = { text, n: r.n, at: performance.now() }; note.innerHTML = `Heard <b>${r.n.join(' × ')}</b>. Try again?`;
     }
     const pips = r => `<span class="fa-pips" aria-label="${r.q || 0} of ${TIMES} quick">${range(1, TIMES).map(i => `<i${i <= (r.q || 0) ? ' class="on"' : ''}></i>`).join('')}</span>`;
     function show(cls, note) {
       S.body.querySelector('[data-card]').className = 'fa-card ' + cls;
-      S.body.querySelector('.fa-q').textContent = cur.c.a; S.body.querySelector('[data-note]').innerHTML = note;
+      const q = S.body.querySelector('.fa-q'); if (cur.c.full) q.innerHTML = cur.c.full(cur.how); else q.textContent = cur.c.a;
+      S.body.querySelector('[data-note]').innerHTML = note;
       const u = S.body.querySelector('[data-under]'); if (!mic) u.style.visibility = 'hidden';
       S.body.querySelector('[data-pass]').style.visibility = 'hidden';
     }
     function right(ms) {
       locked = true; const quick = ms <= TARGET, now = cur, sec = (ms / 1000).toFixed(1) + ' s';
       score(now.c.k, true, ms);
-      if (quick) { now.need--; streak++; best.push(ms); } else streak = 0;
-      if (quick && now.need <= 0) now.ok = 1; else queue.splice(Math.min(queue.length, quick ? 4 + Math.floor(Math.random() * 4) : 3), 0, now);
+      if (quick) { quickN++; streak++; } else { streak = 0; pick.again(now.c); }
+      best.push(ms);
       if (quick) (streak % 5 === 0 ? Tone.streak : Tone.tick)(); else Tone.almost();
       Vocab.setStreak(S.el, streak);
-      show(quick ? 'good' : 'slow', `<b>${sec}</b>${pips(rec(now.c.k))}`); prog();
-      tmr = setTimeout(next, quick ? 420 : 900);
+      show(quick ? 'good' : 'slow', `<b>${sec}</b>${pips(rec(now.c.k))}`);
+      tmr = setTimeout(next, quick ? 420 : 800);
     }
     function miss(said) {
       locked = true; const now = cur, k = now.c.k, was = Object.assign({}, st().cards[k]);
-      score(k, false); streak = 0; const need = now.need; now.need = TIMES; now.missed = 1;
-      queue.splice(Math.min(queue.length, 2 + Math.floor(Math.random() * 2)), 0, now); Tone.wrong(); Vocab.setStreak(S.el, 0);
+      score(k, false); streak = 0; pick.again(now.c); hard.add(now.c.a); Tone.wrong(); Vocab.setStreak(S.el, 0);
       const meant = now.c.prod ? null : now.c.want;
       show('bad', `${said ? `<span>Heard ${said.join(' × ')}.</span> `.replace('Heard', mic ? 'Heard' : 'You typed') : ''}${now.c.hint}${mic && said && meant ? ` <button class="linkbtn" data-mine>I said ${meant}</button>` : ''}`);
       const b = S.body.querySelector('[data-mine]');
       // The engine misheard: undo the miss, and remember this mishearing for this voice.
       if (b) b.onclick = () => {
-        clearTimeout(tmr); st().cards[k] = was.lvl == null ? { lvl: 0, seen: 1 } : was; now.need = need; now.missed = 0;
+        clearTimeout(tmr); st().cards[k] = was.lvl == null ? { lvl: 0, seen: 1 } : was; hard.delete(now.c.a);
         const v = st().voice = Object.assign({ alias: {}, at: Date.now() }, st().voice), h = said[said.length - 1];
         v.alias[h] = v.alias[h] || {}; v.alias[h][meant] = (v.alias[h][meant] || 0) + 1; Voice.setAlias(v.alias); Store.save(); next();
       };
@@ -284,15 +299,14 @@
     }
     function finish() {
       clearInterval(timer); if (mic) mic.heard = () => {}; S.onKey = null;
-      const s = status(d), avg = best.length ? (best.reduce((a, b) => a + b, 0) / best.length / 1000).toFixed(1) : '–', hard = cards.filter(x => x.missed).map(x => x.c.a), more = d.cards.some(c => { const r = rec(c.k); return !r.lvl || due(r); });
-      const nx = more ? d : nextDeck();
-      Tone.done(); Vocab.confetti(S.el);
-      S.body.innerHTML = `<div class="vx-end"><div class="vx-big">All ${cards.length} quick</div>
-        <div class="vx-stats"><div><b>${avg} s</b>average</div><div><b>${s.one}/${s.n}</b>${d.name.toLowerCase()}</div></div>
-        ${hard.length ? `<p class="vx-tough">Look again: ${hard.map(h => `<b>${h}</b>`).join(', ')}</p>` : ''}
-        <div class="vx-row"><button class="vx-btn know" data-more>${more ? 'Next ten' : 'Next: ' + nx.name}</button><button class="vx-btn" data-x>Done</button></div></div>`;
-      const again = () => play(S, nx, mic, root);
-      S.body.querySelector('[data-more]').onclick = again; S.body.querySelector('[data-x]').onclick = () => S.close();
+      const avg = best.length ? (best.reduce((a, b) => a + b, 0) / best.length / 1000).toFixed(1) : '–';
+      const known = ALL.filter(c => rec(c.k).lvl).length;
+      Tone.done(); if (quickN >= RUN * .8) Vocab.confetti(S.el);
+      S.body.innerHTML = `<div class="vx-end"><div class="vx-big">${quickN} of ${RUN} quick</div>
+        <div class="vx-stats"><div><b>${avg} s</b>average</div>${known ? `<div><b>${known}</b>known</div>` : ''}</div>
+        ${hard.size ? `<p class="vx-tough">Look again: ${[...hard].map(h => `<b>${h}</b>`).join('; ')}</p>` : ''}
+        <div class="vx-row"><button class="vx-btn know" data-more>Next ${RUN}</button><button class="vx-btn" data-x>Done</button></div></div>`;
+      S.body.querySelector('[data-more]').onclick = () => play(S, mic, root); S.body.querySelector('[data-x]').onclick = () => S.close();
       S.body.querySelector('[data-more]').focus();
     }
     if (mic) { mic.heard = look; timer = setInterval(look, 60); }
@@ -300,5 +314,5 @@
     tmr = setTimeout(next, 900);
   }
 
-  window.Facts = { page, tabs, _decks: DECKS, _nums: NUMS, _small: SMALL, _pairs: PAIRS, _run: runOf, _score: score, _target: TARGET };
+  window.Facts = { page, tabs, _decks: DECKS, _all: ALL, _nums: NUMS, _small: SMALL, _pairs: PAIRS, _picker: picker, _score: score, _run: RUN };
 })();

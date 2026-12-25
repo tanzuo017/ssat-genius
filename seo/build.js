@@ -71,7 +71,7 @@ const head = ({ title, desc, slug, up, graph, type, extra }) => `<!doctype html>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Host+Grotesk:wght@300;400;500;600&display=swap">
-<link rel="stylesheet" href="${up}site.css?v=77">
+<link rel="stylesheet" href="${up}site.css?v=78">
 ${ld({ '@context': 'https://schema.org', '@graph': graph })}
 </head>`;
 const tail = up => `<script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
