@@ -42,7 +42,7 @@
   function load(cb) {
     if (LINKS) return cb();
     if (window.ANALOGIES) { build(); return cb(); }
-    const s = document.createElement('script'); s.src = 'data/analogies.js?v=1';
+    const s = document.createElement('script'); s.src = 'data/analogies.js?v=2';
     s.onload = () => { build(); cb(); }; s.onerror = () => cb(new Error('load')); document.head.appendChild(s);
   }
   const link = id => LINKS.find(l => l.id === id);
