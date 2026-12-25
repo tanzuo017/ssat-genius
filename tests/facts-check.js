@@ -18,7 +18,7 @@ Facts._decks.forEach(d => d.cards.forEach(c => {
   ok(!keys.has(c.k), 'same key twice: ' + c.k); keys.add(c.k);
   if (c.tri) {
     const [a, b, h] = c.tri; ok(a * a + b * b === h * h && c.want === c.tri[c.miss] && Voice && Facts._small.includes(c.want), 'triangle ' + c.a);
-    for (let i = 0; i < 4; i++) { const shown = [...c.q(i).matchAll(/>([\d?]+)<\/text/g)].map(m => m[1]).sort(); ok(shown.join() === c.parts.map(String).concat('?').sort().join(), 'triangle shows ' + shown); }
+    ok(c.q().replace('?', c.want) === c.a, 'triangle shows ' + c.q());
     return;
   }
   for (let i = 0; i < 4; i++) { const q = c.q(); if (c.prod) ok(+q === c.prod, c.k); else ok(calc(q) === c.want, `${q} is not ${c.want}`); }

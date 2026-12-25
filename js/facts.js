@@ -59,13 +59,8 @@
   const divs = []; core.concat(twelve.filter(([a]) => a !== 11 && a !== 5), rest.filter(([a, b]) => a !== 5 && b !== 11)).forEach(([a, b]) => { divs.push(div(a, b)); if (a !== b) divs.push(div(b, a)); });
   const sq = n => [{ k: 's' + n, q: () => `${n}²`, a: `${n}² = ${n * n}`, want: n * n, parts: [n, 2], hint: hintSq(n) }, { k: 'r' + n, q: () => `√${n * n}`, a: `√${n * n} = ${n}`, want: n, parts: [n * n], hint: `${n} × ${n} = ${n * n}.` }];
   const cube = n => [{ k: 'c' + n, q: () => `${n}³`, a: `${n}³ = ${nf(n ** 3)}`, want: n ** 3, parts: [n, 3], hint: hintCube(n) }, { k: 'q' + n, q: () => `∛${nf(n ** 3)}`, a: `∛${nf(n ** 3)} = ${n}`, want: n, parts: [n ** 3], hint: hintCube(n) }];
-  // The right triangles worth knowing by sight. One side is missing; the drawing is flipped and turned at random.
-  function drawing(s, miss, how, full) {
-    const [x, y] = how & 1 ? [s[1], s[0]] : [s[0], s[1]], W = x > y ? 230 : 110, H = x > y ? 120 : 155, L = how & 2 ? 165 + W / 2 : 165 - W / 2, R = 330 - L, B = 175, T = B - H, side = how & 2 ? 1 : -1;
-    const t = (n, px, py, a) => `<text x="${px}" y="${py}" text-anchor="${a}"${n === s[miss] ? ' class="ask"' : ''}>${n === s[miss] && !full ? '?' : n}</text>`;
-    return `<svg class="fa-tri" viewBox="0 0 330 215" role="img" aria-label="${full ? `Right triangle ${s.join(', ')}` : `Right triangle: ${s.filter((n, i) => i !== miss).map((n, i) => (miss === 2 || !i ? 'leg ' : 'longest side ') + n).join(', ')}. Find the third side`}"><path d="M${L} ${T}V${B}H${R}Z"/><path class="sq" d="M${L} ${B - 18}h${-side * 18}v18"/>${t(y, L + side * 12, B - H / 2 + 10, side < 0 ? 'end' : 'start')}${t(x, L - side * W / 2, B + 34, 'middle')}${t(s[2], L - side * (W / 2 + 14), B - H / 2 - 12, side < 0 ? 'start' : 'end')}</svg>`;
-  }
-  const tri = (a, b, c) => [2, 0, 1].map(miss => { const s = [a, b, c]; return { k: `t${c}:${miss}`, fam: 't' + c, tri: s, miss, q: how => drawing(s, miss, how), full: how => drawing(s, miss, how, true), a: s.join(', '), want: s[miss], parts: s.filter((n, i) => i !== miss), hint: `${a}, ${b}, ${c}: ${a * a} + ${b * b} = ${c * c}.` }; });
+  // The right triangles worth knowing by heart, always in the same order, with one number missing.
+  const tri = (a, b, c) => [2, 0, 1].map(miss => { const s = [a, b, c]; return { k: `t${c}:${miss}`, fam: 't' + c, tri: s, miss, q: () => s.map((n, i) => i === miss ? '?' : n).join(', '), under: 'triangle', a: s.join(', '), want: s[miss], parts: s.filter((n, i) => i !== miss), hint: `${a}, ${b}, ${c}.` }; });
   const DECKS = [
     { id: 'tri', name: 'Common triangles', cards: [].concat(tri(3, 4, 5), tri(5, 12, 13), tri(8, 15, 17), tri(7, 24, 25)) },
     { id: 'core', name: 'The hard fifteen', cards: table(core) },
@@ -225,9 +220,9 @@
     function next() {
       if (S.dead) return;
       S.prog.style.width = run.length / RUN * 100 + '%'; if (run.length >= RUN) return finish();
-      cur = { c: pick.next(), how: Math.floor(Math.random() * 4) }; run.push(cur); locked = false; keyAt = 0; heard = null;
+      cur = { c: pick.next() }; run.push(cur); locked = false; keyAt = 0; heard = null;
       const c = cur.c, two = !!c.two;
-      S.body.innerHTML = `<div class="fa-card" data-card><div class="fa-q">${c.q(cur.how)}${two ? '<small>= ? × ?</small>' : ''}</div></div>
+      S.body.innerHTML = `<div class="fa-card" data-card><div class="fa-q">${c.q()}${two ? '<small>= ? × ?</small>' : c.under ? `<small>${c.under}</small>` : ''}</div></div>
         <div class="fa-under" data-under>${mic ? dot : two ? '<input class="fa-in" data-a inputmode="numeric" autocomplete="off" aria-label="First number"><span>×</span><input class="fa-in" data-b inputmode="numeric" autocomplete="off" aria-label="Second number">' : '<input class="fa-in" data-a inputmode="numeric" autocomplete="off" aria-label="Your answer">'}</div>
         <div class="fa-note" data-note></div><button class="linkbtn" data-pass>${mic ? 'Pass' : 'I don’t know'}</button>`;
       S.body.querySelector('[data-pass]').onclick = () => miss();
@@ -267,7 +262,7 @@
     const pips = r => `<span class="fa-pips" aria-label="${r.q || 0} of ${TIMES} quick">${range(1, TIMES).map(i => `<i${i <= (r.q || 0) ? ' class="on"' : ''}></i>`).join('')}</span>`;
     function show(cls, note) {
       S.body.querySelector('[data-card]').className = 'fa-card ' + cls;
-      const q = S.body.querySelector('.fa-q'); if (cur.c.full) q.innerHTML = cur.c.full(cur.how); else q.textContent = cur.c.a;
+      S.body.querySelector('.fa-q').textContent = cur.c.a;
       S.body.querySelector('[data-note]').innerHTML = note;
       const u = S.body.querySelector('[data-under]'); if (!mic) u.style.visibility = 'hidden';
       S.body.querySelector('[data-pass]').style.visibility = 'hidden';
