@@ -792,6 +792,7 @@ html.vx-open{overflow:hidden}
 
 /* ---------- Quick facts ---------- */
 .seg button:disabled{opacity:.35;cursor:default}
+.fa-head h2{margin:0 0 10px;font-size:22px;font-weight:500}.fa-mode{margin:26px 0 12px}
 .fa-head .go{justify-content:center;min-width:180px}
 .fa-card{min-width:min(560px,92vw);min-height:210px;display:grid;place-items:center;background:var(--card);border:1px solid var(--line);border-radius:22px;padding:24px 30px;box-shadow:0 5px 0 var(--line);animation:faIn .16s var(--ease) both}
 .fa-q{font-size:clamp(46px,11vw,88px);letter-spacing:-.03em;line-height:1.1;text-align:center;font-variant-numeric:tabular-nums}

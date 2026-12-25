@@ -17,7 +17,7 @@ const calc = q => { const v = q.replace(/,/g, ''); let m;
 Facts._decks.forEach(d => d.cards.forEach(c => {
   ok(!keys.has(c.k), 'same key twice: ' + c.k); keys.add(c.k);
   if (c.tri) {
-    const [a, b, h] = c.tri; ok(a * a + b * b === h * h && c.want === c.tri[c.miss] && Voice && Facts._small.includes(c.want), 'triangle ' + c.a);
+    const [a, b, h] = c.tri; ok(a * a + b * b === h * h && c.want === c.tri[c.miss] && (c.want > 25 ? Facts._nums : Facts._small).includes(c.want), 'triangle ' + c.a);
     ok(c.q().replace('?', c.want) === c.a, 'triangle shows ' + c.q());
     return;
   }
@@ -55,18 +55,21 @@ Voice.setAlias({ 37: { 77: 1 } }); ok(hear(N(77, 7, 11), 'thirty seven') === 'ok
 for (let i = 1; i < 1001; i++) { const w = Voice.say(i).split(' ').map(word => ({ word })), L = Voice.numbers(w); ok(L.length === 1 && L[0].n === i, 'say ' + i + ' reads back as ' + JSON.stringify(L)); }
 // Every word the lists use must be one the engine knows: checked when the engine was packed; here, just a sane size.
 ok(JSON.parse(Voice.phrases(Facts._nums)).length < 700, 'phrase list too long');
-// Runs: never the same card or its family within eight questions, a quick card once a run, a missed one back later, triangles in the mix
-let tris = 0, backs = 0, first = {};
-for (let t = 0; t < 400; t++) {
-  state.facts = { cards: {} }; if (t % 2) Facts._all.forEach(c => { if (Math.random() < .7) state.facts.cards[c.k] = { lvl: Math.random() < .3 ? 1 : 0, seen: 1, q: Math.floor(Math.random() * 3), at: Date.now() }; });
-  const P = Facts._picker(), seen = [], quick = new Set();
-  for (let i = 0; i < Facts._run; i++) {
-    const c = P.next(); ok(!seen.slice(-8).some(x => x.fam === c.fam), 'too soon: ' + c.a); ok(!quick.has(c.k), 'quick one asked twice: ' + c.a);
-    if (seen.includes(c)) backs++; if (c.tri) tris++; if (!i) first[c.k] = 1; seen.push(c);
-    if (Math.random() < .25) { Facts._score(c.k, false); P.again(c); } else { Facts._score(c.k, true, 1000); quick.add(c.k); }
+// Runs: never the same card or its family too soon, a quick card once a run, a missed one back later, and the two practices never mix
+ok(Facts._sets.length === 2 && Facts._sets[0].cards.length === 24, 'eight triplets');
+Facts._sets.forEach(D => {
+  let backs = 0; const first = {};
+  for (let t = 0; t < 400; t++) {
+    state.facts = { cards: {} }; if (t % 2) D.cards.forEach(c => { if (Math.random() < .7) state.facts.cards[c.k] = { lvl: Math.random() < .3 ? 1 : 0, seen: 1, q: Math.floor(Math.random() * 3), at: Date.now() }; });
+    const P = Facts._picker(D), seen = [], quick = new Set();
+    for (let i = 0; i < D.run; i++) {
+      const c = P.next(); ok(!!c.tri === (D.id === 'tri'), 'mixed in: ' + c.a); ok(!seen.slice(-D.apart).some(x => x.fam === c.fam), 'too soon: ' + c.a); ok(!quick.has(c.k), 'quick one asked twice: ' + c.a);
+      if (seen.includes(c)) backs++; if (!i) first[c.k] = 1; seen.push(c);
+      if (Math.random() < .25) { Facts._score(c.k, false); P.again(c); } else { Facts._score(c.k, true, 1000); quick.add(c.k); }
+    }
   }
-}
-ok(tris / 400 > 1.5, 'too few triangles: ' + tris / 400); ok(backs > 400, 'missed ones come back: ' + backs); ok(Object.keys(first).length > 80, 'runs start the same way: ' + Object.keys(first).length);
+  ok(backs > 200, D.id + ' missed ones come back: ' + backs); ok(Object.keys(first).length > (D.id === 'tri' ? 20 : 80), D.id + ' runs start the same way: ' + Object.keys(first).length);
+});
 state.facts = { cards: { m7x8: { lvl: 0, seen: 1, miss: 1 } } };
 Facts._score('m7x8', true, 3100); ok(!state.facts.cards.m7x8.lvl, 'slow is not quick'); [1, 2].forEach(() => Facts._score('m7x8', true, 2900)); ok(!state.facts.cards.m7x8.lvl, 'two quick answers are not enough'); Facts._score('m7x8', true, 2900); ok(state.facts.cards.m7x8.lvl === 1, 'three quick answers count'); Facts._score('m7x8', false); ok(!state.facts.cards.m7x8.lvl && !state.facts.cards.m7x8.q, 'a miss starts it again');
 console.log(`${keys.size} cards, ${n} checks: ${fail ? fail + ' problems' : 'all good'}`);
