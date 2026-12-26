@@ -419,6 +419,7 @@
     for (let i = 1; i <= a.length; i++) for (let j = 1; j <= b.length; j++) d[i][j] = Math.min(d[i - 1][j] + 1, d[i][j - 1] + 1, d[i - 1][j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
     return d[a.length][b.length];
   }
+  const plain = v => v.normalize('NFD').toLowerCase().replace(/[^a-z]/g, '');   // spaces, hyphens and accents don't matter when typing
   const alike = (a, b) => lev(a, b) <= 3 && Math.min(a.length, b.length) >= 5 || (a.length > 4 && b.length > 4 && a.slice(0, 4) === b.slice(0, 4));
 
   // ------------------------------------------------------------ a session
@@ -428,9 +429,10 @@
     let work = RV ? s.items : s.items.filter(x => { const r = rec(s.kind, x.id); return r.lvl === 0 || due(r); });
     const practice = !CP && !work.length;
     if (practice) work = s.items.slice();
-    // One answer per word. Only a miss comes back, asked the other way round. No typing: with this many words, coverage comes first.
+    // Learning a group is one answer per word: only a miss comes back, asked the other way round. Typing belongs to the review:
+    // a quarter of its words, weakest first, plus any word missed or answered slowly in it.
     // The review builds each question as it is reached, so a long one opens at once.
-    const items = (RV ? s.pool.map(p => ({ x: { id: p.x.id, w: p.x.w, g: p.g }, p, steps: ['ssat'] })) : CP ? mix(s) : (W ? shuffle(work.slice()) : work).map(x => ({ x, steps: ['pick'] })))
+    const items = (RV ? s.pool.map((p, k) => ({ x: { id: p.x.id, w: p.x.w, g: p.g }, p, steps: k < Math.ceil(s.pool.length / 4) ? ['ssat', 'type'] : ['ssat'] })) : CP ? mix(s) : (W ? shuffle(work.slice()) : work).map(x => ({ x, steps: ['pick'] })))
       .map(o => Object.assign(o, { i: 0, misses: 0, slow: 0 }));
     const total = items.reduce((a, it) => a + it.steps.length, 0);
     let queue = items.slice(), cur = null, locked2 = false, t0 = 0, timer = 0, streak = 0, best = 0, clean = 0;
@@ -442,7 +444,7 @@
       clearInterval(timer); prog(); sheet.hidden = true; sheet.className = 'vx-sheet'; locked2 = false;
       if (!queue.length) return finish();
       cur = queue.shift();
-      if (cur.p) { Object.assign(cur, ask5(cur.p.x, cur.p.g)); cur.p = null; }
+      if (cur.p) { cur.x = ask5(cur.p.x, cur.p.g).x; cur.p = null; }
       const w = cur.x.w, step = cur.steps[cur.i];
       const left = items.filter(it => it.i < it.steps.length).length;
       if (step === 'sort') {
@@ -455,6 +457,17 @@
         body.innerHTML = `<div class="pt-q"><div class="q-kind"><span>Choose the closest synonym</span><span class="pt-meta">${left} to go</span></div>
           <div class="q-prompt vb-stem">${esc(w.word.toUpperCase())}</div>
           <div class="q-opts pt-opts">${ch.map((c, k) => `<button class="q-opt" data-opt="${esc(c)}"><kbd>${LET[k]}</kbd><span>${esc(c)}</span></button>`).join('')}</div></div>`;
+      } else if (step === 'type') {
+        // From the meaning to the word. After a slip the hint grows.
+        const show = w.word.slice(0, cur.typo ? 3 : 1);
+        cur.ans = w.word;
+        body.innerHTML = `<div class="q-kind">Type the word · ${left} to go</div><div class="q-prompt small">${esc(w.meaning)}</div>
+          <div class="q-pos">${esc(w.part_of_speech)} · synonym: ${esc(w.synonym)} · ${plain(w.word).length} letters, starts with “${esc(show)}”</div>
+          <form class="q-type" data-form><input data-in style="min-width:0" aria-label="The word" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="Your answer"><button class="vx-btn know" type="submit">Check</button></form>
+          <button class="q-skip" data-skip>I don't know</button>`;
+        const inp = body.querySelector('[data-in]'); setTimeout(() => inp.focus(), 60);
+        body.querySelector('[data-form]').onsubmit = e => { e.preventDefault(); if (inp.value.trim()) typed(inp.value); };
+        body.querySelector('[data-skip]').onclick = () => typed('');
       } else if (W) {
         const back = cur.misses % 2 === 1;   // after a miss, ask it the other way round
         cur.ans = back ? w.word : w.synonym;
@@ -488,7 +501,15 @@
       if ((W || CP) && ok && P && ms < 60000 && Study()) { const log = st().pace[step] || (st().pace[step] = []); pace = Study().pace(log, ms, P[0], P[1], P[2]); Study().keep(log, ms); }
       result(!ok ? 'wrong' : !W && !CP && secs > LIMIT ? 'slow' : 'right', secs, b.dataset.opt, pace);
     }
+    function typed(v) {
+      if (locked2) return; locked2 = true; if (Study()) Study().sitting(false);
+      const a = plain(v), t = plain(cur.ans), r = a === t ? 'right' : a && t.length > 4 && lev(a, t) === 1 ? 'almost' : 'wrong';
+      const inp = body.querySelector('[data-in]'); inp.disabled = true; inp.classList.add(r === 'wrong' ? 'bad' : 'good');
+      body.querySelector('[data-skip]').disabled = true;
+      result(r, 0, a);
+    }
     function result(r, secs, chose, pace) {
+      const typing = cur.steps[cur.i] === 'type';
       const id = cur.x.id, quick = r === 'right' && pace === 'fast';
       if (W || CP) {
         const wr = st().words[id] || (st().words[id] = { lvl: 0 }), now = Date.now();
@@ -502,20 +523,27 @@
           if (cur.old && Study()) Study().remember(st().ret, r !== 'wrong');
         }
       }
-      if (r === 'wrong') {
+      if (r === 'wrong' && typing) {
+        // The test never asks for spelling, so a slip here brings the word back but doesn't mark it weak.
+        streak = 0; cur.typo = 1; later(3); Tone.wrong(); body.classList.remove('shake'); void body.offsetWidth; body.classList.add('shake');
+      } else if (r === 'wrong') {
         streak = 0; cur.misses++; score(CP ? 'words' : s.kind, id, false);
         // A missed word also goes on the weak pile under Cards and lists.
         if (W || CP) Pages.markWord(id, false);
+        if (RV) { cur.steps = ['type']; cur.i = 0; }   // the choices have been seen now, so it comes back to be typed
         later(3); Tone.wrong(); body.classList.remove('shake'); void body.offsetWidth; body.classList.add('shake');
       } else if (r === 'slow') { streak = 0; cur.slow++; later(2); Store.save(); Tone.almost(); }
       else {
         streak++; best = Math.max(best, streak);
+        if (RV && pace === 'slow' && cur.steps.length === 1) cur.steps.push('type');   // hesitated: type it once to fix it
         cur.i++;
+        // Knowing the meaning is what earns the tick, so it's saved before any typing.
+        if (RV && !typing && cur.i < cur.steps.length) { score('words', id, true); Pages.markWord(id, true); }
         if (cur.i >= cur.steps.length) { if (!cur.misses && !cur.slow) clean++;
           // Sorting alone doesn't earn a tick; it only gives back one lost to a miss just now.
-          if (!CP || cur.steps[0] === 'ssat' || cur.misses) { score(CP ? 'words' : s.kind, id, true); if (W || CP) Pages.markWord(id, true); } }
-        else later(3);
-        if (quick && Tone.great) Tone.great(); else Tone.right();
+          if (typing ? cur.misses : !CP || cur.steps[0] === 'ssat' || cur.misses) { score(CP ? 'words' : s.kind, id, true); if (W || CP) Pages.markWord(id, true); } }
+        else later(4);
+        if (r === 'almost') Tone.almost(); else if (quick && Tone.great) Tone.great(); else Tone.right();
         if (streak % 5 === 0) setTimeout(Tone.streak, 200);
       }
       V.setStreak(el, streak);
@@ -523,10 +551,10 @@
       if ((W || CP) && r === 'right') { prog(); const me = cur; setTimeout(() => { if (cur === me && el.isConnected && sheet.hidden) render(); }, 420); return; }
       const praise = quick ? ['Brilliant!', 'Superb!', 'Outstanding!', 'Nailed it!', 'Excellent!'] : ['Nice!', 'Great!', 'Correct!', 'You got it!', 'Spot on!'];
       const head = r === 'right' ? praise[Math.floor(Math.random() * praise.length)] + (streak >= 5 && streak % 5 === 0 ? ` ${streak} in a row!` : '')
-        : r === 'slow' ? `Right, but it took ${secs} s. Once more, inside ${LIMIT}.` : 'Not quite.';
+        : r === 'almost' ? 'Almost! Check the spelling.' : r === 'slow' ? `Right, but it took ${secs} s. Once more, inside ${LIMIT}.` : 'Not quite.';
       let line;
       let wd;
-      if (CP) { const w = wd = cur.x.w, a = cur.steps[0] === 'ssat' ? cur.x.a : w.synonym; line = `${esc(w.word)} = ${esc(a)}${r === 'right' ? '' : ' · ' + esc(w.meaning)}. Group: <b>${esc(cur.x.g.name)}</b>`; }
+      if (CP) { const w = wd = cur.x.w, a = cur.x.a && !typing && cur.steps[0] !== 'sort' ? cur.x.a : w.synonym; line = `${esc(w.word)} = ${esc(a)}${r === 'right' ? '' : ' · ' + esc(w.meaning)}. Group: <b>${esc(cur.x.g.name)}</b>`; }
       else if (W) { const w = wd = cur.x.w; line = `${esc(w.word)} = ${esc(w.synonym)}${r === 'right' ? '' : ' · ' + esc(w.meaning)}`; }
       else {
         const q = cur.x.q; wd = Data.D.words.find(o => o.word === q.w);
@@ -535,7 +563,7 @@
       }
       // The word's root, so the meaning can be worked out next time. And credit for a question taken from a book.
       if (wd && wd.root && cur.steps[cur.i - (r === 'wrong' ? 0 : 1)] !== 'sort') line += `<span class="vx-root">Root: ${esc(wd.root)}</span>`;
-      if (CP && cur.x.book) line += `<span class="vx-src">Question from Peterson's Master the SSAT &amp; ISEE${cur.x.fix ? ', with its answer corrected' : ''}</span>`;
+      if (CP && cur.x.book && !typing) line += `<span class="vx-src">Question from Peterson's Master the SSAT &amp; ISEE${cur.x.fix ? ', with its answer corrected' : ''}</span>`;
       sheet.className = 'vx-sheet ' + (r === 'wrong' ? 'bad' : 'good');
       sheet.innerHTML = `<div class="vx-sheet-in"><div><b>${head}</b><p>${line}</p></div><button class="vx-btn ${r === 'wrong' ? 'miss' : 'know'}" data-cont>Continue</button></div>`;
       sheet.hidden = false; sheet.querySelector('[data-cont]').onclick = render; prog();
