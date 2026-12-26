@@ -830,5 +830,6 @@ html.vx-open{overflow:hidden}
 .br-list{margin-top:26px}.br-list li{counter-increment:n;display:grid;grid-template-columns:34px 1.1fr 1.6fr;gap:4px 14px;padding:16px 0;border-top:1px solid var(--line2);font-size:17px}
 .br-list li::before{content:counter(n);grid-row:1/4;width:28px;height:28px;border-radius:8px;background:var(--ink);color:#fff;font-size:14px;display:grid;place-items:center}
 .br-list li>b{font-weight:600}.br-list p{margin:0}.br-list i{font-style:normal;font-weight:700}.br-list span{font-size:15px;color:var(--muted)}.br-list small{grid-column:2/4;font-size:14.5px;color:var(--muted)}
+.br-more{margin:28px 0 -14px;font-size:20px}.an-left{text-align:right;font-size:14.5px;color:var(--muted)}.pt-tile:disabled{opacity:.55;cursor:default;box-shadow:none;transform:none}
 .br-opts small{display:block;font-size:14px;color:var(--muted);font-weight:400}
 @media (max-width:700px){.br-steps li{grid-template-columns:1fr}.br-list li{grid-template-columns:34px 1fr}.br-list li>*{grid-column:2}.br-list li::before{grid-row:1}.vb-unit summary small{white-space:normal;text-align:right}}

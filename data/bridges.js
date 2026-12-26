@@ -1,9 +1,9 @@
-// The ten bridges, and about 300 pairs to practise them on.
+// The ten bridges, four more the SSATB guide lists, a short lesson for each, and about 300 pairs to finish on.
 // PAIRS: A | B | bridge | the sentence | another pair with the same bridge, in the same order
 window.BRIDGES = {
   steps: [
     ['Say the bridge first', 'Join A and B in one exact sentence before you look at the choices.'],
-    ['Name its type', 'Use the ten below. Try degree, lack, part, tool and cause first.'],
+    ['Name its type', 'Use the list below. Try degree, lack, part, tool and cause first.'],
     ['Lock the word types', 'If A : B is adjective : noun, cross out any choice that is not.'],
     ['Try your sentence on each choice', 'Same sentence, same order. If two choices fit, make the sentence more exact.'],
     ['Guess with a reason', 'Rule out two or more, then guess. Skip it if you know neither word.']
@@ -17,12 +17,36 @@ window.BRIDGES = {
     ['part', 'Part or group', 'A is one part of B, or one of a group.', 'piston : engine', 'wolf : pack', 'Order. Part to whole is not whole to part.'],
     ['kind', 'Type', 'A is a type of B.', 'sedan : car', 'leprosy : ailment', 'A wheel is part of a car. It is not a type of car.'],
     ['use', 'Purpose', 'A is used to B, or made for B.', 'shears : cut', 'thermometer : temperature', 'Say exactly what it does: measure, hold, cut, mark.'],
-    ['who', 'Person and work', 'A person A uses, makes, studies or helps B.', 'potter : clay', 'oncologist : cancer', 'Uses, makes and studies are three different bridges.'],
+    ['who', 'Person and work', 'A is a person who uses, makes, studies or helps B.', 'potter : clay', 'oncologist : cancer', 'Uses, makes and studies are three different bridges.'],
     ['cause', 'Cause or order', 'A leads to B, or A comes before B.', 'drought : famine', 'caterpillar : butterfly', 'Which one comes first?'],
     ['trait', 'Known for', 'A always has or does B.', 'narcissist : superior', 'charlatan : deceptive', 'Always true, not just sometimes true.']
   ],
+  // Rarer ones: in the SSATB guide or Peterson's, but not among the usual ten
+  more: [
+    ['act', 'Action and object', 'A is what you do to B.', 'bake : bread', 'solve : mystery', 'Verb first, then the thing it is done to.'],
+    ['place', 'Place', 'B is where you find A.', 'actor : stage', 'ore : mine', 'A works or belongs there. It is not a part of it.'],
+    ['form', 'Word forms', 'B is A in another grammar form.', 'meet : met', 'mouse : mice', 'Past tense and plural are two different bridges.'],
+    ['goes', 'Fixed partners', 'B is the name or idea that goes with A.', 'pig : pork', 'dove : peace', 'Try every other bridge first.']
+  ],
+  // Lessons: exact sentence | pairs that fit it, all in the same order
+  lessons: {
+    same: ['A means almost the same as B.|candid:frank humble:modest rash:reckless hinder:obstruct ponder:contemplate foe:enemy lucid:clear novice:beginner'],
+    opp: ['A is the opposite of B.|ancient:modern expand:shrink arrogant:humble scarce:plentiful reveal:conceal praise:criticize victory:defeat rigid:flexible'],
+    deg: ['B is a much stronger A.|warm:scorching sad:devastated hungry:starving big:colossal dislike:loathe drizzle:downpour tired:exhausted cold:frigid'],
+    lack: ['A is without B.|penniless:money arid:moisture anonymous:name naive:experience mute:speech', 'A prevents B.|vaccine:disease sunscreen:sunburn lock:theft helmet:injury lubricant:friction'],
+    part: ['A is one part of B.|petal:flower chapter:book pedal:bicycle key:piano roof:house', 'A is one member of B.|sailor:crew singer:choir lion:pride ship:fleet player:team'],
+    kind: ['A is a type of B.|sonnet:poem oak:tree violin:instrument sparrow:bird waltz:dance ruby:gem hammer:tool measles:disease'],
+    use: ['A is used to B.|knife:cut shovel:dig broom:sweep kiln:bake pen:write', 'A measures B.|thermometer:temperature scale:weight odometer:distance barometer:pressure clock:time', 'A holds B.|quiver:arrows wallet:money vase:flowers silo:grain aquarium:fish'],
+    who: ['A uses B as a tool.|surgeon:scalpel carpenter:saw painter:brush farmer:plow conductor:baton', 'A makes B.|baker:bread poet:verse sculptor:statue composer:music tailor:suit', 'A studies B.|botanist:plants astronomer:stars geologist:rocks linguist:language'],
+    cause: ['A leads to B.|drought:famine spark:fire virus:illness exercise:fitness carelessness:accident', 'A grows into B.|caterpillar:butterfly acorn:oak tadpole:frog seed:plant'],
+    trait: ['A is known for being B.|sage:wise miser:stingy hero:brave liar:dishonest ice:cold', 'Someone A tends to B.|timid:hide greedy:take curious:ask talkative:chat quarrelsome:argue'],
+    act: ['A is what you do to B.|bake:bread drive:car solve:mystery read:novel settle:dispute compose:song'],
+    place: ['B is where you find A.|actor:stage judge:courtroom chef:kitchen pilot:cockpit teacher:classroom ore:mine'],
+    form: ['B is the past tense of A.|meet:met run:ran teach:taught bring:brought', 'B is the plural of A.|mouse:mice goose:geese tooth:teeth ox:oxen'],
+    goes: ['B is the meat of A.|pig:pork cow:beef sheep:mutton deer:venison', 'A stands for B.|dove:peace crown:royalty scales:justice skull:danger']
+  },
   // Bridges that sit too close to be fair wrong answers for each other
-  close: { same: 'deg kind', opp: 'lack', deg: 'same cause', lack: 'opp use cause', part: 'kind use who trait', kind: 'part same trait', use: 'part who lack cause trait', who: 'use part trait cause', cause: 'use trait deg who lack', trait: 'kind cause who part use' },
+  close: { same: 'deg kind', opp: 'lack', deg: 'same cause', lack: 'opp use cause', part: 'kind use who trait', kind: 'part same trait', use: 'part who lack cause trait', who: 'use part trait cause', cause: 'use trait deg who lack', trait: 'kind cause who part use', act: 'use who cause trait part lack', place: 'part who use trait cause goes', form: 'same cause part deg kind', goes: 'part kind who use cause trait place act' },
   pairs: `
 deafening|loud|deg|Deafening is extremely loud.|scorching:hot
 helmet|injury|lack|A helmet prevents injury.|umbrella:sunburn
