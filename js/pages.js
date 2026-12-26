@@ -411,7 +411,7 @@
         <h2 data-rv>Everything you need to improve</h2>
         <div class="feats" data-stagger>
           <div class="half"><div class="fill">${FEAT.pattern()}</div><b>Maths by pattern</b><p>Hundreds of test questions come down to 68 patterns. Learn the method, then get every version of it right.</p>${google ? '<a href="#patterns">Try a pattern</a>' : ''}</div>
-          <div class="half"><div class="fill">${FEAT.vocab()}</div><b>Words in groups</b><p>760 words, eight at a time, grouped by meaning. Checkpoints mix in everything you've learned so far.</p>${google ? '<a href="#words">Learn your first group</a>' : ''}</div>
+          <div class="half"><div class="fill">${FEAT.vocab()}</div><b>Words in groups</b><p>2,335 words in small groups that share a meaning. Checkpoints mix in everything you've learned so far.</p>${google ? '<a href="#words">Learn your first group</a>' : ''}</div>
           ${google ? `<div><div class="fill">${FEAT.save()}</div><b>Save your progress</b><p>Start without an account. Continue with Google when you want your tests, words and mistakes kept.</p></div>` : ''}
           <div><div class="fill">${FEAT.report()}</div><b>Reports that show why</b><p>Estimated score and percentile, time on every question, and a worked answer for each one.</p></div>
           <div><div class="fill">${FEAT.mistakes()}</div><b>Mistakes come back</b><p>Every question you miss returns two days later, until you get it right.</p></div>
@@ -876,7 +876,7 @@
       </div>
       <p class="muted">Pick a list below, then choose a mode. Or use the quick cards underneath: say the synonym out loud, then reveal.</p>
       <div class="tiles">${Report.tile('Words', W.length, `${lists.length} lists`)}${Report.tile('Weak pile', weak.length, 'missed and not yet cleared')}${Report.tile('This session', `${wt.score.knew} / ${wt.score.knew + wt.score.missed}`, 'knew it')}</div>
-      <p class="row"><b>Practise:</b> ${lists.map(l => `<button class="pbtn${wt.mode === 'list' && wt.list === l ? ' go' : ''}" data-list="${l}">List ${l}</button>`).join('')}
+      <p class="row"><b>Practise:</b> <select class="pbtn" data-list aria-label="Word list">${lists.map(l => `<option value="${l}"${wt.list === l ? ' selected' : ''}>${l > 11 ? esc(Data.D.topics[l - 12].title) : 'List ' + l}</option>`).join('')}</select>
       <button class="pbtn${wt.mode === 'weak' ? ' go' : ''}" data-weakmode ${weak.length ? '' : 'disabled'}>Weak pile (${weak.length})</button>
       <button class="pbtn${wt.mode === 'ideas' ? ' go' : ''}" data-ideas>Ideas: name eight words</button></p><div data-card></div></div></div>`;
     root.innerHTML = h;
@@ -896,7 +896,7 @@
       };
       start();
     });
-    root.querySelectorAll('[data-list]').forEach(b => b.onclick = () => { wt.mode = 'list'; wt.list = +b.dataset.list; wt.deck = shuffle(W.filter(w => w.list === wt.list)); wt.i = 0; wt.shown = false; words(root); });
+    root.querySelectorAll('[data-list]').forEach(b => b.onchange = () => { wt.mode = 'list'; wt.list = +b.value; wt.deck = shuffle(W.filter(w => w.list === wt.list)); wt.i = 0; wt.shown = false; words(root); });
     const wb = root.querySelector('[data-weakmode]'); if (wb) wb.onclick = () => { wt.mode = 'weak'; wt.deck = shuffle(weak.slice()); wt.i = 0; wt.shown = false; words(root); };
     root.querySelector('[data-ideas]').onclick = () => { wt.mode = 'ideas'; wt.idea = Math.floor(Math.random() * Data.D.ideas.length); wt.shown = false; words(root); };
     const box = root.querySelector('[data-card]');

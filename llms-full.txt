@@ -1057,7 +1057,7 @@ Add every word you miss in practice, including words from the wrong choices.
 
 Practise with SSAT Genius
 
-SSAT Genius has 480 synonym and analogy questions across its eight tests, and 760 vocabulary words in eleven lists. Focus mode shows one large flashcard at a time. Test mode asks multiple choice first, then has you type the word, and brings missed words back until you know them.
+SSAT Genius has 480 synonym and analogy questions across its eight tests, and 2,335 vocabulary words in small groups by meaning. Focus mode shows one large flashcard at a time. Test mode asks multiple choice first, then has you type the word, and brings missed words back until you know them.
 
 What makes the hard synonyms hard
 
@@ -1081,7 +1081,7 @@ The whole routine should take under 30 seconds. Synonyms are the fastest points 
 
 Learning words that stay learned
 
-Learn words in groups with a shared meaning, such as words for praise, words for stubbornness or words for calm, rather than in alphabetical lists. A group gives each word a home, and it mirrors the test, where wrong choices often come from neighbouring meanings. Test yourself instead of rereading, come back to each group after a day, then a few days, then a week, and mix older groups in with new ones. SSAT Genius's vocabulary works this way, with 760 words in 95 groups and checkpoints that mix earlier groups back in.
+Learn words in groups with a shared meaning, such as words for praise, words for stubbornness or words for calm, rather than in alphabetical lists. A group gives each word a home, and it mirrors the test, where wrong choices often come from neighbouring meanings. Test yourself instead of rereading, come back to each group after a day, then a few days, then a week, and mix older groups in with new ones. SSAT Genius's vocabulary works this way, with 2,335 words in 256 small groups and checkpoints that mix earlier groups back in.
 
 A worked example
 
@@ -2292,7 +2292,7 @@ Space it out. Review a word a day later, then a few days later, then a week late
 
 Mix old and new. Every few sessions, test words from earlier weeks mixed with new ones. That is closer to the real test, where any word can appear.
 
-SSAT Genius teaches 760 words in 95 groups of eight, shows the root where it helps, and mixes earlier groups into regular checkpoints so older words stay fresh.
+SSAT Genius teaches 2,335 words in 256 small groups, shows the root where it helps, and brings older words back in one quick review so they stay fresh.
 
 A week of root practice
 

@@ -7,7 +7,7 @@ Key facts:
 - Runs on a screen laid out like the Prometric computer-based SSAT: section timer, Back/Next, flag, review grid, locked sections, enforced breaks.
 - Reports: estimated scaled score and percentile by grade, wrong answers with explanations, time analysis.
 - Maths by pattern: the 600 maths questions sorted into 68 patterns, practised until every form is right.
-- Vocabulary in groups: 760 words in 95 groups of eight, with mixed checkpoints and an estimated mastery level; 396 synonym questions.
+- Vocabulary in groups: 2,335 words in 256 small groups by meaning, with one combined review and an estimated mastery level; 396 synonym questions.
 - Mistakes list: every missed question returns two days later until it is right.
 - Also: single-section practice, an extra verbal section for each test, printable synonym worksheets, a guide to the SSAT.
 - Method follows published research on problem types (Peltier and Vannest, 2017, doi:10.3102/0034654317720163), mixed practice (Rohrer et al., 2020, doi:10.1037/edu0000367) and self-testing (Roediger and Karpicke, 2006, doi:10.1111/j.1467-9280.2006.01693.x). Those studies tested the methods, not SSAT Genius.

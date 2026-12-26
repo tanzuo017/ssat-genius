@@ -1,16 +1,21 @@
 // Checks the vocabulary and synonym practice data. Run: node tests/verbal-check.js
 const fs = require('fs'), path = require('path'), vm = require('vm');
-const box = { Store: { state: {} }, Math, Date, THEME: { paceLimits: {} } }; box.window = box; vm.createContext(box);
+const box = { Store: { state: {}, save() {} }, Math, Date, THEME: { paceLimits: {} } }; box.window = box; vm.createContext(box);
 const run = f => vm.runInContext(fs.readFileSync(path.join(__dirname, '..', f), 'utf8'), box);
 run('data/bundle.js'); run('data/verbal-practice.js'); run('js/data.js'); box.Analysis = { testMarks: () => ({}) }; run('js/verbal.js');
 const V = box.Verbal; let fail = 0; const bad = m => { fail++; console.log('FAIL', m); };
 const sets = V._words(), q = {};
 Object.values(box.EXAM_DATA.tests).forEach(t => t.sections.forEach(s => (s.questions || []).forEach(x => { q[x.id] = x; })));
-if (sets.length !== 95 || sets.some(s => s.items.length !== 8)) bad('expected 95 sets of 8 words');
+const topics = box.EXAM_DATA.topics, first = sets.filter(s => s.unit <= V._units.length), later = sets.filter(s => s.unit > V._units.length);
+if (first.length !== 95 || first.some(s => s.items.length !== 8)) bad('expected 95 first groups of 8 words');
+if (later.length !== topics.reduce((a, t) => a + t.families.length, 0) || later.some(s => s.items.length < 7 || s.items.length > 11)) bad('later groups should hold 7 to 11 words');
+if (sets.reduce((a, s) => a + s.items.length, 0) !== box.EXAM_DATA.words.length) bad('a word is in no group');
+{ const ids = box.EXAM_DATA.words.map(w => w.word.toLowerCase()); if (new Set(ids).size !== ids.length) bad('repeated words: ' + ids.filter((w, i) => ids.indexOf(w) !== i)); }
+box.EXAM_DATA.words.forEach(w => { if (!w.word || !w.synonym || !w.meaning || !w.part_of_speech) bad(w.word + ' incomplete'); });
 const fams = new Set(box.EXAM_DATA.words.map(w => w.family));
 V._near.flat().forEach(f => { if (!fams.has(f)) bad('unknown family ' + f); });
-const inUnits = V._units.flat();
-if (new Set(inUnits).size !== 95 || inUnits.length !== 95 || inUnits.some(f => !fams.has(f))) bad('every group must be in exactly one unit');
+const inUnits = V._units.flat(), firstFams = new Set(first.map(s => s.family));
+if (new Set(inUnits).size !== 95 || inUnits.length !== 95 || inUnits.some(f => !firstFams.has(f))) bad('every group must be in exactly one unit');
 const near = (a, b) => V._near.some(g => g.includes(a) && g.includes(b));
 const checkMix = old => V._path().filter(s => s.kind === 'cps').forEach(c => { for (let i = 0; i < 8; i++) {
   const m = V._mix(c), n = c.groups.length, back = m.filter(o => o.x.g.unit < c.unit), cover = new Set(back.map(o => o.x.g)).size;
@@ -22,8 +27,19 @@ const checkMix = old => V._path().filter(s => s.kind === 'cps').forEach(c => { f
   m.filter(o => o.x.o).forEach(o => { if (!o.x.o.includes(o.x.g) || new Set(o.x.o).size !== o.x.o.length || o.x.o.length < 3 || o.x.o.some(g => g !== o.x.g && !o.x.g.mates.includes(g) && near(g.family, o.x.g.family))) bad(c.key + ' ' + o.x.id + ' sort choices'); });
 } });
 checkMix(false);
+if (V._review().items.length) bad('nothing met, so nothing to review');
 V._words().forEach(g => g.items.forEach(x => { box.Store.state.verbal.words[x.id] = { lvl: 1, seen: 1, at: 1, t1: Date.now() }; }));
-checkMix(true); delete box.Store.state.verbal;
+checkMix(true);
+{ // one review: every due word, once; then its checkpoints clear; then every finished word
+  const S = box.Store.state.verbal; let R = V._review();
+  if (R.due !== box.EXAM_DATA.words.length || new Set(R.items.map(x => x.id)).size !== R.due) bad('the review should hold every due word once');
+  S.cps.praise = { lvl: 1, at: 1 }; V._clear(); if (S.cps.praise.lvl !== 1) bad('checkpoint cleared too early');
+  first.slice(0, 3).forEach(g => g.items.forEach(x => V._score('words', x.id, true))); V._clear();
+  if (S.cps.praise.lvl !== 2) bad('a due checkpoint should clear with its words');
+  if (V._review().due !== R.due - 24) bad('reviewed words should leave the review');
+  Object.values(S.words).forEach(r => { r.at = Date.now(); r.lvl = 1; }); R = V._review(); if (R.due || R.items.length !== box.EXAM_DATA.words.length) bad('with nothing due, review everything finished');
+  V._words().forEach(g => g.items.forEach(x => { for (let i = 0; i < 4; i++) { const q = V._ask(x, g).x; if (new Set(q.c.map(c => c.toLowerCase())).size !== 5 || !q.c.includes(q.a)) { bad(x.id + ' review choices ' + q.c); break; } } }));
+} delete box.Store.state.verbal;
 sets.forEach(s => s.items.forEach(({ w }) => ['synonym', 'word'].forEach(f => {
   for (let i = 0; i < 20; i++) { const x = V._wrongs(w, f); if (x.length !== 3 || new Set([...x, w[f]]).size !== 4) { bad(w.word + ' has too few wrong answers'); break; } }
 })));

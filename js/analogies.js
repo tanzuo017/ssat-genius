@@ -1,4 +1,6 @@
-// Analogies by logic. Three short drills, in the order they pay off on the test:
+// Analogies by logic.
+//   0. Bridges: a one-page worksheet of the ten bridges, a ten-question check, then sets that cover about 300 pairs once each (data/bridges.js).
+// Then three short drills, in the order they pay off on the test:
 //   1. Logic: ten families of links, commonest on the official tests first. Name the link as a sentence, then find the pair that fits it.
 //   2. Good or bad: does a hard word feel positive or negative? Enough to rule out choices without knowing its exact meaning.
 //   3. Everyday words: young animals, tools, containers… the plain English words analogies expect.
@@ -11,6 +13,7 @@
   const pickOne = a => a[Math.floor(Math.random() * a.length)];
   const cap = s => s.charAt(0).toUpperCase() + s.slice(1);
   const GAP = 2 * 864e5, MIX = 15;
+  let TYPES = null, SETS = null, CLOSE = null;
   let FAM = null, LINKS = null, WORDS = null, SIGNS = null, MEAN = null, BARE = null, NEAR = null;
 
   function st() { const v = Store.state.verbal || (Store.state.verbal = { words: {}, syn: {} }); if (!v.ana) v.ana = {}; return v.ana; }
@@ -40,10 +43,84 @@
     WORDS = A.words.map(([name, list], i) => ({ id: 'e' + (i + 1), name, items: list.split('; ').map(x => { const [w, m, pair] = x.split('='); return { w, m, pair }; }) }));
   }
   function load(cb) {
-    if (LINKS) return cb();
+    if (LINKS && SETS) return cb();
+    if (!window.BRIDGES) return script('data/bridges.js?v=1', cb);
+    if (!SETS) buildBridges();
     if (window.ANALOGIES) { build(); return cb(); }
-    const s = document.createElement('script'); s.src = 'data/analogies.js?v=2';
-    s.onload = () => { build(); cb(); }; s.onerror = () => cb(new Error('load')); document.head.appendChild(s);
+    script('data/analogies.js?v=2', cb);
+  }
+  function script(src, cb) { const s = document.createElement('script'); s.src = src; s.onload = () => load(cb); s.onerror = () => cb(new Error('load')); document.head.appendChild(s); }
+
+  // ------------------------------------------------------------ the ten bridges
+  const PER = 17;
+  function buildBridges() {
+    const B = window.BRIDGES; CLOSE = {};
+    TYPES = B.types.map(([id, name, say, ex, ex2, trap]) => ({ id, name, say, ex, ex2, trap }));
+    Object.entries(B.close).forEach(([k, v]) => { CLOSE[k] = v.split(' '); });
+    const all = B.pairs.trim().split('\n').map(l => { const [a, b, type, say, match] = l.split('|'); return { id: 'b:' + a + ':' + b, a, b, type, say, m: match.split(':') }; });
+    // Dealt out bridge by bridge, so every set mixes them and none can be answered by habit.
+    const n = Math.ceil(all.length / PER), by = TYPES.flatMap(t => all.filter(x => x.type === t.id));
+    SETS = Array.from({ length: n }, (_, i) => ({ id: 'set' + (i + 1), name: 'Set ' + (i + 1), items: by.filter((_, k) => k % n === i) }));
+  }
+  const type = id => TYPES.find(t => t.id === id);
+  const apart = (a, b) => a !== b && !CLOSE[a].includes(b) && !CLOSE[b].includes(a);
+  // The bridge first, among three that clearly don't fit; then the pair that crosses the same bridge.
+  function ask(x) {
+    const names = shuffle([type(x.type), ...shuffle(TYPES.filter(t => apart(x.type, t.id))).slice(0, 3)]);
+    const used = new Set([x.a, x.b, ...x.m].map(w => w.toLowerCase())), wrong = [];
+    const put = (a, b, y, back) => { if ([a, b].some(w => used.has(w.toLowerCase()))) return; used.add(a.toLowerCase()); used.add(b.toLowerCase()); wrong.push({ a, b, y, back }); };
+    const all = shuffle(SETS.flatMap(s => s.items));
+    // Where order matters, one choice has the right bridge the wrong way round, as the test does.
+    if (['deg', 'part', 'kind'].includes(x.type)) { const [a, b] = x.m; wrong.push({ a: b, b: a, back: true }); }
+    for (const y of all) { if (wrong.length >= 4) break; if (apart(x.type, y.type) && !wrong.some(w => w.y && w.y.type === y.type)) put(y.m[0], y.m[1], y); }
+    for (const y of all) { if (wrong.length >= 4) break; if (apart(x.type, y.type)) put(y.m[0], y.m[1], y); }
+    return { names, choices: shuffle([{ a: x.m[0], b: x.m[1], ok: true }, ...wrong]) };
+  }
+  const pairOf = t => { const [a, b] = t.split(' : '); return { a, b }; };
+  function sheet(root) {
+    root = host(root); const V = window.Vocab, B = window.BRIDGES, el = V.shell('test', 'The 10 bridges'), body = el.querySelector('[data-body]');
+    body.innerHTML = `<div class="pt-card br-sheet"><div class="pt-card-name">The 10 bridges</div>
+      <ol class="br-steps">${B.steps.map(([h, t]) => `<li><b>${esc(h)}</b><span>${esc(t)}</span></li>`).join('')}</ol>
+      <ol class="br-list">${TYPES.map(t => `<li><b>${esc(t.name)}</b><p>${esc(t.say).replace(/\b(A|B)\b/g, (m, x, i, str) => i === 0 && x === 'A' && /^A person A/.test(str) ? x : `<i>${x}</i>`)}</p><span>${esc(t.ex)}</span><span>${esc(t.ex2)}</span><small><b>Watch for:</b> ${esc(t.trap)}</small></li>`).join('')}</ol>
+      <div class="vx-row"><button class="vx-btn know" data-start>Check me: 10 questions</button></div></div>`;
+    const key = e => { if (e.key === 'Escape') V.closeShell(el, key, () => draw(root)); };
+    el.querySelector('[data-close]').onclick = () => V.closeShell(el, key, () => draw(root));
+    body.querySelector('[data-start]').onclick = () => { document.removeEventListener('keydown', key); el.remove(); document.documentElement.classList.remove('vx-open'); check(root); };
+    document.addEventListener('keydown', key); body.scrollTop = 0;
+  }
+  const stem = (a, b) => `<div class="q-prompt small an-stem">${esc(cap(a))} <i>is to</i> ${esc(b)}</div>`;
+  const nameQ = (a, b, names) => `<div class="pt-q an-q">${stem(a, b)}<div class="q-pos an-say">Which bridge?</div>
+        <div class="q-opts pt-opts an-opts br-opts">${names.map((t, k) => `<button class="q-opt"><kbd>${k + 1}</kbd><span>${esc(t.name)}<small>${esc(t.say)}</small></span></button>`).join('')}</div></div>`;
+  function check(root) {
+    run('The 10 bridges', shuffle(TYPES.slice()).map(t => ({ t, done: ok => score('t:' + t.id, ok) })), root, (it, R) => {
+      const t = it.t, { a, b } = pairOf(it.miss ? t.ex : t.ex2), names = shuffle([t, ...shuffle(TYPES.filter(o => apart(t.id, o.id))).slice(0, 3)]);
+      R.html(nameQ(a, b, names));
+      choices(R, '.q-opt', (i, el, B) => {
+        B.forEach((x, k) => { x.disabled = true; if (names[k] === t) x.classList.add('good'); });
+        if (names[i] === t) return R.right(); el.classList.add('bad'); R.wrong(`<b>${esc(t.name)}</b><p>${esc(t.say)} ${esc(t.trap)}</p>`);
+      });
+    });
+  }
+  function bridgeSet(set, root) {
+    // what is not learned or due comes first; a finished set is practised whole
+    const left = set.items.filter(x => { const r = rec(x.id); return !r.lvl || due(r); }), list = left.length ? left : set.items;
+    run(set.name, shuffle(list.slice()).map(x => ({ x, done: ok => score(x.id, ok) })), root, (it, R) => {
+      const x = it.x, q = ask(x), t = type(x.type);
+      const second = () => {
+        R.html(`<div class="pt-q an-q">${stem(x.a, x.b)}<div class="q-pos an-say"><b>${esc(x.say)}</b></div>
+          <div class="q-opts pt-opts an-opts">${q.choices.map((c, k) => `<button class="q-opt"><kbd>${k + 1}</kbd><span>${esc(cap(c.a))} <i>is to</i> ${esc(c.b)}</span></button>`).join('')}</div></div>`);
+        choices(R, '.q-opt', (i, b, B) => {
+          const c = q.choices[i]; B.forEach((y, k) => { y.disabled = true; if (q.choices[k].ok) y.classList.add('good'); });
+          if (c.ok) return R.right();
+          b.classList.add('bad'); R.wrong(`<b>${esc(cap(x.m[0]))} : ${esc(x.m[1])}</b><p>${c.back ? 'Yours is the right pair the wrong way round.' : `Same bridge as “${esc(x.say)}” Yours is ${esc(type(c.y.type).name.toLowerCase())}.`}</p>`);
+        });
+      };
+      R.html(nameQ(x.a, x.b, q.names));
+      choices(R, '.q-opt', (i, b) => {
+        if (q.names[i] === t) { Vocab.Tone.tick(); return second(); }
+        b.classList.add('bad'); b.disabled = true; it.miss++; Vocab.Tone.wrong();
+      });
+    }, list => { const bad = list.filter(x => x.miss); return bad.length ? `<p class="vx-tough">Look again: ${bad.map(o => `${bold(o.x.a + ' : ' + o.x.b)} (${esc(type(o.x.type).name.toLowerCase())})`).join(', ')}</p>` : ''; });
   }
   const link = id => LINKS.find(l => l.id === id);
   const even = l => l.id === 'syn' || l.id === 'opp';   // the order of the pair doesn't matter
@@ -90,12 +167,12 @@
     return R.some(r => r.seen) ? { pct, one, n, cls: 'learn', label: `${one} of ${n}` } : { pct, one, n, cls: 'new', label: '' };
   }
   const famIds = f => f.links.map(l => 'l:' + l.id), wordIds = g => g.items.map(x => 'w:' + x.w), signIds = () => SIGNS.map(x => 's:' + x.w);
-  // What to do next: the commonest families, then good or bad, then everyday words; anything due first.
+  // What to do next: the ten bridges and their sets, then the commonest families, then good or bad, then everyday words; anything due first.
   function steps() {
-    return FAM.map(f => ({ key: f.id, name: f.name, s: status(famIds(f)) }))
+    return [{ key: 'bridges', name: 'The 10 bridges', s: status(TYPES.map(t => 't:' + t.id)) }].concat(SETS.map(x => ({ key: x.id, name: x.name, s: status(x.items.map(y => y.id)) })), FAM.map(f => ({ key: f.id, name: f.name, s: status(famIds(f)) })))
       .concat({ key: 'signs', name: 'Good or bad?', s: status(signIds()) }, WORDS.map(g => ({ key: g.id, name: g.name, s: status(wordIds(g)) })));
   }
-  const nextUp = () => { const L = steps(); return L.find(x => x.s.cls === 'due') || L.find(x => x.s.cls === 'learn' || x.s.cls === 'new') || L[0]; };
+  const nextUp = () => { const L = steps(); return L.find(x => x.s.cls === 'learn' || x.s.cls === 'new') || L.find(x => x.s.cls === 'due') || L[0]; };
 
   // ------------------------------------------------------------ the page
   const host = root => root.isConnected ? root : document.querySelector('[data-page]') || root;
@@ -115,16 +192,21 @@
         <div class="pt-meter"><div class="pt-meter-n"><b>${done}</b> of ${all.length} done${m ? ` · last mix <b>${m.ok}</b> of ${m.n}` : ''}</div><div class="vx-bar"><i style="width:${(done / all.length * 100).toFixed(1)}%"></i></div></div>
         <div class="pt-acts"><button class="pbtn go" data-go="${nx.key}">${nx.s.cls === 'new' ? 'Start' : 'Continue'}: ${esc(nx.name)}</button><button class="pbtn" data-go="mix">Mixed: ${MIX} questions</button></div>
       </div>
-      <section class="pt-group"><h2><span>1</span>The logic, commonest first</h2><div class="pt-grid">${FAM.map(f => tile(f.id, f.n ? `${f.n} of 60 official` : 'just facts', f.name, get(f.id))).join('')}</div></section>
-      <section class="pt-group"><h2><span>2</span>Good or bad?</h2><div class="pt-grid">${tile('signs', '+ or −', 'Does the word feel good or bad?', get('signs'))}</div></section>
-      <section class="pt-group"><h2><span>3</span>Everyday words</h2><div class="pt-grid">${WORDS.map(g => tile(g.id, g.items.length + ' words', g.name, get(g.id))).join('')}</div></section>
-      <p class="muted pt-note">“Official” counts the 60 analogies in the SSATB guide's two practice tests, sorted by us.</p>
+      <section class="pt-group"><h2><span>1</span>Learn the 10 bridges</h2><div class="pt-grid">${tile('bridges', 'Worksheet', 'The 10 bridges', get('bridges'))}</div></section>
+      <section class="pt-group"><h2><span>2</span>${SETS.reduce((n, x) => n + x.items.length, 0)} analogies, every bridge mixed</h2><div class="pt-grid">${SETS.map(x => tile(x.id, x.items.length + ' analogies', x.name, get(x.id))).join('')}</div></section>
+      <details class="pt-group vb-unit"${all.slice(0, SETS.length + 1).every(x => x.s.one === x.s.n) ? ' open' : ''}><summary><h2><span>3</span>More practice</h2><small>Logic, good or bad, everyday words</small></summary>
+      <section class="pt-group"><h2>The logic, commonest first</h2><div class="pt-grid">${FAM.map(f => tile(f.id, f.n ? `${f.n} of 60 official` : 'just facts', f.name, get(f.id))).join('')}</div></section>
+      <section class="pt-group"><h2>Good or bad?</h2><div class="pt-grid">${tile('signs', '+ or −', 'Does the word feel good or bad?', get('signs'))}</div></section>
+      <section class="pt-group"><h2>Everyday words</h2><div class="pt-grid">${WORDS.map(g => tile(g.id, g.items.length + ' words', g.name, get(g.id))).join('')}</div></section>
+      <p class="muted pt-note">“Official” counts the 60 analogies in the SSATB guide's two practice tests, sorted by us.</p></details>
     </div></div>`;
     root.querySelectorAll('[data-go]').forEach(b => b.onclick = () => go(b.dataset.go, root));
   }
   function go(key, root) {
     if (key === 'mix') return logic(null, root);
     if (key === 'signs') return signs(root);
+    if (key === 'bridges') return sheet(root);
+    const set = SETS.find(x => x.id === key); if (set) return bridgeSet(set, root);
     const f = FAM.find(x => x.id === key); if (f) return card(f, root);
     words(WORDS.find(g => g.id === key), root);
   }
@@ -263,5 +345,5 @@
     }, list => { const bad = list.filter(y => y.miss); return bad.length ? `<p class="vx-tough">Look again: ${bad.map(y => `${bold(y.x.w)} (${esc(y.x.m)})`).join(', ')}</p>` : ''; });
   }
 
-  window.Analogies = { page, _load: load, _make: make, _links: () => LINKS, _clash: clash, _sentence: sentence, _fam: () => FAM, _words: () => WORDS, _signs: () => SIGNS };
+  window.Analogies = { _types: () => TYPES, _sets: () => SETS, _ask: ask, _apart: apart, page, _load: load, _make: make, _links: () => LINKS, _clash: clash, _sentence: sentence, _fam: () => FAM, _words: () => WORDS, _signs: () => SIGNS };
 })();

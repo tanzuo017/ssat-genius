@@ -4,7 +4,7 @@
   'use strict';
   const MAX = { maths: 50, reading: 40, verbal: 60 };
   const AREAS = ['maths', 'reading', 'verbal'];
-  const MINS = { miss: 1.5, rev: .4, word: 8, root: 8, pat: 15, report: 15, check: 10 };
+  const MINS = { miss: 1.5, rev: .4, word: 3, root: 8, pat: 15, report: 15, check: 10 };
   const PAT_QS = 10;   // questions in a 15-minute maths pattern block
 
   // What to rotate through when there is time left over, by weakest area.

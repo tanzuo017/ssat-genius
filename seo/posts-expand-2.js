@@ -52,7 +52,7 @@ module.exports = {
 <p>The whole routine should take under 30 seconds. Synonyms are the fastest points on the test; don't let one hard word cost you three easy ones.</p>
 
 <h2>Learning words that stay learned</h2>
-<p>Learn words in groups with a shared meaning, such as words for praise, words for stubbornness or words for calm, rather than in alphabetical lists. A group gives each word a home, and it mirrors the test, where wrong choices often come from neighbouring meanings. Test yourself instead of rereading, come back to each group after a day, then a few days, then a week, and mix older groups in with new ones. SSAT Genius's vocabulary works this way, with 760 words in 95 groups and checkpoints that mix earlier groups back in.</p>
+<p>Learn words in groups with a shared meaning, such as words for praise, words for stubbornness or words for calm, rather than in alphabetical lists. A group gives each word a home, and it mirrors the test, where wrong choices often come from neighbouring meanings. Test yourself instead of rereading, come back to each group after a day, then a few days, then a week, and mix older groups in with new ones. SSAT Genius's vocabulary works this way, with 2,335 words in 256 small groups and checkpoints that mix earlier groups back in.</p>
 `,
   faq: [
     ['How many synonym questions are on the SSAT?', 'The Upper Level verbal section has 30 synonym questions and 30 analogies, in 30 minutes.'],

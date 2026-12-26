@@ -819,3 +819,16 @@ html.vx-open{overflow:hidden}
 .an-say{font-size:18px;color:var(--muted);margin-top:12px}.an-say b{color:var(--ink);font-weight:600}
 .an-links{list-style:none;margin:18px 0 24px;padding:0}.an-links li{padding:12px 0;border-top:1px solid var(--line2);font-size:17px}.an-links li>span{display:block;font-size:14px;color:var(--muted)}
 .an-signs{display:flex;gap:18px;margin:36px 0 18px}.an-signs .q-opt{width:150px;height:110px;justify-content:center;font-size:52px;padding:0;text-align:center}
+
+/* Vocabulary topics fold away, so only the one in hand is open */
+.vb-unit{margin-top:14px;border-top:1px solid var(--line2);padding-top:14px}.vb-unit summary{display:flex;align-items:center;justify-content:space-between;gap:14px;cursor:pointer;list-style:none}
+.vb-unit summary::-webkit-details-marker{display:none}.vb-unit summary h2{margin:0}.vb-unit summary h2 span{flex:none}.vb-unit summary small{font-size:14px;color:var(--muted);white-space:nowrap}
+.vb-unit[open]>summary{margin-bottom:14px}
+/* The 10 bridges */
+.br-steps,.br-list{list-style:none;margin:18px 0 0;padding:0;counter-reset:n}
+.br-steps li{display:grid;grid-template-columns:220px 1fr;gap:4px 18px;padding:8px 0;font-size:16px}.br-steps span{color:var(--muted)}
+.br-list{margin-top:26px}.br-list li{counter-increment:n;display:grid;grid-template-columns:34px 1.1fr 1.6fr;gap:4px 14px;padding:16px 0;border-top:1px solid var(--line2);font-size:17px}
+.br-list li::before{content:counter(n);grid-row:1/4;width:28px;height:28px;border-radius:8px;background:var(--ink);color:#fff;font-size:14px;display:grid;place-items:center}
+.br-list li>b{font-weight:600}.br-list p{margin:0}.br-list i{font-style:normal;font-weight:700}.br-list span{font-size:15px;color:var(--muted)}.br-list small{grid-column:2/4;font-size:14.5px;color:var(--muted)}
+.br-opts small{display:block;font-size:14px;color:var(--muted);font-weight:400}
+@media (max-width:700px){.br-steps li{grid-template-columns:1fr}.br-list li{grid-template-columns:34px 1fr}.br-list li>*{grid-column:2}.br-list li::before{grid-row:1}.vb-unit summary small{white-space:normal;text-align:right}}

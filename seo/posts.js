@@ -399,7 +399,7 @@ const POSTS = [
 <p>Add every word you miss in practice, including words from the wrong choices.</p>
 
 <h2>Practise with SSAT Genius</h2>
-<p>SSAT Genius has 480 synonym and analogy questions across its eight tests, and 760 vocabulary words in eleven lists. Focus mode shows one large flashcard at a time. Test mode asks multiple choice first, then has you type the word, and brings missed words back until you know them.</p>`,
+<p>SSAT Genius has 480 synonym and analogy questions across its eight tests, and 2,335 vocabulary words in small groups by meaning. Focus mode shows one large flashcard at a time. Test mode asks multiple choice first, then has you type the word, and brings missed words back until you know them.</p>`,
   faq: [
     ['How many synonym questions are on the SSAT?', 'The first half of the 60-question Verbal section, so about 30, on the Middle and Upper Levels.'],
     ['How do you study vocabulary for the SSAT?', '10–15 minutes a day with flashcards, your own sentences and saying words aloud. Add every word you miss in practice, including words from the wrong answer choices.'],

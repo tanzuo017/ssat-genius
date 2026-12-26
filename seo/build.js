@@ -71,7 +71,7 @@ const head = ({ title, desc, slug, up, graph, type, extra }) => `<!doctype html>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Host+Grotesk:wght@300;400;500;600&display=swap">
-<link rel="stylesheet" href="${up}site.css?v=79">
+<link rel="stylesheet" href="${up}site.css?v=80">
 ${ld({ '@context': 'https://schema.org', '@graph': graph })}
 </head>`;
 const tail = up => `<script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
@@ -319,7 +319,7 @@ const CTA = {
   scores: ['Find out where you stand.', 'Take a full practice test and get an estimated scaled score and percentile for your grade.', '#home', 'Get my estimated score'],
   registering: ['Testing on a computer?', 'Rehearse on a screen laid out like the Prometric computer-based test, with the timer, flags and review grid.', 'prometric-ssat-practice/', 'See the test screen'],
   study: ['Start with a diagnostic.', 'One full timed test shows which section to work on first. Free, no sign-up.', '#home', 'Take a diagnostic test'],
-  verbal: ['Build vocabulary the fast way.', '760 SSAT words in 95 groups of eight, with roots and mixed checkpoints that bring older words back.', '#words', 'Learn words free'],
+  verbal: ['Build vocabulary the fast way.', '2,335 SSAT words in 256 small groups, with roots and one quick review that brings older words back.', '#words', 'Learn words free'],
   reading: ['Practise reading under time.', 'Full reading sections with explanations for every answer, on the computer-based test screen.', '#home', 'Start a free test'],
   maths: ['Practise maths by pattern.', 'Upper Level maths sorted into 68 patterns, each practised until it is quick and right.', '#patterns', 'Practise maths patterns'],
   essay: ['Practise the full test, essay included.', 'Every SSAT Genius test opens with a 25-minute writing sample, just like the real one.', '#home', 'Start a free test'],
@@ -407,7 +407,7 @@ Key facts:
 - Runs on a screen laid out like the Prometric computer-based SSAT: section timer, Back/Next, flag, review grid, locked sections, enforced breaks.
 - Reports: estimated scaled score and percentile by grade, wrong answers with explanations, time analysis.
 - Maths by pattern: the 600 maths questions sorted into 68 patterns, practised until every form is right.
-- Vocabulary in groups: 760 words in 95 groups of eight, with mixed checkpoints and an estimated mastery level; 396 synonym questions.
+- Vocabulary in groups: 2,335 words in 256 small groups by meaning, with one combined review and an estimated mastery level; 396 synonym questions.
 - Mistakes list: every missed question returns two days later until it is right.
 - Also: single-section practice, an extra verbal section for each test, printable synonym worksheets, a guide to the SSAT.
 - Method follows published research on problem types (Peltier and Vannest, 2017, doi:10.3102/0034654317720163), mixed practice (Rohrer et al., 2020, doi:10.1037/edu0000367) and self-testing (Roediger and Karpicke, 2006, doi:10.1111/j.1467-9280.2006.01693.x). Those studies tested the methods, not SSAT Genius.

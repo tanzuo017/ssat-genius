@@ -1,0 +1,1092 @@
+[
+ {
+  "title": "Mocking, scolding and insults",
+  "families": [
+   "mock and jeer",
+   "scold and tell off",
+   "attack someone's name",
+   "rude and abrupt"
+  ],
+  "near": {
+   "mock and jeer": [
+    "criticize",
+    "hate"
+   ],
+   "scold and tell off": [
+    "criticize",
+    "blame"
+   ],
+   "attack someone's name": [
+    "criticize",
+    "blame",
+    "deceive"
+   ],
+   "rude and abrupt": [
+    "criticize",
+    "anger",
+    "proud"
+   ]
+  }
+ },
+ {
+  "title": "Praise, respect and courtesy",
+  "families": [
+   "honor and approve",
+   "sweet talk",
+   "polite and gracious",
+   "top of the class"
+  ],
+  "near": {
+   "honor and approve": [
+    "praise",
+    "support and back",
+    "agree"
+   ],
+   "sweet talk": [
+    "praise",
+    "charm and harmony",
+    "humble",
+    "deceive"
+   ],
+   "polite and gracious": [
+    "proper and respected",
+    "kind",
+    "social rank"
+   ],
+   "top of the class": [
+    "large",
+    "skilled or not",
+    "praise",
+    "proper and respected"
+   ]
+  }
+ },
+ {
+  "title": "Kindness and mercy",
+  "families": [
+   "caring",
+   "mercy and forgiveness",
+   "make amends",
+   "friendly and outgoing",
+   "peacemaking"
+  ],
+  "near": {
+   "caring": [
+    "kind",
+    "soothe and mild"
+   ],
+   "mercy and forgiveness": [
+    "kind",
+    "escape and excuse"
+   ],
+   "make amends": [
+    "help",
+    "escape and excuse",
+    "sad"
+   ],
+   "friendly and outgoing": [
+    "kind",
+    "talkative",
+    "happy"
+   ],
+   "peacemaking": [
+    "soothe and mild",
+    "kind",
+    "help",
+    "agree"
+   ]
+  }
+ },
+ {
+  "title": "Hatred, anger and ill will",
+  "families": [
+   "spite and ill will",
+   "strong dislike",
+   "angry feelings",
+   "bad-tempered"
+  ],
+  "near": {
+   "spite and ill will": [
+    "hate",
+    "cruel",
+    "anger"
+   ],
+   "strong dislike": [
+    "hate"
+   ],
+   "angry feelings": [
+    "anger",
+    "irritate"
+   ],
+   "bad-tempered": [
+    "anger",
+    "irritate"
+   ]
+  }
+ },
+ {
+  "title": "Quarrels, fights and enemies",
+  "families": [
+   "picking fights",
+   "attack",
+   "beat and defeat",
+   "rebels and traitors"
+  ],
+  "near": {
+   "picking fights": [
+    "conflict",
+    "anger",
+    "disagree"
+   ],
+   "attack": [
+    "conflict",
+    "harm"
+   ],
+   "beat and defeat": [
+    "conflict",
+    "harm",
+    "end"
+   ],
+   "rebels and traitors": [
+    "conflict",
+    "wrongdoing",
+    "people"
+   ]
+  }
+ },
+ {
+  "title": "Lies, tricks and secrets",
+  "families": [
+   "tricks and cheating",
+   "lies",
+   "fakes",
+   "two-faced and disloyal",
+   "secret and sly"
+  ],
+  "near": {
+   "tricks and cheating": [
+    "deceive",
+    "wrongdoing"
+   ],
+   "lies": [
+    "deceive",
+    "wrongdoing"
+   ],
+   "fakes": [
+    "deceive",
+    "people"
+   ],
+   "two-faced and disloyal": [
+    "deceive",
+    "wrongdoing",
+    "cruel"
+   ],
+   "secret and sly": [
+    "secret",
+    "hide",
+    "quiet"
+   ]
+  }
+ },
+ {
+  "title": "Crime and punishment",
+  "families": [
+   "crimes",
+   "wrongdoers",
+   "judge and punish",
+   "courts and rights"
+  ],
+  "near": {
+   "crimes": [
+    "wrongdoing",
+    "law"
+   ],
+   "wrongdoers": [
+    "people",
+    "wrongdoing"
+   ],
+   "judge and punish": [
+    "law",
+    "blame",
+    "think"
+   ],
+   "courts and rights": [
+    "law",
+    "proper and respected"
+   ]
+  }
+ },
+ {
+  "title": "Rules, orders and force",
+  "families": [
+   "orders and laws",
+   "force someone",
+   "limits and restraints",
+   "get in the way"
+  ],
+  "near": {
+   "orders and laws": [
+    "law",
+    "force and burden",
+    "speech"
+   ],
+   "force someone": [
+    "force and burden",
+    "cruel",
+    "harm"
+   ],
+   "limits and restraints": [
+    "hold back",
+    "hinder",
+    "force and burden"
+   ],
+   "get in the way": [
+    "hinder",
+    "hold back",
+    "end"
+   ]
+  }
+ },
+ {
+  "title": "Rulers, rank and power",
+  "families": [
+   "rulers",
+   "rank and birth",
+   "government and jobs",
+   "groups with a cause"
+  ],
+  "near": {
+   "rulers": [
+    "people",
+    "social rank"
+   ],
+   "rank and birth": [
+    "social rank",
+    "people",
+    "proud"
+   ],
+   "government and jobs": [
+    "social rank",
+    "places",
+    "people",
+    "law"
+   ],
+   "groups with a cause": [
+    "people",
+    "agree",
+    "support and back"
+   ]
+  }
+ },
+ {
+  "title": "Fear, courage and will",
+  "families": [
+   "afraid",
+   "signs of trouble",
+   "brave and tough",
+   "won't change",
+   "worried and restless"
+  ],
+  "near": {
+   "afraid": [
+    "fearful"
+   ],
+   "signs of trouble": [
+    "fearful",
+    "harmful",
+    "think"
+   ],
+   "brave and tough": [
+    "brave",
+    "stubborn",
+    "fixed and lasting"
+   ],
+   "won't change": [
+    "stubborn",
+    "fixed and lasting",
+    "lasting"
+   ],
+   "worried and restless": [
+    "fearful",
+    "sad",
+    "irritate",
+    "unsure"
+   ]
+  }
+ },
+ {
+  "title": "Sadness and suffering",
+  "families": [
+   "deep sadness",
+   "crying and groaning",
+   "pain and hard times",
+   "shame"
+  ],
+  "near": {
+   "deep sadness": [
+    "sad"
+   ],
+   "crying and groaning": [
+    "sad",
+    "noise",
+    "quiet"
+   ],
+   "pain and hard times": [
+    "sad",
+    "harmful",
+    "damaging",
+    "force and burden"
+   ],
+   "shame": [
+    "humble",
+    "sad",
+    "criticize"
+   ]
+  }
+ },
+ {
+  "title": "Joy, laughter and love",
+  "families": [
+   "great joy",
+   "funny",
+   "jokes and jokers",
+   "love and longing",
+   "full of enthusiasm"
+  ],
+  "near": {
+   "great joy": [
+    "happy",
+    "feelings"
+   ],
+   "funny": [
+    "happy",
+    "foolish"
+   ],
+   "jokes and jokers": [
+    "happy",
+    "speech",
+    "foolish",
+    "people"
+   ],
+   "love and longing": [
+    "feelings",
+    "kind",
+    "happy",
+    "charm and harmony"
+   ],
+   "full of enthusiasm": [
+    "lively",
+    "hardworking",
+    "happy",
+    "feelings"
+   ]
+  }
+ },
+ {
+  "title": "Energy and tiredness",
+  "families": [
+   "energetic",
+   "tired and slow",
+   "sleep",
+   "hard work"
+  ],
+  "near": {
+   "energetic": [
+    "lively",
+    "strong"
+   ],
+   "tired and slow": [
+    "lazy",
+    "sluggish and fading",
+    "weak"
+   ],
+   "sleep": [
+    "sluggish and fading",
+    "calm",
+    "lazy"
+   ],
+   "hard work": [
+    "hardworking",
+    "force and burden"
+   ]
+  }
+ },
+ {
+  "title": "Clever, foolish and skilled",
+  "families": [
+   "sharp minds",
+   "talent and skill",
+   "clumsy and useless",
+   "silly talk and wrong ideas",
+   "not thinking"
+  ],
+  "near": {
+   "sharp minds": [
+    "clever",
+    "experts",
+    "think"
+   ],
+   "talent and skill": [
+    "skilled or not",
+    "clever",
+    "experts"
+   ],
+   "clumsy and useless": [
+    "skilled or not",
+    "foolish",
+    "weak"
+   ],
+   "silly talk and wrong ideas": [
+    "foolish",
+    "ideas",
+    "speech"
+   ],
+   "not thinking": [
+    "foolish",
+    "careless"
+   ]
+  }
+ },
+ {
+  "title": "Thinking and knowing",
+  "families": [
+   "think hard",
+   "work it out",
+   "guess and suppose",
+   "look into",
+   "beliefs and truths",
+   "doubt and puzzles"
+  ],
+  "near": {
+   "think hard": [
+    "think"
+   ],
+   "work it out": [
+    "think",
+    "clear"
+   ],
+   "guess and suppose": [
+    "think",
+    "ideas"
+   ],
+   "look into": [
+    "think",
+    "careful",
+    "speech"
+   ],
+   "beliefs and truths": [
+    "ideas",
+    "speech",
+    "honest"
+   ],
+   "doubt and puzzles": [
+    "unsure",
+    "confusing"
+   ]
+  }
+ },
+ {
+  "title": "Clear, confusing and spoken",
+  "families": [
+   "hard to understand",
+   "rambling",
+   "plain to see",
+   "hard to notice",
+   "speak",
+   "ask and urge"
+  ],
+  "near": {
+   "hard to understand": [
+    "confusing"
+   ],
+   "rambling": [
+    "confusing",
+    "talkative",
+    "differ and stray"
+   ],
+   "plain to see": [
+    "clear",
+    "open and convincing"
+   ],
+   "hard to notice": [
+    "confusing",
+    "hide",
+    "secret",
+    "small"
+   ],
+   "speak": [
+    "speech",
+    "talkative"
+   ],
+   "ask and urge": [
+    "speech",
+    "support and back",
+    "begin"
+   ]
+  }
+ },
+ {
+  "title": "Pride, modesty and character",
+  "families": [
+   "full of yourself",
+   "looking down on others",
+   "modest and gentle",
+   "serious and unmoved",
+   "good people and good faith",
+   "unfair views",
+   "someone's nature",
+   "easily led or changed"
+  ],
+  "near": {
+   "full of yourself": [
+    "self-important",
+    "proud",
+    "greedy"
+   ],
+   "looking down on others": [
+    "proud",
+    "self-important",
+    "social rank"
+   ],
+   "modest and gentle": [
+    "humble",
+    "quiet",
+    "calm"
+   ],
+   "serious and unmoved": [
+    "calm",
+    "quiet",
+    "sluggish and fading"
+   ],
+   "good people and good faith": [
+    "honest",
+    "brave",
+    "kind",
+    "support and back",
+    "proper and respected"
+   ],
+   "unfair views": [
+    "wrongdoing",
+    "hate",
+    "ideas",
+    "social rank"
+   ],
+   "someone's nature": [
+    "qualities",
+    "differ and stray",
+    "rare"
+   ],
+   "easily led or changed": [
+    "flexible",
+    "change",
+    "wild and unpredictable",
+    "weak"
+   ]
+  }
+ },
+ {
+  "title": "Money and getting things",
+  "families": [
+   "wanting too much",
+   "saving, spending and paying",
+   "rich and poor",
+   "give and share out",
+   "take and gather",
+   "give up and go without"
+  ],
+  "near": {
+   "wanting too much": [
+    "greedy"
+   ],
+   "saving, spending and paying": [
+    "thrifty",
+    "wealthy",
+    "poor"
+   ],
+   "rich and poor": [
+    "wealthy",
+    "poor",
+    "social rank"
+   ],
+   "give and share out": [
+    "kind",
+    "abundant",
+    "help"
+   ],
+   "take and gather": [
+    "greedy",
+    "increase",
+    "order"
+   ],
+   "give up and go without": [
+    "end",
+    "hold back"
+   ]
+  }
+ },
+ {
+  "title": "More, less and enough",
+  "families": [
+   "plenty",
+   "too much",
+   "not enough",
+   "tiny or unimportant",
+   "very important",
+   "size and shape",
+   "shorten and shrink",
+   "grow and spread"
+  ],
+  "near": {
+   "plenty": [
+    "abundant",
+    "large",
+    "amounts"
+   ],
+   "too much": [
+    "abundant",
+    "large",
+    "unneeded and pointless"
+   ],
+   "not enough": [
+    "empty and lacking",
+    "small",
+    "poor"
+   ],
+   "tiny or unimportant": [
+    "small",
+    "unneeded and pointless"
+   ],
+   "very important": [
+    "strong",
+    "large",
+    "fixed and lasting"
+   ],
+   "size and shape": [
+    "large",
+    "small",
+    "amounts"
+   ],
+   "shorten and shrink": [
+    "reduce"
+   ],
+   "grow and spread": [
+    "increase",
+    "spread and merge",
+    "lively"
+   ]
+  }
+ },
+ {
+  "title": "Change, begin and end",
+  "families": [
+   "make better",
+   "make worse or weaker",
+   "damage and destroy",
+   "cancel and undo",
+   "get rid of",
+   "beginnings",
+   "before and after",
+   "make and plan",
+   "join and mix",
+   "split and separate"
+  ],
+  "near": {
+   "make better": [
+    "better or worse",
+    "help",
+    "beauty"
+   ],
+   "make worse or weaker": [
+    "better or worse",
+    "harm",
+    "weak"
+   ],
+   "damage and destroy": [
+    "harm",
+    "damaging",
+    "building and breaking",
+    "end"
+   ],
+   "cancel and undo": [
+    "end",
+    "disagree"
+   ],
+   "get rid of": [
+    "end",
+    "hide"
+   ],
+   "beginnings": [
+    "begin"
+   ],
+   "before and after": [
+    "begin",
+    "end",
+    "speech",
+    "writing"
+   ],
+   "make and plan": [
+    "building and breaking",
+    "begin",
+    "think"
+   ],
+   "join and mix": [
+    "spread and merge",
+    "building and breaking"
+   ],
+   "split and separate": [
+    "building and breaking",
+    "differ and stray",
+    "spread and merge"
+   ]
+  }
+ },
+ {
+  "title": "Same, different, strange and time",
+  "families": [
+   "strange",
+   "normal and usual",
+   "alike and connected",
+   "opposites and stand-ins",
+   "old and out of date",
+   "time and how often",
+   "speed and delay"
+  ],
+  "near": {
+   "strange": [
+    "rare",
+    "wild and unpredictable",
+    "differ and stray"
+   ],
+   "normal and usual": [
+    "common",
+    "boring"
+   ],
+   "alike and connected": [
+    "spread and merge",
+    "charm and harmony"
+   ],
+   "opposites and stand-ins": [
+    "change",
+    "differ and stray",
+    "disagree"
+   ],
+   "old and out of date": [
+    "lasting",
+    "boring",
+    "rare"
+   ],
+   "time and how often": [
+    "lasting",
+    "temporary"
+   ],
+   "speed and delay": [
+    "temporary",
+    "movement",
+    "lazy"
+   ]
+  }
+ },
+ {
+  "title": "Looks, light and beauty",
+  "families": [
+   "shine and light",
+   "lovely to look at",
+   "wonder and star quality",
+   "showy",
+   "messy, dirty and smelly",
+   "pale, thin and weak",
+   "strong and protected",
+   "failure and going wrong"
+  ],
+  "near": {
+   "shine and light": [
+    "beauty"
+   ],
+   "lovely to look at": [
+    "beauty",
+    "charm and harmony"
+   ],
+   "wonder and star quality": [
+    "beauty",
+    "praise",
+    "charm and harmony"
+   ],
+   "showy": [
+    "self-important",
+    "beauty",
+    "wealthy"
+   ],
+   "messy, dirty and smelly": [
+    "careless",
+    "harmful",
+    "poor"
+   ],
+   "pale, thin and weak": [
+    "weak",
+    "sad"
+   ],
+   "strong and protected": [
+    "strong"
+   ],
+   "failure and going wrong": [
+    "harm",
+    "end",
+    "careless",
+    "unneeded and pointless"
+   ]
+  }
+ },
+ {
+  "title": "Sounds, touch, taste and movement",
+  "families": [
+   "loud noise",
+   "animal and other sounds",
+   "heat and wet",
+   "liquids",
+   "taste and smell",
+   "rough and sharp",
+   "walk and wander",
+   "shake and throw",
+   "wanderers and journeys",
+   "surround and enter"
+  ],
+  "near": {
+   "loud noise": [
+    "order",
+    "noise"
+   ],
+   "animal and other sounds": [
+    "noise",
+    "quiet",
+    "talkative"
+   ],
+   "heat and wet": [
+    "damp",
+    "change"
+   ],
+   "liquids": [
+    "damp",
+    "spread and merge"
+   ],
+   "taste and smell": [
+    "food",
+    "damp"
+   ],
+   "rough and sharp": [
+    "harmful",
+    "strong",
+    "cruel"
+   ],
+   "walk and wander": [
+    "movement"
+   ],
+   "shake and throw": [
+    "movement"
+   ],
+   "wanderers and journeys": [
+    "movement",
+    "people"
+   ],
+   "surround and enter": [
+    "hide",
+    "movement",
+    "harm"
+   ]
+  }
+ },
+ {
+  "title": "Everyday actions and qualities",
+  "families": [
+   "show, record and suggest",
+   "look after and heal",
+   "sickness",
+   "helpful, whole and practical",
+   "feelings and expressions",
+   "green, country and town",
+   "top, edge and opening"
+  ],
+  "near": {
+   "show, record and suggest": [
+    "reveal",
+    "writing"
+   ],
+   "look after and heal": [
+    "help",
+    "kind",
+    "medicine"
+   ],
+   "sickness": [
+    "weak",
+    "medicine"
+   ],
+   "helpful, whole and practical": [
+    "help",
+    "clear",
+    "agree"
+   ],
+   "feelings and expressions": [
+    "feelings",
+    "sad",
+    "confusing"
+   ],
+   "green, country and town": [
+    "places",
+    "nature"
+   ],
+   "top, edge and opening": [
+    "places"
+   ]
+  }
+ },
+ {
+  "title": "People you meet in questions",
+  "families": [
+   "leaders and experts",
+   "religion and fortune-telling",
+   "people and what they do",
+   "more people",
+   "groups"
+  ],
+  "near": {
+   "leaders and experts": [
+    "people",
+    "experts",
+    "social rank"
+   ],
+   "religion and fortune-telling": [
+    "people",
+    "religion"
+   ],
+   "people and what they do": [
+    "people",
+    "jobs"
+   ],
+   "more people": [
+    "people",
+    "jobs"
+   ],
+   "groups": [
+    "people",
+    "amounts"
+   ]
+  }
+ },
+ {
+  "title": "Words, books and study",
+  "families": [
+   "poems and stories",
+   "books and records",
+   "paper, pens and signs",
+   "subjects and prayers"
+  ],
+  "near": {
+   "poems and stories": [
+    "writing"
+   ],
+   "books and records": [
+    "writing"
+   ],
+   "paper, pens and signs": [
+    "writing",
+    "tools"
+   ],
+   "subjects and prayers": [
+    "religion",
+    "science",
+    "speech"
+   ]
+  }
+ },
+ {
+  "title": "Buildings, land and sea",
+  "families": [
+   "strong buildings",
+   "homes and parts of buildings",
+   "safe places and settlements",
+   "building materials and tools",
+   "instruments and machines",
+   "wet land and water",
+   "land, sky and weather"
+  ],
+  "near": {
+   "strong buildings": [
+    "places",
+    "buildings"
+   ],
+   "homes and parts of buildings": [
+    "places",
+    "buildings"
+   ],
+   "safe places and settlements": [
+    "places",
+    "buildings",
+    "hide"
+   ],
+   "building materials and tools": [
+    "tools",
+    "buildings"
+   ],
+   "instruments and machines": [
+    "tools",
+    "science"
+   ],
+   "wet land and water": [
+    "nature",
+    "places"
+   ],
+   "land, sky and weather": [
+    "nature",
+    "places"
+   ]
+  }
+ },
+ {
+  "title": "Things, cloth, plants and animals",
+  "families": [
+   "rocks and metals",
+   "plants and farming",
+   "animals",
+   "cloth and clothes",
+   "household things",
+   "color, art and shapes",
+   "goods, food and leftovers",
+   "leftovers of history"
+  ],
+  "near": {
+   "rocks and metals": [
+    "nature",
+    "materials"
+   ],
+   "plants and farming": [
+    "nature",
+    "animals"
+   ],
+   "animals": [
+    "animals"
+   ],
+   "cloth and clothes": [
+    "cloth",
+    "materials"
+   ],
+   "household things": [
+    "tools",
+    "things"
+   ],
+   "color, art and shapes": [
+    "beauty",
+    "writing",
+    "shapes"
+   ],
+   "goods, food and leftovers": [
+    "things",
+    "food",
+    "amounts"
+   ],
+   "leftovers of history": [
+    "people",
+    "rare",
+    "things"
+   ]
+  }
+ }
+]

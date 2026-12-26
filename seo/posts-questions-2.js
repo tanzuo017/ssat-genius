@@ -116,7 +116,7 @@ module.exports = [
 <li><strong>Space it out.</strong> Review a word a day later, then a few days later, then a week later. A word you can still recall after a gap is one you will know on test day.</li>
 <li><strong>Mix old and new.</strong> Every few sessions, test words from earlier weeks mixed with new ones. That is closer to the real test, where any word can appear.</li>
 </ol>
-<p>SSAT Genius teaches 760 words in 95 groups of eight, shows the root where it helps, and mixes earlier groups into regular checkpoints so older words stay fresh.</p>
+<p>SSAT Genius teaches 2,335 words in 256 small groups, shows the root where it helps, and brings older words back in one quick review so they stay fresh.</p>
 
 <h2>A week of root practice</h2>
 <table class="day"><thead><tr><th>Day</th><th>Roots</th><th>Task</th></tr></thead><tbody>
