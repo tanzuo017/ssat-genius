@@ -97,7 +97,7 @@
     };
     if (synSets) return cb();
     if (window.VERBAL_PRACTICE) return ready();
-    const s = document.createElement('script'); s.src = 'data/verbal-practice.js?v=2';
+    const s = document.createElement('script'); s.src = 'data/verbal-practice.js?v=3';
     s.onload = ready; s.onerror = () => cb(new Error('load'));
     document.head.appendChild(s);
   }
@@ -368,7 +368,7 @@
     let c = q ? q.c.slice() : shuffle([x.w.synonym, ...more]);
     // Some book questions have four choices (the ISEE's format). The SSAT has five, so add one wrong one in a random place.
     if (q && c.length < 5) { const has = new Set(c.map(v => v.toLowerCase())); more.filter(v => !has.has(v.toLowerCase())).slice(0, 5 - c.length).forEach(v => c.splice(Math.floor(Math.random() * (c.length + 1)), 0, v)); }
-    return { x: { id: x.id, w: x.w, g, c, a: q ? q.c[LET.indexOf(q.a)] : x.w.synonym, m: x.w.meaning, book: !!(q && q.id[0] === 'P') }, steps: ['ssat'] };
+    return { x: { id: x.id, w: x.w, g, c, a: q ? q.c[LET.indexOf(q.a)] : x.w.synonym, m: x.w.meaning, book: !!(q && q.id[0] === 'P'), fix: !!(q && q.fix) }, steps: ['ssat'] };
   }
   function mix(s) {
     const sort = [], ask = [], old = earlier(s), pool = [...s.groups, ...old];
@@ -510,7 +510,7 @@
       }
       // The word's root, so the meaning can be worked out next time. And credit for a question taken from a book.
       if (wd && wd.root && cur.steps[cur.i - (r === 'wrong' ? 0 : 1)] !== 'sort') line += `<span class="vx-root">Root: ${esc(wd.root)}</span>`;
-      if (CP && cur.x.book) line += `<span class="vx-src">Question from Peterson's Master the SSAT &amp; ISEE</span>`;
+      if (CP && cur.x.book) line += `<span class="vx-src">Question from Peterson's Master the SSAT &amp; ISEE${cur.x.fix ? ', with its answer corrected' : ''}</span>`;
       sheet.className = 'vx-sheet ' + (r === 'wrong' ? 'bad' : 'good');
       sheet.innerHTML = `<div class="vx-sheet-in"><div><b>${head}</b><p>${line}</p></div><button class="vx-btn ${r === 'wrong' ? 'miss' : 'know'}" data-cont>Continue</button></div>`;
       sheet.hidden = false; sheet.querySelector('[data-cont]').onclick = render; prog();
