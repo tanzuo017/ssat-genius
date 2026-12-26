@@ -27,6 +27,8 @@
     // Hidden study signals (see verbal.js and patterns.js): latest time stamps win, counts take the larger.
     ['slow', 'quick', 'tired', 'mxat'].forEach(k => { const v = Math.max(x[k] || 0, y[k] || 0); if (v) out[k] = v; });
     ['mxn', 'mxr'].forEach(k => { const v = Math.max(x[k] || 0, y[k] || 0); if (v) out[k] = v; });
+    // Vocabulary: the run belongs to whichever side asked the word last.
+    const l = (x.ra || 0) >= (y.ra || 0) ? x : y; if (l.ra) { out.ra = l.ra; out.run = l.run; }
     return out;
   }
   // The learner's recent answer times and how well older items held up in mixed practice: keep the longer record.

@@ -1,7 +1,7 @@
 // Vocabulary and synonyms, practised like the maths patterns: one small set at a time until it's mastered.
 //   Words:    small groups that share a meaning. See the group, then choose each synonym once; only misses come back.
 //             Units 1-31 come from the first word lists and have checkpoints. Later topics (data/word-topics.json) don't.
-//   Review:   one run over every finished word that is due, whichever group it came from. It replaces separate reviews.
+//   Review:   one short run (40 words at most) over everything met. Weak words first, strong ones in rotation. See reviewSet.
 //   Synonyms: 396 test-style questions (5 choices), in sets of 11 that get harder from test to test.
 // Two ticks each, as in maths: right now, then right again at least two days later. A miss clears the ticks.
 // Synonyms from the full tests (4, 7, 9 and 11) open only after that test's verbal is done.
@@ -20,6 +20,7 @@
   // rec = { lvl, at, t1, miss, seen, first } (see mergeForm in cloud.js), plus hidden signals on words:
   //   slow / quick: when it was last answered right but slowly / quickly (for this learner); slow wins while it's the later one
   //   tired: learned late in a long sitting; mxat / mxn / mxr: last time right in a mixed checkpoint, tries and rights there
+  //   run / ra: right first answers in a row, on different days, and when it was last asked. They set how soon the review brings it back.
   function st() {
     const s = Store.state; if (!s.verbal) s.verbal = { words: {}, syn: {} };
     if (!s.verbal.cps) s.verbal.cps = {}; if (!s.verbal.pace) s.verbal.pace = {}; if (!s.verbal.ret) s.verbal.ret = [];
@@ -126,16 +127,38 @@
   // After a group: the next unfinished one further down the same path, so choosing a topic means staying in it.
   const onward = s => { const P = wordPath().filter(x => x.kind === 'words'); return P.slice(P.indexOf(s) + 1).find(x => !status(x).mastered); };
 
-  // ------------------------------------------------------------ one review for everything finished
-  // Every word that is due or was missed, from every group. When nothing is due, every finished word.
+  // ------------------------------------------------------------ one short review for everything met
+  // Each word has a half-life: how long it can wait before it is likely to slip. Each right answer on another day makes it
+  // longer; a miss drops it back to a few hours. Slow answers and past misses shorten it, quick ones stretch it.
+  const HOUR = 36e5, REVIEW = 40, ROTATE = 8, REST = 3 * HOUR, HALF = [6, 24, 72, 192, 480, 1080];   // hours, by run
+  const lastAsked = r => Math.max(r.ra || 0, r.at || 0, r.t1 || 0, r.mxat || 0, r.miss || 0, r.slow || 0, r.quick || 0);
+  // Words answered before runs were counted: work it out from their ticks.
+  const runOf = r => !r.lvl ? 0 : r.run != null ? r.run : r.miss ? (r.lvl === 2 || (r.mxat || 0) > r.miss ? 1 : 0) : r.lvl + (!flagged(r) && r.quick ? 1 : 0);
+  const slips = r => Math.max(0, (r.mxn || 0) - (r.mxr || 0));
+  // Weak: missed and not yet right again on a later try, slow last time, or missed in reviews again and again.
+  const weak = r => !r.lvl || runOf(r) === 0 || flagged(r) || (slips(r) > 1 && runOf(r) < 3);
+  function risk(r) {
+    const wait = (Date.now() - lastAsked(r)) / HOUR, n = runOf(r);
+    if (!r.lvl) return 1e6 + wait;
+    return wait / (HALF[n] * (flagged(r) ? .4 : n && r.quick ? 1.6 : 1) * Math.pow(.8, Math.min(slips(r), 5)));
+  }
+  // The first answer to a word in a session. Asking twice in one day proves little, so a run grows only after half a day.
+  function tally(r, ok, slow) {
+    const now = Date.now(), n = runOf(r);
+    r.run = !ok ? 0 : slow ? Math.min(n, 2) : !n || now - lastAsked(r) >= 12 * HOUR ? Math.min(HALF.length - 1, n + 1) : n;
+    r.ra = now;
+  }
+  // Up to 32 weak words, likeliest to slip first, and at least 8 strong ones in turn. Anything just asked waits for the next round.
   function reviewSet() {
-    const met = [], want = [];
-    words().forEach(g => g.items.forEach(x => {
-      const r = rec('words', x.id); if (!r.seen) return;
-      if (r.lvl) met.push({ x, g }); if (due(r) || (!r.lvl && r.miss)) want.push({ x, g });
-    }));
-    const pool = want.length ? want : met;
-    return { kind: 'rev', key: 'rev', name: 'Review', code: 'Review', group: 'Every group you have finished', due: want.length, pool, items: pool.map(p => p.x) };
+    const met = [];
+    words().forEach(g => g.items.forEach(x => { const r = rec('words', x.id); if (r.seen) met.push({ x, g, k: risk(r), weak: weak(r), rest: !!r.lvl && Date.now() - lastAsked(r) < REST }); }));
+    const by = f => shuffle(met.filter(f)).sort((a, b) => b.k - a.k), W = by(p => p.weak && !p.rest), S = by(p => !p.weak && !p.rest);
+    const s = S.slice(0, Math.max(ROTATE, REVIEW - W.length)), w = W.slice(0, REVIEW - s.length), more = by(p => p.rest).slice(0, REVIEW - s.length - w.length);
+    // Weak words early, a strong one among every few, so stopping halfway still covers what matters.
+    const pool = [], step = Math.max(1, Math.floor(w.length / (s.length || 1)));
+    for (let i = 0, j = 0; i < w.length || j < s.length;) { pool.push(...w.slice(i, i + step)); i += step; if (j < s.length) pool.push(s[j++]); }
+    pool.push(...more);
+    return { kind: 'rev', key: 'rev', name: 'Review', code: 'Review', group: 'Every group you have met', weak: pool.filter(p => p.weak).length, pool, items: pool.map(p => p.x) };
   }
   // A checkpoint that is due clears itself once every word in its groups has been reviewed.
   function clearCheckpoints() {
@@ -192,7 +215,7 @@
       <div class="pt-head">
         <div class="pt-meter"><div class="pt-meter-n"><b>${mastered}</b> of ${G.length} ${W ? 'groups' : 'sets'} mastered${W ? ` · <b>${passed}</b> of ${C.length} checkpoints passed` : ''}${gold ? ` · <b>${gold}</b> locked in` : ''}${dueN ? ` · <span class="due">${dueN} due for review</span>` : ''}</div>
           <div class="vx-bar"><i style="width:${((mastered + passed) / all.length * 100).toFixed(1)}%"></i></div></div>
-        <div class="pt-acts"><button class="pbtn go" data-go="${nx.key}">${started ? 'Continue' : 'Start'}: ${esc(label(nx))}</button>${rv && rv.items.length ? `<button class="pbtn" data-review>${rv.due ? `Review ${rv.due} due word${rv.due === 1 ? '' : 's'}` : `Review all ${rv.items.length} words`}</button>` : ''}</div>
+        <div class="pt-acts"><button class="pbtn go" data-go="${nx.key}">${started ? 'Continue' : 'Start'}: ${esc(label(nx))}</button>${rv && rv.items.length ? `<button class="pbtn" data-review>Review ${rv.items.length} word${rv.items.length === 1 ? '' : 's'}</button>` : ''}</div>
       </div>
       ${groups.map(g => {
         const tiles = `<div class="pt-grid">${g.items.map(({ s, t }) => `<button class="pt-tile ${t.cls}${s.kind === 'cps' ? ' cp' : ''}" data-go="${s.key}"${locked(s) ? ' disabled' : ''}>${Patterns._ring(t.pct, t.cls)}<span class="pt-code">${esc(s.code)}</span><span class="pt-name">${esc(s.name)}</span><span class="pt-lab">${t.cls === 'done' || t.cls === 'gold' ? '✓ ' : ''}${esc(t.label)}</span></button>`).join('')}</div>`;
@@ -407,7 +430,7 @@
     if (practice) work = s.items.slice();
     // One answer per word. Only a miss comes back, asked the other way round. No typing: with this many words, coverage comes first.
     // The review builds each question as it is reached, so a long one opens at once.
-    const items = (RV ? shuffle(s.pool.slice()).map(p => ({ x: { id: p.x.id, w: p.x.w, g: p.g }, p, steps: ['ssat'] })) : CP ? mix(s) : (W ? shuffle(work.slice()) : work).map(x => ({ x, steps: ['pick'] })))
+    const items = (RV ? s.pool.map(p => ({ x: { id: p.x.id, w: p.x.w, g: p.g }, p, steps: ['ssat'] })) : CP ? mix(s) : (W ? shuffle(work.slice()) : work).map(x => ({ x, steps: ['pick'] })))
       .map(o => Object.assign(o, { i: 0, misses: 0, slow: 0 }));
     const total = items.reduce((a, it) => a + it.steps.length, 0);
     let queue = items.slice(), cur = null, locked2 = false, t0 = 0, timer = 0, streak = 0, best = 0, clean = 0;
@@ -469,6 +492,8 @@
       const id = cur.x.id, quick = r === 'right' && pace === 'fast';
       if (W || CP) {
         const wr = st().words[id] || (st().words[id] = { lvl: 0 }), now = Date.now();
+        // Sorting a word into its group is too easy to count as knowing it, but a miss there counts.
+        if (!cur.told) { cur.told = 1; if (r === 'wrong' || cur.steps[cur.i] !== 'sort') tally(wr, r !== 'wrong', pace === 'slow'); }
         if (pace === 'slow') wr.slow = now; else if (quick) wr.quick = now;
         // A word's first answer in a mix (or brought back late in a sitting) shows whether it held up.
         if ((CP || cur.back) && !cur.tried) {
@@ -531,7 +556,7 @@
       const tough = items.filter(it => it.misses).map(it => V2 ? `<b>${esc(it.x.w.word)}</b> (${esc(it.x.w.synonym)})` : `<b>${esc(it.x.q.w)}</b> (${esc(it.x.q.c[LET.indexOf(it.x.q.a)])})`);
       body.innerHTML = `<div class="vx-end">
         <div class="vx-big">${RV ? 'Review done' : CP && !pass ? 'Not yet' : CP && t.cls !== 'gold' ? esc(name) + ' passed!' : t.cls === 'gold' ? esc(name) + ' locked in' : t.mastered && !was ? esc(name) + ' mastered!' : practice ? 'Practice done' : 'All done'}</div>
-        <p>${RV ? 'Every finished group is covered. Words you got right today are locked in or fresh again.' : CP && !pass ? `You need ${Math.ceil(PASS * items.length)} of ${items.length} right first time. ${weakG[0] ? `Look over <b>${esc(weakG[0].g.name)}</b>, then try again.` : ''}` : CP && t.cls !== 'gold' ? 'You can tell these groups apart. Come back in two days to lock it in.' : t.cls === 'gold' ? 'Right again days later. These have stuck.' : t.mastered ? 'Come back in two days and get them right again to lock them in.' : ''}</p>
+        <p>${RV ? 'Words you missed or took longer on come back first, a few hours from now. The ones you know well can wait.' : CP && !pass ? `You need ${Math.ceil(PASS * items.length)} of ${items.length} right first time. ${weakG[0] ? `Look over <b>${esc(weakG[0].g.name)}</b>, then try again.` : ''}` : CP && t.cls !== 'gold' ? 'You can tell these groups apart. Come back in two days to lock it in.' : t.cls === 'gold' ? 'Right again days later. These have stuck.' : t.mastered ? 'Come back in two days and get them right again to lock them in.' : ''}</p>
         <div class="vx-stats"><div><b>${items.length}</b>${W ? 'words' : 'questions'}</div><div><b>${Math.round(clean / items.length * 100)}%</b>right first time</div><div><b>${best}</b>best streak</div></div>
         ${V2 && e.learned >= 8 ? `<p>Estimated mastery: <b>${e.pct}%</b>, about ${e.known} of ${e.total} words.</p>` : !V2 && e.tried >= 20 ? `<p>Estimated: about <b>${e.of30} of 30</b> synonyms on a test.</p>` : ''}
         ${cheer ? `<p class="vb-grind">${esc(cheer)}</p>` : ''}
@@ -554,5 +579,5 @@
     render();
   }
 
-  window.Verbal = { page, tabs, _status: status, _words: words, _path: wordPath, _units: UNITS, _mix: mix, _load: load, _syn: () => synSets, _wrongs: wrongs, _est: { words: wordEstimate, syn: synEstimate }, _score: score, _near: NEAR, _close: near, _overlap: overlap, _review: reviewSet, _ask: ask5, _clear: clearCheckpoints };
+  window.Verbal = { page, tabs, _status: status, _words: words, _path: wordPath, _units: UNITS, _mix: mix, _load: load, _syn: () => synSets, _wrongs: wrongs, _est: { words: wordEstimate, syn: synEstimate }, _score: score, _near: NEAR, _close: near, _overlap: overlap, _review: reviewSet, _tally: tally, _weak: weak, _ask: ask5, _clear: clearCheckpoints };
 })();

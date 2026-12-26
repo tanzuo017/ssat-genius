@@ -30,14 +30,33 @@ checkMix(false);
 if (V._review().items.length) bad('nothing met, so nothing to review');
 V._words().forEach(g => g.items.forEach(x => { box.Store.state.verbal.words[x.id] = { lvl: 1, seen: 1, at: 1, t1: Date.now() }; }));
 checkMix(true);
-{ // one review: every due word, once; then its checkpoints clear; then every finished word
-  const S = box.Store.state.verbal; let R = V._review();
-  if (R.due !== box.EXAM_DATA.words.length || new Set(R.items.map(x => x.id)).size !== R.due) bad('the review should hold every due word once');
+{ // the review: short, weak words first, the rest in turn
+  const S = box.Store.state.verbal, H = 36e5, DAY = 24 * H; let R = V._review();
+  if (R.items.length !== 40 || new Set(R.items.map(x => x.id)).size !== 40) bad('a review is 40 different words');
   S.cps.praise = { lvl: 1, at: 1 }; V._clear(); if (S.cps.praise.lvl !== 1) bad('checkpoint cleared too early');
   first.slice(0, 3).forEach(g => g.items.forEach(x => V._score('words', x.id, true))); V._clear();
   if (S.cps.praise.lvl !== 2) bad('a due checkpoint should clear with its words');
-  if (V._review().due !== R.due - 24) bad('reviewed words should leave the review');
-  Object.values(S.words).forEach(r => { r.at = Date.now(); r.lvl = 1; }); R = V._review(); if (R.due || R.items.length !== box.EXAM_DATA.words.length) bad('with nothing due, review everything finished');
+  // 200 words met three days ago: 10 lost, 10 missed then right, 10 slow, the rest quick
+  const ids = V._words().flatMap(g => g.items.map(x => x.id)), T0 = Date.now(), ago = T0 - 3 * DAY, set = f => { S.words = {}; ids.slice(0, 200).forEach((id, i) => { S.words[id] = f(i); }); };
+  set(i => i < 10 ? { lvl: 0, at: 0, seen: 1, miss: ago } : i < 20 ? { lvl: 1, seen: 1, at: ago, t1: ago, miss: ago - H } : i < 30 ? { lvl: 1, seen: 1, at: ago, t1: ago, slow: ago } : { lvl: 1, seen: 1, at: ago, t1: ago, quick: ago });
+  R = V._review(); if (R.items.length !== 40 || R.weak !== 30 || !ids.slice(0, 30).every(id => R.items.some(x => x.id === id))) bad('every weak word should be in the review');
+  set(i => i < 150 ? { lvl: 0, at: 0, seen: 1, miss: ago } : { lvl: 1, seen: 1, at: ago, t1: ago, quick: ago });
+  R = V._review(); if (R.weak !== 32 || R.items.length !== 40) bad('strong words should keep 8 places');
+  if (R.pool.slice(0, 20).filter(p => p.weak).length < 14) bad('weak words should come early');
+  R.items.forEach(x => { V._tally(S.words[x.id], true, false); V._score('words', x.id, true); });
+  const seen = new Set(R.items.map(x => x.id)); if (V._review().items.some(x => seen.has(x.id))) bad('a second round should bring other words');
+  set(i => i < 5 ? { lvl: 1, seen: 1, at: T0, t1: T0 } : { lvl: 0 }); if (V._review().items.length !== 5) bad('a few words should still make a review');
+  // A month with every word learned, one review a day, one word in ten hard to keep
+  const box2 = { now: T0 }; box.Date = { now: () => box2.now };
+  S.words = {}; ids.forEach(id => { S.words[id] = { lvl: 1, seen: 1, at: T0, t1: T0, run: 1, ra: T0 }; });
+  const hard = new Set(ids.filter((id, i) => i % 10 === 0)), asked = {};
+  for (let d = 1; d <= 60; d++) { box2.now = T0 + d * DAY; for (let k = 0; k < 2; k++) { R = V._review(); if (R.items.length !== 40) bad('day ' + d + ' review length'); R.items.forEach(x => { const r = S.words[x.id], n = asked[x.id] = (asked[x.id] || 0) + 1, ok = !hard.has(x.id) || n % 3 === 0; r.mxn = (r.mxn || 0) + 1; V._tally(r, ok, false); if (ok) { r.mxr = (r.mxr || 0) + 1; r.mxat = box2.now; } else V._score('words', x.id, false); V._score('words', x.id, true); }); box2.now += 5 * H; } }
+  const mean = f => { const L = ids.filter(f); return L.reduce((a, id) => a + (asked[id] || 0), 0) / L.length; }, h = mean(id => hard.has(id)), e = mean(id => !hard.has(id));
+  const once = ids.filter(id => asked[id]).length;
+  console.log(`review: over 60 days, hard words asked ${h.toFixed(1)} times each, easy ones ${e.toFixed(1)}; ${once} of ${ids.length} words asked`);
+  if (h < e * 4) bad('hard words should come up far more often');
+  if (Math.max(...ids.filter(id => !hard.has(id)).map(id => asked[id] || 0)) > 3) bad('an easy word came up too often');
+  box.Date = Date; Object.values(S.words).forEach(r => { r.at = Date.now(); r.lvl = 1; });
   V._words().forEach(g => g.items.forEach(x => { for (let i = 0; i < 4; i++) { const q = V._ask(x, g).x; if (new Set(q.c.map(c => c.toLowerCase())).size !== 5 || !q.c.includes(q.a)) { bad(x.id + ' review choices ' + q.c); break; } } }));
 } delete box.Store.state.verbal;
 sets.forEach(s => s.items.forEach(({ w }) => ['synonym', 'word'].forEach(f => {

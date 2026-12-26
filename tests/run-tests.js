@@ -89,6 +89,8 @@ check('sync adds up days a word was known', merge(word(1, { goodDays: ['2026-01-
 check('sync: a fresh miss resets the word', merge(word(1, { goodDays: ['2026-01-01'] }), word(2, { goodDays: [], weak: true })).words.w, { goodDays: [], weak: true });
 const vb = merge({ updatedAt: 1, verbal: { words: { laud: { lvl: 1, at: 5, t1: 5 } }, syn: { q: { lvl: 1, at: 5, t1: 5, first: 1 } } } }, { updatedAt: 2, verbal: { words: { zeal: { lvl: 1, at: 6, t1: 6 } }, syn: { q: { lvl: 0, at: 0, miss: 9, seen: 1, first: 0 } } } }).verbal;
 check('sync keeps words learned on both devices', Object.keys(vb.words).sort(), ['laud', 'zeal']);
+const run = merge({ updatedAt: 1, verbal: { words: { laud: { lvl: 1, at: 5, t1: 5, run: 3, ra: 5 } } } }, { updatedAt: 2, verbal: { words: { laud: { lvl: 1, at: 9, t1: 9, miss: 8, run: 0, ra: 9 } } } }).verbal.words.laud;
+check('sync keeps the latest run of a word', [run.run, run.ra], [0, 9]);
 check('sync: a later synonym miss clears its tick', [vb.syn.q.lvl, vb.syn.q.first], [0, 0]);
 
 // guests: everything works signed out, and signing in moves the progress over
