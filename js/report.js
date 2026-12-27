@@ -84,6 +84,9 @@
       h += `<h2>What to work on</h2><ol class="ins">${A().insights(sum).slice(0, 8).map(i => `<li>${i.html}</li>`).join('')}</ol>`;
     }
 
+    // ---- learned or new (known.js)
+    h += '<div data-known></div>';
+
     // ---- section table
     if (scoredRows.length) {
       h += `<h2>Marks by section</h2><table class="r"><tr><th>Section</th><th class="num">Right</th><th class="num">Wrong</th><th class="num">Blank</th><th class="num">Raw mark</th><th class="num">Scaled (est.)</th><th class="num">Percentile, Grade ${g} (est.)</th><th class="num">Time used</th></tr>`;
@@ -189,6 +192,7 @@
 
     h += `</div></div>`;
     root.innerHTML = h;
+    if (window.Known) Known.fill(root.querySelector('[data-known]'), att);
 
     // events
     root.querySelectorAll('[data-reason]').forEach(b => b.onclick = () => {

@@ -87,6 +87,7 @@
     att.phase = 'complete'; att.finishedAt = at;
     if (Store.state.active === att.id) Store.state.active = null;
     if (att.mode === 'full') Store.state.settings.tutorialDone = true;
+    if (window.Known) try { Known.finish(att); } catch (e) { console.warn('Could not compare with what was learned', e); }
   }
 
   // Close every step whose time ran out (also after a reload or sleep).

@@ -761,7 +761,7 @@
         a.steps.push({ sectionId: s.id, kind: s.kind, minutes: s.minutes, startedAt: 0, closedAt: mins ? mins * 60000 : null, closedBy: 'paper' });
       });
       root.querySelectorAll('[data-q]').forEach(sel => { if (sel.value) a.answers[sel.dataset.q] = sel.value; });
-      Store.state.attempts[a.id] = a; Store.save();
+      Store.state.attempts[a.id] = a; if (window.Known) Known.finish(a); Store.save();
       location.hash = '#report/' + a.id;
     };
   }
