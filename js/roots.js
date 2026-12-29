@@ -173,9 +173,9 @@
     function pick(b) {
       if (locked) return; locked = true;
       const ok = b.dataset.opt === cur.ans, p = cur.p, step = cur.steps[cur.i];
-      body.querySelectorAll('[data-opt]').forEach(x => { if (x.dataset.opt === cur.ans) x.classList.add('right'); });
+      body.querySelectorAll('[data-opt]').forEach(x => { if (x.dataset.opt === cur.ans) { x.classList.add('good'); x.querySelector('kbd').textContent = '✓'; } });
       if (ok) { cur.i++; streak++; best = Math.max(best, streak); V.setStreak(el, streak); Tone.right(); if (streak % 5 === 0) setTimeout(Tone.streak, 200); if (cur.i < 2) queue.splice(Math.min(queue.length, 3), 0, cur); else score(p.id, !cur.misses); }
-      else { b.classList.add('wrong'); cur.misses++; streak = 0; V.setStreak(el, 0); Tone.wrong(); queue.splice(Math.min(queue.length, 3), 0, cur); body.classList.remove('shake'); void body.offsetWidth; body.classList.add('shake'); }
+      else { b.classList.add('bad'); b.querySelector('kbd').textContent = '✕'; cur.misses++; streak = 0; V.setStreak(el, 0); Tone.wrong(); queue.splice(Math.min(queue.length, 3), 0, cur); body.classList.remove('shake'); void body.offsetWidth; body.classList.add('shake'); }
       const all = p.m.length > 1 ? p.m.map((m, i) => `${i + 1}. ${esc(m)}`).join('<br>') : esc(p.m[0]);
       let line = `<b>${esc(label(p))}</b> = ${all}`;
       if (step === 'word') line = `<b>${esc(cur.w.w)}</b> = ${esc(cur.w.s)}<span class="vx-root">Parts: ${esc(cur.w.r)}</span><span class="vx-root">${esc(label(p))} = ${all}</span>`;

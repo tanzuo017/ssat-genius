@@ -72,7 +72,7 @@
     return P.build({
       days, mins, horizon: 14, sections, tests, weak,
       miss: byDay(misses()), due: byDay(R.filter(r => r.lvl === 1).map(r => (r.at || 0) + GAP)),
-      groups: Math.ceil((Data.D.words.length - learnt) / 8), roots: Math.max(0, 27 - Math.floor(Object.values(v.roots || {}).filter(r => r.lvl >= 1).length / 8)),
+      groups: Math.ceil((Data.D.words.length - learnt) / 8), roots: Math.max(0, 27 - Math.floor(Object.entries(v.roots || {}).filter(([id, r]) => r.lvl >= 1 && !id.startsWith('dev:')).length / 8)),
       pats: Math.max(0, 90 - Object.values(forms).filter(f => f.lvl >= 1).length)
     });
   }
@@ -92,7 +92,7 @@
     const n = t.k === 'miss' ? on(st.retries).filter(a => a.some(x => x.ts >= t0)).length
       : t.k === 'rev' ? on(v.words).filter(r => (r.lvl === 2 && r.at >= t0) || (r.mxat || 0) >= t0 || (r.miss || 0) >= t0).length
       : t.k === 'word' ? on(v.words).filter(r => (r.t1 || 0) >= t0).length
-      : t.k === 'root' ? on(v.roots).filter(r => (r.t1 || 0) >= t0).length
+      : t.k === 'root' ? Object.entries(v.roots || {}).filter(([id, r]) => (r.t1 || 0) >= t0 && !id.startsWith('dev:')).length
       : t.k === 'pat' ? on((st.patterns || {}).qs).filter(q => (q.t || 0) >= t0).length : 0;
     return t.n ? Math.min(1, n / t.n) : 0;
   }
